@@ -1,3 +1,13 @@
+# Head/tail analysis complete — December2,2026
+
+[Report and figures](../research/head_tail_tradeoff_2026-12-02/README.md). CPU-only reuse of audited caches; no new GPU allocation or deployment.
+
+- C7 head16/tail368/full red block readout47.01/69.96/15.33px; observed-motion and action information also complementary. State variance head16=77.35%, realized candidate response capture64.90%; these are different energies.
+- S7 default full block readout10.68px transfers poorly to red80.51px; head16 red57.72px. Full action readout still helps. A failed default-trained readout is not proof that physics is absent.
+- Nine-model metric sweep: default10fit/5held-out starts per fold,3folds, H3 goal-excluded31candidates. Selected calibrated head/tail scores do not reliably improve C7/S7. No universal k or weight established; scalar score weighting is not new predictor training.
+- Seven-model probes256train/128val windows,21valtrajectories; all readout tuning inside train. Six tests pass; hashes/native score anchors verified. Conditional uncertainty omits training/selection uncertainty.
+- Previously authorized Medium/frozen-predictor queue continues. Inspect live `long_training_20261202/REPORT.md`; earlier snapshots below are historical.
+
 # Color Wasserstein completed; long training authorized — December2,2026
 
 [W2 report](../research/color_wasserstein_2026-12-02/README.md) · [Training protocol/status snapshot](../research/long_training_2026-12-02/README.md).

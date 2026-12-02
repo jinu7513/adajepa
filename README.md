@@ -19,7 +19,19 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
 
-## Latest update — color distributions and authorized training
+## Latest update — what head and tail contribute
+
+**[Head/tail report, five figures and data](docs/research/head_tail_tradeoff_2026-12-02/README.md)** · **[Short GPT handoff](docs/research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)**
+
+C7's leading16 PCs explain77.35% of default state variance, but red block-position
+readout error is47.01px with the head,69.96px with the tail, and15.33px with both.
+Low-variance directions retain complementary physical/action information. S7 shows
+that content and cross-color readout transfer can differ. A held-out search over
+split points and goal-score weights finds **no reliable universal ratio or C7/S7
+planning-metric gain**. These are frozen-cache probes and candidate-bank metrics,
+not new closed-loop success rates. Six numerical tests pass.
+
+## Earlier update — color distributions and authorized training
 
 **[Wasserstein report and figures](docs/research/color_wasserstein_2026-12-02/README.md)** · **[Training queue / budgets](docs/research/long_training_2026-12-02/README.md)**
 

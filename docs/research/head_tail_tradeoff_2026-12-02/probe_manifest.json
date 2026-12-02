@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/features/C5.npz": "62b941db0629848a460d67c3399c6e37efc6f10e29180200e6d0d2ed40b6ce7c",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/features/C6.npz": "4ba20b77165b75b1a114c731c8e1e29a6b24c518cf551e190245d3989908caa3",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S0_e5/features.npz": "c431fd255cf5f8c15bc1b944f071215f404a15e5b03e0f258ca7ff8fbf8e836c",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C0_e5/features.npz": "cb6c04903724d8c7e69c6c7a1335de73cb356f1387eefe8b240369f6eb9ffead",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+  },
+  "script_sha256": "39b4ff8bc5eaa14181cdc0d978f87446d2a3c3428abbda0f8274f98e5e657540",
+  "elapsed_seconds": 5.7681310176849365,
+  "fold_seed": 20261228,
+  "alphas": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "models": [
+    "C5",
+    "C6",
+    "C7",
+    "D7",
+    "S0",
+    "C0",
+    "S7"
+  ],
+  "colors": [
+    "default",
+    "redBlock"
+  ],
+  "PCA": "train/default; full 384D orthogonal completion; refit inside grouped train CV",
+  "scale": "one full-feature RMS per task per training fit, shared across head/tail/full; target-standardized CV per target group",
+  "note": "Tail dimensions include numerical nullspace. No axis whitening. Validation red never used to select ridge."
+}

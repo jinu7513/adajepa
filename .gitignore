@@ -38,3 +38,8 @@ research_backups/
 !docs/research/color_wasserstein_2026-12-02/figures/
 !docs/research/color_wasserstein_2026-12-02/figures/*.png
 !docs/research/color_wasserstein_2026-12-02/figures/*.pdf
+
+# Head/tail scientific figures
+!docs/research/head_tail_tradeoff_2026-12-02/figures/
+!docs/research/head_tail_tradeoff_2026-12-02/figures/*.png
+!docs/research/head_tail_tradeoff_2026-12-02/figures/*.pdf

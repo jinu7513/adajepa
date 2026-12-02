@@ -13,6 +13,7 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 
 |Task|Start here|Open more only if needed|
 |---|---|---|
+|Analyze head/tail information or choose a split|[Head/tail short handoff](../research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)|[Report/figures](../research/head_tail_tradeoff_2026-12-02/README.md); dimension, energy and score coefficient are different ratios|
 |Check current training / GPU use|[Authorized queue protocol](../research/long_training_2026-12-02/README.md)|`${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and `dashboard.json` are live; GitHub is a snapshot|
 |Compare color distributions /3D PCA|[Wasserstein report](../research/color_wasserstein_2026-12-02/REPORT.md)|`distances.csv`, `all_color_pairs.csv`; preserve paired-state controls and normalizers|
 |Understand the current scientific question|[Domain randomization and useful directions](../research/domain_randomization_2026-12-02/README.md)|Its PCA figures / `directional_prediction.csv`|

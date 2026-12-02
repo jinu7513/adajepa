@@ -1,0 +1,19 @@
+{
+  "test_count": 6,
+  "test_status": "passed",
+  "CSV_grid_rows": 17496,
+  "probe_rows": 910,
+  "anchor_grid_spread_max": 0.0,
+  "calibrated_fit_mean_error_max": 7.149836278586008e-14,
+  "outer_folds": "10fit/5test disjoint, all selections checked",
+  "native_score_parity_max_abs": 2.138537467999413e-06,
+  "source_hash_validation": "all endpoint and bank caches checked against prior audited subspace manifest; probe feature caches checked against P2 manifest",
+  "public_exclusions": "No private features, bases, checkpoint NPZ/PTH or logs",
+  "script_hashes": {
+    "analyze.py": "90597f84acd8e003e9c6dc9b2a5f6c00f6c67de9f16549aa4e31a8f911eb368b",
+    "probes.py": "39b4ff8bc5eaa14181cdc0d978f87446d2a3c3428abbda0f8274f98e5e657540",
+    "summarize.py": "f5a6793ded1105b4d06d5b866fdab1f3b447cb9f32d1513d3593615771427b61",
+    "metrics.py": "93fadc47a3f2b8fb10f42fb1cfd79a8ba7d545e6b940d9c7d466f5e6c46e95d4",
+    "test_analysis.py": "894226a647e502d1b3a968586d960c6f9fef316d3b22a74d18ed22872899459a"
+  }
+}

@@ -1,3 +1,11 @@
+# Head/tail interpretation cautions — December2
+
+- k/384 is a dimensional fraction; retained variance is an energy fraction; alpha is a goal-score coefficient. They are not interchangeable. Even alpha=.125 can yield90.7% realized head cost.
+- Head/tail probes refit train/default PCA within CV and share FULL-feature RMS across bands. Tail includes the full orthogonal complement;256states do not identify384 nonzero-variance training PCs. No per-axis whitening.
+- Full versus band readout differences concern accessible content and default-to-red transfer, not causal predictor use or nonlinear synergy. S7's red physical readout can worsen while its action readout benefits; no single tail interpretation fits all targets.
+- Head/tail decision selection uses default fit starts only; red sweep cells are descriptive. Bootstrap intervals condition on fitted policies and omit outer-fold dependence/selection uncertainty. This is not new deployment or an untouched dataset.
+- New band response table uses ratios of summed energies and all32candidate-centered effects; primary policy selection uses31goal-excluded candidates. Do not splice with earlier means of per-start ratios or temporal-delta probes.
+
 # Latest Wasserstein / training cautions — December2
 
 - Cross-color W2 can rematch physical states and hide incorrect correspondence. Keep paired RMS. Use one train-only PCA per model; never fit independent color PCA axes for this distance.3D/full normalized table rows can have different denominators; use full-radius columns for dimension comparisons. Empirical high-dimensional W2 is not a population-invariance certificate.
