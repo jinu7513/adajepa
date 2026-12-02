@@ -7,6 +7,8 @@ Latest analysis: [mechanistic report and all figures](../research/mechanism_anal
 
 ## Read first
 
+For minimal context, start with [CONTEXT_INDEX.md](CONTEXT_INDEX.md) and follow only the route relevant to the task. Current scientific emphasis is domain randomization and predictor-usable structure, with D7/S7/C7 comparisons. The work list below is guidance for analysis, not authorization to launch training.
+
 1. `AGENTS.md` and [STATE.md](STATE.md): current intent, completed work, queues.
 2. [Experiment protocol](../research/EXPERIMENTS.md): model numbering and controls.
 3. [KNOWN_ISSUES.md](KNOWN_ISSUES.md): invalid measurements and migration traps.
@@ -36,19 +38,11 @@ contains server-specific Codex/VSCode assumptions and is not a migration launche
 
 ## Research priorities
 
-1. Finish/reconcile existing PushT evaluation and S0/S7 controls.
-2. Verify the completed Medium preparation on the current machine; then run D0/D7/C0/C7 after S training.
-3. Medium evaluation: image noise/blur/occlusion and layout changes. Keep these
-   distinct: layout changes affect routes and collisions as well as images.
-4. Resume deferred PushT seed1 replication when resources allow.
-5. Explain C7 through action-relevant prediction, candidate-action ranking, and
-   contact behavior. Do not force a positive interpretation of every ablation.
+1. Use existing D7/S7/C7 evidence to study domain randomization and predictor-usable directions; start with the focused comparison linked in CONTEXT_INDEX.
+2. Reconcile existing evaluation completion markers only when the task needs live status. Keep evidence-cut dates explicit.
+3. Specify discriminating direction/basis controls before new training. The fresh-predictor study requires approval and a budget.
+4. Medium visual robustness and deferred PushT seed replication remain future work. Medium20 epochs is still proposed; do not automatically launch it.
 
 ## Prompt for the next Codex session
 
-> Read AGENTS.md and docs/handoff/START_HERE.md. This is a continuation of an
-> AdaJEPA robustness study. First inspect restored artifacts and current processes;
-> do not launch training yet. Reconcile STATE.md against newer completion markers,
-> identify missing data/dependencies and invalid old analyses, and report the next
-> safe steps. Medium visual robustness is the current priority;20 epochs is still
-> proposed unless a newer instruction confirms it.
+> Read AGENTS.md and docs/handoff/CONTEXT_INDEX.md, then follow only the relevant task route. Current emphasis is domain randomization and useful representation directions that predictors can exploit. D7→S7 is the color-diversity comparison; S7→C7 tests additional cross pairing. Do not reinterpret the hypothesis as smaller rank always being better. Reuse validated caches and inspect source provenance before new computation. Do not launch new training without the required approval and explicit budget.

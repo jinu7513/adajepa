@@ -1,5 +1,8 @@
 # AdaJEPA mechanistic analysis handoff
 
+> **Later interpretation clarification:** The researcher’s hypothesis concerns useful directions and predictor-compatible organization, not universally smaller rank or sufficiency of top16 variance PCs. The top16 result does not refute that broader hypothesis. Current emphasis is domain randomization, with D7→S7 primary and S7→C7 additional. See [the current direction and focused comparison](../domain_randomization_2026-12-02/README.md). Numeric results below retain their original protocol.
+
+
 Read `MECHANISM_REPORT.md` and the attached figure/CSV bundle before proposing a new loss. All claims are exploratory, one training seed.
 
 - New verified S7 CEM adaptive-ON deployment: default47/50 (94%), red38/50 (76%). C7 red42/50 (84%). Matched50-task C7−S7 difference+8pp,95% bootstrapCI[−2,+20]pp; no universal cross-window necessity claim.

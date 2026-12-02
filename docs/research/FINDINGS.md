@@ -1,3 +1,7 @@
+# Interpretation clarification: useful directions remain an open hypothesis
+
+The current focus is domain randomization and D7/S7/C7. Failure of top16 **variance** PCs does not reject a compact task-useful or predictor-compatible subspace, nor imply that spreading variance across more dimensions is better. See [the focused comparison](domain_randomization_2026-12-02/README.md) before interpreting the earlier report below.
+
 # December2 mechanistic update
 
 The [dedicated report and all figures](mechanism_analysis_2026-12-02/README.md) supersede earlier pending-S7 statements. C7 retains transferable physical readouts, but low rank/R(16), residual addition and broad rank correlations are insufficient explanations. S0 can rank candidates through proprio despite poor visual information; C4→C5 and D6→D7 can worsen red H3 choices. C7's full-latent readout substantially improves over top16. S7 red CEM76% challenges cross-window necessity; the84% C7 versus76% S7 difference remains uncertain.

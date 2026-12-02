@@ -1,5 +1,8 @@
 # Mechanistic analysis of AdaJEPA latent dynamics
 
+> **Later interpretation clarification:** The researcher’s hypothesis concerns useful directions and predictor-compatible organization, not universally smaller rank or sufficiency of top16 variance PCs. The top16 result does not refute that broader hypothesis. Current emphasis is domain randomization, with D7→S7 primary and S7→C7 additional. See [the current direction and focused comparison](../domain_randomization_2026-12-02/README.md). Numeric results below retain their original protocol.
+
+
 ## Scope and newest verified evidence
 
 **The strongest supported account is selective preservation and prediction of useful physical information under appearance change, not low rank or universal residual–inverse synergy.** C7 retains transferable physical readouts and better red H3 elite quality than several controls. However, the fixed-bank decision advantage is horizon-dependent, and favorable spectrum changes can coexist with worse choices.

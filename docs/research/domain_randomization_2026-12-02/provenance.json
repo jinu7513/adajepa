@@ -1,0 +1,40 @@
+{
+  "source_checks": [
+    {
+      "model": "D7",
+      "source": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+      "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c",
+      "train_windows": 256,
+      "validation_windows": 128,
+      "validation_trajectories": 21,
+      "basis_orthonormal": true,
+      "full_projection_error_parity": true
+    },
+    {
+      "model": "S7",
+      "source": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+      "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e",
+      "train_windows": 256,
+      "validation_windows": 128,
+      "validation_trajectories": 21,
+      "basis_orthonormal": true,
+      "full_projection_error_parity": true
+    },
+    {
+      "model": "C7",
+      "source": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+      "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa",
+      "train_windows": 256,
+      "validation_windows": 128,
+      "validation_trajectories": 21,
+      "basis_orthonormal": true,
+      "full_projection_error_parity": true
+    }
+  ],
+  "script_sha256": "ab820887afbab3f7993464b3a51e89b8ceacf0a38f17ae954ffecf0304f86261",
+  "bootstrap_seed": 20261212,
+  "bootstrap_draws": 5000,
+  "fit": "All PCA bases fit only on train split; red never used. Visualizations pooled default/blue/green, directional diagnostics default-only. Paired windows, own basis per model; no raw cross-model coordinate alignment.",
+  "scope": "Scoring projections only. No training, projected rollout, adaptation, or new deployment. Does not identify an optimal useful subspace or prove natural predictor subspace use.",
+  "elapsed_seconds": 4.6082563400268555
+}

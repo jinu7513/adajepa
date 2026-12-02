@@ -1,3 +1,7 @@
+# Current interpretation and reading route
+
+The researcher clarified the focus after the12:51EST analysis: domain randomization (D7→S7), with cross-window pairing (S7→C7) as an additional comparison. A compact **task-useful / predictor-compatible** structure remains an open hypothesis; failure of top16 variance PCs does not refute it. See [minimal context map](CONTEXT_INDEX.md) and [D7/S7/C7 analysis](../research/domain_randomization_2026-12-02/README.md). No new model training was launched for this update.
+
 # Mechanistic evidence update — December 2, 2026, 12:51 EST
 
 See the [new report and figure gallery](../research/mechanism_analysis_2026-12-02/README.md).

@@ -11,6 +11,14 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **Continuing on another server:** [Start here](docs/handoff/START_HERE.md) · [Migration](docs/handoff/MIGRATION.md) · [Current state](docs/handoff/STATE.md)
 
+## Read this first to conserve context
+
+**[Minimal context map for Codex / GPT](docs/handoff/CONTEXT_INDEX.md)** — current intent, model definitions and task-specific references. Start there; open one relevant evidence file instead of loading all reports.
+
+**Current question:** how does domain randomization change the structure that a predictor can use? Compare **D7→S7** for color diversity, then **S7→C7** for the extra effect of cross-color pairing. The working hypothesis concerns useful directions and their organization; it does **not** assume that lower rank is always better or that the leading16 variance PCs suffice.
+
+**[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
+
 ## Latest research update — December 2, mechanistic analysis
 
 **[Full report, all figures and numeric evidence](docs/research/mechanism_analysis_2026-12-02/README.md)** · **[Hypothesis revision and encoder × predictor study](docs/research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)** · [GPT handoff](docs/research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md)
@@ -32,9 +40,11 @@ shape at deployment. A world model must still predict action consequences well e
 to choose useful actions. A compact latent space or low prediction loss alone does
 not establish that ability.
 
-This study asks whether **residual prediction, inverse-action learning, and
-representation regularization work together to preserve useful transition information
-under appearance changes**, and whether online adaptation adds further value.
+This study asks how **domain randomization and learned representation structure
+preserve useful action-dependent predictions under appearance changes**. Same-window
+randomization is the primary color-diversity control; cross-window pairing tests an
+additional invariance-inducing training bias. Residual prediction, inverse learning,
+regularization and adaptation are mechanisms to investigate, not presumed universal gains.
 
 ## What I built and investigated
 

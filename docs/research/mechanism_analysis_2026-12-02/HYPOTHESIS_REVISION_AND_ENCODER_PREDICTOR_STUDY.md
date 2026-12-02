@@ -1,5 +1,8 @@
 # Revising the hypothesis and separating encoder from predictor effects
 
+> **Later interpretation clarification:** The researcher’s hypothesis concerns useful directions and predictor-compatible organization, not universally smaller rank or sufficiency of top16 variance PCs. The top16 result does not refute that broader hypothesis. Current emphasis is domain randomization, with D7→S7 primary and S7→C7 additional. See [the current direction and focused comparison](../domain_randomization_2026-12-02/README.md). Numeric results below retain their original protocol.
+
+
 **Status: analysis and experimental design, not a newly completed training experiment.** This note accompanies the [mechanistic results](MECHANISM_REPORT.md) and [figure gallery](README.md). It explains what the current evidence changes and what the proposed frozen-encoder study would actually test.
 
 ## 1. Does the hypothesis revision belong in the paper?

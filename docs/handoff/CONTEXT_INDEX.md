@@ -1,0 +1,36 @@
+# Minimal context map for the next session
+
+Read `AGENTS.md`, then the current direction below. Follow **one relevant route**, rather than loading all historical reports or numeric files. Read `KNOWN_ISSUES.md` before interpreting or recomputing old measurements; check live artifacts for status questions.
+
+## Current intent — updated after the mechanistic report
+
+- Lead with **domain randomization / color diversity**, using D7→S7 as the primary comparison. S7→C7 tests the incremental effect of cross-color source/target pairing. Same-window is a scientifically interesting candidate because appearance information can remain predictable; it is not yet proven superior.
+- The hypothesis is **not** “smaller rank is always better” or “top16 variance PCs are enough.” It concerns a useful, potentially compact structure that organizes information so the predictor can exploit it. Top-variance PCs need not be the useful directions. The broader hypothesis remains open.
+- Compare D7/S7/C7 for appearance-dependent state geometry, physical/action information, and prediction quality. PCA is descriptive; high rank or invariance alone is insufficient.
+- Frozen-encoder × fresh-predictor training is a proposed later test. No new training is authorized by a request to explain or document it. The earlier handoff requires approval and an agreed budget for that study. Medium20 epochs remains proposed.
+
+## Read only what answers the task
+
+|Task|Start here|Open more only if needed|
+|---|---|---|
+|Understand the current scientific question|[Domain randomization and useful directions](../research/domain_randomization_2026-12-02/README.md)|Its PCA figures / `directional_prediction.csv`|
+|Understand encoder versus predictor separation|[Four-cell design](../research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)|[Budget/design details](../research/mechanism_analysis_2026-12-02/NEXT_DECISIVE_EXPERIMENTS.md)|
+|Understand completed mechanistic evidence|[Short GPT handoff](../research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md), with its interpretation-clarification note|Relevant section of [full report](../research/mechanism_analysis_2026-12-02/MECHANISM_REPORT.md)|
+|Find one graph or numeric claim|[Figure/data index](../research/mechanism_analysis_2026-12-02/README.md)|Filter the named CSV/JSON by model/color/horizon; do not dump the whole file|
+|Check status / continue on another server|[STATE.md](STATE.md) latest section|Live completion markers/checkpoint hashes; [MIGRATION.md](MIGRATION.md) only for migration|
+|Check model bits and budgets|[EXPERIMENTS.md](../research/EXPERIMENTS.md)|Exact relevant config / checkpoint manifest|
+|Audit an old measurement|[KNOWN_ISSUES.md](KNOWN_ISSUES.md)|Only the source script and artifact named there|
+
+## Retrieval rules that save context
+
+- Latest user direction takes precedence over earlier narrative. Old dated evidence stays useful; old interpretations may be qualified by the current direction above.
+- Search filenames with `rg --files`; use `rg -n` and bounded line reads for code. Parse JSON and print only selected keys/rows.
+- Start with one summary and one relevant evidence file. Avoid concatenating README, all reports, STATE history, every manifest and all logs.
+- `P1_paired_CI.json` and full per-start CSVs are large. Filter `model`, `color`, `horizon`, `pool`, `method` and metric before displaying anything.
+- Do not load binary caches, weights or full paper text merely to answer a status/documentation question. Reuse validated cached evidence before inference.
+- Preserve protocol distinctions:15 P1 starts;128 P2 windows from21 trajectories; historical replay readouts use another cohort. Task/predictor seeds are not encoder-training seeds.
+- Keep a short progress note with objective, verified source paths, completed steps and next action; avoid repeatedly restating the full research history.
+
+## Essential model map
+
+D=default-only, S=same random input/target color per window, C=different input/target training colors. S/C train on default/blue/green; red is held out. Bits: residual1, observed-delta inverse2, SIGReg4. D7/S7/C7 share all three components and source initialization. Do not claim S7 beats C7 from the current76% versus84% red result, or that their uncertain difference proves equivalence. Exact evaluation cut and limitations are linked with the results.

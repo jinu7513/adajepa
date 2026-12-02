@@ -1,13 +1,15 @@
 # Research continuation instructions
 
-Read `docs/handoff/START_HERE.md`, `STATE.md`, and `KNOWN_ISSUES.md` before
-launching experiments or interpreting results. Paths for the latter two are
-relative to `docs/handoff/`. This is an AdaJEPA research extension, not authorship
+Read `docs/handoff/CONTEXT_INDEX.md` first and follow the relevant task route.
+Before experiments or interpreting old measurements, also read the applicable
+`docs/handoff/STATE.md` and `KNOWN_ISSUES.md` sections; avoid loading all history. This is an AdaJEPA research extension, not authorship
 of its original method.
 
-- Current priority: **visual robustness** in Medium, especially layout changes
-  and corruption/occlusion. Layout changes also alter navigation/collisions;
-  never call them pure visual shifts. Mass/damping experiments are deferred.
+- Current analysis priority: **domain randomization and predictor-usable structure**.
+  D7→S7 tests color diversity; S7→C7 tests extra cross-color pairing. Do not
+  misstate the hypothesis as "lower rank is always better" or "top16 PCs suffice."
+  Medium visual robustness remains a later environment plan; layout changes
+  alter navigation/collisions and are not pure visual shifts. No automatic training.
 - D/C means default-only/cross-window. Bits:residual1,inverse2,SIGReg4.
   S0/S7 use the same random color for input and target.
 - Preserve original gates and protocols. Gate failure is not zero success.

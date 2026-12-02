@@ -23,3 +23,8 @@ research_backups/
 !docs/research/mechanism_analysis_2026-12-02/figures/
 !docs/research/mechanism_analysis_2026-12-02/figures/*.png
 !docs/research/mechanism_analysis_2026-12-02/figures/*.pdf
+
+# Focused domain-randomization analysis figures
+!docs/research/domain_randomization_2026-12-02/figures/
+!docs/research/domain_randomization_2026-12-02/figures/*.png
+!docs/research/domain_randomization_2026-12-02/figures/*.pdf
