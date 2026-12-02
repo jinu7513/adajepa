@@ -1,0 +1,24 @@
+{
+  "C4": {
+    "path": "/home/jinwoo/adajepa-visual-robustness/reports/subspace_geometry_followup_20261202/features/C4.npz",
+    "sha256": "11f9c99848a1080b27b98d6d78a98ede314d1b9af9ce0d701d60cec249a79895",
+    "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/checkpoints/model_5.pth",
+    "checkpoint_sha256": "d46d68a27ce534e1462a2b0122c449a330570fd89278d30b4e9c1e3141490432",
+    "config_sha256": "3f1a478e6c1cd8b6a6b81d2159f17aee7800e80798c771353cc0bb6910d9bd03",
+    "device": "cpu",
+    "n": 256,
+    "seed": 20261204,
+    "selection": "last history frame, start+10, default; native one visual token"
+  },
+  "D6": {
+    "path": "/home/jinwoo/adajepa-visual-robustness/reports/subspace_geometry_followup_20261202/features/D6.npz",
+    "sha256": "98bcf4ca7a91a78031cf148d16bdb052f064fea333e3bf39d810acd3a52eab31",
+    "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth",
+    "checkpoint_sha256": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+    "config_sha256": "1ad9a5b749e5ab83c068cdc486128fa69d35022beff6930084d86181e69605ca",
+    "device": "cpu",
+    "n": 256,
+    "seed": 20261204,
+    "selection": "last history frame, start+10, default; native one visual token"
+  }
+}

@@ -1,3 +1,10 @@
+# New analysis cautions — December 2 subspace follow-up
+
+- For fixed source z and goal g, orthogonal one-step increment projection adds only a candidate-independent goal-cost term to projected-metric scoring.3A and unscaled3B rankings are identical; their agreement is not independent evidence of causal representation use. Verified16,740 rows. Energy-matched random projection additionally changes gain.
+- New H3 primary results exclude exact-goal candidate0. These31-candidate confidence intervals can differ from prior32-candidate calibration. Always state pool, horizon, top1/top5 metric, proprio pathway and independent start count.
+- New state bases use256 common TRAIN/default states; effect bases use default-only grouped crossfit. Historical864/270-window probes and128-window P2 probes are different cohorts. C7 intervention readout22.67/34.53px is not the earlier state-readout15.33/47.01px. S0/S7 missing864-cohort intervention readouts are unavailable, not failures or zeros.
+- See [full report](../research/subspace_geometry_followup_2026-12-02/SUBSPACE_MECHANISM_REPORT.md). Prior issues below remain relevant.
+
 # Audit ledger and known limitations
 
 ## Invalid measurements — never use as evidence

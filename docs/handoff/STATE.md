@@ -1,3 +1,14 @@
+# Subspace follow-up complete — December 2, 2026
+
+[Report and evidence](../research/subspace_geometry_followup_2026-12-02/README.md), [short GPT handoff](../research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md).
+
+- Nine frozen checkpoints; state/default PCA on256 common TRAIN windows; actual/pred effect bases default-only grouped3fold over15 independent starts. C4/D6 missing states extracted on CPU. No new model training or closed-loop runs.
+- Residual pairs consistently increase state-PC capture of actual action effects, but C4→C5/D6→D7 remain adverse choice examples. C6→C7 red/H3 response cosine .512→.807; actual capture at16 .227→.649. H3 goal-excluded top5 regret .814→.405. S7 .389; its difference from C7 is unresolved.
+- C7 H1 predicted-endpoint block readout full/top16/remove-top22.67/34.53/41.06px, separate864-train-state readout protocol. Useful tails remain. S0/S7 lack this auxiliary readout cache; existing P2 results stay separate.
+-3A cached decomposition and3B H1 predicted-increment interventions complete. For fixed source/goal, their orthogonal top/tail rankings are mathematically identical (16,740 rows verified). Do not count them as independent causal evidence. H3 altered rollouts and P3b fresh-predictor training remain unrun.
+-17 numerical/render/replay tests pass; hashes and native-cost parity recorded. Public derived tables/figures/scripts in the linked folder; private local caches remain under `${ANALYSIS_ROOT}/reports/subspace_geometry_followup_20261202/`.
+- Separately authorized S7 SNP5 CEM adaptive-ON completed34/50(68%) at13:20EST. L running, SNP1 queued at this snapshot. GPU0/GPU2 jobs untouched. Medium full training remains unstarted. Check live status rather than treating this static cut as a dashboard.
+
 # S7 SNP/L evaluation launched — December 2, 2026, 13:10 EST
 
 - User requested S7 salt-and-pepper and L deployment. GPU2 worker `adajepa_s7_ood` runs SNP5 → real L → SNP1, each50 paired tasks, epoch5, CEM200/top30/10, horizon25/max20 replans, predictor-only adaptive ON. No new model training.

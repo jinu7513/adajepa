@@ -19,7 +19,22 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
 
-## Latest research update — December 2, mechanistic analysis
+## Latest research update — December 2, action-effect subspaces
+
+**[New report, figures and data](docs/research/subspace_geometry_followup_2026-12-02/README.md)** · **[Short GPT handoff](docs/research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md)**
+
+Residual counterparts concentrate more realized action effects into leading state
+PCs, but only some improve response accuracy and physical choices. C4/C5 and
+D6/D7 preserve the negative examples. C7 improves action-relative response fidelity
+while useful information remains in low-variance directions. One-step PCA output
+projection and projected-goal scoring have identical rankings for a fixed start;
+they must not be counted as independent mechanistic evidence. Nine checkpoints,
+CPU/cache analysis,17 numerical/replay tests, no new model training.
+
+Separately, S7 SNP5 CEM/adaptive-ON completed **34/50 (68%)**; L/SNP1 remain
+in the existing evaluation queue at this snapshot. Check live state for completion.
+
+## Earlier December 2 mechanistic analysis
 
 **[Full report, all figures and numeric evidence](docs/research/mechanism_analysis_2026-12-02/README.md)** · **[Hypothesis revision and encoder × predictor study](docs/research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)** · [GPT handoff](docs/research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md)
 

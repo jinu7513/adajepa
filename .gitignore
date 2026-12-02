@@ -28,3 +28,8 @@ research_backups/
 !docs/research/domain_randomization_2026-12-02/figures/
 !docs/research/domain_randomization_2026-12-02/figures/*.png
 !docs/research/domain_randomization_2026-12-02/figures/*.pdf
+
+# Derived subspace-followup figures
+!docs/research/subspace_geometry_followup_2026-12-02/figures/
+!docs/research/subspace_geometry_followup_2026-12-02/figures/*.png
+!docs/research/subspace_geometry_followup_2026-12-02/figures/*.pdf

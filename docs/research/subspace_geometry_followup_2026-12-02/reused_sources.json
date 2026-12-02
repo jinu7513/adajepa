@@ -1,0 +1,30 @@
+{
+  "reused_P3a_matched_pair_metrics.csv": {
+    "sha256": "c2f9d888964e557566f06e4956febfdf948dd57789a768fdf2d39202d77d2bf2",
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P3a_matched_pair_metrics.csv"
+  },
+  "reused_physical_curves.csv": {
+    "sha256": "51499d89e4d306d824dfbbfe68d3f5e87c6a520b47a690b97bd286b01fe11522",
+    "original_path": "corrected robustness suite results; source paths in subspace_manifest physical_probe_sources"
+  },
+  "reused_P3a_spectra.json": {
+    "sha256": "a9b77247a5232605b711b708ab1d398f9f9db5c3fa6b4397dc152692f1ebe6ff",
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P3a_spectra.json"
+  },
+  "reused_P3a_Rk.csv": {
+    "sha256": "d650041a16e1ca64f58788a0dd9660c2b0c6b1d50a8c76d08f8e675e1b8d2d22",
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P3a_Rk.csv"
+  },
+  "reused_P2_topk_physical.csv": {
+    "sha256": "dbfa2b98a4029e47af1b38f6b39c9ee90da2d5d5960a8f8a88ac82338e67cd2f",
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P2_topk_physical.csv"
+  },
+  "reused_P2_topk_action.csv": {
+    "sha256": "c5327ea21e5094d785d3c79dcb756f8ea986e6bbf99bb95952194419b7aa8fec",
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P2_topk_action.csv"
+  },
+  "P2_manifest.json": {
+    "original_path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/P2_manifest.json",
+    "sha256": "cafacbf965e8d7a19ae3dfe53b85c0cca5406a17242c4492a0b4067c06d42a1f"
+  }
+}

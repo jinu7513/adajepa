@@ -1,0 +1,37 @@
+{
+  "parity_max_absolute_error": {
+    "error": 6.501466032204917e-13,
+    "goal": 8.966568806889619e-15,
+    "native": 2.138537467999413e-06,
+    "full_increment": 4.440892098500626e-16,
+    "orthogonality": 3.3306690738754696e-15
+  },
+  "physical_bank_hashes_verified": 30,
+  "cached_endpoint_hashes": 540,
+  "state_cohort_equal": true,
+  "random_basis_seeds": [
+    20261221,
+    20261222,
+    20261223
+  ],
+  "full_replay_render_validation_reused": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/artifact_validation.json",
+  "n": 15,
+  "h1_feasible": 7,
+  "h3_goal_excluded_feasible": 15,
+  "H1_rank_equivalence": {
+    "same_source_and_goal_across_candidates": true,
+    "max_nonconstant_goal_cost_difference": 4.884981308350689e-15,
+    "matched_rows": 16740,
+    "max_quality_difference": {
+      "top1_regret": 0.0,
+      "top5_regret": 0.0,
+      "top5_success": 0.0
+    },
+    "interpretation": "For fixed z/g, orthogonal increment edit adds only a candidate-independent discarded-goal cost to projected-metric scoring. Not independent mechanism evidence."
+  },
+  "tests": {
+    "new_numerical_tests": 5,
+    "existing_render_replay_tests": 12,
+    "passed": 17
+  }
+}
