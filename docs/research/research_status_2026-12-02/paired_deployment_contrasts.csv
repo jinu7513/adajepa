@@ -1,0 +1,39 @@
+comparison,model,condition,planner,change_pp,low_pp,high_pp
+adaptive ON−OFF,C7,default,cem,12.0,2.0,22.0
+adaptive ON−OFF,C7,redBlock,cem,4.0,-6.0,16.0
+adaptive ON−OFF,C7,snp5,cem,-2.0,-10.0,6.0
+adaptive ON−OFF,C7,L,cem,2.0,-4.0,8.0
+adaptive ON−OFF,D7,default,cem,2.0,-4.0,10.0
+adaptive ON−OFF,D7,default,gd,2.0,-6.0,10.0
+adaptive ON−OFF,D7,redBlock,cem,-4.0,-10.0,0.0
+adaptive ON−OFF,D7,redBlock,gd,-2.0,-12.0,8.0
+adaptive ON−OFF,C5,default,cem,4.0,-8.0,16.0
+adaptive ON−OFF,C5,redBlock,cem,-6.0,-16.0,4.0
+adaptive ON−OFF,C5,snp5,cem,6.0,-6.0,18.0
+adaptive ON−OFF,C5,L,cem,-6.0,-18.0,6.0
+adaptive ON−OFF,D5,default,cem,0.0,-8.0,8.0
+adaptive ON−OFF,D5,default,gd,0.0,-8.0,8.0
+adaptive ON−OFF,D5,redBlock,cem,0.0,-8.0,8.0
+adaptive ON−OFF,D5,redBlock,gd,-2.0,-10.0,6.0
+adaptive ON−OFF,C6,default,cem,2.0,-12.0,16.0
+adaptive ON−OFF,C6,redBlock,cem,12.0,-2.0,26.0
+adaptive ON−OFF,D6,default,cem,10.0,-2.0,22.0
+adaptive ON−OFF,D6,default,gd,10.0,-4.0,24.0
+adaptive ON−OFF,D6,redBlock,cem,6.0,-2.0,14.000000000000002
+adaptive ON−OFF,D6,redBlock,gd,10.0,2.0,18.0
+adaptive ON−OFF,C4,default,cem,4.0,-10.0,18.0
+adaptive ON−OFF,C4,redBlock,cem,10.0,-4.0,24.0
+S7−D7,S7,default,cem,4.0,-4.0,12.0
+S7−D7,S7,redBlock,cem,72.0,60.0,84.0
+S7−D7,S7,snp1,cem,2.0,-8.0,12.0
+S7−D7,S7,snp5,cem,-8.0,-22.0,6.0
+S7−D7,S7,L,cem,0.0,-14.000000000000002,14.000000000000002
+C7−S7,C7,default,cem,-4.0,-12.0,4.0
+C7−S7,C7,redBlock,cem,8.0,-2.0,18.0
+C7−S7,C7,snp1,cem,0.0,-14.000000000000002,14.000000000000002
+C7−S7,C7,snp5,cem,6.0,-8.0,20.0
+C7−S7,C7,L,cem,-4.0,-16.0,8.0
+S0−D0,S0,default,cem,-52.0,-66.0,-36.0
+S0−D0,S0,redBlock,cem,12.0,0.0,24.0
+C0−S0,C0,default,cem,52.0,36.0,68.0
+C0−S0,C0,redBlock,cem,24.0,6.0,42.0

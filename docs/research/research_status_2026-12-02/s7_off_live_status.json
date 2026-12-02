@@ -1,0 +1,8 @@
+{
+  "state": "running",
+  "color": "default",
+  "gpu": "2",
+  "shared": false,
+  "queue_owned": true,
+  "updated_unix": 1796238943.333798
+}

@@ -16,7 +16,9 @@ def update():
  rows=[]
  for job in jobs:
   s=read(Q/'jobs'/job['id']/'status.json');r=dict(id=job['id'],family=job['family'],state=s.get('state','queued'),gpu=s.get('gpu'),updated=s.get('updated'),progress='')
-  if job['family']=='medium' and s.get('state')=='running':
+  if job.get('kind')=='deployment':
+   st=read(job['completion']);r['progress']=f"S7 OFF default/red, 50 tasks each; {st.get('state','queued')} {st.get('color','')}"
+  elif job['family']=='medium' and s.get('state')=='running':
    p=Q/'jobs'/job['id']/'run.log'
    if p.exists():
     with p.open('rb') as f:f.seek(max(0,p.stat().st_size-65536));text=f.read().decode(errors='replace')

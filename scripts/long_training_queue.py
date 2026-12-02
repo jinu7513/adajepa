@@ -44,34 +44,38 @@ def worker(gpu,prefer):
    candidates=sorted(jobs,key=lambda j:(j['family']!=prefer,j['priority'],j['id']))
    remaining=[j for j in candidates if read(status_path(j)).get('state') not in ['complete','failed']]
    if not remaining:save(wp,dict(state='complete',updated=time.time(),gpu=gpu));return
-   with (LOCKROOT/f'.worker-gpu{gpu}.lock').open('a') as gl:
-    try:fcntl.flock(gl,fcntl.LOCK_EX|fcntl.LOCK_NB)
-    except BlockingIOError:save(wp,dict(state='waiting_for_gpu_lock',gpu=gpu,updated=time.time()));time.sleep(15);continue
-    if not gpu_free(gpu):save(wp,dict(state='waiting_for_active_compute',gpu=gpu,updated=time.time()));time.sleep(15);continue
-    selected=None;lock=None
-    for job in remaining:
-     if not eligible(job):continue
-     d=QUEUE/'jobs'/job['id'];d.mkdir(parents=True,exist_ok=True);jl=(d/'.job.lock').open('a')
-     try:fcntl.flock(jl,fcntl.LOCK_EX|fcntl.LOCK_NB)
-     except BlockingIOError:jl.close();continue
-     if read(status_path(job)).get('state') in ['complete','failed']:jl.close();continue
-     if completed(job):save(status_path(job),dict(state='complete',reused=True,updated=time.time()));jl.close();continue
-     selected=job;lock=jl;break
-    if selected is None:save(wp,dict(state='waiting_for_dependencies_or_other_workers',gpu=gpu,updated=time.time()));time.sleep(15);continue
-    job=selected;d=QUEUE/'jobs'/job['id'];started=time.time()
-    env=dict(os.environ,CUDA_VISIBLE_DEVICES=str(gpu),OMP_NUM_THREADS='2',OPENBLAS_NUM_THREADS='2',MKL_NUM_THREADS='2',SDL_VIDEODRIVER='dummy',WANDB_MODE='offline',**job.get('env',{}))
-    state=dict(state='running',gpu=gpu,job=job['id'],started=started,pid=os.getpid(),command=job['command'])
-    save(status_path(job),state);save(wp,state)
-    if job['family']=='medium':save(ROOT/'preparation/training_status.json',dict(training_started=True,queue=str(QUEUE),epoch_budget=20,updated=started))
-    with (d/'run.log').open('a') as out:
-     child=subprocess.Popen(job['command'],cwd=job['cwd'],env=env,stdout=out,stderr=subprocess.STDOUT)
-     state['child_pid']=child.pid
-     while child.poll() is None:
-      state['updated']=time.time();save(status_path(job),state);save(wp,state);time.sleep(15)
-    rc=child.returncode
-    try:ok=rc==0 and completed(job)
-    except Exception as e:ok=False;state['validation_error']=repr(e)
-    state.update(state='complete' if ok else 'failed',exit_code=rc,finished=time.time(),elapsed_seconds=time.time()-started);save(status_path(job),state);save(wp,state);lock.close()
+   # Admission lease: shared evaluators and exclusive training cannot race.
+   with (LOCKROOT/f'.shared-eval-gpu{gpu}.lock').open('a') as admission:
+    try:fcntl.flock(admission,fcntl.LOCK_EX|fcntl.LOCK_NB)
+    except BlockingIOError:save(wp,dict(state='waiting_for_shared_evaluation_lease',gpu=gpu,updated=time.time()));time.sleep(15);continue
+    with (LOCKROOT/f'.worker-gpu{gpu}.lock').open('a') as gl:
+     try:fcntl.flock(gl,fcntl.LOCK_EX|fcntl.LOCK_NB)
+     except BlockingIOError:save(wp,dict(state='waiting_for_gpu_lock',gpu=gpu,updated=time.time()));time.sleep(15);continue
+     if not gpu_free(gpu):save(wp,dict(state='waiting_for_active_compute',gpu=gpu,updated=time.time()));time.sleep(15);continue
+     selected=None;lock=None
+     for job in remaining:
+      if not eligible(job):continue
+      d=QUEUE/'jobs'/job['id'];d.mkdir(parents=True,exist_ok=True);jl=(d/'.job.lock').open('a')
+      try:fcntl.flock(jl,fcntl.LOCK_EX|fcntl.LOCK_NB)
+      except BlockingIOError:jl.close();continue
+      if read(status_path(job)).get('state') in ['complete','failed']:jl.close();continue
+      if completed(job):save(status_path(job),dict(state='complete',reused=True,updated=time.time()));jl.close();continue
+      selected=job;lock=jl;break
+     if selected is None:save(wp,dict(state='waiting_for_dependencies_or_other_workers',gpu=gpu,updated=time.time()));time.sleep(15);continue
+     job=selected;d=QUEUE/'jobs'/job['id'];started=time.time()
+     env=dict(os.environ,CUDA_VISIBLE_DEVICES=str(gpu),OMP_NUM_THREADS='2',OPENBLAS_NUM_THREADS='2',MKL_NUM_THREADS='2',SDL_VIDEODRIVER='dummy',WANDB_MODE='offline',**job.get('env',{}))
+     state=dict(state='running',gpu=gpu,job=job['id'],started=started,pid=os.getpid(),command=job['command'])
+     save(status_path(job),state);save(wp,state)
+     if job['family']=='medium':save(ROOT/'preparation/training_status.json',dict(training_started=True,queue=str(QUEUE),epoch_budget=20,updated=started))
+     with (d/'run.log').open('a') as out:
+      child=subprocess.Popen(job['command'],cwd=job['cwd'],env=env,stdout=out,stderr=subprocess.STDOUT)
+      state['child_pid']=child.pid
+      while child.poll() is None:
+       state['updated']=time.time();save(status_path(job),state);save(wp,state);time.sleep(15)
+     rc=child.returncode
+     try:ok=rc==0 and completed(job)
+     except Exception as e:ok=False;state['validation_error']=repr(e)
+     state.update(state='complete' if ok else 'failed',exit_code=rc,finished=time.time(),elapsed_seconds=time.time()-started);save(status_path(job),state);save(wp,state);lock.close()
    # Release GPU reservation between jobs. Other registered evaluation workers can proceed.
    time.sleep(2)
 if __name__=='__main__':

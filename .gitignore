@@ -43,3 +43,8 @@ research_backups/
 !docs/research/head_tail_tradeoff_2026-12-02/figures/
 !docs/research/head_tail_tradeoff_2026-12-02/figures/*.png
 !docs/research/head_tail_tradeoff_2026-12-02/figures/*.pdf
+
+# Consolidated research progress figures
+!docs/research/research_status_2026-12-02/figures/
+!docs/research/research_status_2026-12-02/figures/*.png
+!docs/research/research_status_2026-12-02/figures/*.pdf

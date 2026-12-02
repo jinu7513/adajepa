@@ -1,3 +1,11 @@
+# Latest resource and result audit — December2
+
+- The initial shared S7 OFF attempt was stopped by an overly broad utilization guard after the GD peer completed. No OOM; archived `default_shared_interrupted_1410`, no completion marker, excluded from success statistics. The guard now distinguishes solo versus concurrent compute. Exclusive retry is registered as `priority_s7_cem_off`.
+- New queue admission lease prevents training/shared-evaluator startup races; only restarted GPU0 worker has loaded this revision. GPU1/2 resident workers remain exclusive. Do not infer all running processes hot-reload source edits.
+- S7 OFF job uses the separation priority lane but `kind=deployment`; it is not a predictor fit. Dashboard recognizes its50-task conditions, not optimizer updates.
+- Extended136/400 means136/320 seed0 plus0/80 deferred full-training seed1. Adding S0/S7 yields147 unique completed deployment cells at this cut; reused cells must not be counted twice.
+- Frozen-target predictor comparison uses fixed targets/readout within an encoder, but different targets/readouts across encoders. Initialization seeds are not encoder-training seeds. Lower latent MSE can coexist with worse physical decoding even with fixed targets.
+
 # Head/tail interpretation cautions — December2
 
 - k/384 is a dimensional fraction; retained variance is an energy fraction; alpha is a goal-score coefficient. They are not interchangeable. Even alpha=.125 can yield90.7% realized head cost.

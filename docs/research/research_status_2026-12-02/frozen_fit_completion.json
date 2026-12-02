@@ -1,0 +1,52 @@
+{
+  "C6_direct_seed0": {
+    "state": "complete",
+    "steps": 10000,
+    "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+    "batch_schedule_digest": "77aa7ee795bff23e804c6af55f13e75547715b05fca7fdf177d51e803e24ccbe",
+    "resumed_from": 0,
+    "elapsed_seconds": 394.7720181941986,
+    "frozen_cache_unchanged": true,
+    "checkpoint_sha256": "72cc1d6523cd11779a1f920e47c0070972d5ae69b8dee1d4bb44fdd2f6a1bce8"
+  },
+  "C6_direct_seed1": {
+    "state": "complete",
+    "steps": 10000,
+    "initial_predictor_hash": "01c4c60b9319b8162d33c3aa668c6f98f02d1b73d9cb3d90f1a2f7acbf67a9b6",
+    "batch_schedule_digest": "300febcf0e18dda2b9750fb2b1d01612d4c5e7154e42cdbe4c159f1c500c1abd",
+    "resumed_from": 0,
+    "elapsed_seconds": 390.6679871082306,
+    "frozen_cache_unchanged": true,
+    "checkpoint_sha256": "f4014c28eb05c413a604825a464cd961edb7ab3c2438c9a7da7d095a1d583d55"
+  },
+  "C6_residual_seed0": {
+    "state": "complete",
+    "steps": 10000,
+    "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+    "batch_schedule_digest": "77aa7ee795bff23e804c6af55f13e75547715b05fca7fdf177d51e803e24ccbe",
+    "resumed_from": 0,
+    "elapsed_seconds": 396.38226342201233,
+    "frozen_cache_unchanged": true,
+    "checkpoint_sha256": "13b3a3241fbaa80f294c05137cb0b9787f4570c35049c138cc16c0128b4bf939"
+  },
+  "C7_direct_seed0": {
+    "state": "complete",
+    "steps": 10000,
+    "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+    "batch_schedule_digest": "77aa7ee795bff23e804c6af55f13e75547715b05fca7fdf177d51e803e24ccbe",
+    "resumed_from": 0,
+    "elapsed_seconds": 387.5597960948944,
+    "frozen_cache_unchanged": true,
+    "checkpoint_sha256": "6dced0a67b6f6947a7afe26f2220a37d84b8f61a165255d48407b872f66c08f5"
+  },
+  "C7_residual_seed0": {
+    "state": "complete",
+    "steps": 10000,
+    "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+    "batch_schedule_digest": "77aa7ee795bff23e804c6af55f13e75547715b05fca7fdf177d51e803e24ccbe",
+    "resumed_from": 0,
+    "elapsed_seconds": 386.2677755355835,
+    "frozen_cache_unchanged": true,
+    "checkpoint_sha256": "b43f3a205451d16911b2861836e22db5c714baeadd49ca605e49463340462ed7"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "priority_s7_cem_off",
+    "family": "separation",
+    "kind": "deployment",
+    "priority": -1,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.transition_geometry.s7_off_reserved"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/status.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1"
+    },
+    "depends": [],
+    "authorization": "Existing S7 CEM OFF default/red50tasks each; promoted after measured CEM proved heavy, no new experiment budget",
+    "source_sha256": "1df283164ec747f4abd110b2b0fcb6a162b4e49f4ee624a34c10f33756bb39c7"
+  }
+]

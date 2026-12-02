@@ -1,0 +1,15 @@
+{
+  "state": "running",
+  "gpu": 2,
+  "job": "priority_s7_cem_off",
+  "started": 1796238942.5436893,
+  "pid": 4059796,
+  "command": [
+    "/home/jinwoo/.venvs/adajepa/bin/python",
+    "-u",
+    "-m",
+    "scripts.transition_geometry.s7_off_reserved"
+  ],
+  "child_pid": 96812,
+  "updated": 1796239017.628972
+}

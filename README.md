@@ -19,63 +19,17 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
 
-## Latest update — what head and tail contribute
+## Latest research progress — December 2, 2026
 
-**[Head/tail report, five figures and data](docs/research/head_tail_tradeoff_2026-12-02/README.md)** · **[Short GPT handoff](docs/research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)**
+**[Consolidated report, figures and results](docs/research/research_status_2026-12-02/README.md)** · **[Short handoff for GPT / Codex](docs/research/research_status_2026-12-02/GPT_HANDOFF.md)**
 
-C7's leading16 PCs explain77.35% of default state variance, but red block-position
-readout error is47.01px with the head,69.96px with the tail, and15.33px with both.
-Low-variance directions retain complementary physical/action information. S7 shows
-that content and cross-color readout transfer can differ. A held-out search over
-split points and goal-score weights finds **no reliable universal ratio or C7/S7
-planning-metric gain**. These are frozen-cache probes and candidate-bank metrics,
-not new closed-loop success rates. Six numerical tests pass.
+- **Same-window color diversity works in the full model:** D7→S7 red CEM success rises4%→76%; C7 reaches84%, with an uncertain8pp advantage over S7. S0 and adverse component interactions limit universal claims.
+- **Latent error and physical usefulness can disagree even with fixed targets.** The first frozen-encoder×fresh-predictor four-cell study is complete. For C7 on red, a residual predictor lowers prediction/copy error.143→.104 but worsens decoded block-position error12.00→14.36px. Other predictor initialization seeds continue.
+- **Useful information extends beyond the leading variance axes.** C7 full versus head16 red block readout15.33 versus47.01px; head/tail score tuning does not establish a universal best ratio.
 
-## Earlier update — color distributions and authorized training
+The refreshed extended matrix has136/320 seed0 cells complete; its historical400-cell registry includes80 deferred encoder-seed1 cells. Including S0/S7, this report consolidates147 completed deployment cells. S7 GD red has now finished37/50(74%). Medium D0/D7 are training; S7 OFF now runs exclusively on GPU2 after a measured concurrency trial showed CEM is heavier than GD. Missing or interrupted evaluations are not zero-success results.
 
-**[Wasserstein report and figures](docs/research/color_wasserstein_2026-12-02/README.md)** · **[Training queue / budgets](docs/research/long_training_2026-12-02/README.md)**
-
-On matched validation states, normalized full-dimensional default/red W2 is
-D7 **1.110**, S7 **0.957**, C7 **0.183**. C7 is more appearance-invariant,
-while S7's useful red planning coexists with substantial representation shift.
-Distribution similarity alone does not establish correct physical correspondence.
-The report separates3D/full-space, mean offset, centered deformation and paired-state distances.
-
-Long training is now authorized: **Medium D/S/C0,7 ×20epochs**, and a frozen
-C6/C7 encoder ×fresh Direct/Residual predictor study with3predictor initialization
-seeds and10,000updates per fit. GPU1 started Medium D0; GPU2 passed the frozen
-cache/pilot and started the first fit; GPU0's worker waits for its active S7 work.
-These are running/queued studies, not completed results. S7 OOD evaluation did
-finish: **SNP1 82%, SNP5 68%, L78%** (50tasks each).
-
-## Earlier update — December 2, action-effect subspaces
-
-**[New report, figures and data](docs/research/subspace_geometry_followup_2026-12-02/README.md)** · **[Short GPT handoff](docs/research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md)**
-
-Residual counterparts concentrate more realized action effects into leading state
-PCs, but only some improve response accuracy and physical choices. C4/C5 and
-D6/D7 preserve the negative examples. C7 improves action-relative response fidelity
-while useful information remains in low-variance directions. One-step PCA output
-projection and projected-goal scoring have identical rankings for a fixed start;
-they must not be counted as independent mechanistic evidence. Nine checkpoints,
-CPU/cache analysis,17 numerical/replay tests, no new model training.
-
-Separately, S7 SNP5 CEM/adaptive-ON completed **34/50 (68%)**; L/SNP1 remain
-in the existing evaluation queue at this snapshot. Check live state for completion.
-
-## Earlier December 2 mechanistic analysis
-
-**[Full report, all figures and numeric evidence](docs/research/mechanism_analysis_2026-12-02/README.md)** · **[Hypothesis revision and encoder × predictor study](docs/research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)** · [GPT handoff](docs/research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md)
-
-C7 retains transferable physical information under held-out red, but low rank,
-large R(16), residual alone and broad candidate-rank correlation do not explain
-all results. Its advantage depends on the horizon and decision metric. S7 now
-achieves **76% red CEM success**, versus C7's84%; the paired difference remains
-uncertain. A four-cell frozen-encoder/fresh-predictor study is designed, **not run**.
-
-The [earlier December 2 report](docs/research/REPORT_2026-12-02.md) preserves the
-preceding deployment/PCA snapshot. New evidence and counterexamples are separated
-from proposed mechanisms; all results still use one encoder-training seed.
+Focused evidence: [Head/tail](docs/research/head_tail_tradeoff_2026-12-02/README.md) · [Wasserstein](docs/research/color_wasserstein_2026-12-02/README.md) · [Subspace mechanisms](docs/research/subspace_geometry_followup_2026-12-02/README.md) · [Training budgets](docs/research/long_training_2026-12-02/README.md). The consolidated report links older analyses with their original scope and limitations.
 
 ## The problem
 
@@ -99,7 +53,7 @@ regularization and adaptation are mechanisms to investigate, not presumed univer
 | Robustness evaluation | Held-out color, salt-and-pepper noise, and a physically simulated L-shaped object |
 | Representation diagnostics | State/transition spectra, physical/action probes, contact stratification, counterfactual action comparisons |
 | Measurement debugging | Identified identical-color renders and stale physics shape caches; invalidated affected analyses and remeasured |
-| Second-environment preparation | Medium-maze data validation, paired appearance rendering, isolated MuJoCo setup, end-to-end smoke tests |
+| Second-environment training | Medium-maze data/render validation, isolated MuJoCo runtime, and authorized D/S/C0,7 training at20epochs |
 | Research continuity | Evidence snapshots, explicit limitations, backup tools, and a guide for the next researcher or coding agent |
 
 See the [implementation map](docs/research/CONTRIBUTIONS.md) for source files and attribution.
@@ -115,6 +69,8 @@ See the [implementation map](docs/research/CONTRIBUTIONS.md) for source files an
 | D7 | Default only | Residual + inverse + SIGReg | 90% | 4% | 76% | 78% |
 | C0 | Cross-window colors | Base | 70% | 46% | 58% | 60% |
 | C7 | Cross-window colors | Residual + inverse + SIGReg | 90% | 84% | 74% | 74% |
+| S0 | Same-window random colors | Base | 18% | 22% | pending | pending |
+| S7 | Same-window random colors | Residual + inverse + SIGReg | 94% | 76% | 68% | 78% |
 
 ![Matched deployment success rates](evidence/figures/deployment_comparison.png)
 

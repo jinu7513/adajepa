@@ -7,7 +7,7 @@ Read [the minimal context map](CONTEXT_INDEX.md). [Medium and frozen-predictor j
 This document is intended for the researcher and a new Codex session with no chat
 history. The repository and private recovery archives together are the handoff.
 
-Latest analysis: [mechanistic report and all figures](../research/mechanism_analysis_2026-12-02/README.md), including [hypothesis revision and the unlaunched frozen2×2 study](../research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md). The earlier December2 snapshot remains historical.
+Latest analysis: [consolidated report and figures](../research/research_status_2026-12-02/README.md), including completed first frozen2×2 results, head/tail evidence and resource scheduling. Older unlaunched-study notes below are historical.
 
 ## Read first
 

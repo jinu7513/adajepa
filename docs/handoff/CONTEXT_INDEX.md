@@ -7,12 +7,13 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 - Lead with **domain randomization / color diversity**, using D7→S7 as the primary comparison. S7→C7 tests the incremental effect of cross-color source/target pairing. Same-window is a scientifically interesting candidate because appearance information can remain predictable; it is not yet proven superior.
 - The hypothesis is **not** “smaller rank is always better” or “top16 variance PCs are enough.” It concerns a useful, potentially compact structure that organizes information so the predictor can exploit it. Top-variance PCs need not be the useful directions. The broader hypothesis remains open.
 - Compare D7/S7/C7 for appearance-dependent state geometry, physical/action information, and prediction quality. PCA is descriptive; high rank or invariance alone is insufficient.
-- The latest user explicitly authorized idle-GPU long training. Registered budgets: Medium D/S/C0,7 seed0 ×20epochs; frozen C6/C7×Direct/Residual,3predictor initialization seeds ×10,000updates. Inspect the live queue before restarting; older "unlaunched" notes are historical.
+- The user authorizes measured lightweight evaluation concurrency as well as long training. CEM showed high load; use exclusive priority S7 OFF execution, not blind co-location. Registered budgets: Medium D/S/C0,7 seed0 ×20epochs; frozen C6/C7×Direct/Residual,3predictor initialization seeds ×10,000updates. Inspect the live queue before restarting; older "unlaunched" notes are historical.
 
 ## Read only what answers the task
 
 |Task|Start here|Open more only if needed|
 |---|---|---|
+|Understand all current results / draft a paper|[Consolidated GPT handoff](../research/research_status_2026-12-02/GPT_HANDOFF.md)|[Full progress report](../research/research_status_2026-12-02/README.md): deployment, interactions, adaptive controls, frozen-predictor results and scheduling|
 |Analyze head/tail information or choose a split|[Head/tail short handoff](../research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)|[Report/figures](../research/head_tail_tradeoff_2026-12-02/README.md); dimension, energy and score coefficient are different ratios|
 |Check current training / GPU use|[Authorized queue protocol](../research/long_training_2026-12-02/README.md)|`${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and `dashboard.json` are live; GitHub is a snapshot|
 |Compare color distributions /3D PCA|[Wasserstein report](../research/color_wasserstein_2026-12-02/REPORT.md)|`distances.csv`, `all_color_pairs.csv`; preserve paired-state controls and normalizers|

@@ -1,0 +1,12 @@
+{
+  "resource_tests_passed": 6,
+  "deployment_marker_outcome_checks_passed": 147,
+  "frozen_completed_checkpoint_hashes_verified": 5,
+  "counted_interrupted_shared_attempts": 0,
+  "scripts": {
+    "scripts/long_training_queue.py": "559e2b3ef5f887acb8d0a253f265a226622bada4dc2deaf30f373fd75dba1011",
+    "scripts/transition_geometry/s7_off_shared.py": "6237f20d3188c67797c69a760298e5eb0db717f6cb94f35ed016456b000cdc62",
+    "scripts/transition_geometry/s7_off_reserved.py": "1df283164ec747f4abd110b2b0fcb6a162b4e49f4ee624a34c10f33756bb39c7"
+  },
+  "path_note": "Public queue keeps env path overrides; live queue differs only in roots. Public evaluator files identical to live."
+}

@@ -1,0 +1,7 @@
+{
+  "initial_source_sha256": "8d71e76446740bde77f0791b7d0bc79c61af69db22b70fe59777a3ab643d3163",
+  "corrected_source_sha256": "6237f20d3188c67797c69a760298e5eb0db717f6cb94f35ed016456b000cdc62",
+  "issue": "Sustained-util guard was still applied after peer evaluation finished. No OOM. Interrupted OFF attempt preserved, excluded from results.",
+  "correction": "Sustained utilization stop now applies only with another compute PID; memory guard unconditional. An immediate GPU0 retry could not acquire the lease because authorized Medium D7 had started; no active training interrupted. S7 OFF is instead running via priority_s7_cem_off under the GPU2 queue exclusive reservation.",
+  "archived_attempt": "two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/default_shared_interrupted_1410"
+}

@@ -1,3 +1,5 @@
+**Later update:** [Consolidated results and scheduling audit](../research_status_2026-12-02/README.md). First four-cell predictor-seed0 comparison is complete; Medium D0/D7 are training. S7 OFF is promoted via `priority_s7_cem_off` under an exclusive queue reservation after the measured sharing trial. Snapshots below retain their original time.
+
 # Authorized Medium and frozen-predictor training
 
 Read [TRAINING_PROTOCOL.md](TRAINING_PROTOCOL.md) for budgets, controls, tests and continuation. [REPORT.md](REPORT.md) / `dashboard.json` are static publication snapshots; current local files update every30seconds. [S7 OOD completion](S7_OOD_COMPLETED.md) records SNP1 41/50,SNP5 34/50,L39/50.

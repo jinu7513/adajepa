@@ -1,0 +1,21 @@
+{
+  "samples": 38,
+  "util_mean": 77.1842105263158,
+  "util_max": 100.0,
+  "memory_max_mib": 5175.0,
+  "scope": "Combined GPU0; initially GD+OFF CEM, then OFF CEM alone after original S7 completed; not a controlled throughput comparison",
+  "first_unix": 1796238440.1198173,
+  "last_unix": 1796238626.9091697,
+  "live_status": {
+    "state": "stopped_resource_limit",
+    "color": "default",
+    "gpu": 0,
+    "resource": {
+      "time": 1796238626.9091697,
+      "util": 98.0,
+      "memory_mib": 3367.0,
+      "total_mib": 24564.0
+    },
+    "reason": "Only companion evaluator stopped; incomplete output is not a success/failure rate"
+  }
+}

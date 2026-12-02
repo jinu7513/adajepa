@@ -1,3 +1,14 @@
+# Consolidated results and measured scheduling — December2,2026
+
+[Full report and short handoff](../research/research_status_2026-12-02/README.md).
+
+- Original16 default/red CEM/GD ON64/64 and SNP1/SNP5/L CEM ON48/48 complete. Refreshed expanded matrix136/320 seed0 (136/400 including80 deferred encoder-seed1 cells);147 unique completed cells including S0/S7.
+- S7 pipeline including GD/probe complete; GD red37/50. First frozen-encoder×predictor four-cell initialization-seed0 study complete at10k updates. C7 red Direct→Residual latent/copy.143→.104 but blockXY12.00→14.36px; other initialization seeds continue.
+- Medium D0 GPU1 and D7 GPU0 training. No active training was stopped. GPU2 completed C6 Direct seed1 (five of12 fits complete), then started `priority_s7_cem_off` exclusively before the next fit.
+- Measured GD mean12.6% utilization; CEM has high bursts. Initial companion trial stopped because the utilization guard also applied after its peer finished. Fixed to check concurrent compute PIDs; interrupted attempt archived, not counted. S7 OFF is running exclusively on GPU2 at the report cut; no completed OFF rate yet.
+- Current admission lease is loaded by GPU0's restarted queue; resident GPU1/2 legacy workers remain exclusive. Before future sharing on another GPU, inspect/restart only an idle worker with the matching lease protocol. Do not bypass active training locks.
+- Live `${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and job completion markers supersede these static counts.
+
 # Head/tail analysis complete — December2,2026
 
 [Report and figures](../research/head_tail_tradeoff_2026-12-02/README.md). CPU-only reuse of audited caches; no new GPU allocation or deployment.

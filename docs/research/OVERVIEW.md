@@ -1,6 +1,6 @@
 # Research overview
 
-**Update:** Read the [December 2 report](REPORT_2026-12-02.md) for completed OOD evaluations, S0 results and training-geometry diagnostics. The dated findings below retain their original scope.
+**Current evidence:** [Consolidated progress report](research_status_2026-12-02/README.md), including completed S7 evaluations and the first frozen-encoder×fresh-predictor four-cell comparison. The research is a mechanistic investigation; no new superior training objective is established.
 
 The model learns from images/actions, predicts future states in a latent space,
 and uses those predictions to plan. The study separates three questions:

@@ -26,6 +26,7 @@ of its original method.
   initialization seeds0/1/2,10,000updates per fit after a100-update pilot.
   Use shared GPU locks and inspect live queue/checkpoints before any restart.
   No unrelated budget expansion is implied. See docs/research/long_training_2026-12-02/.
+- Lightweight evaluation concurrency is now user-authorized when measured headroom permits. CEM proved heavy in the December2 trial; S7 OFF is promoted for exclusive execution via `priority_s7_cem_off`. Use matching admission leases, preserve active training, and never count interrupted attempts as completed results. See the consolidated research_status report.
 - Use the path variables in MIGRATION.md. Historical manifests contain old
   absolute paths. Never rewrite the only recovery copy.
 - Keep weights, datasets, private logs, archives, and credentials out of Git.

@@ -1,3 +1,9 @@
+# Latest consolidated findings — December2
+
+[Full current report](research_status_2026-12-02/README.md). The frozen encoder×fresh predictor study is now running, with the first complete four-cell initialization-seed0 comparison. C7 supports Direct prediction well; adding residual lowers red latent/copy error.143→.104 but raises blockXY readout error12.00→14.36px. Fixed-target loss/physics disagreement complements the earlier moving-target concern. Further initialization seeds remain ongoing.
+
+S7 CEM red76%, C7 OFF red80%, and conditional residual×inverse interactions constrain a universal explanation. The report consolidates147 completed deployment cells, all16 OOD results, adaptive controls, geometry evidence and explicit counterexamples. Prior proposed/unlaunched wording below is historical.
+
 # Interpretation clarification: useful directions remain an open hypothesis
 
 The current focus is domain randomization and D7/S7/C7. Failure of top16 **variance** PCs does not reject a compact task-useful or predictor-compatible subspace, nor imply that spreading variance across more dimensions is better. See [the focused comparison](domain_randomization_2026-12-02/README.md) before interpreting the earlier report below.

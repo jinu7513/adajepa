@@ -1,0 +1,13 @@
+{
+  "reason": "User explicitly permits measured lightweight deployment concurrency; preserve exclusive training",
+  "date": "2026-12-02",
+  "stopped_waiting_workers": [
+    4059025,
+    4059001
+  ],
+  "verified_no_children": true,
+  "source": "/home/jinwoo/adajepa-point-maze/scripts/long_training_queue.py",
+  "old_sha256": "6de2d286087b150a84358efa1c269c60731d00f41d2f740de6c311600553817b",
+  "new_sha256": "6a95a16f911956e491aa377818cc9d978687ac63760996cfec947d607db3545e",
+  "scope": "GPU0 extra S7 CEM OFF default/red beside existing S7 GD; two evaluations maximum. Restart only waiting GPU0 training worker with admission lease; GPU1/2 training untouched."
+}

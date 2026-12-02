@@ -1,0 +1,31 @@
+{
+  "state": "running",
+  "gpu": 1,
+  "job": "medium_D0",
+  "started": 1796236352.6832137,
+  "pid": 4059021,
+  "command": [
+    "bash",
+    "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+    "train.py",
+    "--config-name",
+    "train",
+    "env=medium_color",
+    "encoder=scratch_resnet_gem",
+    "predictor=vit",
+    "+experiment/factorial16=base",
+    "training.seed=0",
+    "training.epochs=20",
+    "training.checkpoint_epochs=[5,10,15,20]",
+    "training.initial_checkpoint=null",
+    "training.color_pair_mode=default_only",
+    "training.factorial_inverse_weight=0",
+    "training.factorial_sigreg_weight=0",
+    "model.forward_mode=direct",
+    "+wandb_project=adajepa_medium_factorial",
+    "+wandb_run_name=medium-D0-seed0",
+    "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0"
+  ],
+  "child_pid": 4059033,
+  "updated": 1796239025.568478
+}
