@@ -17,6 +17,7 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 |Understand encoder versus predictor separation|[Four-cell design](../research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)|[Budget/design details](../research/mechanism_analysis_2026-12-02/NEXT_DECISIVE_EXPERIMENTS.md)|
 |Understand completed mechanistic evidence|[Short GPT handoff](../research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md), with its interpretation-clarification note|Relevant section of [full report](../research/mechanism_analysis_2026-12-02/MECHANISM_REPORT.md)|
 |Find one graph or numeric claim|[Figure/data index](../research/mechanism_analysis_2026-12-02/README.md)|Filter the named CSV/JSON by model/color/horizon; do not dump the whole file|
+|Check S7 SNP/L evaluation|`same_window_ood_20261202/status.json` and `report.md` under FACTORIAL_ROOT|`scripts/same_window_ood.py`; SNP5→L→SNP1, GPU2, launched13:10EST; completion is not implied|
 |Check status / continue on another server|[STATE.md](STATE.md) latest section|Live completion markers/checkpoint hashes; [MIGRATION.md](MIGRATION.md) only for migration|
 |Check model bits and budgets|[EXPERIMENTS.md](../research/EXPERIMENTS.md)|Exact relevant config / checkpoint manifest|
 |Audit an old measurement|[KNOWN_ISSUES.md](KNOWN_ISSUES.md)|Only the source script and artifact named there|

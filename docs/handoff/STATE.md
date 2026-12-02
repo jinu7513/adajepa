@@ -1,3 +1,9 @@
+# S7 SNP/L evaluation launched — December 2, 2026, 13:10 EST
+
+- User requested S7 salt-and-pepper and L deployment. GPU2 worker `adajepa_s7_ood` runs SNP5 → real L → SNP1, each50 paired tasks, epoch5, CEM200/top30/10, horizon25/max20 replans, predictor-only adaptive ON. No new model training.
+- Live status/results: `${FACTORIAL_ROOT}/same_window_ood_20261202/{status.json,report.md,results.json}`. Launcher: `scripts/same_window_ood.py`; targeted tests:5passed. Check live completion markers before reporting success; this launch entry is not a completed result.
+- Same checkpoint and target identities as the D7/C7 references are validated; those references are reused in the comparison table. GPU0's existing S7 GD pipeline and GPU1 queues are untouched.
+
 # Current interpretation and reading route
 
 The researcher clarified the focus after the12:51EST analysis: domain randomization (D7→S7), with cross-window pairing (S7→C7) as an additional comparison. A compact **task-useful / predictor-compatible** structure remains an open hypothesis; failure of top16 variance PCs does not refute it. See [minimal context map](CONTEXT_INDEX.md) and [D7/S7/C7 analysis](../research/domain_randomization_2026-12-02/README.md). No new model training was launched for this update.
