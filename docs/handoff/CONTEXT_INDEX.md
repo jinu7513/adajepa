@@ -1,5 +1,7 @@
 # Minimal context map for the next session
 
+**Starting a fresh session:** read [Paper B new-chat handoff](PAPER_B_NEW_CHAT_HANDOFF.md). It consolidates the current hypothesis, exact result/cohort distinctions, runtime paths, implemented versus proposed work, and approval boundaries. Historical directions below remain evidence, not a request to restart old work.
+
 Read `AGENTS.md`, then the current direction below. Follow **one relevant route**, rather than loading all historical reports or numeric files. Read `KNOWN_ISSUES.md` before interpreting or recomputing old measurements; check live artifacts for status questions.
 
 ## Current intent — updated after the mechanistic report

@@ -1,5 +1,7 @@
 # Research continuation instructions
 
+For the current Paper B continuation, read `docs/handoff/PAPER_B_NEW_CHAT_HANDOFF.md` first, then follow its task-specific links and verify live status. Paper B studies predictor-compatible representations across distribution geometry, task/action content, prediction and planning; it is not a residual-only or universal low-rank claim. The bounded PushT S6 seed0 five-epoch control plus default/red CEM ON is authorized, but its safe launch was GPU-blocked. Additional joint training seeds and the matched S7/C7 fresh-predictor study require explicit budget approval. Prepared templates are not completed experiments.
+
 Read `docs/handoff/CONTEXT_INDEX.md` first and follow the relevant task route.
 Before experiments or interpreting old measurements, also read the applicable
 `docs/handoff/STATE.md` and `KNOWN_ISSUES.md` sections; avoid loading all history. This is an AdaJEPA research extension, not authorship

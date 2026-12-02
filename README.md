@@ -13,6 +13,8 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 ## Read this first to conserve context
 
+**Current Paper B continuation:** [New-session research handoff](docs/handoff/PAPER_B_NEW_CHAT_HANDOFF.md) · [Verified audit and implementation status](docs/research/paper_b_predictor_compatible/STATUS.md). Start with this handoff on `research/paper-b-predictor-compatible`; preserve active Medium training and recheck live checkpoints.
+
 **[Minimal context map for Codex / GPT](docs/handoff/CONTEXT_INDEX.md)** — current intent, model definitions and task-specific references. Start there; open one relevant evidence file instead of loading all reports.
 
 **Current question:** how does domain randomization change the structure that a predictor can use? Compare **D7→S7** for color diversity, then **S7→C7** for the extra effect of cross-color pairing. The working hypothesis concerns useful directions and their organization; it does **not** assume that lower rank is always better or that the leading16 variance PCs suffice.

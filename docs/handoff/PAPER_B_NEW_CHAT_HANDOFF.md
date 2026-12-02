@@ -1,0 +1,201 @@
+# Paper B — authoritative handoff for a new research session
+
+Snapshot: December 2, 2026, 18:21 EST (America/New_York). This document consolidates the research direction and operational state; it is not a live dashboard. Start by checking the current branch HEAD and live artifacts. Do not restart experiments merely because an old report calls them pending.
+
+## 1. Research objective and scope
+
+Tentative title: **Beyond Latent Invariance: Predictor-Compatible Representations for Robust Visual World Models**.
+
+Question: Which representation properties enable action-conditioned prediction and useful planning under appearance and dynamics shifts, even when embeddings themselves change with the environment?
+
+The researcher wants a mechanism-oriented explanation, not simply “residual wins,” “cross-window is required,” “higher/lower rank is better,” or an empirical ablation leaderboard. The working hypothesis concerns **task-relevant structure that a predictor can exploit**. It does not assert that useful directions must be the leading variance PCs, that fewer dimensions always help, or that all coordinates need large variance.
+
+Organize evidence into four levels:
+
+1. Distribution geometry: spectrum, effective rank, paired-state shift, centroid offsets and normalized Wasserstein distance.
+2. Task/action content: state and transition probes, observed action effects and transfer of physical relations.
+3. Predictor compatibility: action-specific direction/amplitude/error, fresh-predictor learning with frozen encoders, and coadaptation alternatives.
+4. Decision utility: native candidate ranking/regret, proprio controls and actual closed-loop planning.
+
+Approximate dynamics equivariance under an appearance-dependent transform is a **hypothesis only**. No global, linear, invertible, metric-preserving transform has been established. Distribution matching, effect-span overlap, accurate per-action predictions and good planning are different claims. No new loss, latent split, attention mechanism or architecture is requested now. Do not send an advisor email.
+
+## 2. Repository and runtime map
+
+| Role | Location |
+|---|---|
+| GitHub | `jinu7513/adajepa` |
+| Active Paper B branch | `research/paper-b-predictor-compatible` |
+| Paper B worktree | `/home/jinwoo/adajepa-paper-b` |
+| Previous public worktree | `/home/jinwoo/adajepa-research-release` |
+| Historical research branch | `research/robust-world-models-handoff` |
+| Live PushT code | `/home/jinwoo/adajepa-two-track` |
+| Analysis workspace | `/home/jinwoo/adajepa-visual-robustness` |
+| Live Medium code | `/home/jinwoo/adajepa-point-maze` |
+| PushT Python | `/home/jinwoo/.venvs/adajepa/bin/python` |
+| Medium runtime | `/home/jinwoo/adajepa-point-maze/maze_python.sh` |
+| FACTORIAL_ROOT | `/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16` |
+| Live queue | `/home/jinwoo/adajepa-visual-robustness/long_training_20261202` |
+
+Host at audit: **IESuper4**. Paper B implementation commit before this handoff: `8e7874f5f2df113488427f3e1842b9af287a936a`; historical branch baseline: `b382b044e1288e3da70497e12dae257bce391282`. Use current HEAD, not these as a request to reset.
+
+**Important:** public worktrees are not the live training directories. The new S6 runner explicitly imports the live PushT implementation through `ADAJEPA_LIVE_ROOT`, defaulting to the path above. Existing processes do not hot-reload public Git commits. Do not assume changing a public file changes a resident worker. Do not reset dirty live repositories. Weights, datasets, feature caches and private logs are deliberately excluded from Git.
+
+For migration, read [MIGRATION.md](MIGRATION.md). No destination SSH alias/path has been chosen. Preserve original provenance paths and create an explicit mapping on a new server; never rewrite the only recovery copy.
+
+## 3. Read in this order; avoid loading all history
+
+1. Root `AGENTS.md`, this handoff, then the newest applicable `KNOWN_ISSUES.md` entries.
+2. [Paper B STATUS](../research/paper_b_predictor_compatible/STATUS.md), [charter](../research/paper_b_predictor_compatible/RESEARCH_CHARTER.md), [experiment matrix](../research/paper_b_predictor_compatible/EXPERIMENT_MATRIX.md).
+3. Inspect live queue `REPORT.md`, `dashboard.json`, per-job statuses, processes, GPU locks, actual checkpoint files and completion markers.
+4. Open **only the evidence relevant to the next task**:
+
+| Task | Source |
+|---|---|
+| S6 execution | [S6 protocol](../research/paper_b_predictor_compatible/S6_PROTOCOL.md), `scripts/paper_b_s6.py`, `tests/test_paper_b_s6.py` |
+| Medium evaluation readiness | [Medium audit](../research/paper_b_predictor_compatible/MEDIUM_AUDIT_AND_RESULTS.md), `medium_evaluation_templates.json`, live Medium outputs |
+| Completed frozen predictor study | `paper_b_predictor_compatible/frozen_predictor_final.csv`, `frozen_predictor_summary.csv`, `audit_manifest.json` |
+| S7 failed physical readout | [Predictor friendliness](../research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md) |
+| S7 top PCs under default/red/noise/L | [Short handoff](../research/s7_top_axes_ood_2026-12-02/GPT_HANDOFF.md) |
+| Head/tail and score-weight controls | [Head/tail report](../research/head_tail_tradeoff_2026-12-02/REPORT.md) |
+| Effect geometry and candidate ranking | [Subspace report](../research/subspace_geometry_followup_2026-12-02/SUBSPACE_MECHANISM_REPORT.md) |
+| New joint seeds | [Replication protocol](../research/paper_b_predictor_compatible/SEED_REPLICATION_PROTOCOL.md), `seed_jobs_proposed.json` |
+| Paper structure | [Synthesis](../research/paper_b_predictor_compatible/PAPER_B_SYNTHESIS.md), [figure plan](../research/paper_b_predictor_compatible/FIGURE_PLAN.md) |
+
+Do not copy whole large manifests into context. Filter model/color/horizon/rank/metric. Keep a short state note with exact paths, what was actually completed and the next independent action.
+
+## 4. Model definitions and comparison logic
+
+D = default appearance only. S = random default/blue/green, with the same input/target color in each temporal window. C = different input/target training colors. Red is held out from training and zero-shot model selection.
+
+Bits: residual1, inverse2, SIGReg4. Model0 has none; model6 is Direct+inverse+SIGReg; model7 is Residual+inverse+SIGReg. D0 is the main baseline. D0→S0→C0 and D7→S7→C7 examine color coverage/pairing conditional on recipe. D6/S6/C6 versus D7/S7/C7 are matched residual configurations within each appearance regime. D0→C7 changes multiple factors and is not a single-factor causal test.
+
+Existing encoder results use one joint training seed, usually epoch5. Three fresh predictor initialization seeds are **not** three encoder/world-model seeds. Historical S/C color schedules have intended matching marginal support but are not necessarily identical physical-window color assignments.
+
+## 5. Verified operational state at this snapshot
+
+| Work | State |
+|---|---|
+| Medium D0 | Running GPU1, epoch4/20 |
+| Medium D7 | Running GPU0, epoch3/20 |
+| Medium S7 | Running GPU2, epoch3/20 |
+| Medium C7/S0/C0 | Queued |
+| Medium final evaluation | Not run; no fixed5/10/15/20epoch checkpoint found at latest audit |
+| Frozen C6/C7×Direct/Residual×init0/1/2 | **12/12 completed**,10,000updates each |
+| S7 adaptive OFF default/red | Completed:90% /74% |
+| S6 joint training | Prepared, **not started**; ready_waiting_for_idle_gpu |
+| S7/C7 matched same-window fresh predictors | Design only, not queued |
+| Additional joint encoder seeds | Proposed, not launched |
+
+Medium has mutable `model_latest.pth` while training. This is not evidence of a completed20epoch fit. The researcher initially believed Medium training had finished; the live audit contradicted that. Recheck because this will change.
+
+All three GPUs have active Medium reservations. A momentary0% utilization sample does not make a GPU free. No active job was stopped or restarted. The S6 safe attempt encountered `.shared-eval-gpu0.lock` and returned without training. **No S6 waiting daemon or automatic queue entry was added.** A future session must deliberately retry after checking availability.
+
+## 6. What was implemented versus only prepared
+
+Implemented and tested:
+
+- `scripts/paper_b_s6.py`: isolated manifest/output; actual S7 row copied with only identity/output and residual→direct changed; immutable execution protocol fixes deployment/gate diagnostic toepoch5; shared admission and GPU locks; no-compute-PID check; source/split/target/checkpoint hashes; existing trainer resume; original gate retained; two bounded CEM evaluations; terminal50-task validation; failed partial evaluations preserved.
+- `tests/test_paper_b_s6.py`: **5 passed** covering exact configuration delta, output isolation, immutable registration, deterministic color coverage/pairing, bounded scope and fixed-epoch registration. End-to-end interrupted S6 training recovery has not been tested because S6 has no checkpoint yet.
+- `scripts/paper_b_audit.py`: source/checkpoint/status audit snapshot; do not hash an actively rewritten latest checkpoint as a stable final model.
+- `scripts/paper_b_frozen_summary.py`: three-initialization final means/SD and figure. Those error bars are initialization spread, not population confidence or encoder-training variance.
+- `scripts/paper_b_prepare_jobs.py`: creates8 proposed seed-training argument vectors and12 Medium default/red evaluation templates. **It launches nothing.**
+
+Prepared, not validated end-to-end:
+
+- Medium templates need fixed checkpoints, config resolution, identical hard-goal task identities, physical success/feasibility checks, leases and complete-outcome recording before launch. They are not a finished automatic evaluation worker.
+- Additional seed argument vectors require explicit budget approval and a fresh duplicate-run audit before execution. Commands alone are not a safe scheduler.
+- Pooled-TRAIN-color readouts, new SNP/L action banks and extra noise realizations remain unrun. Do not describe them as completed analysis.
+
+## 7. Findings to preserve, including contradictions
+
+### Existing full-model CEM adaptive-ON success
+
+50 paired tasks per environment, PushT seed0/epoch5. These are not top-k planner results or means across training seeds.
+
+| Model | Default | Red | SNP1 | SNP5 | Real L |
+|---|---:|---:|---:|---:|---:|
+| D0 |70%|10%|68%|64%|60%|
+| D7 |90%|4%|80%|76%|78%|
+| S0 |18%|22%|pending|pending|pending|
+| S7 |94%|76%|82%|68%|78%|
+| C6 |70%|36%|80%|78%|50%|
+| C7 |90%|84%|82%|74%|74%|
+
+S7 OFF red74% versus ON76%; C7 OFF80% versus ON84%. Online adaptation is not necessary for substantial red success in these runs, but these small differences do not establish equivalence or no adaptation effect. L changes physical shape/dynamics. One noise realization/task set does not establish general SNP5 fragility or an overall robustness ranking.
+
+### Readout transfer is not information absence
+
+Original128-window/21-trajectory default-trained red block-position RMSE: D7 38.92px, S7 80.51px, C7 15.33px. S7 red-calibrated linear readout on disjoint trajectories reaches28.53px. Translation alone fails; orthogonal/affine maps help S7, but can worsen C7. Red calibration is an oracle diagnostic, not zero-shot correction.384D alignment is underidentified from the small calibration span.
+
+### Top variance axes are not universally sufficient
+
+S7 new270-window/15-trajectory replay cohort, block-position RMSE top16/full: default26.27/10.33, red60.43/75.83, SNP1 27.10/16.27, SNP5 29.50/19.95, L58.29/29.88px. Top16 helps this red probe but hurts the other conditions. Full features improve observed-delta action readout in all five conditions. Projected latent prediction/copy error can be smaller in top16 despite worse physical readouts. Top-k closed-loop deployment is **unmeasured**.
+
+### Span overlap is not action-to-vector correspondence
+
+Default-fitted top16 actual/predicted effect-span overlap: S7 .850, C7 .799. Red per-action response cosine instead favors C7 (.807 versus S7 .731); response NSE .456 versus .628. Similar spans can have wrong action associations, direction or amplitude. H3 native top5 regret S7 .389 versus C7 .405 has an unresolved paired difference on15 starts. Proprio and goal-cost weighting remain material confounds.
+
+### Completed fresh-predictor result: three initializations
+
+All values below are means of3 predictor initialization seeds, same frozen encoders and10k update budget.8192 TRAIN windows/1024 validation windows from21 validation trajectories; common frozen action/proprio path. TRAIN/default physical decoder. Existing predictor training uses cross-color targets, not the proposed shared same-window S7/C7 schedule.
+
+| Encoder / fresh predictor | Default latent/copy | Default block XY px | Red latent/copy | Red block XY px |
+|---|---:|---:|---:|---:|
+| C6 Direct |.370|15.32|.695|20.99|
+| C6 Residual |.449|16.49|.610|27.62|
+| C7 Direct |.082|9.37|.146|11.93|
+| C7 Residual |.071|7.83|.100|14.21|
+
+Red residual lowers latent error but worsens physical decoding for both encoders in all3 initializations. Default residual helps C7 and hurts C6 in all3. C7's advantage is not confined to its original coadapted predictor under this tested protocol. However, physical decoder transfer and model-specific targets remain limitations; no new planner superiority follows.
+
+## 8. Authorized work and approval boundaries
+
+Already authorized:
+
+- Existing Medium six-model seed0×20epoch queue; let it continue.
+- Existing12 frozen-predictor fits; already complete, do not repeat.
+- **One bounded S6 seed0 five-epoch fit** and initial default/red CEM ON,50 tasks each. No new approval is needed to run it safely when a GPU is free.
+- Read-only audit, CPU/cache diagnostics, reporting and preparation of Medium evaluation for actual available matched checkpoints.
+
+Not authorized to auto-launch:
+
+- Eight added joint-training fits for D0/D7/S7/C7 seeds1/2.
+- Six added matched S7/C7 fresh residual fits using a common same-window schedule.
+- S6 GD/OFF/SNP/L expansion or an unrestricted new deployment/architecture sweep.
+
+The explicit user Paper B handoff requires a compute estimate and approval for heavy additions beyond bounded S6. Existing broad historical “use idle GPUs” messages do not erase this newer scope. Do not ask again about work already authorized.
+
+Rough budget notes: config-file→epoch5 checkpoint timestamp spans are D0 15.3h,D7 22.9h,C7 23.6h,S7 22.8h. These are wall-span proxies including I/O/possible interruptions, not audited active GPU hours. Eight extra fits suggest about169 single-GPU-equivalent wall-hours; the provisional170–220GPU-hour planning allowance needs validation on an approved pilot and excludes deployment. Storage allowance96GiB is conservative, not measured expected usage. S6 may take about20–30h plus evaluation. No guaranteed finish time.
+
+## 9. Recommended next session order
+
+1. Confirm Paper B branch/current HEAD and working-tree status; inspect live queue/processes/leases/checkpoints. No global restart, kill or duplicate workers.
+2. If a GPU is safely free, attempt the bounded S6 command below. If occupied, complete useful CPU work rather than polling or preempting.
+3. **Best available CPU follow-up:** default-only versus pooled TRAIN default/blue/green readouts, with one default-fitted PCA basis, grouped physical-trajectory CV and paired-color identities kept in the same fold. Start S7/C7 (add D0/D7 if their common caches support it). Red remains evaluation-only. Include training-budget controls so3×color samples do not masquerade as a pure coordinate effect. Distinguish state, observed motion, rotation and action; primary full/top16, other fixed ranks descriptive. Write the protocol before computing; reuse existing default and red-oracle results with their cohort labels.
+4. When Medium fixed checkpoints exist, resolve/validate its actual CEM template and paired hard goals before assessing models. The template enables encoder and predictor adaptation; PushT reference evaluations use predictor-only adaptation. The Medium success criterion is XY distance<0.5; record physical trajectories and proprio contribution. Do not silently change protocol to match a favorable outcome.
+5. Review explicit budget choices for independent joint seeds and the matched S7/C7 predictor experiment. Neither has been launched. Keep additional encoder-seed uncertainty separate from task bootstrap and noise-pattern variability.
+6. Publish completed results, negative findings and unresolved questions separately; update handoff pointers instead of rewriting historical evidence.
+
+Safe S6 command on the current host:
+
+```bash
+/home/jinwoo/.venvs/adajepa/bin/python /home/jinwoo/adajepa-paper-b/scripts/paper_b_s6.py --run --gpu 0
+```
+
+Use an inspected GPU0/1/2. The runner exits waiting if locks/PIDs indicate use; it is not a resident waiting service. Status/output: `FACTORIAL_ROOT/paper_b_s6_seed0/S6`. Failed partial evaluations are retained and require inspection. Do not delete their logs just to make a retry pass.
+
+## 10. Measurement and workflow traps
+
+- Exclude invalid counterfactual color-v1, stale pose-v3 and legacy renders; use audited exact-pose-v4 or later validated caches. A directory namedv1 may instead contain valid closed-loop deployment: audit the protocol, not only the name.
+- Keep128-window/21-trajectory,270-window/15-trajectory,15-start candidate and1024-window frozen-study cohorts separate. L replay labels/motion distribution differ from T.
+- Native visual+proprio weighting is the main planner; projection/reweighting is a changed metric. H3 excludes exact-goal candidate; H1 only7/15 starts feasible.
+- Predicted action decoding is not evidence that action is independently represented: action is predictor input.
+- Effective rank definitions, centering, numerical rank and denominator must be explicit. PCA energy fraction is not information fraction. Bootstrap by physical trajectory/start/task, not frames or candidate pairs.
+- Fixed-target latent losses can disagree with physical usefulness; different encoders' losses are not a common semantic scale.
+- Do not present red calibration, best-looking red k, changed goal weights or checkpoint selection as zero-shot robustness.
+- S6 tests verify targeted logic/configuration, not an already completed training/evaluation. Medium JSONs are templates; seed JSONs are proposals.
+- Preserve active jobs, original gates, invalidated records, private data and checkpoint hashes. Do not send messages/emails on the researcher's behalf.
+
+## 11. What the researcher expects in replies
+
+Use Korean for discussion and English for repository reports. Be direct about what is completed, currently running, blocked by resources and only proposed. Keep D0 and adverse results visible. Explain implications without turning hypotheses into facts. Make routine reversible progress autonomously; request approval only for the explicit additional compute budgets or truly missing decisions. Do not imply a prepared command has been executed or a new chat has already taken ownership of a queue.
