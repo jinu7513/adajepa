@@ -21,6 +21,8 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 ## Latest research progress — December 2, 2026
 
+**New focused follow-up:** [Predictor friendliness beyond linear probing](docs/research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md). S7 red block-position error falls from 80.51 px to 28.53 px with a red-calibrated linear readout on disjoint trajectories; this is an oracle diagnostic, not zero-shot deployment. Previously queued S7 CEM OFF also completed: default 90%, red 74%. The report separates coordinate-transfer evidence from the still-unrun matched S7/C7 fresh-predictor test. Earlier snapshots below retain their original cutoff.
+
 **[Consolidated report, figures and results](docs/research/research_status_2026-12-02/README.md)** · **[Short handoff for GPT / Codex](docs/research/research_status_2026-12-02/GPT_HANDOFF.md)**
 
 - **Same-window color diversity works in the full model:** D7→S7 red CEM success rises4%→76%; C7 reaches84%, with an uncertain8pp advantage over S7. S0 and adverse component interactions limit universal claims.

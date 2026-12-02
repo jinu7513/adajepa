@@ -48,3 +48,8 @@ research_backups/
 !docs/research/research_status_2026-12-02/figures/
 !docs/research/research_status_2026-12-02/figures/*.png
 !docs/research/research_status_2026-12-02/figures/*.pdf
+
+# Predictor-friendliness calibration diagnostics
+!docs/research/predictor_friendliness_2026-12-02/figures/
+!docs/research/predictor_friendliness_2026-12-02/figures/*.png
+!docs/research/predictor_friendliness_2026-12-02/figures/*.pdf

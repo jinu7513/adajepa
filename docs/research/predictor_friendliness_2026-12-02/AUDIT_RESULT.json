@@ -1,0 +1,24 @@
+{
+  "created_at": "2026-12-02T14:41:23.855167-05:00",
+  "base_public_commit": "7e22841d7b2088108c9bceb0b17d964179c4044e",
+  "scope": "CPU cached diagnostics, red calibration oracle, read-only completed deployment export; fresh predictor design only",
+  "new_gpu_jobs": 0,
+  "new_predictor_fits": 0,
+  "old_reports_or_checkpoints_modified": false,
+  "verification_tests_passed": 8,
+  "figures_visually_inspected": true,
+  "excluded": [
+    "raw latent arrays",
+    "fitted map arrays",
+    "private logs",
+    "datasets",
+    "checkpoints"
+  ],
+  "code_sha256": {
+    "test_diagnostics.py": "3c71cd2365c2e4661483b29fe8f61adb88844bebb6a1a2035ebd13d072bfd83e",
+    "cached_diagnostics.py": "ae26aa698072ffdaf7617ab069709731200d8847dbf36e65eaaebfbc892bb4a7",
+    "summarize_calibration.py": "2f07dca386f9db6e7878c4b8934211fa0c8a7f06e77b3f8c3bc3a77f09417f28",
+    "calibration_analysis.py": "790fc77ee50d02e54a130896b483e8571ce35c6b37c4560581bdac61abdd8b9c",
+    "export_supporting_evidence.py": "afb6782bfb9b42d36ac95bc41788137a0c90f94970cfbad9c6abefb295c6ff4e"
+  }
+}

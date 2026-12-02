@@ -13,6 +13,7 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 
 |Task|Start here|Open more only if needed|
 |---|---|---|
+|Explain poor S7 red physical probe despite useful control|[Predictor-friendliness report](../research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md)|[Technical appendix](../research/predictor_friendliness_2026-12-02/TECHNICAL_APPENDIX.md): new red calibration/alignment, completed S7 OFF controls; fresh S7/C7 predictor design only, no new fit authorized|
 |Understand all current results / draft a paper|[Consolidated GPT handoff](../research/research_status_2026-12-02/GPT_HANDOFF.md)|[Full progress report](../research/research_status_2026-12-02/README.md): deployment, interactions, adaptive controls, frozen-predictor results and scheduling|
 |Analyze head/tail information or choose a split|[Head/tail short handoff](../research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)|[Report/figures](../research/head_tail_tradeoff_2026-12-02/README.md); dimension, energy and score coefficient are different ratios|
 |Check current training / GPU use|[Authorized queue protocol](../research/long_training_2026-12-02/README.md)|`${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and `dashboard.json` are live; GitHub is a snapshot|
