@@ -1,3 +1,11 @@
+# December2 mechanistic update
+
+The [dedicated report and all figures](mechanism_analysis_2026-12-02/README.md) supersede earlier pending-S7 statements. C7 retains transferable physical readouts, but low rank/R(16), residual addition and broad rank correlations are insufficient explanations. S0 can rank candidates through proprio despite poor visual information; C4→C5 and D6→D7 can worsen red H3 choices. C7's full-latent readout substantially improves over top16. S7 red CEM76% challenges cross-window necessity; the84% C7 versus76% S7 difference remains uncertain.
+
+See [the explicit hypothesis revision and controlled2×2 design](mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md). It is a proposed experiment, not a completed causal attribution.
+
+## Earlier findings and their original scope
+
 # Findings, counterexamples, and open questions
 
 **Update:** Read the [December 2 report](REPORT_2026-12-02.md) for completed OOD evaluations, S0 results and training-geometry diagnostics. The dated findings below retain their original scope.

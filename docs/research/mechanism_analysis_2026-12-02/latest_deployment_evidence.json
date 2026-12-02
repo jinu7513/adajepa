@@ -1,0 +1,61 @@
+{
+  "verified_at": "2026-12-02T12:44:31.475644-05:00",
+  "models": {
+    "C7": {
+      "successes": 42,
+      "tasks": 50,
+      "rate": 0.84,
+      "metadata": {
+        "epoch": 5,
+        "checkpoint_sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+        "target_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "episodes": 50
+      },
+      "files": {
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/eval/redBlock/complete.json": "cc70e9de7d9a38f9460a5b3bf9130b3797c7297aa2ad9d9189d3bf127bb1fc58",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/eval/redBlock/per_iter_logs.json": "e19af938ab1bb3fec50a298c8f01125b5e0798917743a1098db232d369d37794",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/eval/redBlock/logs.json": "73d1545aec9b4d4b828484f5079088273c69cfcda6c20255c1cb0f88cb2336bb"
+      }
+    },
+    "S7": {
+      "successes": 38,
+      "tasks": 50,
+      "rate": 0.76,
+      "metadata": {
+        "protocol": "same-window-control-deployment-v1",
+        "id": "S7",
+        "epoch": 5,
+        "checkpoint_sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+        "target_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "episodes": 50,
+        "seed": 100,
+        "planner": "cem",
+        "color": "redBlock",
+        "adaptive": true,
+        "adapt_steps": 1,
+        "adapt_lr": 0.0005,
+        "max_replans": 20,
+        "horizon": 25,
+        "action_optimization_steps": 10,
+        "original_gate_passed": true,
+        "gate_exception": "User requested deployment ablation of all16 conditions"
+      },
+      "files": {
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/complete.json": "3f937d873c6486515ed03f262e5fdf2e3610201c7be1e32a94fb848b3fb683a7",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/per_iter_logs.json": "e900b0721930547f14bb8cab59cb5bb78588bf9696d926e9b9ba75afc0361ee8",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/logs.json": "5bc81854de35e032fec892db38ad0bfdb607bcc099fa28023c3e23046bf121c7"
+      }
+    }
+  },
+  "C7_minus_S7": {
+    "n": 50,
+    "mean": 0.08,
+    "low": -0.02,
+    "high": 0.2
+  },
+  "discordant": {
+    "C7_only": 6,
+    "S7_only": 2
+  },
+  "limits": "Paired evaluation tasks, one training seed; frozen diagnostics do NOT reproduce online adaptation/search or prove mechanism of deployment difference."
+}

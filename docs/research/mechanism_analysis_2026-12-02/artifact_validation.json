@@ -1,0 +1,27 @@
+{
+  "state": "passed",
+  "checks": [
+    {
+      "test": "cached exact reset+prefix replay matches all state/velocity/contact/history/render arrays",
+      "horizon": 1,
+      "bank_sha256": "804f47d2c2997b0cad984b4ddf9b78de39249a6438d20b269ab362914bfee6a6",
+      "source_sha256": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad"
+    },
+    {
+      "test": "cached exact reset+prefix replay matches all state/velocity/contact/history/render arrays",
+      "horizon": 3,
+      "bank_sha256": "8e83299e66901a3d96a3c8455b021a90d6d19562b23fa092040008f3adb82265",
+      "source_sha256": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad"
+    },
+    {
+      "test": "native cost agrees with previously cached independent frozen inference",
+      "comparisons": 300,
+      "maximum_absolute_difference": 9.599226284962015e-07
+    },
+    {
+      "test": "selected candidate IDs match physical metrics for every reported pool",
+      "rows": 10080
+    }
+  ],
+  "supplemental_C4_D6_selected_candidate_ids_checked": 2880
+}

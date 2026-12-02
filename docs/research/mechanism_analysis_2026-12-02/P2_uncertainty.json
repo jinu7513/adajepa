@@ -1,0 +1,547 @@
+{
+  "note": "Fixed trained encoder and train-fitted full384D probe; validation-trajectory cluster bootstrap only, not training-seed or probe-training uncertainty.1000 partition,3000 error draws,seed20261211. Physical CI units squaredEuclidean px2; sqrt point mean yields Euclidean RMSE.",
+  "probes": [
+    {
+      "model": "S0",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 2242.648573273055,
+      "low": 1413.418675152009,
+      "high": 3143.9745134279965
+    },
+    {
+      "model": "S0",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 7422.921622844435,
+      "low": 4985.280838089498,
+      "high": 10736.262776170945
+    },
+    {
+      "model": "S0",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 3897857.816089711,
+      "low": 3812429.336880631,
+      "high": 3976987.415039234
+    },
+    {
+      "model": "S0",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 3382199.042189287,
+      "low": 3240376.47648834,
+      "high": 3513253.0275558946
+    },
+    {
+      "model": "C0",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 243.9754967793143,
+      "low": 140.7064658039231,
+      "high": 372.4558284496218
+    },
+    {
+      "model": "C0",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 1291.8553972398463,
+      "low": 924.8097919528716,
+      "high": 1680.4924054837577
+    },
+    {
+      "model": "C0",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 637.6149294981882,
+      "low": 386.14397326483765,
+      "high": 1037.9240995882262
+    },
+    {
+      "model": "C0",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 1492.8112482208726,
+      "low": 1032.0015517869945,
+      "high": 1952.834871821198
+    },
+    {
+      "model": "C5",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 246.8392997114151,
+      "low": 147.6274997072465,
+      "high": 406.8935216176904
+    },
+    {
+      "model": "C5",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 1093.1957973280294,
+      "low": 808.0999132155193,
+      "high": 1405.8838925618163
+    },
+    {
+      "model": "C5",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 558.2245039092747,
+      "low": 391.8017685745513,
+      "high": 772.7970222590244
+    },
+    {
+      "model": "C5",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 1678.3040646249565,
+      "low": 1218.2310298040989,
+      "high": 2324.971942733954
+    },
+    {
+      "model": "C6",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 437.77201512229726,
+      "low": 327.83452639056776,
+      "high": 567.9305173744749
+    },
+    {
+      "model": "C6",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 478.340903053066,
+      "low": 371.4464553773314,
+      "high": 581.4573299216001
+    },
+    {
+      "model": "C6",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 873.7117577725678,
+      "low": 690.0041608717277,
+      "high": 1071.0483402847765
+    },
+    {
+      "model": "C6",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 946.7574565009679,
+      "low": 712.8028155426791,
+      "high": 1235.4234955469663
+    },
+    {
+      "model": "C7",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 88.88766821262585,
+      "low": 62.30610303251534,
+      "high": 122.20425638060337
+    },
+    {
+      "model": "C7",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 31.733296933547138,
+      "low": 23.565540509219474,
+      "high": 40.61071205740473
+    },
+    {
+      "model": "C7",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 235.05162053698896,
+      "low": 144.39534940174462,
+      "high": 345.0282761519675
+    },
+    {
+      "model": "C7",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 275.7898270584514,
+      "low": 199.81906425303976,
+      "high": 364.1142652858553
+    },
+    {
+      "model": "D7",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 154.6884509413783,
+      "low": 85.83249249127302,
+      "high": 249.71089454473324
+    },
+    {
+      "model": "D7",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 28.413493050630315,
+      "low": 21.606288890138806,
+      "high": 36.06084185478815
+    },
+    {
+      "model": "D7",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 1514.9062649836414,
+      "low": 1110.757309709883,
+      "high": 1982.730070751838
+    },
+    {
+      "model": "D7",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 6366.891420622838,
+      "low": 4457.779015884841,
+      "high": 8883.905208446653
+    },
+    {
+      "model": "S7",
+      "color": "default",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 114.0887570562045,
+      "low": 80.60771840194064,
+      "high": 157.23050359858198
+    },
+    {
+      "model": "S7",
+      "color": "default",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 18.805290615946618,
+      "low": 14.79414956653639,
+      "high": 23.372914446181877
+    },
+    {
+      "model": "S7",
+      "color": "redBlock",
+      "target": "block_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 6481.339836390414,
+      "low": 4961.2867233745865,
+      "high": 8114.520718503656
+    },
+    {
+      "model": "S7",
+      "color": "redBlock",
+      "target": "agent_xy",
+      "metric": "Euclidean squared error px2",
+      "independent_trajectories": 21,
+      "mean": 2010.6674102968786,
+      "low": 1444.8880930002254,
+      "high": 2725.6160861230983
+    }
+  ],
+  "variance_partition": [
+    {
+      "model": "S0",
+      "metric": "color_mean_fraction",
+      "mean": 0.9620099121276703,
+      "low": 0.9447546279376396,
+      "high": 0.9789637335960301,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "S0",
+      "metric": "state_mean_fraction",
+      "mean": 0.01897102373497069,
+      "low": 0.010507775128752573,
+      "high": 0.027595298708921003,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "S0",
+      "metric": "interaction_fraction",
+      "mean": 0.01901906413735899,
+      "low": 0.010528491275217327,
+      "high": 0.027650073353439445,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C0",
+      "metric": "color_mean_fraction",
+      "mean": 0.009614836956399943,
+      "low": 0.0077895424374771595,
+      "high": 0.015170493427808903,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C0",
+      "metric": "state_mean_fraction",
+      "mean": 0.9643888575166271,
+      "low": 0.9522021992956229,
+      "high": 0.9712875896819467,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C0",
+      "metric": "interaction_fraction",
+      "mean": 0.025996305526972983,
+      "low": 0.020417125660412903,
+      "high": 0.03330252943131244,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C5",
+      "metric": "color_mean_fraction",
+      "mean": 0.005512606867505926,
+      "low": 0.004677325564119273,
+      "high": 0.008108714353567791,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C5",
+      "metric": "state_mean_fraction",
+      "mean": 0.9767297370960991,
+      "low": 0.9682929833759194,
+      "high": 0.981620646590784,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C5",
+      "metric": "interaction_fraction",
+      "mean": 0.01775765603639484,
+      "low": 0.013320429261707756,
+      "high": 0.02402179056017644,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C6",
+      "metric": "color_mean_fraction",
+      "mean": 0.01042412726583428,
+      "low": 0.010219875110651453,
+      "high": 0.015318014566213024,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C6",
+      "metric": "state_mean_fraction",
+      "mean": 0.9236929904716578,
+      "low": 0.9118776834494867,
+      "high": 0.9295052323547329,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C6",
+      "metric": "interaction_fraction",
+      "mean": 0.06588288226250806,
+      "low": 0.05909802956041333,
+      "high": 0.07382786824357693,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C7",
+      "metric": "color_mean_fraction",
+      "mean": 0.0012205428329443995,
+      "low": 0.0010060597647656006,
+      "high": 0.0020840575114579843,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C7",
+      "metric": "state_mean_fraction",
+      "mean": 0.9914599912427184,
+      "low": 0.9886478393500119,
+      "high": 0.9931293517972246,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "C7",
+      "metric": "interaction_fraction",
+      "mean": 0.00731946592433723,
+      "low": 0.005765666220093094,
+      "high": 0.009312738373488708,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "D7",
+      "metric": "color_mean_fraction",
+      "mean": 0.17970200472979284,
+      "low": 0.15987073425543505,
+      "high": 0.23238342743785084,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "D7",
+      "metric": "state_mean_fraction",
+      "mean": 0.6436041422678603,
+      "low": 0.5939616110369442,
+      "high": 0.6712299373969577,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "D7",
+      "metric": "interaction_fraction",
+      "mean": 0.1766938530023468,
+      "low": 0.1604140489523045,
+      "high": 0.1859433923406272,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "S7",
+      "metric": "color_mean_fraction",
+      "mean": 0.05322009127216136,
+      "low": 0.0443085338453455,
+      "high": 0.08217111012036213,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "S7",
+      "metric": "state_mean_fraction",
+      "mean": 0.7743083427500842,
+      "low": 0.7480549462687901,
+      "high": 0.7854496427215583,
+      "independent_trajectories": 21
+    },
+    {
+      "model": "S7",
+      "metric": "interaction_fraction",
+      "mean": 0.1724715659777544,
+      "low": 0.15548793727403437,
+      "high": 0.1842897534725982,
+      "independent_trajectories": 21
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "contrast": "C7 minus C0",
+      "color": "redBlock",
+      "metric": "block_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -402.56330896119925,
+      "low": -715.5737435180707,
+      "high": -187.60797579512976
+    },
+    {
+      "contrast": "C7 minus C0",
+      "color": "redBlock",
+      "metric": "agent_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -1217.0214211624213,
+      "low": -1684.0677323289835,
+      "high": -748.6139465290855
+    },
+    {
+      "contrast": "C7 minus C5",
+      "color": "redBlock",
+      "metric": "block_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -323.1728833722858,
+      "low": -490.53307168907077,
+      "high": -196.3577700759188
+    },
+    {
+      "contrast": "C7 minus C5",
+      "color": "redBlock",
+      "metric": "agent_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -1402.514237566505,
+      "low": -2024.9120499429125,
+      "high": -957.0976300709556
+    },
+    {
+      "contrast": "C7 minus C6",
+      "color": "redBlock",
+      "metric": "block_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -638.6601372355788,
+      "low": -832.9866643933275,
+      "high": -437.0101589083092
+    },
+    {
+      "contrast": "C7 minus C6",
+      "color": "redBlock",
+      "metric": "agent_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -670.9676294425167,
+      "low": -893.9878847080182,
+      "high": -482.3740953671069
+    },
+    {
+      "contrast": "C7 minus D7",
+      "color": "redBlock",
+      "metric": "block_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -1279.8546444466524,
+      "low": -1687.8826453937247,
+      "high": -929.0221788539116
+    },
+    {
+      "contrast": "C7 minus D7",
+      "color": "redBlock",
+      "metric": "agent_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -6091.101593564386,
+      "low": -8586.541615756785,
+      "high": -4178.347262493397
+    },
+    {
+      "contrast": "C7 minus S7",
+      "color": "redBlock",
+      "metric": "block_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -6246.288215853426,
+      "low": -7937.666246285498,
+      "high": -4662.7122853279825
+    },
+    {
+      "contrast": "C7 minus S7",
+      "color": "redBlock",
+      "metric": "agent_xy squared error px2",
+      "independent_trajectories": 21,
+      "mean": -1734.8775832384272,
+      "low": -2445.998180114905,
+      "high": -1151.458531330327
+    }
+  ]
+}

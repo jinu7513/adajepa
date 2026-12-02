@@ -60,3 +60,11 @@ real physical replay bank; it is not a same-state visual-invariance comparison.
 ## December 2 metric clarification
 
 Pooled-color target-variance normalization can reward a large between-color denominator. Always compare within-color and copy-normalized errors. The training-geometry study uses a shared pretrained reference, not saved branch epoch 0. Its final probes tune ridge strength on held-out TRAIN trajectories; early fixed-alpha metrics are superseded. Standalone S0/C0 PCA probes are a separate fixed-alpha protocol; common-RMS sensitivity results should accompany per-PC-scaled results. S7 epoch-3 diagnostics are not final deployment results.
+
+## December2 mechanistic audit additions
+
+- Native stage0 planning cost is visual MSE + proprio MSE. The evaluator has threshold success and raw state distance, but no native squared scalar task cost; the new report labels its threshold-normalized scalar as a derived physical proxy.
+- H3's fixed bank includes the exact goal-generating candidate. Full-bank E zero regret is partly tautological; keep the exact-goal-excluded sensitivity.
+- Copy/no-action costs are constant across candidate branches. Stable sorting can select the exact-goal candidate by index and create spurious control success. Use undefined ranks and uniform-tie expectations.
+- Pairwise numerical ties receive exactly half agreement; a final CPU correction and revalidation are recorded in the new report. Frozen inference did not change.
+- New P2 default-only PCA/3-foldCV, historical replay fixed-alpha probes and P5 held-out-trajectory tuning are different protocols. Do not splice their rank/readout values into one learning curve.

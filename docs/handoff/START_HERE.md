@@ -3,7 +3,7 @@
 This document is intended for the researcher and a new Codex session with no chat
 history. The repository and private recovery archives together are the handoff.
 
-Latest analysis: [December 2 report and GPT handoff](../research/REPORT_2026-12-02.md).
+Latest analysis: [mechanistic report and all figures](../research/mechanism_analysis_2026-12-02/README.md), including [hypothesis revision and the unlaunched frozen2×2 study](../research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md). The earlier December2 snapshot remains historical.
 
 ## Read first
 

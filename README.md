@@ -11,11 +11,19 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **Continuing on another server:** [Start here](docs/handoff/START_HERE.md) · [Migration](docs/handoff/MIGRATION.md) · [Current state](docs/handoff/STATE.md)
 
-## Latest research update — December 2
+## Latest research update — December 2, mechanistic analysis
 
-**[Detailed report and GPT handoff](docs/research/REPORT_2026-12-02.md)** — complete deployment tables, paired-color PCA, training snapshots, metric definitions, and open questions.
+**[Full report, all figures and numeric evidence](docs/research/mechanism_analysis_2026-12-02/README.md)** · **[Hypothesis revision and encoder × predictor study](docs/research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)** · [GPT handoff](docs/research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md)
 
-S0 concentrates its representation on appearance: copying the current latent nearly matches its predictor. C0 retains more readable physical information. S7 at epoch 3 already uses action strongly, so the S0 result does not generalize to the full same-window model. S7 final deployment is still pending. These are single-seed observations, not a causal proof.
+C7 retains transferable physical information under held-out red, but low rank,
+large R(16), residual alone and broad candidate-rank correlation do not explain
+all results. Its advantage depends on the horizon and decision metric. S7 now
+achieves **76% red CEM success**, versus C7's84%; the paired difference remains
+uncertain. A four-cell frozen-encoder/fresh-predictor study is designed, **not run**.
+
+The [earlier December 2 report](docs/research/REPORT_2026-12-02.md) preserves the
+preceding deployment/PCA snapshot. New evidence and counterexamples are separated
+from proposed mechanisms; all results still use one encoder-training seed.
 
 ## The problem
 
@@ -81,9 +89,10 @@ Snapshot: **December 2, 2026, America/New_York**. Ongoing research.
 
 - Completed: 64/64 default/red adaptive-ON deployments; 48/48 CEM-ON noise/L
   deployments; 80 frozen model/environment representation analyses.
-- In progress/queued: S7 final color-exposure control, additional planner/adaptation
+- In progress/queued at the12:51EST evidence cut: S7 GD evaluations, additional planner/adaptation
   combinations, and encoder-versus-predictor adaptation controls.
-- Completed: S0 training and four default/red deployments; eight frozen training snapshots.
+- Completed: S0/S7 epoch5 training, S0 four deployments, S7 CEM default/red94%/76%; nine frozen training snapshots.
+- New analysis: nine frozen checkpoints, paired native-cost diagnostics, physical/action probes and same-loss residual comparisons. See the dedicated mechanistic report.
 - Deferred: additional PushT training seed, to prioritize Medium after S training.
 - Medium: all four configurations pass small CPU training/checkpoint tests;
   CEM/GD execution and adaptation pass smoke tests. Full paired rendering is complete (1.24 million frames).

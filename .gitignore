@@ -18,3 +18,8 @@ research_backups/
 # env/wall/data is a source package (WallDatasetConfig, layouts), not a dataset dir
 !env/wall/data/
 !env/wall/data/*.py
+
+# Versioned public mechanistic-analysis figures
+!docs/research/mechanism_analysis_2026-12-02/figures/
+!docs/research/mechanism_analysis_2026-12-02/figures/*.png
+!docs/research/mechanism_analysis_2026-12-02/figures/*.pdf

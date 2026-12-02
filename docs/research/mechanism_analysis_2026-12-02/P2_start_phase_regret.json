@@ -1,0 +1,425 @@
+{
+  "note": "Descriptive selection by pre-action contact/gap; small groupedN; no causal contact conclusion.",
+  "rows": [
+    {
+      "model": "S0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.08731765747070312,
+      "low": 0.0,
+      "high": 0.26195297241210935
+    },
+    {
+      "model": "S0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 3.208941377699375,
+      "low": 0.34220467507839203,
+      "high": 8.525178104639053
+    },
+    {
+      "model": "S0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.005921463171641032,
+      "low": 0.0,
+      "high": 0.017764389514923096
+    },
+    {
+      "model": "S0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.19009341597557067,
+      "low": 0.0,
+      "high": 0.3873295247554779
+    },
+    {
+      "model": "S0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.559937609359622,
+      "low": 0.0,
+      "high": 1.6324206590652466
+    },
+    {
+      "model": "S0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.2752474347750346,
+      "low": 0.0,
+      "high": 0.6239027380943298
+    },
+    {
+      "model": "C0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.8500446319580078,
+      "low": 0.08731765747070312,
+      "high": 1.7321006774902343
+    },
+    {
+      "model": "C0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.4348844662308693,
+      "low": 0.29343442618846893,
+      "high": 0.6038318797945976
+    },
+    {
+      "model": "C0",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 3.909651776154836,
+      "low": 0.11603524287541707,
+      "high": 10.85428293546041
+    },
+    {
+      "model": "C0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 1.5510906606912613,
+      "low": 0.4505707800388336,
+      "high": 2.651610541343689
+    },
+    {
+      "model": "C0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.9091679751873016,
+      "low": 0.0,
+      "high": 2.296812057495117
+    },
+    {
+      "model": "C0",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.7335834503173828,
+      "low": 0.2155739665031433,
+      "high": 1.2994016011555989
+    },
+    {
+      "model": "C5",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 6.48133807182312,
+      "low": 1.6474491596221923,
+      "high": 15.381805801391602
+    },
+    {
+      "model": "C5",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.6444979384541512,
+      "low": 0.35879985988140106,
+      "high": 0.9301960170269012
+    },
+    {
+      "model": "C5",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 15.263471941153208,
+      "low": 0.11603524287541707,
+      "high": 44.91574343045553
+    },
+    {
+      "model": "C5",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 3.0801968336105348,
+      "low": 1.6175077438354493,
+      "high": 4.816260313987732
+    },
+    {
+      "model": "C5",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.8202308919280767,
+      "low": 0.03159477934241295,
+      "high": 2.3126094471663237
+    },
+    {
+      "model": "C5",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 1.9349716504414876,
+      "low": 0.4825680653254191,
+      "high": 3.96445103486379
+    },
+    {
+      "model": "C6",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 20.71824131011963,
+      "low": 0.27804012298583985,
+      "high": 58.54390296936035
+    },
+    {
+      "model": "C6",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.5236769169569016,
+      "low": 0.14051055908203125,
+      "high": 0.9068432748317719
+    },
+    {
+      "model": "C6",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 8.992881496747335,
+      "low": 0.45556317766507465,
+      "high": 24.274216214815777
+    },
+    {
+      "model": "C6",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.657624614238739,
+      "low": 0.0,
+      "high": 1.7973400950431824
+    },
+    {
+      "model": "C6",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 1.7728098034858704,
+      "low": 0.7827431559562683,
+      "high": 2.9225929975509644
+    },
+    {
+      "model": "C6",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.03552223742008209,
+      "low": 0.0,
+      "high": 0.10656671226024628
+    },
+    {
+      "model": "C7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 21.39470329284668,
+      "low": 0.9545021057128906,
+      "high": 58.54390296936035
+    },
+    {
+      "model": "C7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.07025527954101562,
+      "low": 0.0,
+      "high": 0.21076583862304688
+    },
+    {
+      "model": "C7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 18.909452776114147,
+      "low": 0.11603524287541707,
+      "high": 55.85368593533834
+    },
+    {
+      "model": "C7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.22741203308105468,
+      "low": 0.04102710485458374,
+      "high": 0.41379696130752563
+    },
+    {
+      "model": "C7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.24780762195587158,
+      "low": 0.0,
+      "high": 0.7434228658676147
+    },
+    {
+      "model": "C7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.17412970463434854,
+      "low": 0.05180511871973673,
+      "high": 0.3027697205543518
+    },
+    {
+      "model": "D7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 5.927932596206665,
+      "low": 0.9049808979034424,
+      "high": 12.309527778625489
+    },
+    {
+      "model": "D7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 1.5562316626310349,
+      "low": 0.6704823523759842,
+      "high": 2.9923688769340515
+    },
+    {
+      "model": "D7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 6.414311250050862,
+      "low": 2.877339859803518,
+      "high": 10.451507886250814
+    },
+    {
+      "model": "D7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 10.950012946128846,
+      "low": 2.9552255153656004,
+      "high": 20.324358654022216
+    },
+    {
+      "model": "D7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 2.916437566280365,
+      "low": 0.7656040191650391,
+      "high": 4.964880168437958
+    },
+    {
+      "model": "D7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 5.569998741149902,
+      "low": 2.586510976155599,
+      "high": 8.745037158330282
+    },
+    {
+      "model": "S7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 21.39470329284668,
+      "low": 0.9545021057128906,
+      "high": 58.54390296936035
+    },
+    {
+      "model": "S7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "S7",
+      "horizon": 1,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 18.591112554073334,
+      "low": 0.005921463171641032,
+      "high": 55.54126717646917
+    },
+    {
+      "model": "S7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "free",
+      "n": 5,
+      "mean": 0.9840070754289627,
+      "low": 0.34009535014629366,
+      "high": 1.918785309791565
+    },
+    {
+      "model": "S7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "near",
+      "n": 4,
+      "mean": 0.28008341789245605,
+      "low": 0.0,
+      "high": 0.8402502536773682
+    },
+    {
+      "model": "S7",
+      "horizon": 3,
+      "color": "redBlock",
+      "start_phase": "contact",
+      "n": 6,
+      "mean": 0.6682141224543253,
+      "low": 0.06420403718948364,
+      "high": 1.4301389654477437
+    }
+  ]
+}

@@ -1,3 +1,17 @@
+# Mechanistic evidence update — December 2, 2026, 12:51 EST
+
+See the [new report and figure gallery](../research/mechanism_analysis_2026-12-02/README.md).
+
+- S7 epoch5 is complete; CEM adaptive-ON default47/50, red38/50. GD remained pending at this evidence cut.
+- C7 red42/50 versus S7 red38/50 uses identical targets; paired difference8pp,95%CI[−2,+20]. One training seed only.
+- P1/P2/P3a frozen diagnostics completed; P5 consolidates9saved snapshots. C7's candidate-quality advantage is horizon-dependent; residual-only improvements are not universal.
+- P3b fresh-predictor2×2 is designed but has NOT been trained. Explicit approval and an agreed update/GPU budget are required. P4 is deferred.
+- Medium preparation remains READY, training_started=false. This publication starts no training or deployment.
+- Public metrics/figures/code: `docs/research/mechanism_analysis_2026-12-02/`. Original local immutable bundle: `${ANALYSIS_ROOT}/reports/mechanism_analysis_20261202_v1/`.
+- Subsequent live completions require a new verified snapshot; this document is not a live dashboard.
+
+## Historical earlier December2 snapshot
+
 # State snapshot — December 2, 2026
 
 See the [detailed dated report](../research/REPORT_2026-12-02.md) and `evidence/snapshot_2026-12-02/snapshot.json`.

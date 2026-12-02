@@ -1,0 +1,7 @@
+pair,color,paired_state_linear_CKA,paired_delta_linear_CKA,note
+C4 -> C5,default,0.7444896299929791,0.47896900128322073,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
+C4 -> C5,redBlock,0.7604126048803259,0.48906790136990974,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
+C6 -> C7,default,0.7318576002392916,0.4318381097128971,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
+C6 -> C7,redBlock,0.7861601712719757,0.5405222990778635,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
+D6 -> D7,default,0.7780760766265125,0.566394235333025,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
+D6 -> D7,redBlock,0.8112909711367399,0.44688470359647164,"Descriptive paired-example CKA, NOT principal angles across unrelated encoder coordinates"
