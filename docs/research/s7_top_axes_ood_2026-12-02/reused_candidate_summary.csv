@@ -1,0 +1,7 @@
+color,variant,k,top5_regret,independent_starts
+default,full_native,384,0.27275637815396,15
+default,top_native,16,0.2929299135009448,15
+default,top_native,64,0.27275637815396,15
+redBlock,full_native,384,0.38910298854112624,15
+redBlock,top_native,16,0.4367843229571978,15
+redBlock,top_native,64,0.36517835964759193,15

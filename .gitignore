@@ -53,3 +53,8 @@ research_backups/
 !docs/research/predictor_friendliness_2026-12-02/figures/
 !docs/research/predictor_friendliness_2026-12-02/figures/*.png
 !docs/research/predictor_friendliness_2026-12-02/figures/*.pdf
+
+# S7 leading-axis robustness diagnostic figures
+!docs/research/s7_top_axes_ood_2026-12-02/figures/
+!docs/research/s7_top_axes_ood_2026-12-02/figures/*.png
+!docs/research/s7_top_axes_ood_2026-12-02/figures/*.pdf

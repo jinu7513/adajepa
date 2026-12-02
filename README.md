@@ -21,6 +21,8 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 ## Latest research progress — December 2, 2026
 
+**[S7 top axes across default, red, SNP and real L](docs/research/s7_top_axes_ood_2026-12-02/REPORT.md):** fixed default-trained top16 features improve the red block-position probe but lose to full384 on default, SNP1, SNP5 and L. New matched replay analysis includes rank curves, action/motion probes and paired uncertainty; top-k closed-loop success remains unmeasured.
+
 **New focused follow-up:** [Predictor friendliness beyond linear probing](docs/research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md). S7 red block-position error falls from 80.51 px to 28.53 px with a red-calibrated linear readout on disjoint trajectories; this is an oracle diagnostic, not zero-shot deployment. Previously queued S7 CEM OFF also completed: default 90%, red 74%. The report separates coordinate-transfer evidence from the still-unrun matched S7/C7 fresh-predictor test. Earlier snapshots below retain their original cutoff.
 
 **[Consolidated report, figures and results](docs/research/research_status_2026-12-02/README.md)** · **[Short handoff for GPT / Codex](docs/research/research_status_2026-12-02/GPT_HANDOFF.md)**

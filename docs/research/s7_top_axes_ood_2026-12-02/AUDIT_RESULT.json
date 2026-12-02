@@ -1,0 +1,20 @@
+{
+  "created_at": "2026-12-02T14:53:23.889665-05:00",
+  "base_public_commit": "949d9c293e4a67f9495da2bb08eb29725f8430b9",
+  "tests_passed": 6,
+  "original_probe_parity_rows": 130,
+  "readout_rows": 455,
+  "new_gpu_jobs": 0,
+  "new_predictor_fits": 0,
+  "new_deployments": 0,
+  "cpu_inference": true,
+  "old_checkpoints_and_reports_preserved": true,
+  "figures_visually_inspected": 3,
+  "code_sha256": {
+    "analyze.py": "080bfadd085843d65d6001d500aa0a913be1fa9cae629ac78a3ee49f41cf2bb4",
+    "test_analysis.py": "0034c03ca931b60a4e9d2ae433f2835a7acca824db63fe882d0574c9697e430a",
+    "extract.py": "4af2002381c073455cc9e29c3d6082513368f6957ab846fcbd07fd002d686dc1",
+    "reuse_deployments.py": "0aa7e257a902a5760ade3b0770c952769b3dafd65bc65318aef24f1f26285a8a",
+    "summarize.py": "699de72d35e0be7ed4710c0c361d991471ab6ab8475bc1e711b41329b3ce86d5"
+  }
+}
