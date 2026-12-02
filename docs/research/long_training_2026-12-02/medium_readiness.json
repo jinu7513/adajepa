@@ -1,0 +1,13 @@
+{
+  "state": "passed",
+  "arrays_verified": 12400,
+  "train_trajectories": 3600,
+  "validation_trajectories": 400,
+  "source_hashes": {
+    "train.py": "35e68d307202b115294801fc74a436768660800c5fac1a287b1f2690af72f2d5",
+    "datasets/medium_color.py": "c7e8849965f20f5c19992b2f078b8b8ee539acc97ff0a342e4dba9a6fb71d6e7",
+    "conf/env/medium_color.yaml": "01b3463e4812c4d255a6461fcf3c7debed88cc6464d6b9ca5fd59c66e4c1825f",
+    "env/pointmaze/point_maze_wrapper.py": "8fbf5c21a9d1b07daea61fbfc78db8e29cdf7941b012445745d75fe9365ef2b0"
+  },
+  "timestamp": 1796236332.8199215
+}

@@ -9,7 +9,7 @@ of its original method.
   D7→S7 tests color diversity; S7→C7 tests extra cross-color pairing. Do not
   misstate the hypothesis as "lower rank is always better" or "top16 PCs suffice."
   Medium visual robustness remains a later environment plan; layout changes
-  alter navigation/collisions and are not pure visual shifts. No automatic training.
+  alter navigation/collisions and are not pure visual shifts. Run only the explicitly authorized queue described below.
 - D/C means default-only/cross-window. Bits:residual1,inverse2,SIGReg4.
   S0/S7 use the same random color for input and target.
 - Preserve original gates and protocols. Gate failure is not zero success.
@@ -21,8 +21,11 @@ of its original method.
 - Do not restart all historical tmux workers after migration. Inspect live
   processes, checkpoint identities, and GPU reservations first. PushT seed1
   training was deferred for Medium, not completed.
-- Medium20 epochs remains proposed. Its launcher requires an explicit budget
-  and verified readiness. Full Medium training has not started in this snapshot.
+- December2 training is now authorized and running/queued: Medium D/S/C0,7,
+  seed0,20epochs each; frozen C6/C7 encoder × Direct/Residual predictor,
+  initialization seeds0/1/2,10,000updates per fit after a100-update pilot.
+  Use shared GPU locks and inspect live queue/checkpoints before any restart.
+  No unrelated budget expansion is implied. See docs/research/long_training_2026-12-02/.
 - Use the path variables in MIGRATION.md. Historical manifests contain old
   absolute paths. Never rewrite the only recovery copy.
 - Keep weights, datasets, private logs, archives, and credentials out of Git.

@@ -1,0 +1,8 @@
+{
+  "pilot_field_name": "seconds_first100_including_startup_eval",
+  "clarification": "Legacy label is imprecise: source starts this timer after initial validation and stops before step100 validation/checkpoint. It measures100 training updates, excluding cache and process startup. Use full job elapsed time for wall-clock cost.",
+  "pilot_update_seconds": 4.1078948974609375,
+  "projected_10000_update_seconds": 410.78948974609375,
+  "rough_total_fits": 12,
+  "timing_is_estimate": true
+}

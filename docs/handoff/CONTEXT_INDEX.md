@@ -7,18 +7,20 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 - Lead with **domain randomization / color diversity**, using D7→S7 as the primary comparison. S7→C7 tests the incremental effect of cross-color source/target pairing. Same-window is a scientifically interesting candidate because appearance information can remain predictable; it is not yet proven superior.
 - The hypothesis is **not** “smaller rank is always better” or “top16 variance PCs are enough.” It concerns a useful, potentially compact structure that organizes information so the predictor can exploit it. Top-variance PCs need not be the useful directions. The broader hypothesis remains open.
 - Compare D7/S7/C7 for appearance-dependent state geometry, physical/action information, and prediction quality. PCA is descriptive; high rank or invariance alone is insufficient.
-- Frozen-encoder × fresh-predictor training is a proposed later test. No new training is authorized by a request to explain or document it. The earlier handoff requires approval and an agreed budget for that study. Medium20 epochs remains proposed.
+- The latest user explicitly authorized idle-GPU long training. Registered budgets: Medium D/S/C0,7 seed0 ×20epochs; frozen C6/C7×Direct/Residual,3predictor initialization seeds ×10,000updates. Inspect the live queue before restarting; older "unlaunched" notes are historical.
 
 ## Read only what answers the task
 
 |Task|Start here|Open more only if needed|
 |---|---|---|
+|Check current training / GPU use|[Authorized queue protocol](../research/long_training_2026-12-02/README.md)|`${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and `dashboard.json` are live; GitHub is a snapshot|
+|Compare color distributions /3D PCA|[Wasserstein report](../research/color_wasserstein_2026-12-02/REPORT.md)|`distances.csv`, `all_color_pairs.csv`; preserve paired-state controls and normalizers|
 |Understand the current scientific question|[Domain randomization and useful directions](../research/domain_randomization_2026-12-02/README.md)|Its PCA figures / `directional_prediction.csv`|
 |Understand encoder versus predictor separation|[Four-cell design](../research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md)|[Budget/design details](../research/mechanism_analysis_2026-12-02/NEXT_DECISIVE_EXPERIMENTS.md)|
 |Understand the latest residual/subspace result|[New short handoff](../research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md)|[Report + figures](../research/subspace_geometry_followup_2026-12-02/README.md);3A/3B H1 ranking equivalence is essential|
 |Understand completed mechanistic evidence|[Short GPT handoff](../research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md), with its interpretation-clarification note|Relevant section of [full report](../research/mechanism_analysis_2026-12-02/MECHANISM_REPORT.md)|
 |Find one graph or numeric claim|[Figure/data index](../research/mechanism_analysis_2026-12-02/README.md)|Filter the named CSV/JSON by model/color/horizon; do not dump the whole file|
-|Check S7 SNP/L evaluation|`same_window_ood_20261202/status.json` and `report.md` under FACTORIAL_ROOT|`scripts/same_window_ood.py`; SNP5→L→SNP1, GPU2, launched13:10EST; SNP5 completed34/50; check live L/SNP1 status|
+|Check S7 SNP/L evaluation|`same_window_ood_20261202/status.json` and `report.md` under FACTORIAL_ROOT|`scripts/same_window_ood.py`; SNP5→L→SNP1, GPU2, launched13:10EST; all3complete: SNP1 41/50,SNP5 34/50,L39/50|
 |Check status / continue on another server|[STATE.md](STATE.md) latest section|Live completion markers/checkpoint hashes; [MIGRATION.md](MIGRATION.md) only for migration|
 |Check model bits and budgets|[EXPERIMENTS.md](../research/EXPERIMENTS.md)|Exact relevant config / checkpoint manifest|
 |Audit an old measurement|[KNOWN_ISSUES.md](KNOWN_ISSUES.md)|Only the source script and artifact named there|

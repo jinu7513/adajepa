@@ -1,3 +1,10 @@
+# Latest Wasserstein / training cautions — December2
+
+- Cross-color W2 can rematch physical states and hide incorrect correspondence. Keep paired RMS. Use one train-only PCA per model; never fit independent color PCA axes for this distance.3D/full normalized table rows can have different denominators; use full-radius columns for dimension comparisons. Empirical high-dimensional W2 is not a population-invariance certificate.
+- Registered new training is authorized; older no-launch notes are historical. The three frozen-study seeds are predictor initialization seeds, not independent encoder training. Medium includes full proprio. The bounded8192/1024-window frozen study differs from earlier probe cohorts.
+- `timing_note.json` corrects an imprecise pilot field label: the100-update interval excludes initial validation/cache/process startup. Wall-clock job time is separately recorded. All live-source identities remain preserved.
+- On migration, queue commands contain original absolute paths. Regenerate/rebase a working copy; all GPU workers must agree on the same lock directory. Never launch a second copy merely because an old static report says pending.
+
 # New analysis cautions — December 2 subspace follow-up
 
 - For fixed source z and goal g, orthogonal one-step increment projection adds only a candidate-independent goal-cost term to projected-metric scoring.3A and unscaled3B rankings are identical; their agreement is not independent evidence of causal representation use. Verified16,740 rows. Energy-matched random projection additionally changes gain.

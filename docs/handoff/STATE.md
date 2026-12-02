@@ -1,3 +1,14 @@
+# Color Wasserstein completed; long training authorized — December2,2026
+
+[W2 report](../research/color_wasserstein_2026-12-02/README.md) · [Training protocol/status snapshot](../research/long_training_2026-12-02/README.md).
+
+- W2 measured on8models, matched128validation windows/21trajectories, train-only pooled-color PCA,k3/16/64/128/full. Full red/default normalized state W2:D7 1.110,S7 .957,C7 .183. Include paired-state and offset controls; low distribution shift is not sufficient evidence of useful information.
+- User explicitly authorized idle-GPU long training. Medium data revalidated12,400arrays; D/S/C0,7 seed0,20epochs each registered. GPU1 is training D0. GPU0 queue waits for existing S7 work without preemption.
+- GPU2: shared frozen C6/C7 cache completed243seconds,100-update pilot passed, first fresh Direct predictor fit running.12fits total (2encoders×2predictors×3initialization seeds),10,000updates each. Full encoder training seeds remain unchanged.
+- Existing S7 OOD finished: SNP1 41/50(82%),SNP5 34/50(68%),L39/50(78%). Fixed50tasks,CEM,adaptiveON. Separate from new training.
+- Live queue: `${ANALYSIS_ROOT}/long_training_20261202/{REPORT.md,dashboard.json}`; snapshots here are not live. Medium `preparation/status.json` now records training_started=true. Historical READY.json records readiness, not current execution.
+- Shared per-GPU locks prevent overlap; waiting S7 OFF worker was restarted with the same lock protocol. Earlier launch prohibitions are superseded only for the registered budgets. No duplicate workers or unrelated expansion.
+
 # Subspace follow-up complete — December 2, 2026
 
 [Report and evidence](../research/subspace_geometry_followup_2026-12-02/README.md), [short GPT handoff](../research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md).

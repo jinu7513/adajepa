@@ -1,0 +1,39 @@
+{
+  "user_request": "Use idle GPUs for PointMaze medium D/S/C0,7 and/or encoder-predictor separation; maximize utilization",
+  "date": "2026-12-02",
+  "medium_epochs": 20,
+  "medium_seed": 0,
+  "models": [
+    "medium_D0",
+    "medium_D7",
+    "medium_S7",
+    "medium_C7",
+    "medium_S0",
+    "medium_C0"
+  ],
+  "basis": "20 epochs was the previously discussed Medium budget, now explicitly launched under the user training request",
+  "preemption": false,
+  "separation": {
+    "encoders": [
+      "C6",
+      "C7"
+    ],
+    "predictors": [
+      "direct",
+      "residual"
+    ],
+    "predictor_initialization_seeds": [
+      0,
+      1,
+      2
+    ],
+    "updates_per_fit": 10000,
+    "batch_size": 32,
+    "total_fits": 12,
+    "train_windows": 8192,
+    "validation_windows": 1024,
+    "pilot_steps": 100,
+    "shared_input_paths": "common original initialization checkpoint",
+    "scope": "new frozen-encoder study, not full original joint training; fixed budget chosen to implement authorized long-training request"
+  }
+}

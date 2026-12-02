@@ -1,0 +1,108 @@
+{
+  "models": [
+    "D0",
+    "S0",
+    "C0",
+    "D7",
+    "S7",
+    "C7",
+    "C5",
+    "C6"
+  ],
+  "k": [
+    3,
+    16,
+    64,
+    128,
+    384
+  ],
+  "colors": [
+    "default",
+    "blue",
+    "green",
+    "redBlock"
+  ],
+  "n_train_per_color": 256,
+  "n_validation_windows": 128,
+  "bootstrap_draws": 500,
+  "bootstrap_seed": 20261226,
+  "fit": "centered TRAIN pooled default/blue/green state PCA, no whitening; red never fits basis",
+  "metric": "exact uniform empirical quadratic W2 via minimum-cost bipartite assignment; not Gaussian/FID or Sinkhorn",
+  "normalization": "train/default radius sqrt(sum coordinate variances); projected radius and full384 radius both recorded; no per-color standardization before raw W2",
+  "uncertainty": "paired resampling of21validation trajectories, all their windows retained; basis/scales fixed; exploratory conditional empirical-distribution intervals, no training-seed inference",
+  "sources": {
+    "D0": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D0_features.npz",
+      "sha256": "4da55a217329df1991f1fc91ba3de2448c772ff91ea9f7221cecdeae9c62fada"
+    },
+    "S0": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S0_e5/features.npz",
+      "sha256": "c431fd255cf5f8c15bc1b944f071215f404a15e5b03e0f258ca7ff8fbf8e836c"
+    },
+    "C0": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C0_e5/features.npz",
+      "sha256": "cb6c04903724d8c7e69c6c7a1335de73cb356f1387eefe8b240369f6eb9ffead"
+    },
+    "D7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+      "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c"
+    },
+    "S7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+      "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+    },
+    "C7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+      "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa"
+    },
+    "C5": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/features/C5.npz",
+      "sha256": "62b941db0629848a460d67c3399c6e37efc6f10e29180200e6d0d2ed40b6ce7c"
+    },
+    "C6": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/features/C6.npz",
+      "sha256": "4ba20b77165b75b1a114c731c8e1e29a6b24c518cf551e190245d3989908caa3"
+    }
+  },
+  "method_reference": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html",
+  "scope": "CPU only, cached frozen visual states; not proof of planning robustness or state identity",
+  "elapsed_seconds": 63.96612596511841,
+  "script_sha256": "8daa7d7ccfffdc3b0a1bb4348b6521c8bbf22f7053048068d468d8add704a664",
+  "all_pairs_script_sha256": "6d237dacfca578b67b68d8c30422e127efc35fd9a0501a909d2db77c31dd91c2",
+  "checkpoint_identities": {
+    "D0": {
+      "epoch": 5,
+      "sha256": "37a2956303536e5fcba207b44dc600ac6f8b522678e29e49c62e338a07792d51"
+    },
+    "S0": {
+      "epoch": 5,
+      "sha256": "f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f984633d80af373225"
+    },
+    "C0": {
+      "epoch": 5,
+      "sha256": "223c9d2f65e9c2946e3b1cea0f0bb19eecaa5af75cf1d23b82fa291efaba1732"
+    },
+    "D7": {
+      "epoch": 5,
+      "sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73"
+    },
+    "S7": {
+      "epoch": 5,
+      "sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449"
+    },
+    "C7": {
+      "epoch": 5,
+      "sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77"
+    },
+    "C5": {
+      "epoch": 5,
+      "sha256": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1"
+    },
+    "C6": {
+      "epoch": 5,
+      "sha256": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728"
+    }
+  },
+  "tests_passed": 3,
+  "test_script_sha256": "c7da5fe09c2c430b8b6a3fae458c0ac8d7a513d0c19de3690ddaa525ebe1997f"
+}

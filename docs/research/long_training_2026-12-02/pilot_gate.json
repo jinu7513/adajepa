@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "steps": 100,
+  "finite_loss": true,
+  "frozen_by_cached_targets": true,
+  "trainable_scope": "predictor only",
+  "seconds_first100_including_startup_eval": 4.1078948974609375,
+  "projected_update_hours_per_fit": 0.0011410819159613716,
+  "mean_loss_last100": 0.344857886582613
+}

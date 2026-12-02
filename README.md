@@ -19,7 +19,24 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
 
-## Latest research update — December 2, action-effect subspaces
+## Latest update — color distributions and authorized training
+
+**[Wasserstein report and figures](docs/research/color_wasserstein_2026-12-02/README.md)** · **[Training queue / budgets](docs/research/long_training_2026-12-02/README.md)**
+
+On matched validation states, normalized full-dimensional default/red W2 is
+D7 **1.110**, S7 **0.957**, C7 **0.183**. C7 is more appearance-invariant,
+while S7's useful red planning coexists with substantial representation shift.
+Distribution similarity alone does not establish correct physical correspondence.
+The report separates3D/full-space, mean offset, centered deformation and paired-state distances.
+
+Long training is now authorized: **Medium D/S/C0,7 ×20epochs**, and a frozen
+C6/C7 encoder ×fresh Direct/Residual predictor study with3predictor initialization
+seeds and10,000updates per fit. GPU1 started Medium D0; GPU2 passed the frozen
+cache/pilot and started the first fit; GPU0's worker waits for its active S7 work.
+These are running/queued studies, not completed results. S7 OOD evaluation did
+finish: **SNP1 82%, SNP5 68%, L78%** (50tasks each).
+
+## Earlier update — December 2, action-effect subspaces
 
 **[New report, figures and data](docs/research/subspace_geometry_followup_2026-12-02/README.md)** · **[Short GPT handoff](docs/research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md)**
 

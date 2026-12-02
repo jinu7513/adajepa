@@ -33,3 +33,8 @@ research_backups/
 !docs/research/subspace_geometry_followup_2026-12-02/figures/
 !docs/research/subspace_geometry_followup_2026-12-02/figures/*.png
 !docs/research/subspace_geometry_followup_2026-12-02/figures/*.pdf
+
+# Cross-color Wasserstein figures
+!docs/research/color_wasserstein_2026-12-02/figures/
+!docs/research/color_wasserstein_2026-12-02/figures/*.png
+!docs/research/color_wasserstein_2026-12-02/figures/*.pdf

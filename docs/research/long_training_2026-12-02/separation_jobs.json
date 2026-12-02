@@ -1,0 +1,413 @@
+[
+  {
+    "id": "separation_cache",
+    "family": "separation",
+    "priority": -2,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "cache"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/cache_complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": []
+  },
+  {
+    "id": "separation_pilot100",
+    "family": "separation",
+    "priority": -1,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "direct",
+      "--seed",
+      "0",
+      "--steps",
+      "100",
+      "--pilot"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/pilot/C6_direct_seed0/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_cache"
+    ]
+  },
+  {
+    "id": "separation_C6_direct_seed0",
+    "family": "separation",
+    "priority": 0,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "direct",
+      "--seed",
+      "0",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed0/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C6_residual_seed0",
+    "family": "separation",
+    "priority": 1,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "residual",
+      "--seed",
+      "0",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed0/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_direct_seed0",
+    "family": "separation",
+    "priority": 2,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "direct",
+      "--seed",
+      "0",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed0/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_residual_seed0",
+    "family": "separation",
+    "priority": 3,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "residual",
+      "--seed",
+      "0",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed0/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C6_direct_seed1",
+    "family": "separation",
+    "priority": 4,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "direct",
+      "--seed",
+      "1",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed1/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C6_residual_seed1",
+    "family": "separation",
+    "priority": 5,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "residual",
+      "--seed",
+      "1",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed1/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_direct_seed1",
+    "family": "separation",
+    "priority": 6,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "direct",
+      "--seed",
+      "1",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed1/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_residual_seed1",
+    "family": "separation",
+    "priority": 7,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "residual",
+      "--seed",
+      "1",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed1/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C6_direct_seed2",
+    "family": "separation",
+    "priority": 8,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "direct",
+      "--seed",
+      "2",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed2/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C6_residual_seed2",
+    "family": "separation",
+    "priority": 9,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C6",
+      "--mode",
+      "residual",
+      "--seed",
+      "2",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed2/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_direct_seed2",
+    "family": "separation",
+    "priority": 10,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "direct",
+      "--seed",
+      "2",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed2/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  },
+  {
+    "id": "separation_C7_residual_seed2",
+    "family": "separation",
+    "priority": 11,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "-m",
+      "scripts.frozen_predictor_study",
+      "train",
+      "--encoder",
+      "C7",
+      "--mode",
+      "residual",
+      "--seed",
+      "2",
+      "--steps",
+      "10000"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed2/complete.json",
+    "completion_kind": "json",
+    "env": {
+      "PYTHONPATH": "/home/jinwoo/adajepa-two-track",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [
+      "separation_pilot100"
+    ]
+  }
+]

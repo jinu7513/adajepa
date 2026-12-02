@@ -1,3 +1,7 @@
+# Latest continuation note — December2 authorized training
+
+Read [the minimal context map](CONTEXT_INDEX.md). [Medium and frozen-predictor jobs are now authorized and running/queued](../research/long_training_2026-12-02/README.md). Inspect live queue/process/checkpoint state before restarting anything. Medium budget20epochs for D/S/C0,7; frozen2x2 uses3predictor initialization seeds and10,000updates/fit. Older "not launched/ask budget" wording below records the earlier snapshot and is superseded for these jobs.
+
 # Start here: continuing the research on another SSH server
 
 This document is intended for the researcher and a new Codex session with no chat
