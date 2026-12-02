@@ -334,7 +334,13 @@ class Trainer:
             epoch_tmp = epoch_path.with_suffix(".pth.tmp")
             torch.save(ckpt, latest_tmp)
             selected_epochs = self.cfg.training.get("checkpoint_epochs", None)
-            if partial_batch is None and (selected_epochs is None or self.epoch in selected_epochs):
+            # Keep the geometry trajectory without changing evaluation epoch selection.
+            archive_every_epoch = self.cfg.training.get(
+                "archive_every_epoch", self.cfg.training.get("research_track", None) is not None
+            )
+            if partial_batch is None and (
+                archive_every_epoch or selected_epochs is None or self.epoch in selected_epochs
+            ):
                 if epoch_tmp.exists():
                     epoch_tmp.unlink()
                 os.link(latest_tmp, epoch_tmp)

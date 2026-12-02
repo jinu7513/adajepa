@@ -1,5 +1,7 @@
 # Appearance-Robust Latent World Models
 
+**Epoch monitoring:** [checkpoint retention and fixed-cohort latent geometry](docs/research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md). Active GPU training is preserved; check the live watcher status for captured epochs.
+
 **A research engineering study of what makes visual world models useful for planning under distribution shift.**
 
 Research extension by [jinu7513](https://github.com/jinu7513), built on
