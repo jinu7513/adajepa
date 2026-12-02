@@ -187,7 +187,7 @@ class ColorPairPushTDataset(PushTDataset):
         self.epoch_shared = multiprocessing.Value("i", 0)
         if len(self.color_domains) != 3 or len(set(self.color_domains)) != 3:
             raise ValueError("Exactly three distinct training colors are required")
-        if self.color_pair_mode not in ("same_fixed", "same_window_random", "cross_fixed", "cross_window_random"):
+        if self.color_pair_mode not in ("default_only", "same_fixed", "same_window_random", "cross_fixed", "cross_window_random"):
             raise ValueError("Unknown color pair mode: {}".format(self.color_pair_mode))
 
     def set_epoch(self, epoch):
@@ -196,6 +196,10 @@ class ColorPairPushTDataset(PushTDataset):
     def pair_for(self, episode, start):
         episode, start = int(episode), int(start)
         colors = self.color_domains
+        if self.color_pair_mode == "default_only":
+            if "default" not in colors:
+                raise ValueError("default_only requires the default color")
+            return "default", "default"
         if self.color_pair_mode == "same_fixed":
             color = colors[(episode * 1009 + start) % 3]
             return color, color

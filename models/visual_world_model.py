@@ -33,6 +33,7 @@ class VWorldModel(nn.Module):
         vcreg_std_coeff=0,
         vcreg_cov_coeff=0,
         vcreg_apply_to="enc",
+        forward_mode="direct",
         **kwargs,
     ):
         super().__init__()
@@ -57,6 +58,9 @@ class VWorldModel(nn.Module):
         self.straighten_scale = 0.0
         self.curvature_mode = None
         self.stop_grad = bool(stop_grad)
+        if forward_mode not in ("direct", "residual"):
+            raise ValueError("forward_mode must be direct or residual")
+        self.forward_mode = forward_mode
         self.vcreg = bool(vcreg)
         self.std_coeff = float(vcreg_std_coeff)
         self.cov_coeff = float(vcreg_cov_coeff)
@@ -225,6 +229,7 @@ class VWorldModel(nn.Module):
         output: z: (b, num_hist, num_patches, emb_dim)
         """
         T = z.shape[1]
+        source = z
         # reshape to a batch of windows of inputs
         if getattr(self.predictor, "uses_transition_film", False):
             if transition_context is not None:
@@ -238,6 +243,14 @@ class VWorldModel(nn.Module):
         else:
             z = self.predictor(z)
         z = rearrange(z, "b (t p) d -> b t p d", t=T)
+        if self.forward_mode == "residual":
+            # Slot i predicts the observation at i+1 from source slot i.
+            # Action features remain direct outputs and are excluded from JEPA loss.
+            if self.concat_dim == 0:
+                z = torch.cat((z[:, :, :-1] + source[:, :, :-1], z[:, :, -1:]), dim=2)
+            else:
+                z = torch.cat((z[..., :-self.action_dim] + source[..., :-self.action_dim],
+                               z[..., -self.action_dim:]), dim=-1)
         return z
 
     def decode(self, z):

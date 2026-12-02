@@ -22,6 +22,7 @@ class AdaJEPATrainer:
         steps: int = 1,
         optimizer_name: str = "adam",
         finetune_encoder: bool = True,
+        finetune_predictor: bool = True,
         last_layer_only: bool = True,
         encoder_lr: float = None,
         encoder_last_layer_only: bool = True,
@@ -32,18 +33,31 @@ class AdaJEPATrainer:
         self.steps = steps
         self.optimizer_name = optimizer_name.lower()
         self.finetune_encoder = finetune_encoder
+        self.finetune_predictor = finetune_predictor
+        if not (self.finetune_encoder or self.finetune_predictor):
+            raise ValueError("At least one of encoder or predictor must be adapted")
         self.last_layer_only = last_layer_only
         self.encoder_last_layer_only = encoder_last_layer_only
         self.device = next(wm.parameters()).device
         self.criterion = nn.MSELoss()
-        self._ada_predictor_params = self._select_predictor_params()
+        self._ada_predictor_params = self._select_predictor_params() if self.finetune_predictor else []
         self._ada_encoder_params = self._select_encoder_params() if self.finetune_encoder else []
+        if not self.finetune_encoder:
+            # Predictor-only evaluation must freeze the complete visual encoder
+            # from the first planning step, before the first feedback update.
+            self._set_requires_grad(self.wm.encoder, [], False)
+        if self.finetune_predictor and self.last_layer_only:
+            expected = list(self.wm.predictor.transformer.layers[-1].parameters())
+            expected += list(self.wm.predictor.transformer.norm.parameters())
+            if {id(p) for p in self._ada_predictor_params} != {id(p) for p in expected}:
+                raise AssertionError("Online optimizer parameter whitelist changed")
         self._snapshot = self._take_snapshot()
 
     def _take_snapshot(self):
         """Snapshot the tensors adaptation can touch: selected params + train-mode buffers (e.g. BN stats)."""
         tensors = list(self._ada_predictor_params)
-        tensors += [b for _, b in self.wm.predictor.named_buffers()]
+        if self.finetune_predictor:
+            tensors += [b for _, b in self.wm.predictor.named_buffers()]
         if self.finetune_encoder:
             tensors += self._ada_encoder_params
             tensors += [b for _, b in self.wm.encoder.named_buffers()]
@@ -72,8 +86,8 @@ class AdaJEPATrainer:
             with torch.no_grad():
                 all_z = [self.wm.encode(o, a).detach() for o, a in segments]
 
-        self._set_requires_grad(self.wm.predictor, self._ada_predictor_params, True)
-        self.wm.predictor.train()
+        self._set_requires_grad(self.wm.predictor, self._ada_predictor_params, self.finetune_predictor)
+        self.wm.predictor.train(self.finetune_predictor)
         if self.finetune_encoder:
             self._set_requires_grad(self.wm.encoder, self._ada_encoder_params, True)
             self.wm.encoder.train()
@@ -168,7 +182,9 @@ class AdaJEPATrainer:
                 p.requires_grad_(True)
 
     def _make_optimizer(self):
-        param_groups = [{"params": self._ada_predictor_params, "lr": self.lr}]
+        param_groups = []
+        if self.finetune_predictor:
+            param_groups.append({"params": self._ada_predictor_params, "lr": self.lr})
         if self.finetune_encoder:
             param_groups.append({"params": self._ada_encoder_params, "lr": self.encoder_lr})
             log.info("AdaJEPA optimizer: predictor_lr=%.2e  encoder_lr=%.2e", self.lr, self.encoder_lr)

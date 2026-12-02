@@ -1,0 +1,87 @@
+# Findings, counterexamples, and open questions
+
+All numbers below refer to the dated seed0 snapshot in `evidence/snapshot_2026-12-01/`.
+They are descriptive evidence, not a multi-seed claim of general superiority.
+
+## 1. The benefit depends on appearance training
+
+CEM adaptive-ON red success: D0=10%,D7=4%,C0=46%,C7=84%.
+The combined model works well in the cross-window family, but the same component
+bundle does not rescue D7 from red shift. C/D also changes color exposure, so
+S0/S7 are needed before attributing the difference specifically to pairing.
+
+With SIGReg on, the residual×inverse interaction is rate7−rate5−rate6+rate4.
+On red/CEM it is +30pp in C and −16pp in D. C−D is +46pp, task-bootstrap95%
+interval[16,76]. The corresponding GD contrast is +22pp, interval[−6,50].
+These exploratory intervals are not adjusted for multiple comparisons and do
+not reflect training-seed variability. The probability scale and low D success matter.
+
+## 2. C7 is already strong without online adaptation
+
+|C7 environment|CEM OFF|CEM ON|ON−OFF|
+|---|---:|---:|---:|
+|Default|78%|90%|+12pp|
+|Red|80%|84%|+4pp|
+|SNP5|76%|74%|−2pp|
+|L|72%|74%|+2pp|
+
+The shifted-environment performance cannot be explained solely by adaptation.
+SNP1 OFF and GD OFF remain missing in this snapshot. Encoder-only and joint
+encoder/predictor controls are queued, not completed findings.
+
+## 3. Action readability is not the same as inverse-head accuracy
+
+Default-color C6→C7 linear observed-delta action-probe R²:0.661→0.757.
+The actual trained inverse MLP gives0.890→0.887 on the same validation protocol.
+On SNP5 the actual head improves0.783→0.833; on L it decreases0.792→0.754.
+D6→D7 improves SNP5 reconstruction but worsens red reconstruction.
+
+Therefore residual prediction does not universally improve inverse-head accuracy.
+The plausible benefit is a representation that is easier to use for prediction,
+not simply a more accurate action decoder. Predicted-delta action decoding is
+not independent evidence: the predictor receives the action as input.
+
+Source: [trained inverse-head audit](../../evidence/snapshot_2026-12-01/inverse_head_audit.json).
+
+## 4. Inverse loss on top of residual often improves relative forward prediction
+
+The normalized error is sum||predicted_delta−observed_delta||² / sum||observed_delta||².
+One means the error of predicting no change. This normalization removes uniform
+scale differences, but does not make differently learned representations identical.
+
+|Environment|C5→C7|D5→D7|
+|---|---:|---:|
+|Default|0.053→0.031|0.037→0.027|
+|Red|0.256→0.066|2.926→4.208 (worse)|
+|SNP5|0.119→0.089|0.128→0.090|
+|L|0.369→0.170|0.233→0.167|
+
+Decoded predicted block-movement RMSE on red also improves C5→C7:
+9.83→5.04px. However, each encoder and predictor was learned jointly. A stronger
+test would freeze the respective encoders, train matched fresh predictors, and
+compare learning curves and retained physical information.
+
+## 5. Counterfactual actions provide stronger evidence than PCA alone
+
+Corrected tests use15 validation trajectories×32 action sequences, default/red,
+H1/H3. Red H1 action-effect fidelity error is0.478 for C5,0.593 for C6,0.291 for
+C7,2.052 for D7 (lower is better). These are model-specific latent metrics.
+The corrected physical readouts also favor C7 on H1 red, but are probe-decoded
+errors, not simulator-state outputs. H3 transfers an H1-trained readout.
+
+Next diagnostic priority: compare actual physical candidate quality, latent cost
+on real future images, and latent cost on predicted futures using the same candidate
+bank. This can help distinguish goal-metric errors from transition-prediction errors.
+
+Source: [corrected v4 evidence](../../evidence/snapshot_2026-12-01/corrected_v4_report.md).
+
+## Claims not established
+
+- Universal residual/inverse synergy, or C7 dominance in every environment.
+- An isolated cross-window effect without the S controls.
+- Causal mediation from rank or PCA appearance to planning success.
+- Better inverse reconstruction as the sole explanation of better control.
+- Generality across training seeds or successful Medium deployment.
+
+The next visual-shift experiments prioritize corruption/occlusion and separately
+interpreted layout changes. Dynamics shifts are currently deferred.

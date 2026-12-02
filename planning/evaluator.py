@@ -31,6 +31,7 @@ class PlanEvaluator:  # evaluator for planning
         decode_for_viz=True,
         ood_corruption=None,
         ood_level=None,
+        corruption_seed=None,
     ):
         self.obs_0 = obs_0
         self.obs_g = obs_g
@@ -45,13 +46,21 @@ class PlanEvaluator:  # evaluator for planning
         self.decode_for_viz = bool(decode_for_viz)
         self.ood_corruption = ood_corruption  # e.g. "blur", "snp1", "snp5", "dark", or None
         self.ood_level = ood_level
+        self.corruption_seed = corruption_seed
+        self._corruption_calls = {}
         self.device = next(wm.parameters()).device
 
         self.plot_full = False  # plot all frames or frames after frameskip
 
     def _corrupt(self, obs, seed_offset=0, random_per_call=False):
         """Apply OOD corruption to an observation dict if configured."""
-        if random_per_call:
+        if random_per_call and self.corruption_seed is not None:
+            base_seed = self.seed[0] if isinstance(self.seed, (list, tuple, np.ndarray)) else self.seed
+            key = int(base_seed)
+            call = self._corruption_calls.get(key, 0)
+            self._corruption_calls[key] = call + 1
+            seed = (int(self.corruption_seed) + key * 100003 + call) % (2**32)
+        elif random_per_call:
             seed = None  # fresh noise each call
         else:
             base_seed = self.seed[0] if isinstance(self.seed, (list, tuple, np.ndarray)) else self.seed

@@ -228,6 +228,7 @@ class PlanWorkspace:
             decode_for_viz=self.cfg_dict.get("decode_for_viz", True),
             ood_corruption=self.cfg_dict.get("ood_corruption", None),
             ood_level=self.cfg_dict.get("ood_level", None),
+            corruption_seed=self.cfg_dict.get("corruption_seed", None),
         )
 
         if self.wandb_run is None or isinstance(

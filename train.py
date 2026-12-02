@@ -24,6 +24,8 @@ from datetime import timedelta
 from concurrent.futures import ThreadPoolExecutor
 from metrics.image_metrics import eval_images
 from models.inverse_action import InverseActionHead
+from models.observed_delta_inverse import ObservedDeltaInverse
+from models.sigreg import sigreg
 from scripts.two_track_sampling import audit_windows, appearance_counts
 from utils import slice_trajdict_with_t, cfg_to_dict, seed, sample_tensors
 import custom_resolvers  # noqa: F401  # Registers OmegaConf resolvers at import time.
@@ -86,6 +88,9 @@ class Trainer:
         self.total_epochs = self.cfg.training.epochs
         self.epoch = 0
         self._resume_batch = 0
+        self.epoch_log = OrderedDict()
+        self._resume_rng = None
+        self.optimizer_steps = 0
         self.decoder_start_epoch = int(self.cfg.training.get("decoder_start_epoch", 1))
         if self.decoder_start_epoch < 1:
             log.warning(
@@ -159,6 +164,8 @@ class Trainer:
                 collate_fn=None,
                 pin_memory=True,
                 persistent_workers=True,
+                generator=(torch.Generator().manual_seed(int(cfg.training.seed) + int(x == "valid"))
+                           if cfg.training.get("research_track") == "factorial16" else None),
             )
             for x in ["train", "valid"]
         }
@@ -175,6 +182,7 @@ class Trainer:
         self.predictor = None
         self.decoder = None
         self.inverse_head = None
+        self.factorial_inverse_head = None
         self.train_encoder = self.cfg.model.train_encoder
         self.train_predictor = self.cfg.model.train_predictor
         self.train_decoder = self.cfg.model.train_decoder
@@ -201,17 +209,36 @@ class Trainer:
         self._keys_to_save += ["action_encoder", "proprio_encoder"]
         if self.cfg.training.get("inverse_weight", 0) > 0:
             self._keys_to_save += ["inverse_head", "inverse_optimizer"]
+        if self.cfg.training.get("research_track") == "factorial16" and self.cfg.training.get("factorial_inverse_weight", 0) > 0:
+            self._keys_to_save += ["factorial_inverse_head", "factorial_inverse_optimizer"]
+        if self.cfg.training.get("research_track") == "factorial16":
+            self._keys_to_save += ["optimizer_steps"]
 
         self.init_models()
         self.init_optimizers()
 
-        self.epoch_log = OrderedDict()
+        if self._resume_rng is not None:
+            rng = self._resume_rng
+            random.setstate(rng["python"])
+            np.random.set_state(rng["numpy"])
+            torch.set_rng_state(rng["torch"])
+            if rng["cuda"] is not None and torch.cuda.is_available():
+                torch.cuda.set_rng_state_all(rng["cuda"])
 
     @staticmethod
     def _validate_gradient_ablation(cfg):
         track = cfg.training.get("research_track", None)
         inverse_weight = float(cfg.training.get("inverse_weight", 0))
-        if track == "cross_color_jepa":
+        if track == "factorial16":
+            if inverse_weight != 0 or cfg.env.dataset.get("color_pair_mode") not in ("default_only", "same_window_random", "cross_window_random"):
+                raise ValueError("Factorial requires default_only, same_window_random or cross_window_random and legacy inverse off")
+            if cfg.env.dataset.get("validation_color_domain") is not None:
+                raise ValueError("Factorial selection validation must use training colors")
+            if tuple(cfg.env.dataset.color_domains) != ("default", "blue", "green"):
+                raise ValueError("Factorial training colors must be default, blue, green")
+            if cfg.model.get("forward_mode", "direct") not in ("direct", "residual"):
+                raise ValueError("Invalid factorial forward mode")
+        elif track == "cross_color_jepa":
             if inverse_weight != 0 or cfg.env.dataset.get("color_pair_mode", None) is None:
                 raise ValueError("Cross-color track requires paired renders and JEPA loss only")
         elif track == "mi_jepa":
@@ -306,10 +333,13 @@ class Trainer:
             latest_tmp = latest_path.with_suffix(".pth.tmp")
             epoch_tmp = epoch_path.with_suffix(".pth.tmp")
             torch.save(ckpt, latest_tmp)
-            os.replace(latest_tmp, latest_path)
-            if partial_batch is None:
-                torch.save(ckpt, epoch_tmp)
+            selected_epochs = self.cfg.training.get("checkpoint_epochs", None)
+            if partial_batch is None and (selected_epochs is None or self.epoch in selected_epochs):
+                if epoch_tmp.exists():
+                    epoch_tmp.unlink()
+                os.link(latest_tmp, epoch_tmp)
                 os.replace(epoch_tmp, epoch_path)
+            os.replace(latest_tmp, latest_path)
             log.info("Saved model to {}".format(os.getcwd()))
             ckpt_path = os.path.join(os.getcwd(), f"checkpoints/model_{self.epoch}.pth")
         else:
@@ -319,17 +349,13 @@ class Trainer:
         return ckpt_path, model_name, model_epoch
 
     def load_ckpt(self, filename="model_latest.pth"):
-        ckpt = torch.load(filename)
+        ckpt = torch.load(filename, map_location="cpu", weights_only=False)
         self._loaded_optim_state = {}
         for k, v in ckpt.items():
             if k.endswith("_optimizer") and isinstance(v, dict):
                 self._loaded_optim_state[k] = v
             elif k == "rng_state":
-                random.setstate(v["python"])
-                np.random.set_state(v["numpy"])
-                torch.set_rng_state(v["torch"])
-                if v["cuda"] is not None and torch.cuda.is_available():
-                    torch.cuda.set_rng_state_all(v["cuda"])
+                self._resume_rng = v
             elif k == "partial_batch":
                 self._resume_batch = int(v) if v is not None else 0
             elif k == "partial_epoch_log":
@@ -498,6 +524,7 @@ class Trainer:
             vcreg_std_coeff=self.cfg.training.get("vcreg_std_coeff", 0),
             vcreg_cov_coeff=self.cfg.training.get("vcreg_cov_coeff", 0),
             vcreg_apply_to=self.cfg.training.get("vcreg_apply_to", "enc"),
+            forward_mode=self.cfg.model.get("forward_mode", "direct"),
         )
         self._log_trainable_params(self.model, "model")
         if self.cfg.training.get("inverse_weight", 0) > 0:
@@ -509,8 +536,25 @@ class Trainer:
                 )
             self.inverse_head = self.accelerator.prepare(self.inverse_head)
             self._log_trainable_params(self.inverse_head, "inverse_head")
+        if self.cfg.training.get("research_track") == "factorial16" and self.cfg.training.get("factorial_inverse_weight", 0) > 0:
+            if self.factorial_inverse_head is None:
+                with torch.random.fork_rng(devices=[]):
+                    torch.random.default_generator.manual_seed(int(self.cfg.training.seed))
+                    self.factorial_inverse_head = ObservedDeltaInverse(
+                        visual_dim=self.encoder.emb_dim,
+                        action_dim=self.datasets["train"].action_dim,
+                        hidden_dim=int(self.cfg.training.get("factorial_inverse_hidden", 128)),
+                    )
+            self.factorial_inverse_head = self.accelerator.prepare(self.factorial_inverse_head)
 
     def init_optimizers(self):
+        if self.factorial_inverse_head is not None:
+            self.factorial_inverse_optimizer = self.accelerator.prepare(torch.optim.AdamW(
+                self.factorial_inverse_head.parameters(),
+                lr=float(self.cfg.training.get("factorial_inverse_lr", 5e-4)),
+            ))
+            if getattr(self, "_loaded_optim_state", None) and "factorial_inverse_optimizer" in self._loaded_optim_state:
+                self.factorial_inverse_optimizer.load_state_dict(self._loaded_optim_state["factorial_inverse_optimizer"])
         if self.inverse_head is not None:
             self.inverse_optimizer = torch.optim.AdamW(
                 self.inverse_head.parameters(), lr=self.cfg.training.get("inverse_lr", 5e-4)
@@ -738,13 +782,22 @@ class Trainer:
         return logs
 
     def train(self):
+        if self.factorial_inverse_head is not None:
+            self.factorial_inverse_head.train()
         if self.inverse_head is not None:
             self.inverse_head.train()
+        train_loader = self.dataloaders["train"]
+        total_batches = len(train_loader)
+        start_batch = self._resume_batch
+        if start_batch:
+            # Skip indices in the batch sampler, not decoded video batches.
+            train_loader = self.accelerator.skip_first_batches(
+                train_loader, num_batches=start_batch
+            )
         for i, data in enumerate(
-            tqdm(self.dataloaders["train"], desc=f"Epoch {self.epoch} Train")
+            tqdm(train_loader, desc=f"Epoch {self.epoch} Train",
+                 initial=start_batch, total=total_batches), start=start_batch
         ):
-            if i < self._resume_batch:
-                continue
             if (self.cfg.training.get("research_track", None) is not None and
                     self.accelerator.is_main_process and i % 100 == 0):
                 with open("sampling_progress.jsonl", "a", encoding="utf-8") as stream:
@@ -780,12 +833,56 @@ class Trainer:
                         loss_components["{}_encoder_grad_norm".format(name)] = (
                             torch.stack(norms).norm() if norms else loss.new_zeros(())
                         )
+            if self.factorial_inverse_head is not None or self.cfg.training.get("factorial_sigreg_weight", 0) > 0:
+                # This second encoding is of the actual source-color observed pair.
+                # No predictor output or target-color observation enters either branch.
+                observed_visual = self.model.encode_obs({"visual": obs["visual"], "proprio": obs["proprio"]})["visual"]
+                if self.factorial_inverse_head is not None:
+                    inverse_loss = self.factorial_inverse_head(observed_visual, act)
+                    loss = loss + float(self.cfg.training.factorial_inverse_weight) * inverse_loss
+                    loss_components["factorial_inverse_loss"] = inverse_loss
+                if self.cfg.training.get("factorial_sigreg_weight", 0) > 0:
+                    # Keep one independent source physical state per projection sample.
+                    states = state[:, 0].detach().float()
+                    unique, inverse_indices = torch.unique(states, dim=0, return_inverse=True)
+                    gaussian_loss = observed_visual.new_zeros(())
+                    if len(unique) >= 4:
+                        order = torch.arange(len(states), device=states.device)
+                        chosen = order.new_full((len(unique),), len(states))
+                        chosen.scatter_reduce_(0, inverse_indices, order, reduce="amin")
+                        generator = torch.Generator(device=observed_visual.device)
+                        generator.manual_seed(int(self.cfg.training.seed) + self.optimizer_steps)
+                        gaussian_loss = sigreg(
+                            observed_visual.index_select(0, chosen),
+                            projections=int(self.cfg.training.get("factorial_sigreg_projections", 128)),
+                            generator=generator,
+                        )
+                    loss_components["factorial_sigreg_skipped"] = loss.new_tensor(float(len(unique) < 4))
+                    loss = loss + float(self.cfg.training.factorial_sigreg_weight) * gaussian_loss
+                    loss_components["factorial_sigreg_loss"] = gaussian_loss
+                if i % 100 == 0:
+                    encoder_params = tuple(p for p in self.encoder.parameters() if p.requires_grad)
+                    branches = [("forward", loss_components["z_loss"])]
+                    if self.factorial_inverse_head is not None:
+                        branches.append(("inverse", float(self.cfg.training.factorial_inverse_weight) * inverse_loss))
+                    if self.cfg.training.get("factorial_sigreg_weight", 0) > 0 and gaussian_loss.requires_grad:
+                        branches.append(("sigreg", float(self.cfg.training.factorial_sigreg_weight) * gaussian_loss))
+                    for name, branch in branches:
+                        gradients = torch.autograd.grad(branch, encoder_params, retain_graph=True, allow_unused=True)
+                        norms = [g.detach().float().norm() for g in gradients if g is not None]
+                        loss_components[f"factorial_{name}_encoder_grad_norm"] = (
+                            torch.stack(norms).norm() if norms else loss.new_zeros(())
+                        )
             loss_components["loss"] = loss
+            if self.cfg.training.get("research_track") == "factorial16" and not torch.isfinite(loss).item():
+                raise FloatingPointError(f"Nonfinite factorial loss at epoch {self.epoch}, batch {i}")
 
             if self.encoder_optimizer is not None:
                 self.encoder_optimizer.zero_grad()
             if self.inverse_head is not None:
                 self.inverse_optimizer.zero_grad()
+            if self.factorial_inverse_head is not None:
+                self.factorial_inverse_optimizer.zero_grad()
             if decoder_active:
                 self.decoder_optimizer.zero_grad()
             if self.cfg.has_predictor:
@@ -806,11 +903,15 @@ class Trainer:
                 self.encoder_optimizer.step()
             if self.inverse_head is not None:
                 self.inverse_optimizer.step()
+            if self.factorial_inverse_head is not None:
+                self.factorial_inverse_optimizer.step()
             if decoder_active:
                 self.decoder_optimizer.step()
             if self.cfg.has_predictor and self.model.train_predictor:
                 self.predictor_optimizer.step()
                 self.action_encoder_optimizer.step()
+            if self.cfg.training.get("research_track") == "factorial16":
+                self.optimizer_steps += 1
 
             loss = self.accelerator.gather_for_metrics(loss).mean()
 

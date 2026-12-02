@@ -33,6 +33,7 @@ class MPCPlanner(BasePlanner):
         logging_prefix="mpc",
         log_filename="logs.json",
         reuse_actions=True,
+        save_replan_video=True,
         **kwargs,
     ):
         super().__init__(
@@ -50,6 +51,7 @@ class MPCPlanner(BasePlanner):
         self.logging_prefix = logging_prefix
         # Warm-start each replan from the unexecuted tail of the previous plan.
         self.reuse_actions = reuse_actions
+        self.save_replan_video = save_replan_video
         # Appended to per-iter names, e.g. "_s3" when a subclass runs per-sample sub-plans.
         self.plan_suffix = ""
         sub_planner["_target_"] = sub_planner["target"]
@@ -154,7 +156,7 @@ class MPCPlanner(BasePlanner):
                 action_so_far,
                 self.action_len,
                 filename=f"plan{self.iter}{self.plan_suffix}",
-                save_video=True,
+                save_video=self.save_replan_video,
             )
             new_successes = successes & ~self.is_success  # Identify new successes
             self.is_success = (

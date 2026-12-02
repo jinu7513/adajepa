@@ -15,8 +15,10 @@ STATE_RANGES = np.array([
 
 class PointMazeWrapper(MazeEnv):
     def __init__(self, **kwargs):
+        color = kwargs.pop('color', 'default')
         super().__init__(**kwargs)
         self.action_dim = self.action_space.shape[0]
+        self.update_env({'color': color})
     
     def sample_random_init_goal_states(self, seed):
         """
@@ -64,7 +66,13 @@ class PointMazeWrapper(MazeEnv):
         return loc_to_state(init_loc), loc_to_state(goal_loc)
     
     def update_env(self, env_info):
-        pass 
+        colors = {'default': (.3,.6,.3,1), 'blue': (.1,.25,.95,1),
+                  'green': (.1,.9,.2,1), 'redBlock': (.9,.1,.1,1), 'Red': (.9,.1,.1,1)}
+        if env_info:
+            unknown = set(env_info)-{'color'}
+            if unknown: raise ValueError(f'Unsupported maze appearance keys: {unknown}')
+            color = env_info.get('color','default')
+            self.model.site_rgba[self.model.site_name2id('particle_site')] = colors[color]
     
     def eval_state(self, goal_state, cur_state):
         success = np.linalg.norm(goal_state[:2] - cur_state[:2]) < 0.5

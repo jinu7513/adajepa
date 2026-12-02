@@ -1,0 +1,22 @@
+{
+  "state": "rendering",
+  "workers": [
+    {
+      "state": "running",
+      "episodes_done": 173,
+      "total": 2000,
+      "last_episode": 344,
+      "elapsed_seconds": 1186.5992131233215,
+      "smoke": false
+    },
+    {
+      "state": "running",
+      "episodes_done": 173,
+      "total": 2000,
+      "last_episode": 345,
+      "elapsed_seconds": 1183.868587732315,
+      "smoke": false
+    }
+  ],
+  "training_started": false
+}

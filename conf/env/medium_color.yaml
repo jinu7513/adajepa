@@ -1,0 +1,18 @@
+name: point_maze_medium
+save_name: medium_color
+args: []
+kwargs: {}
+dataset:
+  _target_: datasets.medium_color.load_medium_color
+  data_path: ${oc.env:DATASET_DIR}/point_maze_medium
+  normalize_action: ${normalize_action}
+  n_rollout: null
+  color_domains: [default, blue, green]
+  color_pair_mode: ${training.color_pair_mode}
+  color_seed: ${training.seed}
+  validation_color_domain: null
+  transform:
+    _target_: datasets.img_transforms.default_transform
+    img_size: ${img_size}
+decoder_path: null
+num_workers: 2

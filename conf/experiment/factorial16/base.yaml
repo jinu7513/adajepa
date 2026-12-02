@@ -1,0 +1,28 @@
+# @package _global_
+training:
+  research_track: factorial16
+  gradient_mode: joint
+  encoder_eval_mode: true
+  stop_grad: true
+  vcreg: false
+  straighten: false
+  inverse_weight: 0.0
+  color_pair_mode: default_only
+  factorial_inverse_weight: 0.0
+  factorial_inverse_hidden: 128
+  factorial_inverse_lr: 5e-4
+  factorial_sigreg_weight: 0.0
+  factorial_sigreg_projections: 128
+  epochs: 10
+  batch_size: 32
+  save_every_x_iterations: 2000
+  save_every_x_epoch: 1
+  checkpoint_epochs: [3, 5, 10]
+  initial_checkpoint: null
+  save_frozen_encoder: true
+model:
+  forward_mode: direct
+  train_encoder: true
+  train_predictor: true
+  train_decoder: false
+has_decoder: false

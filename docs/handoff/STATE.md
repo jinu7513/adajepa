@@ -1,0 +1,42 @@
+# State snapshot — December 1, 2026
+
+Captured at approximately 21:49 America/New_York. This is not a live dashboard.
+See `evidence/snapshot_2026-12-01/snapshot.json` for the exact export timestamp.
+Later raw artifacts take precedence after their identities are verified.
+
+|Workstream|Snapshot state|Authoritative artifact under factorial16|
+|---|---|---|
+|Original16 training|Completed, fixed epoch 5|`D0…D7/C0…C7/checkpoints`, `selection.json`|
+|Default/red CEM/GD ON|64/64 complete|`deployment_all16/results.json`|
+|All16 SNP1/SNP5/L CEM ON|34/48 complete|`robustness_suite_20261201/deployment/`|
+|Frozen representation analysis|80/80 complete|`robustness_suite_20261201/analysis/`|
+|Actual inverse-head audit|8 models×5 environments complete|`robustness_suite_20261201/inverse_head_audit/`|
+|S0/S7|Training on old GPU2/GPU0|`same_window_controls/`|
+|Expanded planner/adaptive matrix|Registered, waiting for earlier work|`planner_adaptive_multiseed_20261201/`|
+|PushT seed1:D0/C0/D7/C7|Deferred; not trained|same matrix, `seed1/`|
+|C7 encoder-only/both adaptation|20 new cells queued|`c7_encoder_adaptation_20261201/`|
+|Medium|Data downloaded,9 smoke tests pass, full renders ongoing|separate Medium workspace `preparation/`|
+
+The expanded matrix contains320 seed0 cells plus80 seed1 cells. Its cached
+report can remain at107 completed while its worker waits; subsequently finished
+CEM-ON OOD cells belong to the earlier queue and must be resolved before reporting
+an updated union. Do not infer that a stale counter means work disappeared.
+
+## Old scheduler topology (reference only)
+
+- `adajepa_same_window_s0` / `adajepa_same_window_s7`: S training and their own
+  default/red ON evaluations/probes. Held GPU reservation locks through stages.
+- `adajepa_all16_snp_L`: missing CEM-ON noise/L cells on GPU1.
+- `adajepa_s7_off_followup`: waits for S7's complete pipeline, then two CEM OFF cells.
+- `adajepa_expanded_eval_gpu1`: waits for the old OOD queue and S7 OFF before
+  acquiring the shared GPU1 reservation.
+- `adajepa_c7_encoder_adaptation`: also waits, then competes for that reservation.
+  No guaranteed ordering between these two waiting consumers; choose priority
+  deliberately when restoring instead of launching both blindly.
+- `medium_render0/1`: CPU rendering; `medium_preparation_finalize` checks completion.
+- `research_recovery_backup`: local archive creation; files still require off-server storage.
+
+Medium's full training has **not** been registered for automatic launch.
+The prepared command requires an explicit epoch argument, readiness verification,
+S completion, and an idle GPU reservation. Frozen source/data snapshots and
+checkpoints matter more than reconstructing these old process names.

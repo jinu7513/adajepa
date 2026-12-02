@@ -1,0 +1,58 @@
+# Audit ledger and known limitations
+
+## Invalid measurements — never use as evidence
+
+1. **Counterfactual color-v1:** color changed after shapes were created, leaving
+   default/red images identical. See
+   `transition_geometry_followup/20261201_v1/INVALID_COUNTERFACTUAL.json`.
+   This invalidates that counterfactual color analysis, not all deployment results.
+2. **Exact-pose-v3:** body poses changed but the Pymunk shape cache was not
+   reindexed; pixels did not track the intended pose. Do not use
+   `20261201_v2/exact_pose_probes`, `full_h1_readout_v3`, `full_h3_readout_v3`,
+   the old `gpt_handoff`, or `INVALID_gpt_handoff_pose_v3.zip` under that root.
+3. **Legacy probe rendering:** `_set_state` stepped physics and did not fully
+   restore velocities. Prefer corrected exact-pose caches for numerical comparisons.
+
+## Corrected sources
+
+Under `transition_geometry_followup/20261201_v2/`:
+
+- `exact_pose_probes_v4/`: direct pose assignment + reindexing, no physics tick.
+- `full_h1/`, `full_h3/`: corrected live-color counterfactual runs.
+- `full_h1_readout_v4/`, `full_h3_readout_v4/`: corrected physical decoding.
+- `gpt_handoff_v4/`: corrected report.
+- `v4_live_render_check.json`:20 checked live frames exactly matched pose renders.
+
+The later `robustness_suite_20261201` uses the corrected renderer. L uses its own
+real physical replay bank; it is not a same-state visual-invariance comparison.
+
+## Interpretation traps
+
+- Effective rank can be high for tiny numerical fluctuations in collapsed features.
+  Inspect energy/variance and physical readouts. C1/D1 have extreme probe errors;
+  do not quietly delete them or describe their ranks as useful capacity.
+- PCA2D/3D overlap is not proof of physical content or control usefulness.
+- H3 physical decoding transfers an H1 readout; it is not a matched-H3 decoder.
+- Inverse MLP accuracy, linear probe accuracy, and action decoding from predicted
+  deltas are distinct. Predicted latents already depend on action.
+- Existing task/trajectory bootstrap intervals do not establish training-seed robustness.
+- S controls are required to distinguish color exposure from different-color pairing.
+
+## Migration traps
+
+- Historical `manifest.json`, `hydra.yaml`, logs, and commands contain absolute paths.
+  Public source now exposes central path variables, but old metadata must still
+  be rebased in a working copy. Keep the original archive unchanged.
+- Registered source hashes will differ after portability changes. Do not disable
+  the audit silently. Record old/new code hashes and use a migrated protocol/output
+  directory, or restore the exact archived runner with an audited path adjustment.
+- Some old tools rely on `/tmp/adajepa-pca3d-deps` for Plotly. Install Plotly in the
+  new environment or regenerate portable HTML assets; `/tmp` is not persistent.
+- The original Medium environment reused base Python packages through a `.pth`
+  entry. Copying its venv alone will not recreate it. Build a fresh environment
+  from pinned packages and test MuJoCo, rendering, training, and planning.
+- Medium's renderer/finalizer uses specific tmux names. A new host must launch
+  the matching workers or adapt the monitor; an old READY file is not proof that
+  all current files are present.
+- Medium proprio contains full position/velocity. Image robustness alone does
+  not establish purely visual state inference.

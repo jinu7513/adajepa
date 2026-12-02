@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "pytest": "9 passed",
+  "training_models": [
+    "D0",
+    "D7",
+    "C0",
+    "C7"
+  ],
+  "smoke_epochs": 1,
+  "train_windows_per_model": 2,
+  "validation_windows_per_model": 2,
+  "device": "CPU",
+  "planning": [
+    "CEM red:2 replans,8 candidates,2 iterations",
+    "GD default:2 replans,2 iterations"
+  ],
+  "adaptation": "predictor-only, actual online updates verified",
+  "note": "Smoke checks functionality, not research success rates or GPU throughput"
+}

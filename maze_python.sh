@@ -1,0 +1,17 @@
+#!/bin/bash
+set -euo pipefail
+MAZE_REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+: "${ADAJEPA_MAZE_PYTHON:?Set ADAJEPA_MAZE_PYTHON to the isolated environment Python}"
+: "${ADAJEPA_MAZE_SYSROOT:?Set ADAJEPA_MAZE_SYSROOT to locally extracted OpenGL libraries}"
+: "${MUJOCO_PY_MUJOCO_PATH:?Set MUJOCO_PY_MUJOCO_PATH to MuJoCo210}"
+export MUJOCO_PY_MUJOCO_PATH
+export MUJOCO_PY_FORCE_CPU=1
+export LD_LIBRARY_PATH="$MUJOCO_PY_MUJOCO_PATH/bin:$ADAJEPA_MAZE_SYSROOT/usr/lib/x86_64-linux-gnu:${LD_LIBRARY_PATH:-}"
+export CPATH="$ADAJEPA_MAZE_SYSROOT/usr/include:${CPATH:-}"
+export LIBRARY_PATH="$ADAJEPA_MAZE_SYSROOT/usr/lib/x86_64-linux-gnu:${LIBRARY_PATH:-}"
+export PATH="$(dirname "$ADAJEPA_MAZE_PYTHON"):$PATH"
+export OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2
+export D4RL_SUPPRESS_IMPORT_ERROR=1 WANDB_MODE=offline
+export DATASET_DIR="${DATASET_DIR:-$MAZE_REPO_ROOT/data}"
+cd "$MAZE_REPO_ROOT"
+exec "$ADAJEPA_MAZE_PYTHON" "$@"

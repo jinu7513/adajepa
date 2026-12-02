@@ -1,0 +1,2058 @@
+{
+  "protocol": "Trained checkpoint inverse MLP, frozen epoch5; no refit, no adaptive updates. Input=mean-pooled same-color visual delta; target=5 consecutive normalized2D actions (10D). Observed delta is the trained input; predicted delta transfer is secondary and its predictor receives action. Features use corrected no-physics-tick pose rendering. 15 held-out trajectories,270 windows/condition; actualL physics. No training-seed generality claim. Negative paired delta_half_mse favors residual. Exploratory unadjusted trajectory bootstrap.",
+  "source_sha256": "ff4e4f1ee61d55172df86e6a59dffbd8de60e1b8024c9190b35933cfba9a612d",
+  "identities": {
+    "C2": {
+      "checkpoint_sha256": "957c6b6e61bfb8fa8558010f3d315c98322f9ac812173a7e30d45cb4f71ec285",
+      "features_sha256": "49c2a17ae8f78797c3893d6d59d87a93f59bee4d4208b6a517ab669dae375dda"
+    },
+    "C3": {
+      "checkpoint_sha256": "e12457644db6837f26fb8c8159655fb697ef14c0967c04ae090a7deae8a94b2f",
+      "features_sha256": "c1a2a0c9b86402237a66191f8925710b8cabc6bfbedb3787574ea6f348c8db82"
+    },
+    "C6": {
+      "checkpoint_sha256": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+      "features_sha256": "e35da67d17ca3347ba444c63619ed7e2972e8b707c1585d106b305116218085c"
+    },
+    "C7": {
+      "checkpoint_sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+      "features_sha256": "dc79addda45d4e647958407817c2f9823f37c618f8837c9442a03f78ad9dc57d"
+    },
+    "D2": {
+      "checkpoint_sha256": "e125a373bae4bce08e1b37b29110c74a0d27cc9280320a9d384c51a9e49b1576",
+      "features_sha256": "6b5f5b4905836242731981fc53fb7173ebcb1b3ef9c4abe1769ec41d01581323"
+    },
+    "D3": {
+      "checkpoint_sha256": "4b39dd12a53bfef8ffa2a482bfc69835382b438349fcb8b2805f3d1ffbeb874f",
+      "features_sha256": "7dcbe801eb54c462b37739d41c209cc68f567c5f63d944ef67a9181f291f729f"
+    },
+    "D6": {
+      "checkpoint_sha256": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+      "features_sha256": "4808d731c73a48227d4c23ee8d4ef746a4c369406bbbeca8939725b51d2b0365"
+    },
+    "D7": {
+      "checkpoint_sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+      "features_sha256": "b4e11a0eac0f453813a875bbe48326a111e703248e1c38edbff59dd8081303d3"
+    }
+  },
+  "results": {
+    "C2": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3111768127478709,
+          "r2": 0.899781027027973,
+          "half_mse": 0.04841550812125206,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2569919590935226,
+              "r2": 0.855495406222356
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.38622203870753286,
+              "r2": 0.9181631191937635
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.26261173038920976,
+          "r2": 0.9286221038232112,
+          "half_mse": 0.03448246791958809,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2205879113251046,
+              "r2": 0.893535205633775
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3216907923159189,
+              "r2": 0.9432256455760444
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3503696975497312,
+          "r2": 0.872945935163299,
+          "half_mse": 0.061379462480545044,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.27919423278007177,
+              "r2": 0.8294485275143153
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.44602140250834815,
+              "r2": 0.8908593964986499
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.29322236845403443,
+          "r2": 0.9110123585713769,
+          "half_mse": 0.04298968240618706,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.24439430027672404,
+              "r2": 0.8693152998321987
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.36139410292897134,
+              "r2": 0.9283465540245824
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3512716785881748,
+          "r2": 0.8722909254055347,
+          "half_mse": 0.0616958886384964,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2893605113676371,
+              "r2": 0.8168018231354954
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.43682680106976385,
+              "r2": 0.895312815913477
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.27452507352964345,
+          "r2": 0.921999120149416,
+          "half_mse": 0.03768200799822807,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.23233315032556578,
+              "r2": 0.8818959001918077
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3342440081196978,
+              "r2": 0.9387082230744024
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.41700090671687723,
+          "r2": 0.820026113823083,
+          "half_mse": 0.08694488555192947,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3497744016247009,
+              "r2": 0.7323183139083878
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5113909887454571,
+              "r2": 0.8565233874838543
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.30337567238719415,
+          "r2": 0.904742978625756,
+          "half_mse": 0.04601839929819107,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2678636990040015,
+              "r2": 0.8430106036659883
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.35570032310932315,
+              "r2": 0.9305865741640195
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4934687211618445,
+          "r2": 0.7479685479269396,
+          "half_mse": 0.12175566703081131,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5854588651777085,
+              "r2": 0.6763112519514412
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.4717976993124681,
+              "r2": 0.7605559225340303
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3907011148682899,
+          "r2": 0.8420117563910244,
+          "half_mse": 0.07632367312908173,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.4802323667038367,
+              "r2": 0.7822101228442171
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.36907044000829925,
+              "r2": 0.8534752452638382
+            }
+          }
+        }
+      }
+    },
+    "C3": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3310572981379827,
+          "r2": 0.8865663759598785,
+          "half_mse": 0.05479946359992027,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.268652825197366,
+              "r2": 0.8420842636534651
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.41619795622825634,
+              "r2": 0.9049669141168064
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.22488626744815307,
+          "r2": 0.9476566696024655,
+          "half_mse": 0.02528691478073597,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.19158100402849096,
+              "r2": 0.9196940939299229
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.2723118911028926,
+              "r2": 0.959317451426299
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4086280509307381,
+          "r2": 0.8271808600889237,
+          "half_mse": 0.08348843455314636,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3083110190169799,
+              "r2": 0.7920204161261757
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5378130378254978,
+              "r2": 0.8413143688306984
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.28860954933312,
+          "r2": 0.9137901488273136,
+          "half_mse": 0.041647739708423615,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.24285919350496613,
+              "r2": 0.8709518750956898
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.35303086823831714,
+              "r2": 0.9316245325359531
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4818153893427057,
+          "r2": 0.7597315133813749,
+          "half_mse": 0.11607304215431213,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3951588539408802,
+              "r2": 0.6583463845893346
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.6011144034295912,
+              "r2": 0.8017609383456101
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.26469095880889987,
+          "r2": 0.9274873653961498,
+          "half_mse": 0.03503064811229706,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.20794310481145742,
+              "r2": 0.90539117554156
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3400837390698293,
+              "r2": 0.9365477976441975
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.6089554834271969,
+          "r2": 0.616198581289481,
+          "half_mse": 0.1854134202003479,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.5563760496758265,
+              "r2": 0.3227025396904949
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.6891952118695095,
+              "r2": 0.7394089645809906
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3195455020999836,
+          "r2": 0.8943180266565294,
+          "half_mse": 0.051054663956165314,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25698921938282543,
+              "r2": 0.8554984796861131
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.40425400806155126,
+              "r2": 0.9103431148098597
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.41882509227267345,
+          "r2": 0.8184480751519583,
+          "half_mse": 0.08770722150802612,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.46304033972805975,
+              "r2": 0.7975244903565388
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.4088966100574619,
+              "r2": 0.8201462556104722
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2910298209600223,
+          "r2": 0.9123381824550784,
+          "half_mse": 0.042349182069301605,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.3113152217703888,
+              "r2": 0.9084758846022248
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.286571283902625,
+              "r2": 0.9116599130588803
+            }
+          }
+        }
+      }
+    },
+    "C6": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3258679738781641,
+          "r2": 0.8900946455876871,
+          "half_mse": 0.05309496819972992,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2780284622968463,
+              "r2": 0.8308698228435851
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.39408520704971983,
+              "r2": 0.9147969360490499
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3103248354216606,
+          "r2": 0.9003290560700145,
+          "half_mse": 0.04815075546503067,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25838996775291473,
+              "r2": 0.8539189353411568
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3827700688727469,
+              "r2": 0.9196194646266311
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3705109084849089,
+          "r2": 0.8579185195562854,
+          "half_mse": 0.06863915920257568,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.29563581186810733,
+              "r2": 0.8087697134714806
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.47124364691785187,
+              "r2": 0.8781667108338612
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.39887324049061573,
+          "r2": 0.8353334925234459,
+          "half_mse": 0.07954992353916168,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.34396201877864624,
+              "r2": 0.7411408045460084
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4779569049875163,
+              "r2": 0.8746707467912482
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4415531251672131,
+          "r2": 0.7982091720644843,
+          "half_mse": 0.09748459607362747,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.36833518829712897,
+              "r2": 0.7031554830161375
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5438533136721194,
+              "r2": 0.8377298946007998
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.4215868212878647,
+          "r2": 0.8160458696810404,
+          "half_mse": 0.08886772394180298,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.368844877580514,
+              "r2": 0.7023334051064039
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.49860464540231003,
+              "r2": 0.8636084048798354
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4580065599111253,
+          "r2": 0.78289046943489,
+          "half_mse": 0.10488501936197281,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.4087376175326036,
+              "r2": 0.63446260574581
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5313813664196967,
+              "r2": 0.8450870977746499
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.4230576997254415,
+          "r2": 0.8147600304978683,
+          "half_mse": 0.0894889086484909,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.37864861135325123,
+              "r2": 0.686299390169802
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4893904180765316,
+              "r2": 0.8686028724280646
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.44874876564089883,
+          "r2": 0.7915787307410145,
+          "half_mse": 0.10068774223327637,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5293190307484559,
+              "r2": 0.7354121725779135
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.4298450354581503,
+              "r2": 0.8012458156995237
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.4880042091260412,
+          "r2": 0.7535194725257612,
+          "half_mse": 0.11907405406236649,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5500087054604041,
+              "r2": 0.7143238539997032
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.47390203001795383,
+              "r2": 0.7584152076769725
+            }
+          }
+        }
+      }
+    },
+    "C7": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3305595092955499,
+          "r2": 0.8869072402676678,
+          "half_mse": 0.05463479459285736,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25199904503906295,
+              "r2": 0.8610558127663946
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4325180973555464,
+              "r2": 0.8973678294191287
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2502484874813014,
+          "r2": 0.9351845664764714,
+          "half_mse": 0.03131215274333954,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2012243202511973,
+              "r2": 0.9114061601404626
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.31662364837969426,
+              "r2": 0.9450001312626253
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3846238935428012,
+          "r2": 0.8468884275713532,
+          "half_mse": 0.07396776974201202,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2935460315882487,
+              "r2": 0.8114636780998995
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5029296282425633,
+              "r2": 0.8612319821118509
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2546983687299154,
+          "r2": 0.9328590022476596,
+          "half_mse": 0.03243562951683998,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2036557782144132,
+              "r2": 0.9092522021122336
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3234868348315607,
+              "r2": 0.942589917577117
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.38655425917924097,
+          "r2": 0.8453476946960119,
+          "half_mse": 0.0747121050953865,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.30576353313208654,
+              "r2": 0.7954431746205815
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.49447959461385166,
+              "r2": 0.8658558587699875
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2513243051036463,
+          "r2": 0.9346260908757487,
+          "half_mse": 0.03158195689320564,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.200927456268081,
+              "r2": 0.9116673652823262
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.31923411434578003,
+              "r2": 0.944089475871686
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4018400242596645,
+          "r2": 0.832874831182208,
+          "half_mse": 0.08073770254850388,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3267305466516702,
+              "r2": 0.7664273004650377
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5044836536118399,
+              "r2": 0.8603730825359965
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2526886133569971,
+          "r2": 0.9339143971313212,
+          "half_mse": 0.03192577138543129,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.200184072783756,
+              "r2": 0.9123197742455442
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.322914729830358,
+              "r2": 0.9427928012093841
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.48743143516491716,
+          "r2": 0.7540977182095426,
+          "half_mse": 0.11879470199346542,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.6147772165287435,
+              "r2": 0.6430804318740089
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.45607726472111343,
+              "r2": 0.7762467696211071
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.33067647884736434,
+          "r2": 0.8868271889786911,
+          "half_mse": 0.054673463106155396,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.3456645448353485,
+              "r2": 0.8871648212032283
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.32743003454579317,
+              "r2": 0.8846733978592587
+            }
+          }
+        }
+      }
+    },
+    "D2": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3178258884239277,
+          "r2": 0.8954524082862337,
+          "half_mse": 0.05050664767622948,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2567814526222287,
+              "r2": 0.8557320334735357
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4008035530889371,
+              "r2": 0.9118670923058202
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2618012511759309,
+          "r2": 0.9290620057186778,
+          "half_mse": 0.034269947558641434,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.21866626499253497,
+              "r2": 0.895382052951244
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.32213712500096353,
+              "r2": 0.9430679922986343
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.7068208202169529,
+          "r2": 0.482924263408819,
+          "half_mse": 0.24979785084724426,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.5018688383472388,
+              "r2": 0.44890929153852055
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.9595443427020829,
+              "r2": 0.4948677987800211
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.67281951606519,
+          "r2": 0.5314751420568204,
+          "half_mse": 0.2263430655002594,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.5699556357703365,
+              "r2": 0.2892371737582048
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.8185404938996625,
+              "r2": 0.6324171001179555
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4022644298103789,
+          "r2": 0.8325216251953494,
+          "half_mse": 0.08090832829475403,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.33223160701198395,
+              "r2": 0.7584958982907771
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4992620864230366,
+              "r2": 0.8632484874493844
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2750757730736115,
+          "r2": 0.9216858637682649,
+          "half_mse": 0.03783334046602249,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.23052192333209087,
+              "r2": 0.8837301590730575
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.33758173588607304,
+              "r2": 0.9374780043017977
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4757482106931377,
+          "r2": 0.7657444964066178,
+          "half_mse": 0.11316817998886108,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.36971837199429347,
+              "r2": 0.7009218505951758
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.6154122958181962,
+              "r2": 0.7922182961749602
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.30746963837614766,
+          "r2": 0.9021547004086067,
+          "half_mse": 0.04726879298686981,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25603720622035353,
+              "r2": 0.8565671024137825
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.379220104993137,
+              "r2": 0.9211035108265212
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4895460303955156,
+          "r2": 0.7519595310845133,
+          "half_mse": 0.11982766538858414,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5581209809691484,
+              "r2": 0.7058346404258894
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.4738284149546416,
+              "r2": 0.7584902553966053
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3835616080808471,
+          "r2": 0.8477330195575488,
+          "half_mse": 0.07355975359678268,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.39631965109295014,
+              "r2": 0.8516710038838737
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.3808181544763264,
+              "r2": 0.8439988734303868
+            }
+          }
+        }
+      }
+    },
+    "D3": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3363190967619631,
+          "r2": 0.8829319094007049,
+          "half_mse": 0.056555259972810745,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2662664550075261,
+              "r2": 0.8448772468394776
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4299675808928159,
+              "r2": 0.8985746837792947
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.22750656157766969,
+          "r2": 0.9464297897202494,
+          "half_mse": 0.025879614055156708,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.18793532381107636,
+              "r2": 0.9227213673563349
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.282323325705658,
+              "r2": 0.9562711079175004
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.7750364787222727,
+          "r2": 0.3783015453794297,
+          "half_mse": 0.30034077167510986,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.48867563723450735,
+              "r2": 0.47750279518272554
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 1.1026666937343343,
+              "r2": 0.3329422242867065
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3464136526704526,
+          "r2": 0.8757988868296807,
+          "half_mse": 0.060001201927661896,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.27073120367896647,
+              "r2": 0.8396314333684448
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4465471518930902,
+              "r2": 0.8906019442807568
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.43657547472034713,
+          "r2": 0.8027331285854625,
+          "half_mse": 0.09529908001422882,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3384886504500522,
+              "r2": 0.749313566909247
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5655424437156283,
+              "r2": 0.8245289932016006
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.2511388350568752,
+          "r2": 0.9347225431448722,
+          "half_mse": 0.03153535723686218,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2029974610400095,
+              "r2": 0.9098379375326052
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.31660288128587005,
+              "r2": 0.9450073473584769
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4665031786061107,
+          "r2": 0.7747604263674603,
+          "half_mse": 0.1088126078248024,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3842364899029245,
+              "r2": 0.6769722623136312
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5801758603563241,
+              "r2": 0.8153308819368363
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.26524947773740876,
+          "r2": 0.9271810226949323,
+          "half_mse": 0.035178642719984055,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.21601898232139516,
+              "r2": 0.897899838388831
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.33261921378575193,
+              "r2": 0.9393026636200343
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.45062323235259,
+          "r2": 0.7898339097774829,
+          "half_mse": 0.10153064131736755,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5115311256812639,
+              "r2": 0.7528964721377739
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.43670360422911675,
+              "r2": 0.7948525979171064
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.28893975925408066,
+          "r2": 0.9135927638501247,
+          "half_mse": 0.041743092238903046,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.3031855021394997,
+              "r2": 0.9131936123950392
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.28584672341573186,
+              "r2": 0.9121060627722799
+            }
+          }
+        }
+      }
+    },
+    "D6": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3286927284460297,
+          "r2": 0.8881809834355248,
+          "half_mse": 0.05401945486664772,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2745730255292491,
+              "r2": 0.8350477107624334
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4044025669989912,
+              "r2": 0.9102772072429913
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.30373757788292416,
+          "r2": 0.9045155758774852,
+          "half_mse": 0.046128254383802414,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25846684387301155,
+              "r2": 0.853832004431758
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.36813570920201605,
+              "r2": 0.9256483117985612
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.6913277532986265,
+          "r2": 0.5053437715628435,
+          "half_mse": 0.23896704614162445,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.4529839328985954,
+              "r2": 0.5510394120567919
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.9703563477564915,
+              "r2": 0.4834201575325626
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.7977155852035919,
+          "r2": 0.3413849745684202,
+          "half_mse": 0.3181750774383545,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.6564556662399298,
+              "r2": 0.057126519950570054
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.9927524850372821,
+              "r2": 0.45929931073057895
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4677177985436478,
+          "r2": 0.7735859898475828,
+          "half_mse": 0.10937998443841934,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.390667798558723,
+              "r2": 0.6660681431494908
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.575495979727549,
+              "r2": 0.8182980702317998
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.35369505991442324,
+          "r2": 0.8705227429888267,
+          "half_mse": 0.06255009770393372,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.31423137973270043,
+              "r2": 0.7839562560286041
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4122016767214156,
+              "r2": 0.9067831434947615
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.5119704290079693,
+          "r2": 0.7287153414066398,
+          "half_mse": 0.13105686008930206,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.43407123496464844,
+              "r2": 0.5877462315799363
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.6224119963735237,
+              "r2": 0.7874647976744014
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.4182244525832188,
+          "r2": 0.8189684260777175,
+          "half_mse": 0.08745583891868591,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3843072978927152,
+              "r2": 0.6768531925963184
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.47030309243155805,
+              "r2": 0.8786525583453998
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.49916261348394936,
+          "r2": 0.7421188494101777,
+          "half_mse": 0.12458165735006332,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5857789651658785,
+              "r2": 0.6759572025807464
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.47891253145214957,
+              "r2": 0.7532797090044545
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.44667155363068856,
+          "r2": 0.7935037987103262,
+          "half_mse": 0.09975773841142654,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5356046093205378,
+              "r2": 0.7290909748682586
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.42556307391182474,
+              "r2": 0.8051859240273298
+            }
+          }
+        }
+      }
+    },
+    "D7": {
+      "default": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3167901241839091,
+          "r2": 0.8961327214106584,
+          "half_mse": 0.05017799139022827,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.25112047040204705,
+              "r2": 0.8620229620932138
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.40466853579710627,
+              "r2": 0.9101591545936862
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.23909398912470953,
+          "r2": 0.9408339203527226,
+          "half_mse": 0.028582965955138206,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.19652119475457186,
+              "r2": 0.9154990908438903
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.297813763330588,
+              "r2": 0.9513408527396083
+            }
+          }
+        }
+      },
+      "redBlock": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.7675126608385195,
+          "r2": 0.3903135202942125,
+          "half_mse": 0.29453784227371216,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.6018692324511563,
+              "r2": 0.2074131238827026
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.9872614004907032,
+              "r2": 0.46526419248672823
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.6076330817414372,
+          "r2": 0.617863690213982,
+          "half_mse": 0.18460896611213684,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.4619322242956841,
+              "r2": 0.5331265975628945
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.7963291991773075,
+              "r2": 0.6520953432775487
+            }
+          }
+        }
+      },
+      "snp1": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.3799468038053297,
+          "r2": 0.8505895158009522,
+          "half_mse": 0.07217977941036224,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.2940111181669198,
+              "r2": 0.8108657764763486
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.4927661612476586,
+              "r2": 0.8667838972502958
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.24156537444118137,
+          "r2": 0.9396044610010896,
+          "half_mse": 0.02917691320180893,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.19555465944884393,
+              "r2": 0.9163282288828295
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.30421139124829577,
+              "r2": 0.9492278090988707
+            }
+          }
+        }
+      },
+      "snp5": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.44924721005719237,
+          "r2": 0.7911154790906454,
+          "half_mse": 0.10091151297092438,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.3575674292190124,
+              "r2": 0.720257472601789
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.5723369931450397,
+              "r2": 0.8202873687114236
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.25088505245533654,
+          "r2": 0.9348544002402545,
+          "half_mse": 0.03147165849804878,
+          "by_contact": {
+            "contact": {
+              "n": 170,
+              "normalized_action_rmse": 0.1981935488410264,
+              "r2": 0.9140547985429935
+            },
+            "no_contact": {
+              "n": 100,
+              "normalized_action_rmse": 0.3212005354133956,
+              "r2": 0.9433985598079065
+            }
+          }
+        }
+      },
+      "L": {
+        "n": 270,
+        "trajectories": 15,
+        "observed": {
+          "normalized_action_rmse": 0.4690483256567648,
+          "r2": 0.7722959977771408,
+          "half_mse": 0.11000317335128784,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.5220642865850385,
+              "r2": 0.7426152438672935
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.4570906673835226,
+              "r2": 0.775251305341584
+            }
+          }
+        },
+        "predicted": {
+          "normalized_action_rmse": 0.3229610107594537,
+          "r2": 0.892046759966485,
+          "half_mse": 0.05215190723538399,
+          "by_contact": {
+            "contact": {
+              "n": 47,
+              "normalized_action_rmse": 0.34157837559485915,
+              "r2": 0.8898167500180888
+            },
+            "no_contact": {
+              "n": 223,
+              "normalized_action_rmse": 0.31889852261187596,
+              "r2": 0.8906049941445702
+            }
+          }
+        }
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "default",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.0063839559443295,
+      "trajectory_bootstrap_ci95": [
+        -0.0025276229716837406,
+        0.017505467450246212
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "default",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.009195549413561821,
+      "trajectory_bootstrap_ci95": [
+        -0.012325905240140855,
+        -0.006279004574753347
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "redBlock",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.02210897020995617,
+      "trajectory_bootstrap_ci95": [
+        0.009638327197171748,
+        0.03972855657339095
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "redBlock",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.0013419423485174775,
+      "trajectory_bootstrap_ci95": [
+        -0.004965061682742089,
+        0.0024044617370236623
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "snp1",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.05437714233994484,
+      "trajectory_bootstrap_ci95": [
+        0.03549435650929809,
+        0.07506548129022121
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "snp1",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.0026513556949794292,
+      "trajectory_bootstrap_ci95": [
+        -0.0054407680756412445,
+        0.00016598874062765095
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "snp5",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.09846851229667664,
+      "trajectory_bootstrap_ci95": [
+        0.06949454937130213,
+        0.13330698758363724
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "snp5",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": 0.005036265589296818,
+      "trajectory_bootstrap_ci95": [
+        -0.0019461604999378324,
+        0.01354963514022525
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "L",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.034048452973365784,
+      "trajectory_bootstrap_ci95": [
+        -0.04910803595557809,
+        -0.019869867572560908
+      ]
+    },
+    {
+      "direct": "C2",
+      "residual": "C3",
+      "condition": "L",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.03397449478507042,
+      "trajectory_bootstrap_ci95": [
+        -0.051077187340706584,
+        -0.02150517557747663
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "default",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.0015398230170831084,
+      "trajectory_bootstrap_ci95": [
+        -0.006357042829040438,
+        0.010987248970195648
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "default",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.01683860272169113,
+      "trajectory_bootstrap_ci95": [
+        -0.02310994644649327,
+        -0.011921527259983127
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "redBlock",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.005328603088855743,
+      "trajectory_bootstrap_ci95": [
+        -0.009117463091388344,
+        0.02378701535053551
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "redBlock",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.047114305198192596,
+      "trajectory_bootstrap_ci95": [
+        -0.05895472392439842,
+        -0.03651737403124573
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "snp1",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.022772490978240967,
+      "trajectory_bootstrap_ci95": [
+        -0.03451931206509471,
+        -0.012247350788675252
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "snp1",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.057285770773887634,
+      "trajectory_bootstrap_ci95": [
+        -0.06752126757055521,
+        -0.04829257493838668
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "snp5",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.024147313088178635,
+      "trajectory_bootstrap_ci95": [
+        -0.03712903698906302,
+        -0.011072469828650355
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "snp5",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.057563137263059616,
+      "trajectory_bootstrap_ci95": [
+        -0.0680122485384345,
+        -0.04748420491814614
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "L",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.018106961622834206,
+      "trajectory_bootstrap_ci95": [
+        0.0021362823841627686,
+        0.03767108973115678
+      ]
+    },
+    {
+      "direct": "C6",
+      "residual": "C7",
+      "condition": "L",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.0644005835056305,
+      "trajectory_bootstrap_ci95": [
+        -0.07781149465590716,
+        -0.05246298182755709
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "default",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.00604861369356513,
+      "trajectory_bootstrap_ci95": [
+        -0.001998723647557199,
+        0.015398993948474526
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "default",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.008390332572162151,
+      "trajectory_bootstrap_ci95": [
+        -0.01008601055946201,
+        -0.006706973863765599
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "redBlock",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.05054293945431709,
+      "trajectory_bootstrap_ci95": [
+        0.02426068619824946,
+        0.0791843732818961
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "redBlock",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.1663418412208557,
+      "trajectory_bootstrap_ci95": [
+        -0.19720335826277732,
+        -0.13615466542541982
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "snp1",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.014390747994184494,
+      "trajectory_bootstrap_ci95": [
+        0.0010045738134067505,
+        0.030562524171546094
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "snp1",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.006297980900853872,
+      "trajectory_bootstrap_ci95": [
+        -0.010447330819442869,
+        -0.0020592692540958597
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "snp5",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.004355565644800663,
+      "trajectory_bootstrap_ci95": [
+        -0.02289691879414022,
+        0.01647807783447204
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "snp5",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.012090148404240608,
+      "trajectory_bootstrap_ci95": [
+        -0.018683035857975483,
+        -0.005161417822819205
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "L",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.018297012895345688,
+      "trajectory_bootstrap_ci95": [
+        -0.04234421066939831,
+        0.005155654984991985
+      ]
+    },
+    {
+      "direct": "D2",
+      "residual": "D3",
+      "condition": "L",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.03181665018200874,
+      "trajectory_bootstrap_ci95": [
+        -0.03981563290581107,
+        -0.02369286417961123
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "default",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.003841462777927518,
+      "trajectory_bootstrap_ci95": [
+        -0.008159687765873969,
+        0.001111489074537526
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "default",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.017545288428664207,
+      "trajectory_bootstrap_ci95": [
+        -0.02167690680362284,
+        -0.013737983931787318
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "redBlock",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": 0.055570781230926514,
+      "trajectory_bootstrap_ci95": [
+        0.01789547484368086,
+        0.09883471354842184
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "redBlock",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.13356611132621765,
+      "trajectory_bootstrap_ci95": [
+        -0.16326655447483063,
+        -0.10128833521157504
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "snp1",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.0372002050280571,
+      "trajectory_bootstrap_ci95": [
+        -0.04655642630532384,
+        -0.02784647927619518
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "snp1",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.03337318077683449,
+      "trajectory_bootstrap_ci95": [
+        -0.04115388626232743,
+        -0.02694119457155467
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "snp5",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.030145341530442238,
+      "trajectory_bootstrap_ci95": [
+        -0.04479537829756737,
+        -0.01616062163375319
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "snp5",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.055984191596508026,
+      "trajectory_bootstrap_ci95": [
+        -0.06596949826925994,
+        -0.04718022132292391
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "L",
+      "input": "observed",
+      "trajectories": 15,
+      "delta_half_mse": -0.014578492380678654,
+      "trajectory_bootstrap_ci95": [
+        -0.03193403845652938,
+        0.00011184891845912901
+      ]
+    },
+    {
+      "direct": "D6",
+      "residual": "D7",
+      "condition": "L",
+      "input": "predicted",
+      "trajectories": 15,
+      "delta_half_mse": -0.04760582372546196,
+      "trajectory_bootstrap_ci95": [
+        -0.06641862858086825,
+        -0.03500437177717688
+      ]
+    }
+  ]
+}

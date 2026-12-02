@@ -1,0 +1,45 @@
+# Research overview
+
+The model learns from images/actions, predicts future states in a latent space,
+and uses those predictions to plan. The study separates three questions:
+
+1. Does the representation retain movement and interaction information?
+2. Can the predictor estimate how actions change that representation?
+3. Does the planning cost select actions that work in the simulator?
+
+This is an exploratory study with controlled ablations and measurement audits,
+not a completed proof of a single mechanism.
+
+## Experimental design
+
+| Factor | Off | On |
+|---|---|---|
+| Appearance training | D:default only | C:different input/target training colors |
+| Residual prediction | Direct next-observation latent | Current observation latent plus predicted update |
+| Inverse action | No inverse loss | Reconstruct five normalized2D controls from observed visual-latent difference |
+| SIGReg | No SIGReg term | Representation regularization |
+
+Bits are residual=1,inverse=2,SIGReg=4. Model7 has all three; model5 has
+residual+SIGReg; model6 has inverse+SIGReg. D/C yields16 combinations.
+S0/S7 add same-window random-color controls at matched training-color support.
+Training colors are default/blue/green; red is held out. C pairs appearances
+of the same physical window, not unrelated trajectories.
+
+## Mechanistic hypothesis
+
+Residual prediction learns a state update. Inverse learning encourages observed
+visual changes to retain action information. The combination may make changes
+more useful to the forward predictor even when inverse-head accuracy itself
+does not improve. Encoder and predictor co-adapt, so existing ablations do not
+identify a unique causal mechanism.
+
+The inverse branch uses real, same-color observed visual latents, not predictor
+outputs or action embeddings. Its gradients update the encoder and inverse head.
+The residual skip includes observation latents, not action outputs.
+
+## Next environment
+
+Point Maze Medium extends the study beyond object pushing. Priority is visual
+robustness: corruption/occlusion and separately interpreted layout shifts.
+D0/D7/C0/C7 test a bundled component effect; adding C5/D5 would be needed to
+isolate inverse loss on top of residual prediction.

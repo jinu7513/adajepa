@@ -1,0 +1,2136 @@
+{
+  "completed_cells": 16,
+  "total_cells": 16,
+  "cells": [
+    {
+      "id": "C4",
+      "color": "default",
+      "episodes": 50,
+      "on_successes": 25,
+      "off_successes": 23,
+      "on_path": "${ARTIFACT_ROOT}/C4/eval/default",
+      "off_path": "${ARTIFACT_ROOT}/c4567_adaptive_cem/C4/default/off",
+      "gain_pp": 4,
+      "on_only": 7,
+      "off_only": 5,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 2,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 3,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 15,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 19,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 21,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 23,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 24,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 26,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 29,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 34,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 35,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 39,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 45,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "color": "default",
+      "episodes": 50,
+      "on_successes": 32,
+      "off_successes": 30,
+      "on_path": "${ARTIFACT_ROOT}/C5/eval/default",
+      "off_path": "${ARTIFACT_ROOT}/c4567_adaptive_cem/C5/default/off",
+      "gain_pp": 4,
+      "on_only": 6,
+      "off_only": 4,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 2,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 3,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 4,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 7,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 19,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 21,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 23,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 24,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 25,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 26,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 29,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 34,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "color": "default",
+      "episodes": 50,
+      "on_successes": 35,
+      "off_successes": 34,
+      "on_path": "${ARTIFACT_ROOT}/C6/eval/default",
+      "off_path": "${ARTIFACT_ROOT}/c4567_adaptive_cem/C6/default/off",
+      "gain_pp": 2,
+      "on_only": 7,
+      "off_only": 6,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 2,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 3,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 19,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 21,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 23,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 24,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 26,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 29,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 40,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "color": "default",
+      "episodes": 50,
+      "on_successes": 45,
+      "off_successes": 39,
+      "on_path": "${ARTIFACT_ROOT}/C7/eval/default",
+      "off_path": "${ARTIFACT_ROOT}/C7/shape_L_study/T/off",
+      "gain_pp": 12,
+      "on_only": 7,
+      "off_only": 1,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 1,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 2,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 3,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 19,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 21,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 22,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 23,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 24,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 26,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 27,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 28,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 29,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 43,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "color": "redBlock",
+      "episodes": 50,
+      "on_successes": 20,
+      "off_successes": 15,
+      "on_path": "${ARTIFACT_ROOT}/C4/eval/redBlock",
+      "off_path": "${ARTIFACT_ROOT}/c4567_adaptive_cem/C4/redBlock/off",
+      "gain_pp": 10,
+      "on_only": 9,
+      "off_only": 4,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 2,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 3,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 4,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 7,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 15,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 16,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 19,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 20,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 21,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 22,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 23,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 24,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 26,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 29,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 31,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 39,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 40,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 41,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 44,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 45,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "color": "redBlock",
+      "episodes": 50,
+      "on_successes": 29,
+      "off_successes": 32,
+      "on_path": "${ARTIFACT_ROOT}/C5/eval/redBlock",
+      "off_path": "${ARTIFACT_ROOT}/c5_c7_adaptive_ood/C5/redBlock/off",
+      "gain_pp": -6,
+      "on_only": 2,
+      "off_only": 5,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 2,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 3,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 14,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 19,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 20,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 21,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 23,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 24,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 26,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 29,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "color": "redBlock",
+      "episodes": 50,
+      "on_successes": 18,
+      "off_successes": 12,
+      "on_path": "${ARTIFACT_ROOT}/C6/eval/redBlock",
+      "off_path": "${ARTIFACT_ROOT}/c4567_adaptive_cem/C6/redBlock/off",
+      "gain_pp": 12,
+      "on_only": 9,
+      "off_only": 3,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 1,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 2,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 3,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 9,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 14,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 16,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 19,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 21,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 23,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 24,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 26,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 27,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 29,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 30,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 31,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 41,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 43,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 44,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 48,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": false
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "color": "redBlock",
+      "episodes": 50,
+      "on_successes": 42,
+      "off_successes": 40,
+      "on_path": "${ARTIFACT_ROOT}/C7/eval/redBlock",
+      "off_path": "${ARTIFACT_ROOT}/c5_c7_adaptive_ood/C7/redBlock/off",
+      "gain_pp": 4,
+      "on_only": 5,
+      "off_only": 3,
+      "paired_outcomes": [
+        {
+          "task": 0,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 1,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 2,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 3,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 4,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 5,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 6,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 7,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 8,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 9,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 10,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 11,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 12,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 13,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 14,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 15,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 16,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 17,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 18,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 19,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 20,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 21,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 22,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 23,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 24,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 25,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 26,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 27,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 28,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 29,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 30,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 31,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 32,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 33,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 34,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 35,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 36,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 37,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 38,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 39,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 40,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 41,
+          "on": false,
+          "off": true
+        },
+        {
+          "task": 42,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 43,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 44,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 45,
+          "on": true,
+          "off": false
+        },
+        {
+          "task": 46,
+          "on": false,
+          "off": false
+        },
+        {
+          "task": 47,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 48,
+          "on": true,
+          "off": true
+        },
+        {
+          "task": 49,
+          "on": true,
+          "off": true
+        }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "color": "default",
+      "residual_gain_without_inverse_pp": 0,
+      "residual_gain_with_inverse_pp": 10,
+      "inverse_gain_without_residual_pp": -2,
+      "inverse_gain_with_residual_pp": 8,
+      "residual_inverse_adaptation_interaction_pp": 10
+    },
+    {
+      "color": "redBlock",
+      "residual_gain_without_inverse_pp": -16,
+      "residual_gain_with_inverse_pp": -8,
+      "inverse_gain_without_residual_pp": 2,
+      "inverse_gain_with_residual_pp": 10,
+      "residual_inverse_adaptation_interaction_pp": 8
+    }
+  ]
+}

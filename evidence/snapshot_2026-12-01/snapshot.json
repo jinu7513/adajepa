@@ -1,0 +1,10 @@
+{
+  "captured_at": "2026-12-01T21:48:54.802290-05:00",
+  "training_seed": 0,
+  "main_deployment_cells": 64,
+  "ood_deployment_cells": 34,
+  "representation_cells": 80,
+  "source_base_commit": "c95ed45",
+  "status": "Static snapshot; consult restored artifacts for later completions",
+  "scope": "Curated public metadata; full model checkpoints and raw logs are private recovery archives"
+}

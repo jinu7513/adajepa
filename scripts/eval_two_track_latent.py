@@ -16,6 +16,8 @@ from plan import load_model
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model-dir", type=Path, required=True)
+    parser.add_argument("--predictor-model-dir", type=Path, default=None,
+                        help="Optional checkpoint supplying predictor and action/proprio embedders")
     parser.add_argument("--data-root", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--epoch", type=int, default=3)
@@ -26,6 +28,14 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     model = load_model(args.model_dir / "checkpoints" / "model_{}.pth".format(args.epoch),
                        cfg, cfg.num_action_repeat, device).eval()
+    if args.predictor_model_dir is not None:
+        predictor_cfg = OmegaConf.load(args.predictor_model_dir / "hydra.yaml")
+        donor = load_model(args.predictor_model_dir / "checkpoints" / "model_{}.pth".format(args.epoch),
+                           predictor_cfg, predictor_cfg.num_action_repeat, device).eval()
+        model.predictor = donor.predictor
+        model.action_encoder = donor.action_encoder
+        model.proprio_encoder = donor.proprio_encoder
+        model.eval()
     output = args.output
     output.mkdir(parents=True, exist_ok=True)
     rows = []

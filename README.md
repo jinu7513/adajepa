@@ -1,170 +1,101 @@
-# AdaJEPA: An Adaptive Latent World Model
+# Appearance-Robust Latent World Models
 
-**Abstract:** Latent world models enable planning from high-dimensional observations by predicting future states in a compact latent space. However, these models are typically kept frozen at test time: when their predictions become inaccurate, planning can fail, especially under test-time distribution shift. To address this, we propose AdaJEPA, an adaptive latent world model that performs test-time adaptation within the closed loop of model predictive control (MPC). After training, AdaJEPA plans and executes the first action chunk, uses the observed next-state transition as a self-supervised adaptation signal, and replans with the updated model. This closed-loop update continuously recalibrates the world model without additional expert demonstrations. Across a range of goal-reaching tasks, AdaJEPA substantially improves planning success with as few as one gradient step per MPC replanning step.
+**A research engineering study of what makes visual world models useful for planning under distribution shift.**
 
-<p align="center">
-  &#151; <a href="https://agenticlearning.ai/adajepa/"><b>View Paper Website</b></a> &#151;
-  <a href="https://arxiv.org/abs/2606.32026"><b>View Paper</b></a> &#151;
-</p>
+Research extension by [jinu7513](https://github.com/jinu7513), built on
+[AdaJEPA](https://github.com/agentic-learning-ai-lab/adajepa). The original method
+and upstream infrastructure belong to their authors. This repository documents
+my additional experiments, implementation changes, diagnostics, and reproducibility work.
 
-![main_loop](assets/main_loop.png)
+**Quick overview:** [Research overview](docs/research/OVERVIEW.md) · [Findings](docs/research/FINDINGS.md) · [Contributions](docs/research/CONTRIBUTIONS.md)
 
+**Continuing on another server:** [Start here](docs/handoff/START_HERE.md) · [Migration](docs/handoff/MIGRATION.md) · [Current state](docs/handoff/STATE.md)
 
-## Getting Started
+## The problem
 
-1. [Installation](#installation)
-2. [AdaJEPA](#adajepa)
-3. [Released Checkpoints and Eval Data](#released-checkpoints-and-eval-data)
-4. [Evaluation](#evaluation)
+A robot can encounter a different object color, corrupted camera image, or unfamiliar
+shape at deployment. A world model must still predict action consequences well enough
+to choose useful actions. A compact latent space or low prediction loss alone does
+not establish that ability.
 
-## Installation
+This study asks whether **residual prediction, inverse-action learning, and
+representation regularization work together to preserve useful transition information
+under appearance changes**, and whether online adaptation adds further value.
 
-```bash
-git clone https://github.com/agentic-learning-ai-lab/adajepa.git
-cd adajepa
-conda env create -f environment.yaml
-conda activate ts
-```
+## What I built and investigated
 
-The environment is identical to [temporal-straightening](https://github.com/agentic-learning-ai-lab/temporal-straightening)'s; see its README for details. MuJoCo is only needed for the maze environments — PushT/PushObj evaluation works without it.
-
-## AdaJEPA
-
-This repository contains the AdaJEPA code on top of [temporal-straightening](https://github.com/agentic-learning-ai-lab/temporal-straightening) (itself built on [DINO-WM](https://github.com/gaoyuezhou/dino_wm)). The major changes are summarized below.
-
-| Component | What it does |
+| Work | Concrete implementation |
 |---|---|
-| `planning/adajepa.py` | `AdaJEPATrainer`: adapts the predictor (and optionally the encoder) using latent prediction loss |
-| `planning/adajepa_mpc.py` | `AdaJEPAMPCPlanner`: per-episode MPC with adaptation plugged into the replan loop |
-| `planning/image_corruption.py` | Eval-time visual shifts: blur / salt-and-pepper / dark applied to observations in code, plus env-rendered color shifts via `env_kwargs_override` |
-| `env/pointmaze/maze_model.py` | Eval-time dynamics shifts: `density_scale` / `damping_scale` kwargs rebuild the maze MJCF with scaled body density (mass) and joint damping, injected via `env_kwargs_override` |
-| `datasets/diverse_maze_goals.py` | Eval-time layout shifts: BFS distance-controlled (start, goal) sampling on held-out maze layouts, each eval episode built with its own maze |
+| Controlled comparisons | A 16-model factorial design over appearance pairing, residual prediction, inverse loss, and SIGReg |
+| Matched planning evaluation | CEM/GD and adaptation ON/OFF, paired tasks, fixed budgets, checkpoint identities, resumable workers |
+| Robustness evaluation | Held-out color, salt-and-pepper noise, and a physically simulated L-shaped object |
+| Representation diagnostics | State/transition spectra, physical/action probes, contact stratification, counterfactual action comparisons |
+| Measurement debugging | Identified identical-color renders and stale physics shape caches; invalidated affected analyses and remeasured |
+| Second-environment preparation | Medium-maze data validation, paired appearance rendering, isolated MuJoCo setup, end-to-end smoke tests |
+| Research continuity | Evidence snapshots, explicit limitations, backup tools, and a guide for the next researcher or coding agent |
 
+See the [implementation map](docs/research/CONTRIBUTIONS.md) for source files and attribution.
 
-## Released Checkpoints and Eval Data
+## Selected results
 
-For the new transition-conditioned FiLM A/B/C experiment and its CIRCE Slurm
-submission workflow, see [the experiment specification](docs/transition_conditioned_film_spec.md)
-and [Slurm instructions](docs/transition_film_slurm.md).
+**PushT/PushObj, training seed0, epoch 5, CEM with predictor-only adaptation,
+50 paired tasks per environment.** These are not averages over training seeds.
 
-Download the released [checkpoints and data](https://drive.google.com/drive/folders/11IVDIrVDU6W47txR_ku1RkhRUj9F4ybs?usp=sharing) (medium-maze data is hosted [separately](https://drive.google.com/drive/folders/1qbPO9MK7LwX2GBQq-fP_xXoy82wYlkde?usp=sharing)) and put them in `checkpoints/` and `data/` at the repo root. All released checkpoints include a decoder for visualization (see [Visualization](#visualization)). To train these world models yourself, use the training code in [temporal-straightening](https://github.com/agentic-learning-ai-lab/temporal-straightening).
+| Model | Training appearance | Components | Default | Held-out red | SNP5 | Real L |
+|---|---|---|---:|---:|---:|---:|
+| D0 | Default only | Base | 70% | 10% | 64% | 60% |
+| D7 | Default only | Residual + inverse + SIGReg | 90% | 4% | 76% | 78% |
+| C0 | Cross-window colors | Base | 70% | 46% | 58% | 60% |
+| C7 | Cross-window colors | Residual + inverse + SIGReg | 90% | 84% | 74% | 74% |
 
-## Evaluation
+![Matched deployment success rates](evidence/figures/deployment_comparison.png)
 
-The default adaptation setting (used in the paper): one gradient step per MPC iteration on the predictor's last transformer layer and the encoder's head, with learning rates `adapt.lr=5e-4` / `adapt.encoder_lr=1e-5` and a `recent5` replay buffer of executed segments. Each evaluation sample adapts independently from the pretrained weights. All knobs live under the `planner.adapt` block of the config: `adapt.{lr,steps,optimizer,finetune_every,replay_buffer,finetune_encoder,encoder_lr,last_layer_only,encoder_last_layer_only}`. These defaults are a good starting point, but you may want to tune them to your setting (e.g. a larger test-time shift may need a larger lr and/or more steps).
+Within the cross-window family, the combined model improves held-out red success
+from **46% to 84%**. It is **not best in every environment**: D7 is higher on L,
+and C6 reaches 78% on SNP5. C7 already reaches 80% on red with adaptation OFF.
+The evidence supports conditional explanations, not universal component gains.
 
-For the frozen baseline, use `planner._target_=planning.mpc.MPCPlanner '~planner.adapt'`, which skips adaptation and plans all samples in one batch (setting `planner.adapt.lr=0 planner.adapt.steps=0` is equivalent but slower).
+Sources: [main deployments](evidence/snapshot_2026-12-01/main_deployments.json),
+[noise/shape deployments](evidence/snapshot_2026-12-01/ood_deployments.json),
+[protocol](docs/research/EXPERIMENTS.md).
 
-Run from the repo root:
+## A useful distinction discovered during analysis
 
-```bash
-REPO=$(pwd)
+Residual prediction can make actions easier to read with a **linear probe** without
+improving the **trained nonlinear inverse head**. C6→C7 improves default-color
+linear action-probe R² from 0.661 to 0.757, while trained inverse-head R² remains
+approximately 0.89. The focus is therefore **predictable, action-relevant transition
+representations**, rather than action reconstruction accuracy alone.
 
-# shape shift: pick one of val_{T,L,Z,+,I,small_tee,square}
-python plan.py --config-name adajepa_plan_gd_pushobj.yaml \
-    ckpt_base_path=$REPO/checkpoints/pushobj_shape_shift \
-    eval_data_path=$REPO/data/pushobj_eval/val_I/plan_targets.pkl \
-    +wandb_logging=false
+See [the evidence and counterexamples](docs/research/FINDINGS.md).
 
-# visual shift: corruption conditions on val_T
-python plan.py --config-name adajepa_plan_gd_pushobj.yaml \
-    ckpt_base_path=$REPO/checkpoints/pusht_visual_shift \
-    eval_data_path=$REPO/data/pushobj_eval/val_T/plan_targets.pkl \
-    ood_corruption=blur +wandb_logging=false    # blur | snp1 | dark (+ood_level=0.9)
+## Status
 
-# visual shift: color conditions on val_T
-python plan.py --config-name adajepa_plan_gd_pushobj.yaml \
-    ckpt_base_path=$REPO/checkpoints/pusht_visual_shift \
-    eval_data_path=$REPO/data/pushobj_eval/val_T/plan_targets.pkl \
-    '++env_kwargs_override.agent_color=Red' +wandb_logging=false
-# red block: ++env_kwargs_override.color=Red ; red anchor: ++env_kwargs_override.goal_color=Red
+Snapshot: **December 1, 2026, America/New_York**. Ongoing research.
 
-# dynamics shift: default and modified dynamics on medium maze
-python plan.py --config-name adajepa_plan_gd_maze.yaml \
-    ckpt_base_path=$REPO/checkpoints/mediummaze_dynamics_shift \
-    eval_data_path=$REPO/data/point_maze_medium +wandb_logging=false
-# low density:  ++env_kwargs_override.density_scale=0.2
-# high damping: ++env_kwargs_override.damping_scale=20
+- Completed: 64/64 default/red adaptive-ON deployments; 34/48 CEM-ON noise/L
+  deployments; 80 frozen model/environment representation analyses.
+- In progress/queued: S0/S7 color-exposure controls, additional planner/adaptation
+  combinations, and encoder-versus-predictor adaptation controls.
+- Deferred: additional PushT training seed, to prioritize Medium after S training.
+- Medium: all four configurations pass small CPU training/checkpoint tests;
+  CEM/GD execution and adaptation pass smoke tests. Full paired rendering is ongoing.
+  **No Medium research success rate is available yet.**
+- Next visual robustness directions: observation corruption/occlusion and layout
+  changes. Layout changes are a separate structural generalization test.
 
-# layout shift: BFS distance-controlled goals on held-out maze layouts
-python plan.py --config-name adajepa_plan_gd_diversemaze.yaml \
-    ckpt_base_path=$REPO/checkpoints/diversemaze_layout_shift \
-    eval_data_path=$REPO/data/diverse_maze +wandb_logging=false
-```
+## Interpretation and reproducibility
 
-CEM planning uses `--config-name adajepa_plan_cem_<env>.yaml` with the same arguments.
+One completed training seed; task bootstrap intervals do not measure seed uncertainty.
+C/D differs in both color exposure and pairing; S controls are needed to isolate pairing.
+L changes geometry and physics. CEM/GD are not compute-matched. Some historical
+analyses are invalid; consult the [audit ledger](docs/handoff/KNOWN_ISSUES.md).
 
-### Weights & Biases benchmark curves
+See [Quick start](docs/QUICKSTART.md). Full checkpoints and datasets are intentionally
+not committed to Git. Public evidence is a dated snapshot, not a live dashboard.
 
-When W&B logging is enabled, evaluation runs log a paper-ready cumulative success
-curve under `paper/success_rate_pct`, with `paper/mpc_step` as its step metric.
-Unlike the low-level MPC logs, this curve is aggregated over all evaluation
-episodes for both frozen and AdaJEPA runs. The run config and default run name
-also include `condition`, `method`, `planner_type`, and `seed`; these labels are
-inferred from the corruption and planner overrides.
+## Attribution
 
-Use a common project to compare the full visual-shift matrix:
-
-```bash
-python plan.py --config-name adajepa_plan_gd_pushobj.yaml \
-    model_name=pusht_visual_shift \
-    eval_data_path=$REPO/data/pushobj_eval/val_T/plan_targets.pkl \
-    ood_corruption=blur planner.max_iter=30 \
-    +wandb_logging=true +wandb_project=adajepa_pusht_visual_shift
-```
-
-Optional `+condition=...`, `+method=...`, `+planner_type=...`,
-`+wandb_group=...`, `+wandb_run_name=...`, `+wandb_entity=...`, and
-`+wandb_tags='[...]'` overrides are supported when custom labels or W&B routing
-are needed. In W&B, plot `paper/success_rate_pct` against `paper/mpc_step`, group
-by `condition` and `method`, and split panels by `planner_type`.
-
-The multi-layout maze setting follows [PLDM](https://arxiv.org/abs/2502.14819): the world model is trained on a set of maze layouts and evaluated on held-out ones. To generate the full dataset, follow the [PLDM codebase](https://github.com/vladisai/PLDM) (`pldm_envs/diverse_maze`).
-
-### Visualization
-
-We additionally train a decoder for interpretability: the *Simulator* row shows real environment frames, the *Decoder* row shows the decoded imagination, and the *Goal* column shows the target (tags are red for AdaJEPA runs, blue for frozen). Enable it with `decode_for_viz=true`. The provided `pusht_visual_shift` ckpt was trained without a decoder, so it ships a probe decoder trained post-hoc on frozen in-distribution PushT latents.
-
-The shape and maze checkpoints ship the VQVAE decoder that was co-trained with the world model. The decoder reconstructs observations toward the structure it saw during training: e.g. the unseen I shape is rendered as training-like shapes in the Decoder row below.
-
-<p align="center">
-  <img src="assets/shape_shift_adajepa.gif" width="49%" />
-  <img src="assets/shape_shift_frozen.gif" width="49%" />
-</p>
-<p align="center">
-  <i>Planning with an unseen I shape: AdaJEPA (left, red) reaches the goal; the frozen one (right, blue) does not.</i>
-</p>
-
-## Acknowledgement
-
-## Transition-conditioned PushT experiment on CIRCE
-
-For the released AdaJEPA baseline, earlier three-color A/B/C experiment,
-and the causal K-transition support/FiLM ablation matrix, see the
-[full Slurm reproduction and resume guide](docs/transition_support_slurm.md).
-The guide also distinguishes offline latent prediction from closed-loop
-PushT success and shows how to inspect W&B and persistent CSV outputs.
-
-## Acknowledgement
-
-This repository builds on [temporal-straightening](https://github.com/agentic-learning-ai-lab/temporal-straightening) and [DINO-WM](https://github.com/gaoyuezhou/dino_wm). We are grateful to the authors for sharing open-source implementations.
-
-## Citation
-
-If you find this repo useful, please cite:
-
-```
-@article{wang2026adajepa,
-  title={AdaJEPA: An Adaptive Latent World Model},
-  author={Wang, Ying and Bounou, Oumayma and LeCun, Yann and Ren, Mengye},
-  journal={arXiv preprint arXiv:2606.32026},
-  year={2026}
-}
-
-@article{wang2026temporal_straightening,
-  title={Temporal Straightening for Latent Planning},
-  author={Wang, Ying and Bounou, Oumayma and Zhou, Gaoyue and Balestriero, Randall and Rudner, Tim GJ and LeCun, Yann and Ren, Mengye},
-  journal={ICML},
-  year={2026}
-}
-```
+Built on AdaJEPA, temporal-straightening, and DINO-WM. See the preserved
+[upstream README](UPSTREAM_README.md) and [LICENSE](LICENSE).
+This study is an experimental extension, not the original AdaJEPA paper.

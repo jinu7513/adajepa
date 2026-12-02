@@ -24,6 +24,8 @@ class AdaJEPAMPCPlanner(MPCPlanner):
     def __init__(self, adapt=None, **kwargs):
         super().__init__(**kwargs)
         adapt = dict(adapt) if adapt else {}
+        self.probe_feedback = adapt.get("probe_feedback", False)
+        self.pair_episode_rng = adapt.get("pair_episode_rng", False)
         self.adajepa_finetune_every = adapt.get("finetune_every", 1)
         self.replay_mode, self.replay_size = self._parse_replay_buffer(adapt.get("replay_buffer", False))
         self.adajepa_trainer = AdaJEPATrainer(
@@ -32,6 +34,7 @@ class AdaJEPAMPCPlanner(MPCPlanner):
             steps=adapt.get("steps", 1),
             optimizer_name=adapt.get("optimizer", "adam"),
             finetune_encoder=adapt.get("finetune_encoder", True),
+            finetune_predictor=adapt.get("finetune_predictor", True),
             last_layer_only=adapt.get("last_layer_only", True),
             encoder_lr=adapt.get("encoder_lr", None),
             encoder_last_layer_only=adapt.get("encoder_last_layer_only", True),
@@ -61,6 +64,10 @@ class AdaJEPAMPCPlanner(MPCPlanner):
         self._records = []
 
         for i in range(n_evals):
+            if self.pair_episode_rng:
+                episode_seed = int(self.evaluator.seed[i])
+                torch.manual_seed(episode_seed)
+                np.random.seed(episode_seed)
             self.adajepa_trainer.reset()
             self._sample_idx = i
             self._obs_buffer, self._act_buffer, self._segment_scores = [], [], []
@@ -139,6 +146,9 @@ class AdaJEPAMPCPlanner(MPCPlanner):
             "t_plan_s": self.t_plan_s,
         }
         extra_logs = None
+        if self.probe_feedback:
+            rec["fresh_feedback_mse_before_update"] = self.adajepa_trainer.score_segments([obs_seq], [act_seq])[0]
+            rec["executed_action_rms"] = float(act_seq.square().mean().sqrt())
         if (self.iter + 1) % self.adajepa_finetune_every == 0:
             _cuda_sync()
             t0 = time.perf_counter()
@@ -150,6 +160,8 @@ class AdaJEPAMPCPlanner(MPCPlanner):
             rec["adajepa/pred_loss"] = pred_loss
             self._record_adajepa_losses(self._sample_idx, self.iter + 1, step_losses)
             extra_logs = {"adajepa/pred_loss": pred_loss}
+            if self.probe_feedback:
+                rec["feedback_mse_after_update"] = self.adajepa_trainer.score_segments([obs_seq], [act_seq])[0]
         self._records.append(rec)
         return extra_logs
 

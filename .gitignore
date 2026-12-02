@@ -7,6 +7,14 @@ wandb
 checkpoints
 *.slurm
 *.sh
+!maze_python.sh
+!scripts/portability/*.sh
+!evidence/figures/
+!evidence/figures/*.png
+preparation/
+research_backups/
+*.tar
+*.partial
 # env/wall/data is a source package (WallDatasetConfig, layouts), not a dataset dir
 !env/wall/data/
 !env/wall/data/*.py

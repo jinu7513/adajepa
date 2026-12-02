@@ -1,0 +1,11 @@
+# All16 fixed epoch5 deployment ablation
+
+User requested deployment of every factorial condition on 2026-11-30, including representation-gate failures. Evaluate D0–D7 and C0–C7 at fixed epoch5 with adaptive ON, default/redBlock, CEM/GD,50 paired tasks/color, seed100, horizon25 and max20 replans. Preserve original selection records. Gate failure is an annotation, not a reason to exclude deployment or substitute zero success.
+
+Worker: `python -m scripts.deploy_factorial16_all --gpu 1` in tmux `adajepa_deployment_all16`. Output: `two_track_outputs/seed0_a5500/factorial16/deployment_all16/` (`report.md`, `results.csv`, `results.json`, `paired_outcomes.csv`, `status.json`, per-cell logs). Existing CEM/GD workers own selected models. This worker evaluates gate-rejected models and waits for future selections. Validated D0 clean CEM standalone baseline is reused. No selection metadata or existing results are overwritten. A nonblocking worker lock prevents duplicate launches. Checkpoint and target hashes are verified before a new job. Completion requires contiguous records and final boolean outcomes for all50 episodes plus matching identity. A failing cell retries once, then records the error and continues other cells; restarting the worker allows another attempt.
+
+CEM uses200 candidates,10 steps,top30; GD uses100 Adam steps at lr0.1. Adaptive uses predictor last block/final norm only, encoder frozen,1 update at lr0.0005. No training or planner budget changes. Headroom check waits for GPU memory below4000MiB before starting a job; existing training GPUs are not used.
+
+At launch,36 original selected-model cells plus D0 clean are complete;15 rejected-model cells are newly queued and12 cells await D3/D4/D5 training and standard deployment. Full factorial marginal contrasts are emitted only when all eight cells within an appearance/planner/color group exist. Cross-window changes both color exposure and pairing; one training seed and paired50 tasks. Adaptive ON deployment alone does not establish amplification of adaptation. Noise/L evaluations are separate studies and are not added by this queue.
+
+Validation: five tests cover rejected checkpoint deployment, matching CEM/GD budgets in both colors, unchanged selection records and explicit pending values for untrained models.
