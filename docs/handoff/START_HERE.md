@@ -3,6 +3,8 @@
 This document is intended for the researcher and a new Codex session with no chat
 history. The repository and private recovery archives together are the handoff.
 
+Latest analysis: [December 2 report and GPT handoff](../research/REPORT_2026-12-02.md).
+
 ## Read first
 
 1. `AGENTS.md` and [STATE.md](STATE.md): current intent, completed work, queues.
@@ -35,7 +37,7 @@ contains server-specific Codex/VSCode assumptions and is not a migration launche
 ## Research priorities
 
 1. Finish/reconcile existing PushT evaluation and S0/S7 controls.
-2. Finish Medium preparation; then run D0/D7/C0/C7 after S training.
+2. Verify the completed Medium preparation on the current machine; then run D0/D7/C0/C7 after S training.
 3. Medium evaluation: image noise/blur/occlusion and layout changes. Keep these
    distinct: layout changes affect routes and collisions as well as images.
 4. Resume deferred PushT seed1 replication when resources allow.

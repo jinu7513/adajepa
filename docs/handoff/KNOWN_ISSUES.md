@@ -56,3 +56,7 @@ real physical replay bank; it is not a same-state visual-invariance comparison.
   all current files are present.
 - Medium proprio contains full position/velocity. Image robustness alone does
   not establish purely visual state inference.
+
+## December 2 metric clarification
+
+Pooled-color target-variance normalization can reward a large between-color denominator. Always compare within-color and copy-normalized errors. The training-geometry study uses a shared pretrained reference, not saved branch epoch 0. Its final probes tune ridge strength on held-out TRAIN trajectories; early fixed-alpha metrics are superseded. Standalone S0/C0 PCA probes are a separate fixed-alpha protocol; common-RMS sensitivity results should accompany per-PC-scaled results. S7 epoch-3 diagnostics are not final deployment results.

@@ -1,3 +1,18 @@
+# State snapshot — December 2, 2026
+
+See the [detailed dated report](../research/REPORT_2026-12-02.md) and `evidence/snapshot_2026-12-02/snapshot.json`.
+
+- Main deployments: 64/64; SNP1/SNP5/L CEM ON: 48/48.
+- S0: training and all four default/red ON evaluations complete.
+- S7: epoch 3 diagnostics complete; final epoch 5 and deployments pending at capture.
+- Training geometry: eight checkpoints completed, including the shared pretrained reference; no branch-specific epoch 0 exists.
+- Medium render bank READY, 1.24M frames; full research training not launched.
+- Expanded planner/adaptive and C7 encoder adaptation queues wait on S7-related work. Seed 1 remains deferred.
+- Local `s0_c0_training_geometry_followup` waits for S7 epoch 5, then measures it and regenerates local figures/report. It does not publish automatically.
+- New local analyses are under `${ANALYSIS_ROOT}/reports/s0_c0_pca_20261202` and `reports/training_geometry_20261202`. December 1 recovery archives predate these results and S0 completion; refresh before migration.
+
+## Historical December 1 scheduler snapshot
+
 # State snapshot — December 1, 2026
 
 Captured at approximately 21:49 America/New_York. This is not a live dashboard.

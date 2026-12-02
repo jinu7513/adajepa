@@ -1,5 +1,7 @@
 # Findings, counterexamples, and open questions
 
+**Update:** Read the [December 2 report](REPORT_2026-12-02.md) for completed OOD evaluations, S0 results and training-geometry diagnostics. The dated findings below retain their original scope.
+
 All numbers below refer to the dated seed0 snapshot in `evidence/snapshot_2026-12-01/`.
 They are descriptive evidence, not a multi-seed claim of general superiority.
 

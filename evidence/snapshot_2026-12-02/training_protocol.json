@@ -1,0 +1,40 @@
+{
+  "train_windows_per_color": 256,
+  "validation_windows_per_color": 128,
+  "train_colors": [
+    "default",
+    "blue",
+    "green"
+  ],
+  "validation_colors": [
+    "default",
+    "blue",
+    "green",
+    "redBlock"
+  ],
+  "sampling_seeds": [
+    20261204,
+    20261205
+  ],
+  "frameskip": 5,
+  "history_frames": 3,
+  "evaluated_forecast": "last history frame -> next frame",
+  "features": "visual token mean, 384D; not pixel error or tokenwise training loss",
+  "epoch0": "No branch epoch0 saved; shared pretrained source reference only, its predictor is not residual-initialized per branch",
+  "PCA": "centered covariance spectrum; effective rank entropy of squared singular values; train pooled balanced colors; no validation fitting",
+  "R16": "uncentered observed delta energy projected into top16 train state PCs",
+  "drift": "principal angles in native encoder coordinates; confounded by feature rotations; paired linear CKA also supplied",
+  "physical": "ridge alpha selected on held-out train trajectories, common RMS, observed train delta -> block displacement and wrapped angle change; evaluate observed and predicted delta; Euclidean XY RMSE",
+  "action": "linear probe observed delta; trained inverse when present; predictor action intervention changes final action only, history untouched",
+  "color_baseline": "train target means per known color; red gets global train mean, not a red oracle",
+  "groups": "motion threshold >=2px or >=.02rad; no contact labels in this dataset-window protocol",
+  "limits": [
+    "Single training seed",
+    "Three snapshots cannot identify exact transition times",
+    "Common RMS probe errors can depend on learned coordinates",
+    "Temporal dependencies; not independent-frame inference",
+    "No online adaptation",
+    "S7 epoch5 pending if still training"
+  ],
+  "script_sha256": "2ef9e82896275e2a63c935bd85afb21ee71a913414eac26ea04c2221a297fc8b"
+}

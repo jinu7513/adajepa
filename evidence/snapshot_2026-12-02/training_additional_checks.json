@@ -1,0 +1,338 @@
+{
+  "initial_reference_e0": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.4433232247829437,
+        "over_target_variance": 0.6837683145426574
+      },
+      "copy": {
+        "mse": 0.1580478549003601,
+        "over_target_variance": 0.24376822444890664
+      },
+      "color_mean": {
+        "mse": 0.42463740706443787,
+        "over_target_variance": 0.6549478752492057
+      },
+      "shuffle1": {
+        "mse": 0.5877735614776611,
+        "over_target_variance": 0.9065641387524663
+      },
+      "shuffle5": {
+        "mse": 0.603976309299469,
+        "over_target_variance": 0.9315547662444089
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.37841635942459106,
+      "trajectory_bootstrap_ci95": [
+        -0.41967058958830655,
+        -0.34006289841078857
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.09957727044820786,
+      "trajectory_bootstrap_ci95": [
+        -0.12444734866551363,
+        -0.07547143200523834
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "S0_e3": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.0003519977326504886,
+        "over_target_variance": 0.000307421317630387
+      },
+      "copy": {
+        "mse": 0.0003685156989376992,
+        "over_target_variance": 0.00032184747578303254
+      },
+      "color_mean": {
+        "mse": 0.001563240890391171,
+        "over_target_variance": 0.001365274630262838
+      },
+      "shuffle1": {
+        "mse": 0.0003821755526587367,
+        "over_target_variance": 0.0003337774680529809
+      },
+      "shuffle5": {
+        "mse": 0.0003484832413960248,
+        "over_target_variance": 0.0003043518957789669
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -2.574963218648918e-05,
+      "trajectory_bootstrap_ci95": [
+        -6.537366703701233e-05,
+        1.454281982938206e-05
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -6.11929749538831e-07,
+      "trajectory_bootstrap_ci95": [
+        -1.8356764445807111e-06,
+        6.814761139621692e-07
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "S0_e5": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.006896861828863621,
+        "over_target_variance": 0.006178065647113548
+      },
+      "copy": {
+        "mse": 0.007729745469987392,
+        "over_target_variance": 0.00692414552212787
+      },
+      "color_mean": {
+        "mse": 0.04049667343497276,
+        "over_target_variance": 0.03627607935016503
+      },
+      "shuffle1": {
+        "mse": 0.007076576352119446,
+        "over_target_variance": 0.00633905018616399
+      },
+      "shuffle5": {
+        "mse": 0.00701967952772975,
+        "over_target_variance": 0.006288083192056505
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.00019143793906550854,
+      "trajectory_bootstrap_ci95": [
+        -0.0004952161915730912,
+        0.00021243144602928237
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -1.8928108147520106e-06,
+      "trajectory_bootstrap_ci95": [
+        -3.6827646038980914e-06,
+        -3.020230769597638e-07
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "C0_e3": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.01342434249818325,
+        "over_target_variance": 0.012367988215262641
+      },
+      "copy": {
+        "mse": 0.12093652784824371,
+        "over_target_variance": 0.11142009758945609
+      },
+      "color_mean": {
+        "mse": 1.1586742401123047,
+        "over_target_variance": 1.0674987880394706
+      },
+      "shuffle1": {
+        "mse": 0.16882085800170898,
+        "over_target_variance": 0.1555364355861924
+      },
+      "shuffle5": {
+        "mse": 0.19110439717769623,
+        "over_target_variance": 0.1760664950628671
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.16693127155303955,
+      "trajectory_bootstrap_ci95": [
+        -0.19154828927593337,
+        -0.14064974426882745
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.14215004444122314,
+      "trajectory_bootstrap_ci95": [
+        -0.16621838488778867,
+        -0.11842023204525191
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "C0_e5": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.015549353323876858,
+        "over_target_variance": 0.015075539799966621
+      },
+      "copy": {
+        "mse": 0.10521979629993439,
+        "over_target_variance": 0.10201358177566637
+      },
+      "color_mean": {
+        "mse": 1.0878472328186035,
+        "over_target_variance": 1.0546987976315079
+      },
+      "shuffle1": {
+        "mse": 0.15444950759410858,
+        "over_target_variance": 0.14974318547671267
+      },
+      "shuffle5": {
+        "mse": 0.1765424609184265,
+        "over_target_variance": 0.17116293137882188
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.1503913253545761,
+      "trajectory_bootstrap_ci95": [
+        -0.1759392460305027,
+        -0.12521223070388626
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.12922413647174835,
+      "trajectory_bootstrap_ci95": [
+        -0.15203945005876454,
+        -0.10855445391337078
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "S7_e3": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.0034666615538299084,
+        "over_target_variance": 0.004008639229855945
+      },
+      "copy": {
+        "mse": 0.10631474107503891,
+        "over_target_variance": 0.12293598182797644
+      },
+      "color_mean": {
+        "mse": 0.7847726345062256,
+        "over_target_variance": 0.907463944879059
+      },
+      "shuffle1": {
+        "mse": 0.1782422512769699,
+        "over_target_variance": 0.20610863500572338
+      },
+      "shuffle5": {
+        "mse": 0.20254617929458618,
+        "over_target_variance": 0.2342122377884575
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.18508145213127136,
+      "trajectory_bootstrap_ci95": [
+        -0.2113763287920116,
+        -0.1605355239453512
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.19255021214485168,
+      "trajectory_bootstrap_ci95": [
+        -0.21888757302465517,
+        -0.1684037280499227
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "C7_e3": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.004292150028049946,
+        "over_target_variance": 0.005061526907259487
+      },
+      "copy": {
+        "mse": 0.15095752477645874,
+        "over_target_variance": 0.17801697715969153
+      },
+      "color_mean": {
+        "mse": 0.868704080581665,
+        "over_target_variance": 1.0244211058735726
+      },
+      "shuffle1": {
+        "mse": 0.23678864538669586,
+        "over_target_variance": 0.27923350584807183
+      },
+      "shuffle5": {
+        "mse": 0.2771449089050293,
+        "over_target_variance": 0.32682371409792244
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.2527223825454712,
+      "trajectory_bootstrap_ci95": [
+        -0.28608361690968004,
+        -0.2207229608033554
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.2593591809272766,
+      "trajectory_bootstrap_ci95": [
+        -0.2923680581152439,
+        -0.22644527700241301
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  },
+  "C7_e5": {
+    "pooled_train_colors": {
+      "predictor": {
+        "mse": 0.004522969014942646,
+        "over_target_variance": 0.0052751236736822225
+      },
+      "copy": {
+        "mse": 0.15533171594142914,
+        "over_target_variance": 0.18116286212204033
+      },
+      "color_mean": {
+        "mse": 0.8762209415435791,
+        "over_target_variance": 1.0219335610839404
+      },
+      "shuffle1": {
+        "mse": 0.2551622986793518,
+        "over_target_variance": 0.29759493773841184
+      },
+      "shuffle5": {
+        "mse": 0.2961519658565521,
+        "over_target_variance": 0.3454010498272753
+      }
+    },
+    "default_action_test": {
+      "correct_minus_shuffled_mse": -0.27105453610420227,
+      "trajectory_bootstrap_ci95": [
+        -0.307328666468662,
+        -0.23624552531513832
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    },
+    "redBlock_action_test": {
+      "correct_minus_shuffled_mse": -0.28394100069999695,
+      "trajectory_bootstrap_ci95": [
+        -0.3209496444879576,
+        -0.2465396474253747
+      ],
+      "trajectories": 21,
+      "note": "two fixed derangements, shared windows; exploratory cluster bootstrap, not training-seed uncertainty"
+    }
+  }
+}

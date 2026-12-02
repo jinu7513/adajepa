@@ -1,5 +1,7 @@
 # Research overview
 
+**Update:** Read the [December 2 report](REPORT_2026-12-02.md) for completed OOD evaluations, S0 results and training-geometry diagnostics. The dated findings below retain their original scope.
+
 The model learns from images/actions, predicts future states in a latent space,
 and uses those predictions to plan. The study separates three questions:
 

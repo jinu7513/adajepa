@@ -1,0 +1,449 @@
+{
+  "protocol": {
+    "models": [
+      "S0",
+      "C0"
+    ],
+    "training_seed": 0,
+    "epoch": 5,
+    "train_physical_states": 768,
+    "validation_physical_states": 256,
+    "train_colors": [
+      "default",
+      "blue",
+      "green"
+    ],
+    "validation_colors": [
+      "default",
+      "blue",
+      "green",
+      "redBlock"
+    ],
+    "pca": "centered, no whitening, balanced train colors only, separate model bases",
+    "probe": "ridge alpha=1, train PC standardization; labels block XY and sin/cos angle; red and validation never fitted",
+    "caveats": [
+      "Descriptive one-training-seed analysis",
+      "Random frames can share trajectories; no frame independence claims",
+      "Top PCs do not establish causal planning mechanism",
+      "Stored paired dataset renders; visual encoder mean-token features only",
+      "Full probe is linear and failure is not proof information is absent"
+    ],
+    "script_sha256": "c2fa7b1cd6f66433ca37c57ddb40d6ba2251895cd03ccc97ef4369a1a9927060"
+  },
+  "models": {
+    "S0": {
+      "checkpoint_sha256": "f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f984633d80af373225",
+      "train_spectrum": {
+        "erank": 2.149305481238052,
+        "top2": 0.9658278424268036,
+        "top3": 0.9991108811300937,
+        "top8": 0.9998629508296698
+      },
+      "validation_spectra": {
+        "default": {
+          "erank": 1.268151879310608,
+          "top2": 0.9957560896873474,
+          "top3": 0.9984694123268127,
+          "top8": 0.9994970560073853
+        },
+        "blue": {
+          "erank": 1.2433114051818848,
+          "top2": 0.9967862367630005,
+          "top3": 0.9987269639968872,
+          "top8": 0.9996137022972107
+        },
+        "green": {
+          "erank": 3.462085485458374,
+          "top2": 0.8236846327781677,
+          "top3": 0.8530123233795166,
+          "top8": 0.9200332164764404
+        },
+        "redBlock": {
+          "erank": 7.534262657165527,
+          "top2": 0.6761510372161865,
+          "top3": 0.7333013415336609,
+          "top8": 0.8729286193847656
+        }
+      },
+      "color_centroid_variance_fraction": 0.9341358042612194,
+      "within_state_color_variance_fraction": 0.961914733940744,
+      "probes": {
+        "1": {
+          "default": {
+            "block_rmse_px": 57.16996626791964,
+            "angle_mae_deg": 40.922154467946285
+          },
+          "blue": {
+            "block_rmse_px": 57.19843781937579,
+            "angle_mae_deg": 40.91923977891036
+          },
+          "green": {
+            "block_rmse_px": 57.32442440920668,
+            "angle_mae_deg": 40.94693414337679
+          },
+          "redBlock": {
+            "block_rmse_px": 57.32397902074747,
+            "angle_mae_deg": 40.946907609204096
+          }
+        },
+        "2": {
+          "default": {
+            "block_rmse_px": 57.19412348708113,
+            "angle_mae_deg": 40.90874872169218
+          },
+          "blue": {
+            "block_rmse_px": 57.15770043920444,
+            "angle_mae_deg": 40.93008815787521
+          },
+          "green": {
+            "block_rmse_px": 57.32906397214164,
+            "angle_mae_deg": 40.94967699995619
+          },
+          "redBlock": {
+            "block_rmse_px": 57.328369059836334,
+            "angle_mae_deg": 40.94973298959243
+          }
+        },
+        "4": {
+          "default": {
+            "block_rmse_px": 54.91304549178584,
+            "angle_mae_deg": 33.05112917651858
+          },
+          "blue": {
+            "block_rmse_px": 55.031203954682894,
+            "angle_mae_deg": 33.47131052717076
+          },
+          "green": {
+            "block_rmse_px": 57.35049624407684,
+            "angle_mae_deg": 40.86937655876367
+          },
+          "redBlock": {
+            "block_rmse_px": 57.355797793270455,
+            "angle_mae_deg": 40.78580825924436
+          }
+        },
+        "8": {
+          "default": {
+            "block_rmse_px": 47.71497657712076,
+            "angle_mae_deg": 31.330391633604155
+          },
+          "blue": {
+            "block_rmse_px": 45.498556071632045,
+            "angle_mae_deg": 30.937497001595197
+          },
+          "green": {
+            "block_rmse_px": 57.31631042031096,
+            "angle_mae_deg": 40.810978284220354
+          },
+          "redBlock": {
+            "block_rmse_px": 56.956525165857414,
+            "angle_mae_deg": 40.762900698581284
+          }
+        },
+        "16": {
+          "default": {
+            "block_rmse_px": 41.289939833041245,
+            "angle_mae_deg": 28.83058859310477
+          },
+          "blue": {
+            "block_rmse_px": 42.584622975373954,
+            "angle_mae_deg": 28.950027319839606
+          },
+          "green": {
+            "block_rmse_px": 57.43247154684711,
+            "angle_mae_deg": 40.9517858830216
+          },
+          "redBlock": {
+            "block_rmse_px": 56.92256908381836,
+            "angle_mae_deg": 40.05981279209811
+          }
+        },
+        "32": {
+          "default": {
+            "block_rmse_px": 39.58220923200974,
+            "angle_mae_deg": 26.485631654404173
+          },
+          "blue": {
+            "block_rmse_px": 40.020735636857594,
+            "angle_mae_deg": 26.16300990409412
+          },
+          "green": {
+            "block_rmse_px": 57.078655119806015,
+            "angle_mae_deg": 40.79583374741293
+          },
+          "redBlock": {
+            "block_rmse_px": 57.41929127638521,
+            "angle_mae_deg": 43.604491329946796
+          }
+        },
+        "64": {
+          "default": {
+            "block_rmse_px": 33.615998954725264,
+            "angle_mae_deg": 25.196832093488823
+          },
+          "blue": {
+            "block_rmse_px": 35.097685061902375,
+            "angle_mae_deg": 25.638277616365023
+          },
+          "green": {
+            "block_rmse_px": 56.68660591753545,
+            "angle_mae_deg": 40.68021309676255
+          },
+          "redBlock": {
+            "block_rmse_px": 58.97075883587914,
+            "angle_mae_deg": 47.118328283298844
+          }
+        },
+        "128": {
+          "default": {
+            "block_rmse_px": 36.52385215576293,
+            "angle_mae_deg": 23.890709682310714
+          },
+          "blue": {
+            "block_rmse_px": 33.109306655583254,
+            "angle_mae_deg": 25.247572191814793
+          },
+          "green": {
+            "block_rmse_px": 51.0281106837389,
+            "angle_mae_deg": 39.937253333216844
+          },
+          "redBlock": {
+            "block_rmse_px": 54.5029989692699,
+            "angle_mae_deg": 99.67179222206684
+          }
+        },
+        "384": {
+          "default": {
+            "block_rmse_px": 61.72265956914475,
+            "angle_mae_deg": 26.908039571398522
+          },
+          "blue": {
+            "block_rmse_px": 67.84678325679573,
+            "angle_mae_deg": 28.014335494601166
+          },
+          "green": {
+            "block_rmse_px": 23.84438532545767,
+            "angle_mae_deg": 23.012450081315272
+          },
+          "redBlock": {
+            "block_rmse_px": 298.29880139912467,
+            "angle_mae_deg": 60.94240333289516
+          }
+        }
+      },
+      "default_train_spectrum": {
+        "erank": 1.4913358688354492,
+        "top2": 0.9917648434638977,
+        "top3": 0.9969042539596558,
+        "top8": 0.9988128542900085
+      }
+    },
+    "C0": {
+      "checkpoint_sha256": "223c9d2f65e9c2946e3b1cea0f0bb19eecaa5af75cf1d23b82fa291efaba1732",
+      "train_spectrum": {
+        "erank": 16.063173049133614,
+        "top2": 0.4427347972575746,
+        "top3": 0.5483485565679067,
+        "top8": 0.7953820067027474
+      },
+      "validation_spectra": {
+        "default": {
+          "erank": 11.688450813293457,
+          "top2": 0.48901087045669556,
+          "top3": 0.6092262268066406,
+          "top8": 0.8387539386749268
+        },
+        "blue": {
+          "erank": 11.694781303405762,
+          "top2": 0.48890256881713867,
+          "top3": 0.6093310117721558,
+          "top8": 0.8385343551635742
+        },
+        "green": {
+          "erank": 11.693765640258789,
+          "top2": 0.4889485239982605,
+          "top3": 0.6090822219848633,
+          "top8": 0.8386391997337341
+        },
+        "redBlock": {
+          "erank": 10.989882469177246,
+          "top2": 0.4931895136833191,
+          "top3": 0.6157019734382629,
+          "top8": 0.8601305484771729
+        }
+      },
+      "color_centroid_variance_fraction": 1.022574233232498e-06,
+      "within_state_color_variance_fraction": 7.646266228102783e-05,
+      "probes": {
+        "1": {
+          "default": {
+            "block_rmse_px": 47.62850918268288,
+            "angle_mae_deg": 42.836094452394555
+          },
+          "blue": {
+            "block_rmse_px": 47.616292708294075,
+            "angle_mae_deg": 42.82041070147781
+          },
+          "green": {
+            "block_rmse_px": 47.62393033534008,
+            "angle_mae_deg": 42.83564577240814
+          },
+          "redBlock": {
+            "block_rmse_px": 47.092479186778036,
+            "angle_mae_deg": 43.736033833006914
+          }
+        },
+        "2": {
+          "default": {
+            "block_rmse_px": 45.34754711611856,
+            "angle_mae_deg": 37.3986919510433
+          },
+          "blue": {
+            "block_rmse_px": 45.32458019673613,
+            "angle_mae_deg": 37.43265089581841
+          },
+          "green": {
+            "block_rmse_px": 45.340687231596405,
+            "angle_mae_deg": 37.417148700416355
+          },
+          "redBlock": {
+            "block_rmse_px": 44.67779107456036,
+            "angle_mae_deg": 40.98696256163738
+          }
+        },
+        "4": {
+          "default": {
+            "block_rmse_px": 36.44990242978318,
+            "angle_mae_deg": 15.002689712131497
+          },
+          "blue": {
+            "block_rmse_px": 36.42366440389856,
+            "angle_mae_deg": 14.931848641230987
+          },
+          "green": {
+            "block_rmse_px": 36.444847103039166,
+            "angle_mae_deg": 14.981055974865214
+          },
+          "redBlock": {
+            "block_rmse_px": 35.25105983001729,
+            "angle_mae_deg": 19.7291870737553
+          }
+        },
+        "8": {
+          "default": {
+            "block_rmse_px": 22.606808907753678,
+            "angle_mae_deg": 10.496041221077828
+          },
+          "blue": {
+            "block_rmse_px": 22.605351521540783,
+            "angle_mae_deg": 10.417995059062696
+          },
+          "green": {
+            "block_rmse_px": 22.588492975593628,
+            "angle_mae_deg": 10.42408149436219
+          },
+          "redBlock": {
+            "block_rmse_px": 23.305601956273424,
+            "angle_mae_deg": 12.357416084012362
+          }
+        },
+        "16": {
+          "default": {
+            "block_rmse_px": 17.819709021646783,
+            "angle_mae_deg": 6.984643851408971
+          },
+          "blue": {
+            "block_rmse_px": 17.745578134687722,
+            "angle_mae_deg": 6.929106382498201
+          },
+          "green": {
+            "block_rmse_px": 17.78819657521608,
+            "angle_mae_deg": 6.938936886936129
+          },
+          "redBlock": {
+            "block_rmse_px": 19.632895862721018,
+            "angle_mae_deg": 9.16494719596442
+          }
+        },
+        "32": {
+          "default": {
+            "block_rmse_px": 14.97548824665431,
+            "angle_mae_deg": 6.104212176418873
+          },
+          "blue": {
+            "block_rmse_px": 15.0315657941882,
+            "angle_mae_deg": 6.079807361435678
+          },
+          "green": {
+            "block_rmse_px": 14.933283461330742,
+            "angle_mae_deg": 6.093420123119484
+          },
+          "redBlock": {
+            "block_rmse_px": 24.020917186667695,
+            "angle_mae_deg": 7.833744686470525
+          }
+        },
+        "64": {
+          "default": {
+            "block_rmse_px": 13.529372929609993,
+            "angle_mae_deg": 5.1577780553744885
+          },
+          "blue": {
+            "block_rmse_px": 13.560780726417658,
+            "angle_mae_deg": 5.139458206769063
+          },
+          "green": {
+            "block_rmse_px": 13.506019010348766,
+            "angle_mae_deg": 5.151736140783087
+          },
+          "redBlock": {
+            "block_rmse_px": 18.954263045183506,
+            "angle_mae_deg": 7.915608330452502
+          }
+        },
+        "128": {
+          "default": {
+            "block_rmse_px": 11.263345016630108,
+            "angle_mae_deg": 4.49352984908338
+          },
+          "blue": {
+            "block_rmse_px": 11.293603168576903,
+            "angle_mae_deg": 4.50418307173425
+          },
+          "green": {
+            "block_rmse_px": 11.244818463845725,
+            "angle_mae_deg": 4.509053200285084
+          },
+          "redBlock": {
+            "block_rmse_px": 15.97809877744402,
+            "angle_mae_deg": 7.615383110015598
+          }
+        },
+        "384": {
+          "default": {
+            "block_rmse_px": 29.38951963441684,
+            "angle_mae_deg": 6.776559523063066
+          },
+          "blue": {
+            "block_rmse_px": 29.666512943566456,
+            "angle_mae_deg": 6.7559003813418155
+          },
+          "green": {
+            "block_rmse_px": 29.396699924537593,
+            "angle_mae_deg": 6.812079760146677
+          },
+          "redBlock": {
+            "block_rmse_px": 21.049700870080525,
+            "angle_mae_deg": 9.614406658265445
+          }
+        }
+      },
+      "default_train_spectrum": {
+        "erank": 16.066280364990234,
+        "top2": 0.4425097107887268,
+        "top3": 0.5481901168823242,
+        "top8": 0.795417308807373
+      }
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "protocol": {
+    "models": "Frozen epoch5, no adaptation, one training seed",
+    "samples": "256 train windows and 128 val windows per color, identical across models",
+    "color_baseline": "For each color compute mean next latent from TRAIN physical windows; val predictions use only color label, no state/action. Common diagnostic calibration colors default/blue/green for all models. D models never trained on blue/green; calibrating these diagnostic means does not retrain encoders. Red has no fitted mean and uses global train-color mean; not a red color-only oracle.",
+    "normalization": "MSE divided by mean coordinate variance of validation target in the same reported group, ddof0. Pooled-color and within-color denominators differ.1 equals a validation-mean oracle, not necessarily a train-mean predictor.",
+    "copy": "predicted next latent equals current observed latent at last history frame; bypass predictor; no recursive rollout; not the learned residual model",
+    "representation": "Mean visual token latent, not pixels; no proprio in MSE",
+    "limits": "Different model target geometries; scale normalization alone does not make physical difficulty equal. Paired colors and windows not independent samples."
+  },
+  "models": {
+    "S0": {
+      "pooled_default_blue_green": {
+        "target_variance": 1.1163464784622192,
+        "n": 384,
+        "predictor": {
+          "mse": 0.006896861828863621,
+          "over_target_variance": 0.006178065647113548,
+          "over_copy_error": 0.8922495385704945
+        },
+        "copy": {
+          "mse": 0.007729745469987392,
+          "over_target_variance": 0.00692414552212787,
+          "over_copy_error": 1.0
+        },
+        "color_mean": {
+          "mse": 0.04049667343497276,
+          "over_target_variance": 0.03627607935016503,
+          "over_copy_error": 5.239069461240463
+        }
+      },
+      "by_color": {
+        "default": {
+          "target_variance": 0.05670208856463432,
+          "n": 128,
+          "predictor": {
+            "mse": 0.010283876210451126,
+            "over_target_variance": 0.18136679742808073,
+            "over_copy_error": 0.8863470061161657
+          },
+          "copy": {
+            "mse": 0.01160253956913948,
+            "over_target_variance": 0.20462279014491372,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.06016361713409424,
+            "over_target_variance": 1.0610476378751754,
+            "over_copy_error": 5.185383490879692
+          }
+        },
+        "blue": {
+          "target_variance": 0.05746941268444061,
+          "n": 128,
+          "predictor": {
+            "mse": 0.01039306540042162,
+            "over_target_variance": 0.1808451646702744,
+            "over_copy_error": 0.8971104434090919
+          },
+          "copy": {
+            "mse": 0.011585045605897903,
+            "over_target_variance": 0.20158628850986088,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.06132228299975395,
+            "over_target_variance": 1.0670421035354773,
+            "over_copy_error": 5.293227587169359
+          }
+        },
+        "green": {
+          "target_variance": 3.790526761804358e-06,
+          "n": 128,
+          "predictor": {
+            "mse": 1.364365471090423e-05,
+            "over_target_variance": 3.599408622671116,
+            "over_copy_error": 8.250664410589073
+          },
+          "copy": {
+            "mse": 1.6536431530767004e-06,
+            "over_target_variance": 0.43625682048727626,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 4.1119260458799545e-06,
+            "over_target_variance": 1.0847901371688522,
+            "over_copy_error": 2.486586080091992
+          }
+        },
+        "redBlock": {
+          "target_variance": 7.864920007705223e-06,
+          "n": 128,
+          "predictor": {
+            "mse": 1.587508995726239e-05,
+            "over_target_variance": 2.018468076180005,
+            "over_copy_error": 4.0476093965657975
+          },
+          "copy": {
+            "mse": 3.922090400010347e-06,
+            "over_target_variance": 0.49868153727792464,
+            "over_copy_error": 1.0
+          },
+          "global_mean_no_red_calibration": {
+            "mse": 1.427133560180664,
+            "over_target_variance": 181455.5721841428,
+            "over_copy_error": 363870.6441281667
+          }
+        }
+      }
+    },
+    "C0": {
+      "pooled_default_blue_green": {
+        "target_variance": 1.0314292907714844,
+        "n": 384,
+        "predictor": {
+          "mse": 0.015549353323876858,
+          "over_target_variance": 0.015075539799966621,
+          "over_copy_error": 0.14777973224309077
+        },
+        "copy": {
+          "mse": 0.10521979629993439,
+          "over_target_variance": 0.10201358177566637,
+          "over_copy_error": 1.0
+        },
+        "color_mean": {
+          "mse": 1.0878472328186035,
+          "over_target_variance": 1.0546987976315079,
+          "over_copy_error": 10.338807630055086
+        }
+      },
+      "by_color": {
+        "default": {
+          "target_variance": 1.0311779975891113,
+          "n": 128,
+          "predictor": {
+            "mse": 0.015637733042240143,
+            "over_target_variance": 0.015164921166666744,
+            "over_copy_error": 0.14816198148960866
+          },
+          "copy": {
+            "mse": 0.10554484277963638,
+            "over_target_variance": 0.10235366059632738,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 1.0875853300094604,
+            "over_target_variance": 1.0547018386275009,
+            "over_copy_error": 10.304485765166131
+          }
+        },
+        "blue": {
+          "target_variance": 1.031603217124939,
+          "n": 128,
+          "predictor": {
+            "mse": 0.015565615147352219,
+            "over_target_variance": 0.015088761734122281,
+            "over_copy_error": 0.14806742726598077
+          },
+          "copy": {
+            "mse": 0.10512518137693405,
+            "over_target_variance": 0.10190466608849494,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 1.087998390197754,
+            "over_target_variance": 1.0546675040719506,
+            "over_copy_error": 10.349550659005818
+          }
+        },
+        "green": {
+          "target_variance": 1.0315028429031372,
+          "n": 128,
+          "predictor": {
+            "mse": 0.015444710850715637,
+            "over_target_variance": 0.014973018210252247,
+            "over_copy_error": 0.14710740540776834
+          },
+          "copy": {
+            "mse": 0.10498934984207153,
+            "over_target_variance": 0.10178289915962016,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 1.0879576206207275,
+            "over_target_variance": 1.0547306079726353,
+            "over_copy_error": 10.362552223223304
+          }
+        },
+        "redBlock": {
+          "target_variance": 0.9724433422088623,
+          "n": 128,
+          "predictor": {
+            "mse": 0.04558156058192253,
+            "over_target_variance": 0.046873230144582015,
+            "over_copy_error": 0.4343550174069208
+          },
+          "copy": {
+            "mse": 0.10494079440832138,
+            "over_target_variance": 0.10791455898083788,
+            "over_copy_error": 1.0
+          },
+          "global_mean_no_red_calibration": {
+            "mse": 1.0514822006225586,
+            "over_target_variance": 1.0812786256875007,
+            "over_copy_error": 10.019765969478694
+          }
+        }
+      }
+    },
+    "C7": {
+      "pooled_default_blue_green": {
+        "target_variance": 0.8574147820472717,
+        "n": 384,
+        "predictor": {
+          "mse": 0.004522969014942646,
+          "over_target_variance": 0.0052751236736822225,
+          "over_copy_error": 0.02911812946589813
+        },
+        "copy": {
+          "mse": 0.15533171594142914,
+          "over_target_variance": 0.18116286212204033,
+          "over_copy_error": 1.0
+        },
+        "color_mean": {
+          "mse": 0.8762209415435791,
+          "over_target_variance": 1.0219335610839404,
+          "over_copy_error": 5.64096608495573
+        }
+      },
+      "by_color": {
+        "default": {
+          "target_variance": 0.8574373722076416,
+          "n": 128,
+          "predictor": {
+            "mse": 0.004512713756412268,
+            "over_target_variance": 0.005263024335868865,
+            "over_copy_error": 0.029043122492174434
+          },
+          "copy": {
+            "mse": 0.1553797721862793,
+            "over_target_variance": 0.1812141355423119,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.8762513995170593,
+            "over_target_variance": 1.0219421591818156,
+            "over_copy_error": 5.639417455616762
+          }
+        },
+        "blue": {
+          "target_variance": 0.8573644757270813,
+          "n": 128,
+          "predictor": {
+            "mse": 0.0045236945152282715,
+            "over_target_variance": 0.00527627939260253,
+            "over_copy_error": 0.029114583118547987
+          },
+          "copy": {
+            "mse": 0.15537555515766144,
+            "over_target_variance": 0.18122462448178345,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.8761840462684631,
+            "over_target_variance": 1.0219504902222851,
+            "over_copy_error": 5.639137027567745
+          }
+        },
+        "green": {
+          "target_variance": 0.8574409484863281,
+          "n": 128,
+          "predictor": {
+            "mse": 0.004532497376203537,
+            "over_target_variance": 0.005286075250085642,
+            "over_copy_error": 0.029196744509101966
+          },
+          "copy": {
+            "mse": 0.15523982048034668,
+            "over_target_variance": 0.1810501594942453,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.8762271404266357,
+            "over_target_variance": 1.021909604356395,
+            "over_copy_error": 5.644345231238952
+          }
+        },
+        "redBlock": {
+          "target_variance": 0.8603456616401672,
+          "n": 128,
+          "predictor": {
+            "mse": 0.009711774997413158,
+            "over_target_variance": 0.011288224524662079,
+            "over_copy_error": 0.058430102172366355
+          },
+          "copy": {
+            "mse": 0.16621184349060059,
+            "over_target_variance": 0.19319193540621046,
+            "over_copy_error": 1.0
+          },
+          "global_mean_no_red_calibration": {
+            "mse": 0.8761541247367859,
+            "over_target_variance": 1.0183745485116777,
+            "over_copy_error": 5.271309831698805
+          }
+        }
+      }
+    },
+    "D0": {
+      "pooled_default_blue_green": {
+        "target_variance": 1.0185519456863403,
+        "n": 384,
+        "predictor": {
+          "mse": 0.1533525586128235,
+          "over_target_variance": 0.15055938900542623,
+          "over_copy_error": 1.5825903491249194
+        },
+        "copy": {
+          "mse": 0.09689971804618835,
+          "over_target_variance": 0.09513478272420707,
+          "over_copy_error": 1.0
+        },
+        "color_mean": {
+          "mse": 0.6870867013931274,
+          "over_target_variance": 0.674572076861668,
+          "over_copy_error": 7.090698665042758
+        }
+      },
+      "by_color": {
+        "default": {
+          "target_variance": 1.0277363061904907,
+          "n": 128,
+          "predictor": {
+            "mse": 0.02144140563905239,
+            "over_target_variance": 0.020862750016615868,
+            "over_copy_error": 0.17437957093834544
+          },
+          "copy": {
+            "mse": 0.122958242893219,
+            "over_target_variance": 0.1196398746960572,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 1.0804224014282227,
+            "over_target_variance": 1.0512642152664855,
+            "over_copy_error": 8.786905017555409
+          }
+        },
+        "blue": {
+          "target_variance": 0.12532049417495728,
+          "n": 128,
+          "predictor": {
+            "mse": 0.31664103269577026,
+            "over_target_variance": 2.5266500485843477,
+            "over_copy_error": 8.129576359082286
+          },
+          "copy": {
+            "mse": 0.03894926607608795,
+            "over_target_variance": 0.31079725892009097,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.13085591793060303,
+            "over_target_variance": 1.044170139864896,
+            "over_copy_error": 3.3596504148492583
+          }
+        },
+        "green": {
+          "target_variance": 0.8021771311759949,
+          "n": 128,
+          "predictor": {
+            "mse": 0.12197528034448624,
+            "over_target_variance": 0.15205529502651116,
+            "over_copy_error": 0.947074479747395
+          },
+          "copy": {
+            "mse": 0.12879164516925812,
+            "over_target_variance": 0.16055262630143677,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.8499816060066223,
+            "over_target_variance": 1.0595934151856783,
+            "over_copy_error": 6.599664169904621
+          }
+        },
+        "redBlock": {
+          "target_variance": 0.5942804217338562,
+          "n": 128,
+          "predictor": {
+            "mse": 0.2716558873653412,
+            "over_target_variance": 0.4571173429755021,
+            "over_copy_error": 3.7774739446140253
+          },
+          "copy": {
+            "mse": 0.07191469520330429,
+            "over_target_variance": 0.12101138212409548,
+            "over_copy_error": 1.0
+          },
+          "global_mean_no_red_calibration": {
+            "mse": 1.1259275674819946,
+            "over_target_variance": 1.894606529686809,
+            "over_copy_error": 15.656432448180093
+          }
+        }
+      }
+    },
+    "D7": {
+      "pooled_default_blue_green": {
+        "target_variance": 0.6408802270889282,
+        "n": 384,
+        "predictor": {
+          "mse": 0.03964638710021973,
+          "over_target_variance": 0.061862397097669254,
+          "over_copy_error": 0.42230102620477555
+        },
+        "copy": {
+          "mse": 0.09388181567192078,
+          "over_target_variance": 0.14648886282287155,
+          "over_copy_error": 1.0
+        },
+        "color_mean": {
+          "mse": 0.476345419883728,
+          "over_target_variance": 0.7432674620770139,
+          "over_copy_error": 5.0738837598578606
+        }
+      },
+      "by_color": {
+        "default": {
+          "target_variance": 0.8558943867683411,
+          "n": 128,
+          "predictor": {
+            "mse": 0.0042884512804448605,
+            "over_target_variance": 0.005010491185293385,
+            "over_copy_error": 0.026132466796079057
+          },
+          "copy": {
+            "mse": 0.16410434246063232,
+            "over_target_variance": 0.1917343366162878,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.8758174777030945,
+            "over_target_variance": 1.0232775109204517,
+            "over_copy_error": 5.336954918869365
+          }
+        },
+        "blue": {
+          "target_variance": 0.1075376495718956,
+          "n": 128,
+          "predictor": {
+            "mse": 0.03847672417759895,
+            "over_target_variance": 0.357797704625066,
+            "over_copy_error": 3.8373292366222196
+          },
+          "copy": {
+            "mse": 0.010026954114437103,
+            "over_target_variance": 0.0932413359819015,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.1166456863284111,
+            "over_target_variance": 1.084696260265817,
+            "over_copy_error": 11.633212339174985
+          }
+        },
+        "green": {
+          "target_variance": 0.42085495591163635,
+          "n": 128,
+          "predictor": {
+            "mse": 0.07617398351430893,
+            "over_target_variance": 0.18099818582224939,
+            "over_copy_error": 0.7085021303436428
+          },
+          "copy": {
+            "mse": 0.10751412063837051,
+            "over_target_variance": 0.25546597260682946,
+            "over_copy_error": 1.0
+          },
+          "color_mean": {
+            "mse": 0.4365732967853546,
+            "over_target_variance": 1.0373485939821474,
+            "over_copy_error": 4.060613565857012
+          }
+        },
+        "redBlock": {
+          "target_variance": 0.38921117782592773,
+          "n": 128,
+          "predictor": {
+            "mse": 0.23782044649124146,
+            "over_target_variance": 0.6110319025770764,
+            "over_copy_error": 4.381904743666277
+          },
+          "copy": {
+            "mse": 0.05427330359816551,
+            "over_target_variance": 0.1394443600035529,
+            "over_copy_error": 1.0
+          },
+          "global_mean_no_red_calibration": {
+            "mse": 0.8050227761268616,
+            "over_target_variance": 2.0683444412454746,
+            "over_copy_error": 14.832757963052615
+          }
+        }
+      }
+    }
+  }
+}

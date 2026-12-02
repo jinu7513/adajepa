@@ -1,0 +1,95 @@
+{
+  "S0": {
+    "2": {
+      "default": {
+        "block_rmse_px": 57.19410466281625,
+        "angle_mae_deg": 40.90874093193231
+      },
+      "redBlock": {
+        "block_rmse_px": 57.32842010740653,
+        "angle_mae_deg": 40.94974367109724
+      }
+    },
+    "8": {
+      "default": {
+        "block_rmse_px": 47.50956697827935,
+        "angle_mae_deg": 31.3648212425519
+      },
+      "redBlock": {
+        "block_rmse_px": 56.96524230198393,
+        "angle_mae_deg": 40.764983462264844
+      }
+    },
+    "32": {
+      "default": {
+        "block_rmse_px": 38.959563194435155,
+        "angle_mae_deg": 26.197503563699765
+      },
+      "redBlock": {
+        "block_rmse_px": 57.08558601999595,
+        "angle_mae_deg": 41.94995489947031
+      }
+    },
+    "384": {
+      "default": {
+        "block_rmse_px": 35.381151193938216,
+        "angle_mae_deg": 24.346118185679973
+      },
+      "redBlock": {
+        "block_rmse_px": 56.1233714166794,
+        "angle_mae_deg": 42.74336188829798
+      }
+    },
+    "mean_baseline": {
+      "block_rmse_px": 57.26420593261719,
+      "angle_mae_deg": 40.92895920500678
+    }
+  },
+  "C0": {
+    "2": {
+      "default": {
+        "block_rmse_px": 45.349103402251366,
+        "angle_mae_deg": 37.3972591040923
+      },
+      "redBlock": {
+        "block_rmse_px": 44.678681516211874,
+        "angle_mae_deg": 40.987175826082094
+      }
+    },
+    "8": {
+      "default": {
+        "block_rmse_px": 22.60860847360224,
+        "angle_mae_deg": 10.495440667612225
+      },
+      "redBlock": {
+        "block_rmse_px": 23.309000772811736,
+        "angle_mae_deg": 12.355505373600396
+      }
+    },
+    "32": {
+      "default": {
+        "block_rmse_px": 14.977751078455992,
+        "angle_mae_deg": 6.104865473615911
+      },
+      "redBlock": {
+        "block_rmse_px": 24.024726391967185,
+        "angle_mae_deg": 7.834085624952444
+      }
+    },
+    "384": {
+      "default": {
+        "block_rmse_px": 18.803129791725436,
+        "angle_mae_deg": 6.103259563069187
+      },
+      "redBlock": {
+        "block_rmse_px": 18.437391781035576,
+        "angle_mae_deg": 7.484992991453538
+      }
+    },
+    "mean_baseline": {
+      "block_rmse_px": 57.26420593261719,
+      "angle_mae_deg": 40.92895920500678
+    }
+  },
+  "protocol": "Sensitivity check: common RMS scale preserves spectrum, ridge alpha1, all train colors, no red/validation fitting. Original readouts use per-PC standardization."
+}
