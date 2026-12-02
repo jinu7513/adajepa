@@ -1,0 +1,690 @@
+[
+  {
+    "model": "D0",
+    "seed": 1,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "D0",
+      "appearance": "default_only",
+      "forward": "direct",
+      "inverse": false,
+      "sigreg": false,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.0,
+      "sigreg_weight": 0.0,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/D0",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=1",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=default_only",
+      "training.factorial_inverse_weight=0.0",
+      "training.factorial_sigreg_weight=0.0",
+      "model.forward_mode=direct",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-D0-seed1",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/D0"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "D0",
+    "seed": 2,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "D0",
+      "appearance": "default_only",
+      "forward": "direct",
+      "inverse": false,
+      "sigreg": false,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.0,
+      "sigreg_weight": 0.0,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/D0",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=2",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=default_only",
+      "training.factorial_inverse_weight=0.0",
+      "training.factorial_sigreg_weight=0.0",
+      "model.forward_mode=direct",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-D0-seed2",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/D0"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "D7",
+    "seed": 1,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "D7",
+      "appearance": "default_only",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/D7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=1",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=default_only",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-D7-seed1",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/D7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "D7",
+    "seed": 2,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "D7",
+      "appearance": "default_only",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/D7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=2",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=default_only",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-D7-seed2",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/D7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "S7",
+    "seed": 1,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "S7",
+      "appearance": "same_window_random",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/S7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=1",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=same_window_random",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-S7-seed1",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/S7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "S7",
+    "seed": 2,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "S7",
+      "appearance": "same_window_random",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/S7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=2",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=same_window_random",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-S7-seed2",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/S7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "C7",
+    "seed": 1,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "C7",
+      "appearance": "cross_window",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/C7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=1",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=cross_window_random",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-C7-seed1",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed1/C7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  },
+  {
+    "model": "C7",
+    "seed": 2,
+    "state": "requires_explicit_compute_approval",
+    "row": {
+      "id": "C7",
+      "appearance": "cross_window",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/C7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    "training_argv": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "train.py",
+      "--config-name",
+      "train",
+      "env=pusht_cross_color",
+      "encoder=scratch_resnet_gem",
+      "predictor=vit",
+      "+experiment/factorial16=base",
+      "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "training.seed=2",
+      "training.epochs=5",
+      "training.checkpoint_epochs=[3,5]",
+      "training.color_pair_mode=cross_window_random",
+      "training.factorial_inverse_weight=0.1",
+      "training.factorial_sigreg_weight=0.01",
+      "model.forward_mode=residual",
+      "env.dataset.validation_color_domain=null",
+      "+wandb_project=adajepa_factorial16",
+      "+wandb_run_name=factorial16-C7-seed2",
+      "hydra.run.dir=/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_joint_replications/seed2/C7"
+    ],
+    "run_cwd": "/home/jinwoo/adajepa-two-track",
+    "admission": "Do not execute argv without shared GPU admission/reservation locks and no compute PID; re-audit deferred seed1 runs first."
+  }
+]

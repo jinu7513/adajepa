@@ -9,6 +9,10 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 - Compare D7/S7/C7 for appearance-dependent state geometry, physical/action information, and prediction quality. PCA is descriptive; high rank or invariance alone is insufficient.
 - The user authorizes measured lightweight evaluation concurrency as well as long training. CEM showed high load; use exclusive priority S7 OFF execution, not blind co-location. Registered budgets: Medium D/S/C0,7 seed0 ×20epochs; frozen C6/C7×Direct/Residual,3predictor initialization seeds ×10,000updates. Inspect the live queue before restarting; older "unlaunched" notes are historical.
 
+## Paper B continuation
+
+See [verified Paper B status](../research/paper_b_predictor_compatible/STATUS.md), [charter](../research/paper_b_predictor_compatible/RESEARCH_CHARTER.md), and [next checks](../research/paper_b_predictor_compatible/NEXT_DECISIVE_CHECKS.md). S6 is bounded and ready but GPU-blocked; Medium completion must be verified live; new joint seed sweeps require explicit approval.
+
 ## Read only what answers the task
 
 |Task|Start here|Open more only if needed|

@@ -1,0 +1,18 @@
+{
+  "s6_tests_passed": 5,
+  "new_training_launched": false,
+  "s6_admission_test": "blocked safely by existing GPU0 shared-evaluation lease",
+  "medium_final_checkpoints_available": 0,
+  "fresh_predictor_completed_fits": 12,
+  "source_hashes": {
+    "scripts/paper_b_s6.py": "b3f9791c641d046b6f354dcb5b8b23b65361af7bc112d9f73057c3276c5fa1f5",
+    "scripts/paper_b_frozen_summary.py": "a9fffcf0f402d223d1e66e717c99845e23dc2c801baaa0ac57ddedf98dd9692b",
+    "scripts/paper_b_audit.py": "6b36d115c3276b1c5c564cb79356b18f8ba9f03a5f9e6770f6b8732716111299",
+    "scripts/paper_b_prepare_jobs.py": "9c31b2cf38f0f6e79ac37d710b6cbdc7d9fed8f6f4ea54a12e20d420a985921f"
+  },
+  "limitations": [
+    "S6 end-to-end training resume untested until checkpoint exists",
+    "Medium evaluation templates not executed",
+    "New pooled-color probes unrun"
+  ]
+}

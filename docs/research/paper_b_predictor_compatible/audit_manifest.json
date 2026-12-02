@@ -1,0 +1,1180 @@
+{
+  "time": "2026-12-02T18:14:52.945086-05:00",
+  "machine": "IESuper4",
+  "base_commit": "b382b044e1288e3da70497e12dae257bce391282",
+  "models": [
+    {
+      "environment": "PushT",
+      "model": "D0",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D0/checkpoints/model_5.pth",
+      "sha256": "37a2956303536e5fcba207b44dc600ac6f8b522678e29e49c62e338a07792d51",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "D0",
+        "appearance": "default_only",
+        "forward": "direct",
+        "inverse": false,
+        "sigreg": false,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.0,
+        "sigreg_weight": 0.0,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D0",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "D6",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth",
+      "sha256": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "D6",
+        "appearance": "default_only",
+        "forward": "direct",
+        "inverse": true,
+        "sigreg": true,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.1,
+        "sigreg_weight": 0.01,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "D7",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth",
+      "sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "D7",
+        "appearance": "default_only",
+        "forward": "residual",
+        "inverse": true,
+        "sigreg": true,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.1,
+        "sigreg_weight": 0.01,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "C0",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C0/checkpoints/model_5.pth",
+      "sha256": "223c9d2f65e9c2946e3b1cea0f0bb19eecaa5af75cf1d23b82fa291efaba1732",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "C0",
+        "appearance": "cross_window",
+        "forward": "direct",
+        "inverse": false,
+        "sigreg": false,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.0,
+        "sigreg_weight": 0.0,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C0",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "C6",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth",
+      "sha256": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "C6",
+        "appearance": "cross_window",
+        "forward": "direct",
+        "inverse": true,
+        "sigreg": true,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.1,
+        "sigreg_weight": 0.01,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "C7",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth",
+      "sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "C7",
+        "appearance": "cross_window",
+        "forward": "residual",
+        "inverse": true,
+        "sigreg": true,
+        "seed": 0,
+        "epochs": 10,
+        "checkpoint_epochs": [
+          3,
+          5,
+          10
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.1,
+        "sigreg_weight": 0.01,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "S0",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S0/checkpoints/model_5.pth",
+      "sha256": "f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f984633d80af373225",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "S0",
+        "appearance": "same_window_random",
+        "forward": "direct",
+        "inverse": false,
+        "sigreg": false,
+        "seed": 0,
+        "epochs": 5,
+        "checkpoint_epochs": [
+          3,
+          5
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.0,
+        "sigreg_weight": 0.0,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S0",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "S7",
+      "state": "checkpoint_available",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth",
+      "sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+      "epoch": 5,
+      "seed": 0,
+      "protocol": {
+        "id": "S7",
+        "appearance": "same_window_random",
+        "forward": "residual",
+        "inverse": true,
+        "sigreg": true,
+        "seed": 0,
+        "epochs": 5,
+        "checkpoint_epochs": [
+          3,
+          5
+        ],
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+        "split_sha256": {
+          "train": {
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+          },
+          "val": {
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+          }
+        },
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "frameskip": 5,
+        "num_hist": 3,
+        "num_pred": 1,
+        "batch_size": 32,
+        "encoder_lr": 1e-05,
+        "predictor_lr": 0.0005,
+        "action_encoder_lr": 0.0005,
+        "inverse_weight": 0.1,
+        "sigreg_weight": 0.01,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7",
+        "evaluation_seed": 100,
+        "evaluation_episodes_per_color": 50
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "D0",
+      "state": "running",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": true,
+      "status": {
+        "state": "running",
+        "gpu": 1,
+        "job": "medium_D0",
+        "started": 1796236352.6832137,
+        "pid": 4059021,
+        "command": [
+          "bash",
+          "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+          "train.py",
+          "--config-name",
+          "train",
+          "env=medium_color",
+          "encoder=scratch_resnet_gem",
+          "predictor=vit",
+          "+experiment/factorial16=base",
+          "training.seed=0",
+          "training.epochs=20",
+          "training.checkpoint_epochs=[5,10,15,20]",
+          "training.initial_checkpoint=null",
+          "training.color_pair_mode=default_only",
+          "training.factorial_inverse_weight=0",
+          "training.factorial_sigreg_weight=0",
+          "model.forward_mode=direct",
+          "+wandb_project=adajepa_medium_factorial",
+          "+wandb_run_name=medium-D0-seed0",
+          "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0"
+        ],
+        "child_pid": 4059033,
+        "updated": 1796253290.9487846
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "D7",
+      "state": "running",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": true,
+      "status": {
+        "state": "running",
+        "gpu": 0,
+        "job": "medium_D7",
+        "started": 1796238635.706637,
+        "pid": 90818,
+        "command": [
+          "bash",
+          "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+          "train.py",
+          "--config-name",
+          "train",
+          "env=medium_color",
+          "encoder=scratch_resnet_gem",
+          "predictor=vit",
+          "+experiment/factorial16=base",
+          "training.seed=0",
+          "training.epochs=20",
+          "training.checkpoint_epochs=[5,10,15,20]",
+          "training.initial_checkpoint=null",
+          "training.color_pair_mode=default_only",
+          "training.factorial_inverse_weight=0.1",
+          "training.factorial_sigreg_weight=0.01",
+          "model.forward_mode=residual",
+          "+wandb_project=adajepa_medium_factorial",
+          "+wandb_run_name=medium-D7-seed0",
+          "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7"
+        ],
+        "child_pid": 95909,
+        "updated": 1796253291.667454
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "S0",
+      "state": "queued",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": false,
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "S7",
+      "state": "running",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": true,
+      "status": {
+        "state": "running",
+        "gpu": 2,
+        "job": "medium_S7",
+        "started": 1796242803.4537547,
+        "pid": 4059796,
+        "command": [
+          "bash",
+          "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+          "train.py",
+          "--config-name",
+          "train",
+          "env=medium_color",
+          "encoder=scratch_resnet_gem",
+          "predictor=vit",
+          "+experiment/factorial16=base",
+          "training.seed=0",
+          "training.epochs=20",
+          "training.checkpoint_epochs=[5,10,15,20]",
+          "training.initial_checkpoint=null",
+          "training.color_pair_mode=same_window_random",
+          "training.factorial_inverse_weight=0.1",
+          "training.factorial_sigreg_weight=0.01",
+          "model.forward_mode=residual",
+          "+wandb_project=adajepa_medium_factorial",
+          "+wandb_run_name=medium-S7-seed0",
+          "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7"
+        ],
+        "child_pid": 105686,
+        "updated": 1796253284.793374
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "C0",
+      "state": "queued",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": false,
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "environment": "Medium",
+      "model": "C7",
+      "state": "queued",
+      "seed": 0,
+      "planned_epochs": 20,
+      "stable_checkpoints": [],
+      "latest_mutable_checkpoint_exists": false,
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "environment": "PushT",
+      "model": "S6",
+      "state": "ready_waiting_for_idle_gpu",
+      "existing_checkpoint_search": [],
+      "manifest": {
+        "action_encoder_lr": 0.0005,
+        "appearance": "same_window_random",
+        "batch_size": 32,
+        "checkpoint_epochs": [
+          3,
+          5
+        ],
+        "colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+        "encoder_lr": 1e-05,
+        "epochs": 5,
+        "evaluation_episodes_per_color": 50,
+        "evaluation_seed": 100,
+        "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+        "forward": "direct",
+        "frameskip": 5,
+        "id": "S6",
+        "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+        "inverse": true,
+        "inverse_weight": 0.1,
+        "num_hist": 3,
+        "num_pred": 1,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_s6_seed0/S6",
+        "predictor_lr": 0.0005,
+        "seed": 0,
+        "selection_colors": [
+          "default",
+          "blue",
+          "green"
+        ],
+        "sigreg": true,
+        "sigreg_weight": 0.01,
+        "split_sha256": {
+          "train": {
+            "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+            "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1",
+            "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e"
+          },
+          "val": {
+            "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+            "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+            "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0"
+          }
+        },
+        "test_colors": [
+          "default",
+          "redBlock"
+        ],
+        "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+        "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val"
+      }
+    }
+  ],
+  "sources": {
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/manifest.json": "74964fd52375d92dd6ec924bd3da92b1825b51c2f03c6d52d5de8ec900fbc74c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/manifest.json": "6eaf6f1d87d7e2fce727e5fbfbece5106496c282a05b641efdb1f7feb4b1eb85",
+    "/home/jinwoo/adajepa-visual-robustness/long_training_20261202/medium_jobs.json": "459527be1e89bdeda0bec3eef65e9fdea535fe124e60eb14adc6497e64c9ceba",
+    "/home/jinwoo/adajepa-visual-robustness/long_training_20261202/separation_jobs.json": "31aca92e04abb8a27b72048ce843de04dbbe10f05421a6ce1ed83268b66158b1",
+    "/home/jinwoo/adajepa-visual-robustness/long_training_20261202/dashboard.json": "774bdb0269df245ddabea610e131800e30a159d44d6b693f0c9065073b91e985",
+    "/home/jinwoo/adajepa-point-maze/preparation/READY.json": "6166d5e8232340ed5a75877a5083d74b1480c06a4d72ee0f9a54672f8c8d70be",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed1/complete.json": "d0a8e2a04d93573e05ca5db1476c5105e92f1c33e77ad0f8e39ca4a4e276f162",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed1/metrics.json": "9efe26d7df036ecbcb6f3b6e63083762ea8d5b391b28277e494e91deadedd0f9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed2/complete.json": "6a2540681b585149b38ad197439da335e3dffcde0a394080d8f14d513fe258cb",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed2/metrics.json": "5db6485a53dc8074f70f161525dabe15686fa537d48818bb7dc9b721585ad255",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed0/complete.json": "05a47198f9e049d4a5c956a0572334e7725789966a40b82993be9163e690372c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed0/metrics.json": "154cf3c0de23f1c1eca0c1afe3e86759738e6cb2d8b6d7a82c97771e94c721b8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed2/complete.json": "edf7ca5021378cbe9a380364760856bcf75d43302641227fb87cb584f1b438b9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed2/metrics.json": "955dde8f8d5bfde4052ad72d83b71fe2c0f0d928f016f532105edb1ae55fbcac",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed0/complete.json": "3c1d684309dc8552e2a6dd37f6d302a2600dfd34cdf712245257a9701e927873",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed0/metrics.json": "35a9b61e22d733d412c086349dd85d363873cf2ef5b8c0622adadc0cc0db12d1",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed2/complete.json": "c901ec1df301dc859cc0a59b3c930bdd29be028facbe84d4a1ea51833b7be621",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed2/metrics.json": "ddc766922f9a9c51ecf37e988ca4517caa18fb6221c39cf31e5973e7a723e473",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed1/complete.json": "6f420e03ebb5a6ccc6b77a3702ec60b4f69c2fac30513661c8178883f074d55e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed1/metrics.json": "242e396951311783ac20cddb2bd516fe1561b386753abb07d17e37787c3c3eab",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed1/complete.json": "270b27ae620e19c9e88e886434e2f9f4085ce5a9ff5cd992b7695ccd21eac196",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed1/metrics.json": "cf614b24a605dcea250f12584a7d20ccd8eb9cf8da20d0c7a0a433a44e5e20da",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed2/complete.json": "92f834e47fe2948cdbe0f0c5e362c9ddf700c6780ffb4d55ffa91e56563c60ff",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed2/metrics.json": "7fa9e07fb6fb2cf8f8b4f37bdb5e3d22223e7ac91449244f335bd7281b827ce9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed1/complete.json": "be19ce7b97541d17855530455ded1e70a34e0819ddc9d5c4447695b58ef8aafd",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed1/metrics.json": "41491a5d97b55a15f785b0dafef8f51acae17a70195ff0aed086825fd2c55471",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed0/complete.json": "eb1c37c1f835fafb0e07603718059b772783d6a340b2aabeb1b237a4bb61c4d6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed0/metrics.json": "bb61a0b7b27170bc78da68912e88bddcfa8e1f017fc82e5e2a8c9d27581dc4ac",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed0/complete.json": "ff1823eb606280f86990295f78b56fe8739e04c6ce6bacef63b2429f13874ebb",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed0/metrics.json": "e633eeb17eb661c643ae3dfc3c0944fcfd898f002278d3bb751e496796bbbb0a"
+  },
+  "frozen_final_metrics": [
+    {
+      "fit": "C7_residual_seed1",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.011058858595788479,
+      "visual_over_copy": 0.07038748746768343,
+      "visual_over_target_variance": 0.012839628729214401,
+      "proprio_mse": 0.0026966738514602184,
+      "shuffled_visual_over_copy": 1.6886450454350121,
+      "action_output_change_over_copy": 1.6396284772169574,
+      "agent_xy_rmse_px": 7.318601254394382,
+      "block_xy_rmse_px": 7.925586551361746,
+      "block_angle_mae_deg": 2.898106601485339
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.016985679045319557,
+      "visual_over_copy": 0.10054051270924264,
+      "visual_over_target_variance": 0.01969010755087173,
+      "proprio_mse": 0.0027822258416563272,
+      "shuffled_visual_over_copy": 1.6607346430444145,
+      "action_output_change_over_copy": 1.547481899852835,
+      "agent_xy_rmse_px": 16.352171869933265,
+      "block_xy_rmse_px": 14.161040638242985,
+      "block_angle_mae_deg": 6.483651940498982
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.012436547316610813,
+      "visual_over_copy": 0.0791562086454893,
+      "visual_over_target_variance": 0.014439161947454622,
+      "proprio_mse": 0.0021689732093364,
+      "shuffled_visual_over_copy": 1.6490537846102251,
+      "action_output_change_over_copy": 1.587193862216456,
+      "agent_xy_rmse_px": 10.285706828838556,
+      "block_xy_rmse_px": 9.190311415647255,
+      "block_angle_mae_deg": 3.486668918023841
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.02430419810116291,
+      "visual_over_copy": 0.14385980869874307,
+      "visual_over_target_variance": 0.028173867719551448,
+      "proprio_mse": 0.003047949867323041,
+      "shuffled_visual_over_copy": 1.6819353982296983,
+      "action_output_change_over_copy": 1.51862574271573,
+      "agent_xy_rmse_px": 13.714190659418003,
+      "block_xy_rmse_px": 12.20675870557135,
+      "block_angle_mae_deg": 5.1771146044706
+    },
+    {
+      "fit": "C6_direct_seed0",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.11285600066184998,
+      "visual_over_copy": 0.3708418217929291,
+      "visual_over_target_variance": 0.11792837372705542,
+      "proprio_mse": 0.006276726722717285,
+      "shuffled_visual_over_copy": 1.077851909427226,
+      "action_output_change_over_copy": 0.7242870305999767,
+      "agent_xy_rmse_px": 15.567789523058202,
+      "block_xy_rmse_px": 15.480322078492364,
+      "block_angle_mae_deg": 4.6526212306037
+    },
+    {
+      "fit": "C6_direct_seed0",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.20287930965423584,
+      "visual_over_copy": 0.6877099687386192,
+      "visual_over_target_variance": 0.2203858265447808,
+      "proprio_mse": 0.009851207956671715,
+      "shuffled_visual_over_copy": 1.4378934001562818,
+      "action_output_change_over_copy": 0.8863611176915979,
+      "agent_xy_rmse_px": 23.551619213391618,
+      "block_xy_rmse_px": 22.15491300123305,
+      "block_angle_mae_deg": 6.2470109922785335
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.13127602636814117,
+      "visual_over_copy": 0.43136953720312754,
+      "visual_over_target_variance": 0.13717629730058487,
+      "proprio_mse": 0.008218223229050636,
+      "shuffled_visual_over_copy": 1.0439871543732488,
+      "action_output_change_over_copy": 0.663392813511705,
+      "agent_xy_rmse_px": 13.984628930781223,
+      "block_xy_rmse_px": 16.83945319211553,
+      "block_angle_mae_deg": 5.197169279033873
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.1719394475221634,
+      "visual_over_copy": 0.5828315971792526,
+      "visual_over_target_variance": 0.18677615436687675,
+      "proprio_mse": 0.00896725244820118,
+      "shuffled_visual_over_copy": 1.183726403062191,
+      "action_output_change_over_copy": 0.7041745990294779,
+      "agent_xy_rmse_px": 23.33156975439928,
+      "block_xy_rmse_px": 27.26664227319458,
+      "block_angle_mae_deg": 9.081297008385858
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.1313329041004181,
+      "visual_over_copy": 0.4315564359212579,
+      "visual_over_target_variance": 0.13723573143283627,
+      "proprio_mse": 0.00821786466985941,
+      "shuffled_visual_over_copy": 1.0486569292614059,
+      "action_output_change_over_copy": 0.6777843085966653,
+      "agent_xy_rmse_px": 14.848625134806193,
+      "block_xy_rmse_px": 16.583847194523912,
+      "block_angle_mae_deg": 5.696339198836728
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.17261932790279388,
+      "visual_over_copy": 0.5851362211259047,
+      "visual_over_target_variance": 0.18751470183084534,
+      "proprio_mse": 0.009337136521935463,
+      "shuffled_visual_over_copy": 1.1911444776864255,
+      "action_output_change_over_copy": 0.7152741318514021,
+      "agent_xy_rmse_px": 23.426418708367247,
+      "block_xy_rmse_px": 28.15486928034706,
+      "block_angle_mae_deg": 9.359778578796034
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.010922362096607685,
+      "visual_over_copy": 0.06951871375634132,
+      "visual_over_target_variance": 0.012681152666143449,
+      "proprio_mse": 0.002401291625574231,
+      "shuffled_visual_over_copy": 1.6572711715889077,
+      "action_output_change_over_copy": 1.573106167915164,
+      "agent_xy_rmse_px": 7.191416751724695,
+      "block_xy_rmse_px": 7.731004877916517,
+      "block_angle_mae_deg": 2.7046755388566726
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.016384486109018326,
+      "visual_over_copy": 0.09698197107592735,
+      "visual_over_target_variance": 0.018993193783514425,
+      "proprio_mse": 0.0024819388054311275,
+      "shuffled_visual_over_copy": 1.6357170357257678,
+      "action_output_change_over_copy": 1.4896207006500044,
+      "agent_xy_rmse_px": 15.820891925416596,
+      "block_xy_rmse_px": 14.098469783035856,
+      "block_angle_mae_deg": 5.3332401393095665
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.11362431198358536,
+      "visual_over_copy": 0.37336647239711096,
+      "visual_over_target_variance": 0.11873121721040568,
+      "proprio_mse": 0.006061923690140247,
+      "shuffled_visual_over_copy": 1.0558453565632886,
+      "action_output_change_over_copy": 0.7081364743547245,
+      "agent_xy_rmse_px": 15.850218669263661,
+      "block_xy_rmse_px": 15.081726989850008,
+      "block_angle_mae_deg": 5.097732314986122
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.21186423301696777,
+      "visual_over_copy": 0.7181666051271898,
+      "visual_over_target_variance": 0.23014606165752804,
+      "proprio_mse": 0.009249278344213963,
+      "shuffled_visual_over_copy": 1.4213646206432198,
+      "action_output_change_over_copy": 0.8795068490659722,
+      "agent_xy_rmse_px": 21.589084346661497,
+      "block_xy_rmse_px": 20.47818646439799,
+      "block_angle_mae_deg": 7.265090167966438
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.14743871986865997,
+      "visual_over_copy": 0.4844797189184298,
+      "visual_over_target_variance": 0.15406543166993125,
+      "proprio_mse": 0.01246758084744215,
+      "shuffled_visual_over_copy": 1.117538483655494,
+      "action_output_change_over_copy": 0.7290322602758306,
+      "agent_xy_rmse_px": 14.979131354002439,
+      "block_xy_rmse_px": 16.033742229093942,
+      "block_angle_mae_deg": 5.862984831833846
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.1951422095298767,
+      "visual_over_copy": 0.6614831401195802,
+      "visual_over_target_variance": 0.2119810897144324,
+      "proprio_mse": 0.014634844847023487,
+      "shuffled_visual_over_copy": 1.2905428388000761,
+      "action_output_change_over_copy": 0.8053863626835388,
+      "agent_xy_rmse_px": 24.414489324535335,
+      "block_xy_rmse_px": 27.437512795895884,
+      "block_angle_mae_deg": 9.642441053387056
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.11124127358198166,
+      "visual_over_copy": 0.36553587148027405,
+      "visual_over_target_variance": 0.11624107187845927,
+      "proprio_mse": 0.0065172514878213406,
+      "shuffled_visual_over_copy": 1.0466244975107755,
+      "action_output_change_over_copy": 0.7065114299069091,
+      "agent_xy_rmse_px": 15.844585515381096,
+      "block_xy_rmse_px": 15.402413415053179,
+      "block_angle_mae_deg": 5.17946333281614
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.20082759857177734,
+      "visual_over_copy": 0.6807551828278089,
+      "visual_over_target_variance": 0.21815707269349197,
+      "proprio_mse": 0.010590361431241035,
+      "shuffled_visual_over_copy": 1.3930801678386107,
+      "action_output_change_over_copy": 0.8758311491449212,
+      "agent_xy_rmse_px": 21.773112327430717,
+      "block_xy_rmse_px": 20.34337571801859,
+      "block_angle_mae_deg": 6.466069917511077
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.013954305090010166,
+      "visual_over_copy": 0.08881644214325826,
+      "visual_over_target_variance": 0.016201319058202757,
+      "proprio_mse": 0.0025628902949392796,
+      "shuffled_visual_over_copy": 1.654665834450979,
+      "action_output_change_over_copy": 1.5489743156627236,
+      "agent_xy_rmse_px": 9.365623822356723,
+      "block_xy_rmse_px": 9.443671016171072,
+      "block_angle_mae_deg": 2.767451354000549
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.025511346757411957,
+      "visual_over_copy": 0.15100508352065228,
+      "visual_over_target_variance": 0.02957321635954495,
+      "proprio_mse": 0.0032515455968677998,
+      "shuffled_visual_over_copy": 1.6905733701488364,
+      "action_output_change_over_copy": 1.4946877275335244,
+      "agent_xy_rmse_px": 13.203534396124033,
+      "block_xy_rmse_px": 11.59300819219251,
+      "block_angle_mae_deg": 4.79238663027752
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.012242406606674194,
+      "visual_over_copy": 0.07792054072648408,
+      "visual_over_target_variance": 0.014213759423747377,
+      "proprio_mse": 0.00195735739544034,
+      "shuffled_visual_over_copy": 1.6398663434543774,
+      "action_output_change_over_copy": 1.560564035099117,
+      "agent_xy_rmse_px": 9.137852364610826,
+      "block_xy_rmse_px": 9.488169511005848,
+      "block_angle_mae_deg": 3.481818082087509
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.024223268032073975,
+      "visual_over_copy": 0.14338077276393668,
+      "visual_over_target_variance": 0.028080052114051724,
+      "proprio_mse": 0.0028584550600498915,
+      "shuffled_visual_over_copy": 1.6824460876471816,
+      "action_output_change_over_copy": 1.5028910401349842,
+      "agent_xy_rmse_px": 13.248292357276357,
+      "block_xy_rmse_px": 11.995503224066054,
+      "block_angle_mae_deg": 5.285481673419929
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "step": 10000,
+      "color": "default",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.01158894319087267,
+      "visual_over_copy": 0.07376137297947664,
+      "visual_over_target_variance": 0.013455071031600733,
+      "proprio_mse": 0.0028411017265170813,
+      "shuffled_visual_over_copy": 1.6718401941018848,
+      "action_output_change_over_copy": 1.5709774168390518,
+      "agent_xy_rmse_px": 7.438859626452689,
+      "block_xy_rmse_px": 7.827467000180775,
+      "block_angle_mae_deg": 2.640085932816159
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "step": 10000,
+      "color": "redBlock",
+      "windows": 1024,
+      "trajectories": 21,
+      "visual_mse": 0.017512494698166847,
+      "visual_over_copy": 0.10365880522490842,
+      "visual_over_target_variance": 0.02030080182081345,
+      "proprio_mse": 0.0031224496196955442,
+      "shuffled_visual_over_copy": 1.6574374769296718,
+      "action_output_change_over_copy": 1.5046432605093751,
+      "agent_xy_rmse_px": 16.691532846610276,
+      "block_xy_rmse_px": 14.362335922515063,
+      "block_angle_mae_deg": 5.572836496921999
+    }
+  ],
+  "medium_completed20": 0,
+  "note": "Mutable latest checkpoints are not final evaluations; source hashes describe this audit snapshot."
+}

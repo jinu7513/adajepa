@@ -1,0 +1,9 @@
+# Next decisive checks
+
+1. Execute the already-authorized bounded S6 runner once a GPU reservation is free. Information gain: fills same-window residual control. Do not interrupt Medium; no added approval needed for this bounded run.
+2. Audit/evaluate first matched fixed Medium checkpoints, then finalepoch20. Current blocker is absent fixed checkpoints, not permission. Preserve the actual Medium planning/adaptation protocol and paired goals; no success claim from mutable latest weights.
+3. CPU pooled-TRAIN-color readouts: existing256paired TRAIN windows per color; group CV by physical trajectory, one fixed default basis, same original k grid; red untouched. Compare full/head/tail blockXY/displacement/rotation/action, with training-data-budget controls. This is prepared, not yet computed.
+4. Independently initialized world-model seeds: eight added fits plus16CEM cells; storage allowance96GiB, GPU-time estimate pending log audit. Requires explicit budget approval before launch.
+5. Frozen S7/C7 matched same-window predictor comparison: reuse prior DESIGN_ONLY document, six10k-update fits if three paired initializations approved. Existing C7 cross-color fits cannot substitute. Requires explicit approval.
+
+Existing candidate geometry/ranking, W2 and S7 noise/L analysis are reused with provenance; no duplicate plot suite is presented as new evidence. Additional corruption realizations and new SNP/L banks remain unrun.

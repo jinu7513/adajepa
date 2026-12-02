@@ -1,0 +1,362 @@
+[
+  {
+    "model": "D0",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=D0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/D0/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "D0",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=D0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/D0/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "S0",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=S0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/S0/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "S0",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=S0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/S0/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "C0",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=C0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/C0/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "C0",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=C0",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/C0/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "D7",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=D7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/D7/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "D7",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=D7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/D7/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "S7",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=S7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/S7/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "S7",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=S7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/S7/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "C7",
+    "color": "default",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=C7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override=null",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/C7/default"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  },
+  {
+    "model": "C7",
+    "color": "redBlock",
+    "checkpoint": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7/checkpoints/model_20.pth",
+    "checkpoint_exists": false,
+    "state": "blocked_no_final_checkpoint",
+    "argv": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "plan.py",
+      "--config-name",
+      "adajepa_plan_cem_maze",
+      "ckpt_base_path=/home/jinwoo/adajepa-point-maze/outputs/epochs20",
+      "model_name=C7",
+      "model_epoch=20",
+      "seed=100",
+      "n_evals=50",
+      "goal_source=hard",
+      "eval_data_path=/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+      "env_kwargs_override={color: redBlock}",
+      "hydra.run.dir=/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b/C7/redBlock"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "guards": [
+      "shared GPU leases and no other compute PID",
+      "verify model/data hashes and exact paired hard-goal identities",
+      "resolve template config and confirm inherited encoder+predictor adaptation",
+      "50 terminal outcomes and success distance<0.5 required; persist target identities and final marker"
+    ]
+  }
+]

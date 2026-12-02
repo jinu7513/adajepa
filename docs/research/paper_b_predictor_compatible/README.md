@@ -1,0 +1,5 @@
+# Paper B continuation
+
+Read [STATUS.md](STATUS.md) for verified live blockers, [RESEARCH_CHARTER.md](RESEARCH_CHARTER.md) for direction, [EXPERIMENT_MATRIX.md](EXPERIMENT_MATRIX.md) for evidence, and [PAPER_B_SYNTHESIS.md](PAPER_B_SYNTHESIS.md) for interpretation. S6 and Medium status are explicit; proposals are not completed experiments.
+
+![Completed frozen-predictor comparison](frozen_predictor_final.png)
