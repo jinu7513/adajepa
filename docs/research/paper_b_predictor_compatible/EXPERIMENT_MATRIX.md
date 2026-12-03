@@ -6,7 +6,7 @@
 |Residual under same-window colors|S6/S7|Joint seed0,50 paired tasks|S6 prepared, GPU reserved by Medium|
 |Encoder vs fresh predictor|C6/C7 × Direct/Residual|3 predictor initializations;21 validation trajectories|12/12 complete, final CSV in this folder|
 |Same-window predictor learnability|Frozen S7/C7 × matched residual|Fresh predictor seeds, same-window schedule|Design only; extra GPU budget needs approval|
-|Information vs transfer|Default vs pooled TRAIN-color probes|Grouped physical trajectories|Default and red oracle existing; pooled-TRAIN comparison prepared conceptually, unrun|
+|Information vs transfer|Default vs pooled TRAIN-color probes|Grouped physical trajectories|Default and red oracle retained; pooled/mixed TRAIN-color CPU probes completed for D0/D7/S7/C7; see pooled_readout/REPORT.md|
 |Second environment|Medium D/S/C0,7|Joint seed0,paired physical tasks|No completed20epoch models or fixed5epoch checkpoint at audit|
 |Generalization across training|D0/D7/S7/C7 seeds0/1/2|Independent joint training seed|New8 fits not authorized; existing seed1 registry deferred|
 

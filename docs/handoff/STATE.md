@@ -1,3 +1,13 @@
+# Frozen-predictor mechanism completed — December2,2026,19:04EST
+
+[Report](../research/paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) · [short handoff](../research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md).
+
+- All12fits and checkpoint identities reverified; approved CPU-only endpoint replay completed39.7s. No new training/GPU/deployment. Aggregate CPUfloat32vs originalbf16differences≤0.213%.
+- Main negative result: Residual RED weighted XYprediction-versus-actual error decreases in all6paired fits, despite worse decoded true-physics error. Exact decoder cross term explains reversal: C6weighted519.19→267.70px²,cross−713.01→−140.22; C7weighted144.45→63.18,cross−191.81→−50.96. This contradicts the proposed sensitive-error increase for the tested decoder.
+- Smaller disjoint-trajectory red-oracle decoder reverses physical ordering; diagnostic, not zero-shot. Fresh-predictor action banks/planning remain missing. Original-joint15startaction/costbridge is separately reverified; no causal bridge is inferred across cohorts.
+-13tests passed;7figure pairs;27reusedCEMreference cells checked. D0baseline, adverse residual pairs and S0/proprio caveats preserved.
+- MediumD0/D7/S7still running onGPU1/0/2; no fixed checkpoint at this snapshot. S6prepared, no launch/daemon. Added joint seeds/S7fresh predictor training remain unapproved. Existing jobs/checkpoints/queues preserved.
+
 # Consolidated results and measured scheduling — December2,2026
 
 [Full report and short handoff](../research/research_status_2026-12-02/README.md).

@@ -1,0 +1,67 @@
+{
+  "time": "2026-12-02T19:04:21.586315-05:00",
+  "head": "5cfad57f7d16fe27e18be6fb2256338940a00f41",
+  "jobs": [
+    {
+      "id": "medium_D0",
+      "family": "medium",
+      "state": "running",
+      "gpu": 1,
+      "updated": 1796256249.21671,
+      "progress": "epoch 4/20 Train 8717/9113",
+      "rough_hours_per_20epochs": 27.95
+    },
+    {
+      "id": "medium_D7",
+      "family": "medium",
+      "state": "running",
+      "gpu": 0,
+      "updated": 1796256249.8741872,
+      "progress": "epoch 4/20 Train 2740/9113",
+      "rough_hours_per_20epochs": 29.66
+    },
+    {
+      "id": "medium_S7",
+      "family": "medium",
+      "state": "running",
+      "gpu": 2,
+      "updated": 1796256258.090375,
+      "progress": "epoch 3/20 Train 6250/9113",
+      "rough_hours_per_20epochs": 27.83
+    },
+    {
+      "id": "medium_C7",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    },
+    {
+      "id": "medium_S0",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    },
+    {
+      "id": "medium_C0",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    }
+  ],
+  "gpu": "gpu_uuid, pid, used_gpu_memory [MiB]\nGPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e, 95909, 10846 MiB\nGPU-c8fc6870-1474-26fe-a5a2-a3cc0d677e50, 4059033, 9456 MiB\nGPU-4bc32e6e-1e95-de21-6242-20892c7f99b0, 105686, 10846 MiB\n",
+  "fixed_medium": {
+    "D0": [],
+    "D7": [],
+    "S7": [],
+    "C0": [],
+    "C7": [],
+    "S0": []
+  },
+  "actions": "No training, GPU allocation, CEM, queue mutation or process interruption; approved CPU inference only."
+}

@@ -1,3 +1,21 @@
+# Mechanism follow-up complete — December2,2026,19:04EST
+
+[New report](../paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) and [operational snapshot](../paper_b_frozen_predictor_mechanism_2026-12-02/operational_snapshot.json). Approved CPU endpoint replay completed in39.7s; no new GPU/training/deployment. All6redpaired comparisons reduce readout-weighted error while physical error rises through reduced decoder-error cancellation. Oracle and original-joint action/cost controls completed; fresh-predictor bank remains missing.13tests passed. Medium reservations unchanged, no fixed checkpoint; S6still prepared.
+
+# Verified continuation — December 2, 2026, 18:45 EST
+
+Local and remote branch HEAD were both accaae2734554f19b72c3cf9e13f3dc3c36e7278 at entry. No reset, training interruption, duplicate worker, new daemon, or GPU launch. [Live audit](live_audit_20261202_1845.json) records the current evidence; earlier snapshot below is historical.
+
+Completed: S6 implementation/manifest inspection and five focused tests; frozen predictor 12/12 completion markers, 10000-update metrics, and marker-referenced checkpoint hashes reverified. The marker hashes checkpoint_latest.pt, not predictor_step10000.pt; both exist, but they are different serialized payloads. Three seeds remain predictor initializations only. New CPU [TRAIN-color readout analysis](pooled_readout/REPORT.md) completed for D0/D7/S7/C7; combined focused tests 7 passed.
+
+Running: Medium D0 on GPU1, D7 on GPU0, S7 on GPU2. Actual compute PIDs 4059033/95909/105686 and worker reservation locks agree with queue state. C7/S0/C0 remain queued. No fixed Medium epoch5/10/15/20 checkpoint exists; mutable latest files are not final models and were not hashed as such. Medium evaluation JSON remains an unvalidated template.
+
+Prepared: S6 seed0/five epochs plus default/red CEM ON only; manifest/execution protocol unchanged, no checkpoint, ready_waiting_for_idle_gpu. No S6 waiting daemon was registered. Legacy adaptation/evaluation worker processes also remain alive with their own locks; they were not restarted or terminated. Reservations must be rechecked before future S6 admission.
+
+Unresolved: S6 matched residual control, Medium matched fixed-checkpoint assessment, pooled-readout regularization sensitivity and pooled validation objective, predictor use of the newly readable information, and planning consequences. Added joint-training seeds and S7/C7 fresh predictors remain unlaunched pending explicit compute-budget approval.
+
+---
+
 # Live audit snapshot — December 2, 2026, about18:15 EST
 
 Host IESuper4. Worktree /home/jinwoo/adajepa-paper-b; branch research/paper-b-predictor-compatible; base b382b044e1288e3da70497e12dae257bce391282. audit_manifest.json records sources and checkpoint identities. Earlier GitHub status paragraphs are historical.

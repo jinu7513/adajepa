@@ -1,5 +1,11 @@
 # Paper B — authoritative handoff for a new research session
 
+**Epoch monitoring:** [checkpoint retention and fixed-cohort latent geometry](../research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md). Active GPU training is preserved; check the live watcher status for captured epochs.
+
+**Mechanism update:** [Completed frozen-predictor analysis](../research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md): weighted readout error decreases in all paired red fits; reduced decoder-error cancellation explains worse decoded physics. CPU-only replay approved and completed; no new training/deployment.
+
+**Continuation update:** See [latest verified status](../research/paper_b_predictor_compatible/STATUS.md) and [completed TRAIN-color readouts](../research/paper_b_predictor_compatible/pooled_readout/REPORT.md). The pooled-readout work marked unrun in the historical snapshot below is now complete for D0/D7/S7/C7; GPU jobs remain reserved and Medium has no fixed checkpoint at the new audit.
+
 Snapshot: December 2, 2026, 18:21 EST (America/New_York). This document consolidates the research direction and operational state; it is not a live dashboard. Start by checking the current branch HEAD and live artifacts. Do not restart experiments merely because an old report calls them pending.
 
 ## 1. Research objective and scope

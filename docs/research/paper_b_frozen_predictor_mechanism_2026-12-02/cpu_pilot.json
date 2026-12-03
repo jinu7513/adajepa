@@ -1,0 +1,8 @@
+{
+  "seconds_64_two_forwards": 0.09463174734264612,
+  "estimated_total_inference_seconds": 36.33859097957611,
+  "limit_seconds": 900,
+  "threads": 2,
+  "precision": "float32",
+  "device": "cpu"
+}

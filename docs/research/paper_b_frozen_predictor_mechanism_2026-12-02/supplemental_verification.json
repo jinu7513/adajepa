@@ -1,0 +1,80 @@
+{
+  "fits": [
+    {
+      "fit": "C6_direct_seed0",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128"
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "fixed_predictor_equals_marker_checkpoint": true,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    }
+  ],
+  "s7_deployment_hashes": {
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/default/complete.json": "40059c42c7da5ae002d759690327536e1925f383582bc60e072af963e41c874d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/default/per_iter_logs.json": "3b0b8c5ea042e850ca6b50d58b59905a1410e9d37e668f6484ca06eedc44e692",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/default/logs.json": "806e6ee59fbdc84ce5e2e98de234e2f56443907be0f9b7f2c18c6e9136645067",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/default/complete.json": "ccfe1163fc7a56f511c44ffd13984c248f8f4dce83c2645e4a0cd048551e7b47",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/default/per_iter_logs.json": "765765dc56044585a75c3ab652a8c3a9a10145c99d67d04525b722ac74538943",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/default/logs.json": "127ba67351d5bad6e97018f3cff547a8523c1958f84dce3cad1a11c128709ea6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/complete.json": "3f937d873c6486515ed03f262e5fdf2e3610201c7be1e32a94fb848b3fb683a7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/per_iter_logs.json": "e900b0721930547f14bb8cab59cb5bb78588bf9696d926e9b9ba75afc0361ee8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/deployment/cem/redBlock/logs.json": "5bc81854de35e032fec892db38ad0bfdb607bcc099fa28023c3e23046bf121c7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/redBlock/complete.json": "ec2e5fff3a7896f39cfcd6588baea67f36d8e47da461fa8f3d2b30b3fa2da0e5",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/redBlock/per_iter_logs.json": "52770815751810def449708f3437273e644172c6d9f9ef564a0c665f36c0fdb8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v1/s7_off/redBlock/logs.json": "02c2f6954a0947a04b4adc193e75e78e0087106bb6591e1970b000bfa1423965"
+  },
+  "tests": "13 passed in 1.45s",
+  "source": "docs/research/predictor_friendliness_2026-12-02/supporting_evidence_manifest.json"
+}

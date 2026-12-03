@@ -1,0 +1,398 @@
+{
+  "time": "2026-12-02T18:44:47.037020-05:00",
+  "head": "accaae2734554f19b72c3cf9e13f3dc3c36e7278",
+  "gpu": "gpu_uuid, pid, used_gpu_memory [MiB]\nGPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e, 95909, 10846 MiB\nGPU-c8fc6870-1474-26fe-a5a2-a3cc0d677e50, 4059033, 9456 MiB\nGPU-4bc32e6e-1e95-de21-6242-20892c7f99b0, 105686, 10846 MiB\n",
+  "locks": "    PID COMMAND         PATH\n 123622 pt_main_thread  /home/jinwoo/adajepa-visual-robustness/epoch_geometry_20261202/medium/.lock\n1460934 server          /var/snap/firefox/common/host-hunspell...\n   3937 pipewire        /run/user/1000...\n   3937 pipewire        /run/user/1000...\n3469798 codex           /home/jinwoo/.codex/thread-writer-locks/01a22a04-7096-77f1-8b76-65bbeb63916b.lock\n4059021 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/jobs/medium_D0/.job.lock\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n1712435 (unknown)       /var/snap/firefox/common/host-hunspell...\n3468976 MainThread      /home/jinwoo/.vscode-server/data/User/globalStorage/agent-host.db\n3468976 MainThread      /home/jinwoo/.vscode-server/data/User/globalStorage/agent-host.db-shm\n3469798 codex           /home/jinwoo/.codex/goals_1.sqlite\n3469798 codex           /home/jinwoo/.codex/goals_1.sqlite-shm\n3469798 codex           /home/jinwoo/.codex/state_5.sqlite\n3469798 codex           /home/jinwoo/.codex/state_5.sqlite-shm\n3469798 codex           /home/jinwoo/.codex/thread-writer-locks/01a23921-5c9d-7321-8d84-49db3baa6130.lock\n 186789 pipewire        /run/user/1001...\n 186789 pipewire        /run/user/1001...\n3785225 snapd           /var/snap/firefox/common/host-hunspell...\n1989175 pipewire        /run/user/1005...\n1989175 pipewire        /run/user/1005...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n  90818 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/.worker0.lock\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4818 tracker-miner-f /var/snap/firefox/common/host-hunspell...\n   4365 gnome-shell     /var/snap/firefox/common/host-hunspell...\n   4365 gnome-shell     /var/snap/firefox/common/host-hunspell...\n  90818 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.shared-eval-gpu0.lock\n  90818 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.worker-gpu0.lock\n  90818 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/jobs/medium_D7/.job.lock\n4059796 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.worker-gpu2.lock\n4059796 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/jobs/medium_S7/.job.lock\n1658676 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/c7_encoder_adaptation_20261201/.worker.lock\n4059796 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/.worker2.lock\n3469798 codex           /home/jinwoo/.codex/.sqlite-maintenance.lock\n3469798 codex           /home/jinwoo/.codex/tmp/arg0-linux/codex-arg0URBhji/.lock\n   2594 cron            /run/snapd/ns...\n1712548 unattended-upgr /run/snapd/ns...\n1712548 unattended-upgr /var/snap/firefox/common/host-hunspell...\n1712548 unattended-upgr /var/snap/firefox/common/host-hunspell...\n   5260 update-notifier /run/user/1000...\n   3531 nvidia-persiste /run/snapd/ns...\n3469798 codex           /home/jinwoo/.codex/thread_history_1.sqlite\n3469798 codex           /home/jinwoo/.codex/thread_history_1.sqlite-shm\n  10791 pipewire        /run/user/1002...\n  10791 pipewire        /run/user/1002...\n2256435 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/planner_adaptive_multiseed_20261201/.gpu1.lock\n4059021 python          /home/jinwoo/adajepa-visual-robustness/long_training_20261202/.worker1.lock\n4059021 python          /home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.worker-gpu1.lock\n3469798 codex           /home/jinwoo/.codex/logs_2.sqlite\n3469798 codex           /home/jinwoo/.codex/logs_2.sqlite-shm\n3469798 codex           /home/jinwoo/.codex/queue_1.sqlite\n3469798 codex           /home/jinwoo/.codex/queue_1.sqlite-shm\n1363797 pipewire        /run/user/1004/pipewire-0.lock\n1363797 pipewire        /run/user/1004/pipewire-0-manager.lock\n",
+  "jobs": [
+    {
+      "id": "medium_D0",
+      "family": "medium",
+      "state": "running",
+      "gpu": 1,
+      "updated": 1796255047.8593135,
+      "progress": "epoch 4/20 Train 6427/9113",
+      "rough_hours_per_20epochs": 28.05
+    },
+    {
+      "id": "medium_D7",
+      "family": "medium",
+      "state": "running",
+      "gpu": 0,
+      "updated": 1796255048.5782237,
+      "progress": "epoch 4/20 Train 502/9113",
+      "rough_hours_per_20epochs": 29.86
+    },
+    {
+      "id": "medium_S7",
+      "family": "medium",
+      "state": "running",
+      "gpu": 2,
+      "updated": 1796255056.711317,
+      "progress": "epoch 3/20 Train 3850/9113",
+      "rough_hours_per_20epochs": 28.11
+    },
+    {
+      "id": "medium_C7",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    },
+    {
+      "id": "medium_S0",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    },
+    {
+      "id": "medium_C0",
+      "family": "medium",
+      "state": "queued",
+      "gpu": null,
+      "updated": null,
+      "progress": ""
+    },
+    {
+      "id": "priority_s7_cem_off",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796239843.5346415,
+      "progress": "S7 OFF default/red, 50 tasks each; complete "
+    },
+    {
+      "id": "separation_cache",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796236870.7068076,
+      "progress": "C7 val redBlock 32 1024"
+    },
+    {
+      "id": "separation_pilot100",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796236887.805586,
+      "progress": "updates 100/100"
+    },
+    {
+      "id": "separation_C6_direct_seed0",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796237295.339169,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C6_residual_seed0",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796237702.8457215,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_direct_seed0",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796238110.3718047,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_residual_seed0",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796238517.9024498,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C6_direct_seed1",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796238925.4393232,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C6_residual_seed1",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796240266.0724554,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_direct_seed1",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796240688.622055,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_residual_seed1",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796241096.1573176,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C6_direct_seed2",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796241518.701487,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C6_residual_seed2",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796241941.2617202,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_direct_seed2",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796242363.8101823,
+      "progress": "updates 10000/10000"
+    },
+    {
+      "id": "separation_C7_residual_seed2",
+      "family": "separation",
+      "state": "complete",
+      "gpu": 2,
+      "updated": 1796242786.3569043,
+      "progress": "updates 10000/10000"
+    }
+  ],
+  "medium": {
+    "D0": {
+      "files": [
+        {
+          "name": "model_latest.pth",
+          "bytes": 290078954,
+          "mtime": 1796254836.255994
+        }
+      ],
+      "fixed": []
+    },
+    "D7": {
+      "files": [
+        {
+          "name": "model_latest.pth",
+          "bytes": 290691546,
+          "mtime": 1796254791.873251
+        }
+      ],
+      "fixed": []
+    },
+    "S7": {
+      "files": [
+        {
+          "name": "model_latest.pth",
+          "bytes": 290692250,
+          "mtime": 1796254138.577289
+        }
+      ],
+      "fixed": []
+    },
+    "C0": {
+      "files": [],
+      "fixed": []
+    },
+    "S0": {
+      "files": [],
+      "fixed": []
+    },
+    "C7": {
+      "files": [],
+      "fixed": []
+    }
+  },
+  "frozen": [
+    {
+      "fit": "C6_direct_seed0",
+      "marker_sha256": "05a47198f9e049d4a5c956a0572334e7725789966a40b82993be9163e690372c",
+      "checkpoint_sha256": "72cc1d6523cd11779a1f920e47c0070972d5ae69b8dee1d4bb44fdd2f6a1bce8",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed0/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "marker_sha256": "6f420e03ebb5a6ccc6b77a3702ec60b4f69c2fac30513661c8178883f074d55e",
+      "checkpoint_sha256": "f4014c28eb05c413a604825a464cd961edb7ab3c2438c9a7da7d095a1d583d55",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed1/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "marker_sha256": "92f834e47fe2948cdbe0f0c5e362c9ddf700c6780ffb4d55ffa91e56563c60ff",
+      "checkpoint_sha256": "bd20aaa2b0d91af3398b690ccd0b5a442ac4d40fe9b6813d35497be13aa22d5e",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed2/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "marker_sha256": "3c1d684309dc8552e2a6dd37f6d302a2600dfd34cdf712245257a9701e927873",
+      "checkpoint_sha256": "13b3a3241fbaa80f294c05137cb0b9787f4570c35049c138cc16c0128b4bf939",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed0/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "marker_sha256": "270b27ae620e19c9e88e886434e2f9f4085ce5a9ff5cd992b7695ccd21eac196",
+      "checkpoint_sha256": "24f8304568a275862a88977714a790bdc2b14a2c5fcb5f9f4670c69bc015baa9",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed1/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "marker_sha256": "edf7ca5021378cbe9a380364760856bcf75d43302641227fb87cb584f1b438b9",
+      "checkpoint_sha256": "ebb4967d5b19a1a89ae6aadbad15a4659b39067a4a9e75d0fbc1deabfc1e8096",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed2/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "marker_sha256": "eb1c37c1f835fafb0e07603718059b772783d6a340b2aabeb1b237a4bb61c4d6",
+      "checkpoint_sha256": "6dced0a67b6f6947a7afe26f2220a37d84b8f61a165255d48407b872f66c08f5",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed0/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "marker_sha256": "be19ce7b97541d17855530455ded1e70a34e0819ddc9d5c4447695b58ef8aafd",
+      "checkpoint_sha256": "34a72cb099bb8a62288cd43e99826fea8a97cc3a6e96ba417514901edf1608f2",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed1/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "marker_sha256": "6a2540681b585149b38ad197439da335e3dffcde0a394080d8f14d513fe258cb",
+      "checkpoint_sha256": "ffb78bf535dfbd17d8284d89033d4d8bfe67ed0d41a2f08795bd060b5ba04a45",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed2/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "marker_sha256": "ff1823eb606280f86990295f78b56fe8739e04c6ce6bacef63b2429f13874ebb",
+      "checkpoint_sha256": "b43f3a205451d16911b2861836e22db5c714baeadd49ca605e49463340462ed7",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed0/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "marker_sha256": "d0a8e2a04d93573e05ca5db1476c5105e92f1c33e77ad0f8e39ca4a4e276f162",
+      "checkpoint_sha256": "90d8f92e05900a442869e23789a897356b5ce88583afb7834ce4773d0878ed0a",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed1/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "marker_sha256": "c901ec1df301dc859cc0a59b3c930bdd29be028facbe84d4a1ea51833b7be621",
+      "checkpoint_sha256": "b07a4676e97b14cd7a59735184de68faac71d4709740cf322157e8a1fa77a4ef",
+      "checkpoint_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed2/checkpoint_latest.pt",
+      "step": 10000,
+      "fixed_final_exists": true
+    }
+  ],
+  "s6": {
+    "manifest": {
+      "action_encoder_lr": 0.0005,
+      "appearance": "same_window_random",
+      "batch_size": 32,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "encoder_lr": 1e-05,
+      "epochs": 5,
+      "evaluation_episodes_per_color": 50,
+      "evaluation_seed": 100,
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "forward": "direct",
+      "frameskip": 5,
+      "id": "S6",
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "inverse": true,
+      "inverse_weight": 0.1,
+      "num_hist": 3,
+      "num_pred": 1,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_s6_seed0/S6",
+      "predictor_lr": 0.0005,
+      "seed": 0,
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "sigreg": true,
+      "sigreg_weight": 0.01,
+      "split_sha256": {
+        "train": {
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1",
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e"
+        },
+        "val": {
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0"
+        }
+      },
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val"
+    },
+    "protocol": {
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "deployment_epoch": 5,
+      "reason": "Paper B S6 fixed-epoch protocol; preserve original gate",
+      "training_epochs": 5
+    },
+    "status": {
+      "state": "ready_waiting_for_idle_gpu",
+      "updated": 1796253285.7370598,
+      "blocker": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.shared-eval-gpu0.lock",
+      "gpu": 0
+    },
+    "checkpoints": [],
+    "tests": "5 passed in 1.34s",
+    "launched": false
+  }
+}

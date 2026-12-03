@@ -1,0 +1,5 @@
+# Follow-up oracle protocol
+
+Registered after the primary error decomposition, before oracle computation. Motivated by the observed decrease in ||We||² alongside increased physical error. Exploratory diagnostic, never zero-shot.
+
+Use existing1024validation endpoints,21trajectory clusters; deterministic3outer folds (seed20261263), all colors and predictor seeds sharing the same physical folds. Fit fixed-alpha1 ridge with one scalar RMS on14calibration trajectories; test7different trajectories. No tuning using red. Compare calibration/default→default, calibration/default→red, calibration/red→red, with identical calibration identities/counts and original fixed predicted endpoints. This is a new smaller calibration cohort, not the8192TRAIN decoder. Report actual endpoint readout error, predicted physical error, ||We||² and cross term for all12fits. Conditional2000trajectory bootstrap for each Residual−Direct contrast does not refit decoders, so intervals omit calibration dependence. Never imply the oracle would be available in deployment.

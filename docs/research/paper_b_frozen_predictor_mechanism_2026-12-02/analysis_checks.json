@@ -1,0 +1,11 @@
+{
+  "pca_orthogonality": "passed",
+  "head_tail_additivity": "passed",
+  "svd_weighted_additivity": "passed",
+  "physical_cross_term_identity": "passed",
+  "paired_identifiers": "passed",
+  "max_precision_relative_difference": 0.0021289588963931483,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261261,
+  "errors_sha256": "b8291e25c836d4ba55fe6a2033b9a8a3e2db25b89e9c398e305dba892a974eb7"
+}

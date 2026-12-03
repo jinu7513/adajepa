@@ -1,3 +1,7 @@
+# Frozen-predictor decoder-cancellation finding — December2,2026
+
+The new [mechanism report](../research/paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) contradicts the proposed explanation that Residual reduces latent loss by increasing XYreadout-sensitive error. All6paired redfits reduce ||W(pred−actual)||². Worse decoded physics arises through less negative correlation with decoder error on actual endpoints; preserve the exact signed cross term. Encoded-target error is a reference, not a lower bound. Diagnostic red-oracle calibration reverses physical ranking, but is not zero-shot and uses a smaller correlated cohort. CPUfloat32replay differs≤0.213%from originalCUDAbf16metrics. Original-joint candidate results do not constitute a fresh-predictor planning test. No new training/deployment occurred.
+
 # Latest resource and result audit — December2
 
 - The initial shared S7 OFF attempt was stopped by an overly broad utilization guard after the GD peer completed. No OOM; archived `default_shared_interrupted_1410`, no completion marker, excluded from success statistics. The guard now distinguishes solo versus concurrent compute. Exclusive retry is registered as `priority_s7_cem_off`.

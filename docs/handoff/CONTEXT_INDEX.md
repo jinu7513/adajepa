@@ -15,6 +15,10 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 
 See [verified Paper B status](../research/paper_b_predictor_compatible/STATUS.md), [charter](../research/paper_b_predictor_compatible/RESEARCH_CHARTER.md), and [next checks](../research/paper_b_predictor_compatible/NEXT_DECISIVE_CHECKS.md). S6 is bounded and ready but GPU-blocked; Medium completion must be verified live; new joint seed sweeps require explicit approval.
 
+## Latest frozen-predictor mechanism
+
+[New short handoff](../research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md): lower latent loss with worse physical readout is explained by decoder-error cancellation, while weighted predictor error actually falls. Oracle sensitivity and original-predictor action/planning bridge completed; fresh-predictor candidate bank remains missing. Read this before attributing the contradiction to error increasing in physically sensitive directions.
+
 ## Read only what answers the task
 
 |Task|Start here|Open more only if needed|

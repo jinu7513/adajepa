@@ -1,0 +1,16 @@
+{
+  "scripts/paper_b_audit.py": "6b36d115c3276b1c5c564cb79356b18f8ba9f03a5f9e6770f6b8732716111299",
+  "scripts/paper_b_frozen_mechanism.py": "8572e515c1609ece5d72c1fbd4423c0ae0857eef2363ee36da7d7febbbb4ac4b",
+  "scripts/paper_b_frozen_summary.py": "a9fffcf0f402d223d1e66e717c99845e23dc2c801baaa0ac57ddedf98dd9692b",
+  "scripts/paper_b_mechanism_bridge.py": "2f763885325250fa0acb7f2f5f974a16c4d9faf1ee70cc881a69a7dcaacd81c6",
+  "scripts/paper_b_mechanism_figures.py": "daf9f78628f111a352f89fa2a97e90ac15ff9986a2a5b41719cfecf9a3746197",
+  "scripts/paper_b_mechanism_oracle.py": "fb01cc2062f76698cca618a4cdc03f765b3602e096104c80731f6b6747aae8e2",
+  "scripts/paper_b_package_mechanism.py": "1eb201a53e8bd5aa1ebd0b45e9e902895a3bf1deaf6291f243689f77a1cfbfe1",
+  "scripts/paper_b_pooled_readout.py": "6daec2cdfcad34ceca3f60cd8dc7f992a8bc1f7953b09c977cfb3202783393c6",
+  "scripts/paper_b_prepare_jobs.py": "9c31b2cf38f0f6e79ac37d710b6cbdc7d9fed8f6f4ea54a12e20d420a985921f",
+  "scripts/paper_b_s6.py": "b3f9791c641d046b6f354dcb5b8b23b65361af7bc112d9f73057c3276c5fa1f5",
+  "scripts/paper_b_verify_anchors.py": "2b834ff47526e852d06973af9b51a381fc0c00aad4083a4f481302739cc5a572",
+  "tests/test_paper_b_frozen_mechanism.py": "e418104f4513df06c0c705ba20b9f9f46577054478204775818660e91b892d47",
+  "tests/test_paper_b_pooled_readout.py": "e1e02fcdd0b58174732bfab219901dd9126c3c68d0d46a97191520cf2b8d4635",
+  "tests/test_paper_b_s6.py": "75cc7eeb91046f6b24277eca7d49ca303dbf75efe3057f36bafbcc75bb683878"
+}

@@ -1,0 +1,199 @@
+{
+  "script_sha256": "fb01cc2062f76698cca618a4cdc03f765b3602e096104c80731f6b6747aae8e2",
+  "protocol_sha256": "74663b85d8ebd0934ad56f4d989e5c13bbff4c2545f474d3e56f324ba5e6462a",
+  "fold_seed": 20261263,
+  "models": {
+    "C6": {
+      "test_folds": [
+        [
+          5,
+          1,
+          10,
+          3,
+          4,
+          12,
+          14
+        ],
+        [
+          20,
+          13,
+          11,
+          17,
+          8,
+          2,
+          0
+        ],
+        [
+          18,
+          7,
+          16,
+          19,
+          15,
+          6,
+          9
+        ]
+      ],
+      "calibration_counts": [
+        {
+          "protocol": "default_to_default",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_default",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_default",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        }
+      ]
+    },
+    "C7": {
+      "test_folds": [
+        [
+          5,
+          1,
+          10,
+          3,
+          4,
+          12,
+          14
+        ],
+        [
+          20,
+          13,
+          11,
+          17,
+          8,
+          2,
+          0
+        ],
+        [
+          18,
+          7,
+          16,
+          19,
+          15,
+          6,
+          9
+        ]
+      ],
+      "calibration_counts": [
+        {
+          "protocol": "default_to_default",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_default",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_default",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "default_to_redBlock",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 673,
+          "test_windows": 351,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 685,
+          "test_windows": 339,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        },
+        {
+          "protocol": "redBlock_to_redBlock",
+          "train_windows": 690,
+          "test_windows": 334,
+          "train_trajectories": 14,
+          "test_trajectories": 7
+        }
+      ]
+    }
+  }
+}
