@@ -8,6 +8,8 @@ This is a navigable review of the available AdaJEPA extension results, not a new
 
 **Deployment extension (December4):** [Five evaluation seeds of existing joint models](../pusht_deployment_seeds_2026-12-04/README.md), with queued/completed status clearly separated; no retraining.
 
+**TRAIN-color comparison (December4):** [D7/S7/C7 default/blue/green PCA and matched-state distances](../train_color_pca_2026-12-04/README.md).
+
 ## Start here
 
 | File | What it answers |

@@ -38,6 +38,8 @@ These are **actual encoded states**, not predictor outputs or action-effect vect
 
 [Vector PDF](C7_paired_pca.pdf)
 
+**Additional colors:** [Default/blue/green comparison and paired-distance table](../train_color_pca_2026-12-04/README.md).
+
 ## Data and reproduction
 
 [Overview PDF](paired_pca_overview.pdf) · [Projected points and physical-window IDs](projected_points.csv) · [Protocol/source hashes](manifest.json) · [Plotting script](build.py).
