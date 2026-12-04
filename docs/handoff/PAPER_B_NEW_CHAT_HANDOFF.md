@@ -1,5 +1,7 @@
 # Paper B — authoritative handoff for a new research session
 
+**December4 physical-response follow-up:** [Agent/block readouts, contact strata and action ranking](../research/physical_action_response_2026-12-04/README.md). Same joint H1 bank: S7 red block response is strongly readout-dependent; matched-budget TRAIN-color probe reduces decoded error, with signed cancellation, but does not improve diagnostic ranking. Native visual/proprio/full costs remain separate; no fresh predictor or deployment.
+
 **December4 action-relative follow-up:** [Fixed-history candidate actions, original joint D7/S7/C7](../research/action_relative_response_2026-12-04/README.md). Reused H1 default/red bank: S7 red reference-action response cosine0.831, amplitude0.729, NSE0.345; centered paired NSE0.378 versus shuffle expectation1.544. Supports action-specific visual-response use beyond action-independent temporal prediction on this bank; not block-only dynamics, fresh predictors or planning. No new GPU work.
 
 **Deployment-seed extension (December4):** [Existing joint D0/D7/S7/C7, five evaluation seeds](../research/pusht_deployment_seeds_2026-12-04/README.md). User clarified deployment randomness, not training seeds. Eight seed100 default/red CEM ON cells reused;32 new cells registered in the shared queue for seeds101–104. No new joint training or fresh-predictor deployment. Recheck live statuses.

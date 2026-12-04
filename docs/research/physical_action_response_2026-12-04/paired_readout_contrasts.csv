@@ -1,0 +1,5 @@
+model,color,contrast,measurement,target,metric,mean,ci_low,ci_high
+S7,redBlock,mixed256 minus default256,physical_response,block_xy,total_mse,-1359.8407055786254,-1749.869695416851,-997.8956765778207
+S7,redBlock,mixed256 minus default256,ranking,block_xy,top5_regret,0.7018500419985501,-0.709062240475711,2.1286032874266767
+S7,redBlock,mixed256 minus default256,ranking,block_pose,top5_regret,0.4123250502596299,-1.1060888675109792,1.8251458591272436
+S7,redBlock,mixed256 minus default256,ranking,combined,top5_regret,9.015777480602264,0.2476239351828881,19.844590673983095
