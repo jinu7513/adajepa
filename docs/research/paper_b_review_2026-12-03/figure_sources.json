@@ -1,0 +1,26 @@
+{
+  "1": {
+    "path": "research_status_2026-12-02/cem_on_overview.csv",
+    "sha256": "1b6aa2b3949100e471949947954640a7712b9ef817881c8fc1c05b9b692e1293"
+  },
+  "2": {
+    "path": "s7_top_axes_ood_2026-12-02/readout_curves.csv",
+    "sha256": "92aef5f526a1d818c4d5d48d6b72c2d65c19178b7ee94a4a61e8988d75b67de6"
+  },
+  "3": {
+    "path": "paper_b_predictor_compatible/pooled_readout/metrics.csv",
+    "sha256": "fb4efdfbb3364c7c8b7de8a6fb370e5f7e3648b98e01428539c43b46822b838f"
+  },
+  "4": {
+    "path": "paper_b_frozen_predictor_mechanism_2026-12-02/results.csv",
+    "sha256": "1435b94b09b40ebe2136405aeb2d89c34307925fed8459908dd18018594e5441"
+  },
+  "5": {
+    "path": "paper_b_predictor_compatible/medium_red_validation/results.json",
+    "sha256": "b598c763d60c44e9f07a59ff2a9a0046ed380238aa0f576a1d33f66a6de148d6"
+  },
+  "6": {
+    "path": "paper_b_review_2026-12-03/medium_epoch_metrics.csv",
+    "sha256": "eb3180f5ece8fa88d2fb7b351023bc17956ec165aa4603ca134a19dd632e7414"
+  }
+}

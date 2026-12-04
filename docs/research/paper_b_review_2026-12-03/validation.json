@@ -1,0 +1,22 @@
+{
+  "relative_links_checked": 117,
+  "broken_links": [],
+  "new_figures": 6,
+  "figure_formats": [
+    "png",
+    "svg"
+  ],
+  "deployment_markers_present": 149,
+  "s7_off_source_hashes_verified": 57,
+  "new_training_or_inference": false,
+  "notes": "Plot input row uniqueness assertions passed. Historical test counts are linked, not rerun. This review rechecks marker/source identities and documents existing analyses.",
+  "unique_deployment_keys": 149,
+  "completion_markers_with_50_episodes": 149,
+  "visually_inspected_figures": [
+    "01_deployment",
+    "02_s7_readouts",
+    "04_frozen_contradiction",
+    "05_medium_red",
+    "06_medium_training"
+  ]
+}

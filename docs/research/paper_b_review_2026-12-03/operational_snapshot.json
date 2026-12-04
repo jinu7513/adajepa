@@ -1,0 +1,250 @@
+{
+  "captured_at": "2026-12-03T22:47:02.722112-05:00",
+  "base_commit": "69025b30ced14d2c1a61abba576807396c173da6",
+  "jobs": {
+    "medium_C0": {
+      "state": "running",
+      "gpu": 0,
+      "child_pid": 207733,
+      "pid": 90818,
+      "started": 1796347628.9931343,
+      "finished": null,
+      "exit_code": null,
+      "status_sha256": "05cdae0b174671d0da3faf9ca97147683b25a711e0272e52f17b64df2a671e8d"
+    },
+    "medium_C7": {
+      "state": "running",
+      "gpu": 1,
+      "child_pid": 205917,
+      "pid": 4059021,
+      "started": 1796342357.2703223,
+      "finished": null,
+      "exit_code": null,
+      "status_sha256": "c6d4f7b278e83019d20a15e44f876be8de3415d761a8bfa81f4fd3de276c66ef"
+    },
+    "medium_D0": {
+      "state": "complete",
+      "gpu": 1,
+      "child_pid": 4059033,
+      "pid": 4059021,
+      "started": 1796236352.6832137,
+      "finished": 1796342355.1841605,
+      "exit_code": 0,
+      "status_sha256": "6e234c1f075668ca2b9f9c373b62a6f5e6ee5b0f3d90aa887de47f4964dea9e1"
+    },
+    "medium_D7": {
+      "state": "complete",
+      "gpu": 0,
+      "child_pid": 95909,
+      "pid": 90818,
+      "started": 1796238635.706637,
+      "finished": 1796347626.9120095,
+      "exit_code": 0,
+      "status_sha256": "141ee67a22943cb62f50d03e482b6e01e413a0a3067664eee8f0c14cb7524202"
+    },
+    "medium_S0": {
+      "state": "running",
+      "gpu": 2,
+      "child_pid": 207089,
+      "pid": 4059796,
+      "started": 1796346480.3801513,
+      "finished": null,
+      "exit_code": null,
+      "status_sha256": "2bcba03e2a846b27e65a5b4ebb972b8b519c2c9d51fb018f91cf3f431bc75c76"
+    },
+    "medium_S7": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 105686,
+      "pid": 4059796,
+      "started": 1796242803.4537547,
+      "finished": 1796346478.2996008,
+      "exit_code": 0,
+      "status_sha256": "a2cb97b8531dd5db77951e23240c1e22d3ba545a206e6d7c7191b485577dac49"
+    },
+    "priority_s7_cem_off": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 96812,
+      "pid": 4059796,
+      "started": 1796238942.5436893,
+      "finished": 1796239858.5518234,
+      "exit_code": 0,
+      "status_sha256": "f4df0114cd0182c7b15b6158b645448d1c96a7eb55885b9da306212250352c0b"
+    },
+    "separation_C6_direct_seed0": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 87574,
+      "pid": 4059796,
+      "started": 1796236904.9107635,
+      "finished": 1796237310.356007,
+      "exit_code": 0,
+      "status_sha256": "fae36ff8888816198a8c1569280127aff84bdba02606e9348302b94870fa5e20"
+    },
+    "separation_C6_direct_seed1": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 94925,
+      "pid": 4059796,
+      "started": 1796238535.0035362,
+      "finished": 1796238940.456741,
+      "exit_code": 0,
+      "status_sha256": "83e5bdb0b94c19e1fbdd8ce8e5ab8df5d98398cc7ecac7cf42cd0ef7a21bd476"
+    },
+    "separation_C6_direct_seed2": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 101622,
+      "pid": 4059796,
+      "started": 1796241113.2606819,
+      "finished": 1796241533.7187438,
+      "exit_code": 0,
+      "status_sha256": "bc73fab884bbadfbb7d98bd111839b0ad9dccd3e2e997131da78d0c8290caa3d"
+    },
+    "separation_C6_residual_seed0": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 88257,
+      "pid": 4059796,
+      "started": 1796237312.4382343,
+      "finished": 1796237717.862411,
+      "exit_code": 0,
+      "status_sha256": "6870b6f040c684769b667528a6c9762449f7c59e220119112e9b6c274c3456a0"
+    },
+    "separation_C6_residual_seed1": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 98735,
+      "pid": 4059796,
+      "started": 1796239860.6305075,
+      "finished": 1796240281.0897713,
+      "exit_code": 0,
+      "status_sha256": "6fac4165ea9cb621647898508fd702a07eab3f310e759a00deb565452cb3577d"
+    },
+    "separation_C6_residual_seed2": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 102251,
+      "pid": 4059796,
+      "started": 1796241535.8117466,
+      "finished": 1796241956.2790346,
+      "exit_code": 0,
+      "status_sha256": "5c9137e0c3a451864c919c8daf6f0719c6b43b9d8714242ab75b9df08881a530"
+    },
+    "separation_C7_direct_seed0": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 89014,
+      "pid": 4059796,
+      "started": 1796237719.947111,
+      "finished": 1796238125.389148,
+      "exit_code": 0,
+      "status_sha256": "ada3c3761ba70b0a5be4f0ffd8171c2025c7e4b65d0ebd5f0785e5b4678d4b55"
+    },
+    "separation_C7_direct_seed1": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 99634,
+      "pid": 4059796,
+      "started": 1796240283.1697595,
+      "finished": 1796240703.6393418,
+      "exit_code": 0,
+      "status_sha256": "96f94288377e25f468ed675ff4626778fc12eaae01c6ac9cc82128891bbb7c99"
+    },
+    "separation_C7_direct_seed2": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 104539,
+      "pid": 4059796,
+      "started": 1796241958.3609228,
+      "finished": 1796242378.8274875,
+      "exit_code": 0,
+      "status_sha256": "8eca302e7274f53bc6eac760189695982b79098909a2ea022b80763665ca58e6"
+    },
+    "separation_C7_residual_seed0": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 89961,
+      "pid": 4059796,
+      "started": 1796238127.4694176,
+      "finished": 1796238532.9197476,
+      "exit_code": 0,
+      "status_sha256": "7ead8210261667768d07ad15846644927588b1f7fbdfb0019799778b16f7b2c0"
+    },
+    "separation_C7_residual_seed1": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 100555,
+      "pid": 4059796,
+      "started": 1796240705.7217376,
+      "finished": 1796241111.1746027,
+      "exit_code": 0,
+      "status_sha256": "ddbfb8845d44ee3cd7ac265121b1442e83508e145e98225b620a8f82db1fcf4a"
+    },
+    "separation_C7_residual_seed2": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 105067,
+      "pid": 4059796,
+      "started": 1796242380.9165497,
+      "finished": 1796242801.3739908,
+      "exit_code": 0,
+      "status_sha256": "45476cfb58e15b30bd6d97ff0a862bf728fa1fba36df36c11a787f267d6ac124"
+    },
+    "separation_cache": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 4059805,
+      "pid": 4059796,
+      "started": 1796236630.4403515,
+      "finished": 1796236885.723348,
+      "exit_code": 0,
+      "status_sha256": "f79390ead3174288b593c1c250382e0064b793b6e7e1163d6f30e4b046075e43"
+    },
+    "separation_pilot100": {
+      "state": "complete",
+      "gpu": 2,
+      "child_pid": 87472,
+      "pid": 4059796,
+      "started": 1796236887.8033583,
+      "finished": 1796236902.8226316,
+      "exit_code": 0,
+      "status_sha256": "b908198df3d0267921b4447fa1a0308ac3165e0f87ca2546ee41047e00334362"
+    }
+  },
+  "gpu": "0, 9 %, 9481 MiB\n1, 23 %, 10987 MiB\n2, 0 %, 9481 MiB\n",
+  "processes": [
+    "205917 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0.1 training.factorial_sigreg_weight=0.01 model.forward_mode=residual +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C7-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "206086 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0.1 training.factorial_sigreg_weight=0.01 model.forward_mode=residual +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C7-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "206149 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0.1 training.factorial_sigreg_weight=0.01 model.forward_mode=residual +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C7-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "207089 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=same_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-S0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "207257 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=same_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-S0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "207320 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=same_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-S0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "207733 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "207901 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "207964 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "210159 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0.1 training.factorial_sigreg_weight=0.01 model.forward_mode=residual +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C7-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "210160 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0.1 training.factorial_sigreg_weight=0.01 model.forward_mode=residual +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C7-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "210484 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=same_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-S0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "210485 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=same_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-S0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "211163 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "211164 /home/jinwoo/.venvs/adajepa-maze/bin/python train.py --config-name train env=medium_color encoder=scratch_resnet_gem predictor=vit +experiment/factorial16=base training.seed=0 training.epochs=20 training.checkpoint_epochs=[5,10,15,20] training.initial_checkpoint=null training.color_pair_mode=cross_window_random training.factorial_inverse_weight=0 training.factorial_sigreg_weight=0 model.forward_mode=direct +wandb_project=adajepa_medium_factorial +wandb_run_name=medium-C0-seed0 hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "214064 /bin/bash -lc cat > /tmp/audit_review_20261203.py <<'PY' import json,csv,hashlib,subprocess,datetime from zoneinfo import ZoneInfo from pathlib import Path repo=Path('/home/jinwoo/adajepa-paper-b');out=repo/'docs/research/paper_b_review_2026-12-03' def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest() def write_csv(path,rows):  with path.open('w') as f:   w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows) snapshot={'captured_at':datetime.datetime.now(ZoneInfo('America/New_York')).isoformat(),'base_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=repo,text=True).strip(),'jobs':{},'gpu':subprocess.check_output(['nvidia-smi','--query-gpu=index,utilization.gpu,memory.used','--format=csv,noheader'],text=True),'processes':[]} q=Path('/home/jinwoo/adajepa-visual-robustness/long_training_20261202/jobs') for p in sorted(q.glob('*/status.json')):  d=json.loads(p.read_text());snapshot['jobs'][p.parent.name]={k:d.get(k) for k in ['state','gpu','child_pid','pid','started','finished','exit_code']};snapshot['jobs'][p.parent.name]['status_sha256']=digest(p) for line in subprocess.check_output(['ps','-eo','pid,args'],text=True).splitlines():  if any(s in line for s in ['python train.py','python scripts/long_training_queue.py','epoch_geometry.py watch']):snapshot['processes'].append(line.strip()) rows=[] for run in sorted(Path('/home/jinwoo/adajepa-point-maze/outputs/epochs20').iterdir()):  for p in sorted((run/'geometry').glob('epoch_*.json')):   d=json.loads(p.read_text())   for c,m in d['colors'].items():    rows.append(dict(model=run.name,epoch=d['epoch'],color=c,split=d['split'],n=m['n'],checkpoint_sha256=d['checkpoint_sha256'],geometry_sha256=digest(p),prediction_mse=m['prediction_mse'],copy_mse=m['copy_mse'],prediction_over_copy=m['prediction_over_copy'],state_effective_rank=m['state']['effective_rank'])) write_csv(out/'medium_epoch_metrics.csv',rows) base=list(csv.DictReader(open(repo/'docs/research/research_status_2026-12-02/deployment_cells.csv'))) completed=[r for r in base if r['successes']] audit=[] for r in completed:  p=Path(r['source'])/'complete.json'  audit.append(dict(model=r['model'],training_seed=r['training_seed'],condition=r['condition'],planner=r['planner'],adaptive=r['adaptive'],successes=r['successes'],episodes=r['episodes'],source=r['source'],completion_marker_exists=p.exists(),completion_marker_sha256=digest(p) if p.exists() else '')) write_csv(out/'deployment_registry.csv',audit) snapshot['published_deployment_cells']=len(completed);snapshot['available_completion_markers']=sum(r['completion_marker_exists'] for r in audit) snapshot['s7_off_source']='../predictor_friendliness_2026-12-02/completed_s7_adaptation_outcomes.csv' p=Path('/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/c7_encoder_adaptation_20261201/status.json');snapshot['c7_encoder_adaptation']=json.loads(p.read_text()) p=Path('/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/paper_b_s6_seed0/S6/worker_status.json');snapshot['s6']=json.loads(p.read_text()) (out/'operational_snapshot.json').write_text(json.dumps(snapshot,indent=2)+'\\n') print('Published deployment markers',snapshot['available_completion_markers'],'/',len(completed));print('epoch rows',len(rows));print('capture',snapshot['captured_at']) PY python3 /tmp/audit_review_20261203.py OPENBLAS_NUM_THREADS=2 /home/jinwoo/.venvs/adajepa-maze/bin/python docs/research/paper_b_review_2026-12-03/build_figures.py"
+  ],
+  "published_deployment_cells": 147,
+  "available_completion_markers": 147,
+  "s7_off_source": "../predictor_friendliness_2026-12-02/completed_s7_adaptation_outcomes.csv",
+  "c7_encoder_adaptation": {
+    "state": "waiting_for_gpu_reservation",
+    "gpu": 1
+  },
+  "s6": {
+    "state": "ready_waiting_for_idle_gpu",
+    "updated": 1796253285.7370598,
+    "blocker": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.shared-eval-gpu0.lock",
+    "gpu": 0
+  },
+  "published_deployment_cells_with_s7_off": 149,
+  "s7_off_source_hashes_verified": 57
+}
