@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "unit_tests": 8,
+  "resolved_config_cases": [
+    "D0/red/101",
+    "S7/default/104"
+  ],
+  "gpu_inference": false,
+  "training": false
+}

@@ -1,3 +1,7 @@
+# Five deployment seeds registered — December4,2026
+
+[Protocol and queue snapshot](../pusht_deployment_seeds_2026-12-04/README.md). Existing joint D0/D7/S7/C7 epoch5, fixed training seed0, default/red CEM predictor-adaptive ON,50 tasks per evaluation seed100–104. Eight completed seed100 cells verified and reused;32 new cells queued without preemption. Eight tests and two CPU Hydra resolution checks passed.250 evaluation instances per model/color cover230 unique segments from217 source episodes, so retain task overlap in uncertainty. No new training; C7 fresh-predictor deployment remains separate and unregistered.
+
 # Medium red diagnostic complete — December 3, 2026, 22:44 EST
 
 [Paired validation report](medium_red_validation/REPORT.md): D0/D7/S7 completed epoch20; fixed hashes match retained geometry records. On 256 matched, disjoint validation episodes, default/red prediction-to-copy MSE ratios are D0 0.01182/24.11684, D7 0.01193/56.93218, S7 0.02778/3.67999. All red values exceed copy baseline; these are visual-latent diagnostics, not physical readouts or CEM success. CPU inference completed in 285.2s; six cached-array metric checks passed. C0/C7/S0 training keeps all GPU reservations. CEM was not launched or queued by this diagnostic; S6 and additional training remain unchanged. Earlier snapshots below are historical.

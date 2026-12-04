@@ -1,5 +1,7 @@
 # Paper B — authoritative handoff for a new research session
 
+**Deployment-seed extension (December4):** [Existing joint D0/D7/S7/C7, five evaluation seeds](../research/pusht_deployment_seeds_2026-12-04/README.md). User clarified deployment randomness, not training seeds. Eight seed100 default/red CEM ON cells reused;32 new cells registered in the shared queue for seeds101–104. No new joint training or fresh-predictor deployment. Recheck live statuses.
+
 **Researcher review package:** [Nine detailed chapters, six new figures and source catalog](../research/paper_b_review_2026-12-03/README.md). Prepared for choosing the next research direction; it adds no experiment queue.
 
 **Latest Medium result (December 3):** [Epoch-20 paired default/red validation](../research/paper_b_predictor_compatible/medium_red_validation/REPORT.md) is complete for D0/D7/S7. Red prediction/copy ratios are 24.12/56.93/3.68, all worse than copy-current. This is CPU latent prediction diagnosis, not CEM. C0/C7/S0 retain GPU reservations. Earlier statements that no fixed Medium checkpoint exists are historical.

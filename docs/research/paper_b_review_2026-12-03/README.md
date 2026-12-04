@@ -6,6 +6,8 @@ This is a navigable review of the available AdaJEPA extension results, not a new
 
 **New paired visualization (December4):** [D7/S7/C7 3D PCA, default/red matched-state links and individual views](../paired_pca_2026-12-04/README.md).
 
+**Deployment extension (December4):** [Five evaluation seeds of existing joint models](../pusht_deployment_seeds_2026-12-04/README.md), with queued/completed status clearly separated; no retraining.
+
 ## Start here
 
 | File | What it answers |
