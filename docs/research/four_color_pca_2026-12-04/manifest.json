@@ -1,0 +1,39 @@
+{
+  "environment": "PushT",
+  "epoch": 5,
+  "joint_training_seed": 0,
+  "sources": {
+    "D7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+      "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c"
+    },
+    "S7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+      "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+    },
+    "C7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+      "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa"
+    }
+  },
+  "pca": "One centered PCA/model fitted to256 TRAIN states per default/blue/green; no red, no per-color centering, no whitening; TRAIN-only deterministic signs",
+  "normalizer": "full384D TRAIN/default centered RMS radius, shared across colors and dimensions within each model",
+  "cohort": "128 matched validation windows /21 trajectories",
+  "validation": "Exact physical-state/window equality across models/colors; all36 recomputed W2 values match historical public table; W2 <= paired RMS",
+  "training_support": {
+    "D7": [
+      "default"
+    ],
+    "S7": [
+      "default",
+      "blue",
+      "green"
+    ],
+    "C7": [
+      "default",
+      "blue",
+      "green"
+    ]
+  },
+  "script_sha256": "36b6b20f03d353aa125a16ea45be5bd7e8d1f8a77c4dc1c5485f104a41e7cf1e"
+}

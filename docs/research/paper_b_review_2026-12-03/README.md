@@ -1,5 +1,7 @@
 # Paper B research review — December 3, 2026
 
+**Four-color update:** [Default/blue/green plus held-out red, with all six paired comparisons](../four_color_pca_2026-12-04/README.md).
+
 **Question:** Which representation structures permit accurate action-conditioned prediction and useful planning when appearance changes the latent representation?
 
 This is a navigable review of the available AdaJEPA extension results, not a new method claim. It brings the existing public evidence together with the latest completed frozen-predictor analysis, TRAIN-color readouts, Medium training captures and Medium held-out red prediction diagnostic. Historical reports and invalidation records are preserved. The operational capture is recorded in [operational_snapshot.json](operational_snapshot.json); subsequent jobs may advance.

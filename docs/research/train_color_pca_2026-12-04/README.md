@@ -1,5 +1,7 @@
 # D7 / S7 / C7: default, blue and green PCA comparisons
 
+**Four-color update:** [Default/blue/green plus held-out red, with all six paired comparisons](../four_color_pca_2026-12-04/README.md).
+
 PushT seed0, epoch5, actual encoded states. Existing frozen caches are reused; no training, inference, simulator evaluation or GPU allocation. The same128 validation windows from21 physical trajectories are rendered in each color.
 
 ![Three colors in a common PCA](three_colors_3d.png)
