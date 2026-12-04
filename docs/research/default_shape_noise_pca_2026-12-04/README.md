@@ -9,3 +9,5 @@ Completed December 4, 2026. Requested default-color subset, using existing PushT
 Gray = clean T; purple = real L; orange = T with SNP5. Conditions share one TRAIN-fitted coordinate system within each model. Coordinates are not aligned between models.
 
 SNP5 stays close to clean T in these first three PCs. Real L has a larger distribution shift, but also changes physical states and dynamics. Neither visual overlap nor separation establishes predictor compatibility or planning utility. The three PCs explain only41.0%/17.0%/21.2% of pooled TRAIN variance for D7/S7/C7.
+
+Follow-up: [Observed versus predicted temporal deltas under matched actions](../paired_delta_2026-12-04/README.md), including default/red/SNP5/L.

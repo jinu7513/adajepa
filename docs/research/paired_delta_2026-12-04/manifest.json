@@ -1,0 +1,52 @@
+{
+  "models": {
+    "D7": {
+      "train_source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+        "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c"
+      },
+      "feature_sources": {
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D7/features.npz": "b4e11a0eac0f453813a875bbe48326a111e703248e1c38edbff59dd8081303d3"
+      },
+      "train_default_delta_rms": 7.674571198218704,
+      "transition_pca_top3_variance": 0.3038531233563378
+    },
+    "S7": {
+      "train_source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+        "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+      },
+      "feature_sources": {
+        "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/default_features_private.npz": "f6fa2b4f6f6db18d3fb56595cfc056242c9ea6da3a5b973c5214f4b20cd50b1e",
+        "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/redBlock_features_private.npz": "7a242fc27934a51680a99e86dcff884fb799ef59266eb425f8396395fa340ed1",
+        "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/snp5_features_private.npz": "e6fc5924fbd5ea26fc0faa49691068712ae179accfe87a5f539c7238a0dfe147",
+        "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/L_features_private.npz": "69469f9fbe968c3c182c950ce179aca8d41533c7afb460e2bec4e178bb17d986"
+      },
+      "train_default_delta_rms": 6.177791632563657,
+      "transition_pca_top3_variance": 0.2608104478045381
+    },
+    "C7": {
+      "train_source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+        "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa"
+      },
+      "feature_sources": {
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C7/features.npz": "dc79addda45d4e647958407817c2f9823f37c618f8837c9442a03f78ad9dc57d"
+      },
+      "train_default_delta_rms": 7.454796611983428,
+      "transition_pca_top3_variance": 0.2991692509580721
+    }
+  },
+  "checks": [
+    "D7:270x384 finite; observed delta identity; physical state/delta and action/window pairing across models and T/red/SNP5; L action/time paired but states differ",
+    "S7:270x384 finite; observed delta identity; physical state/delta and action/window pairing across models and T/red/SNP5; L action/time paired but states differ",
+    "C7:270x384 finite; observed delta identity; physical state/delta and action/window pairing across models and T/red/SNP5; L action/time paired but states differ"
+  ],
+  "checkpoint": "Existing joint seed0 epoch5",
+  "cohort": "270 windows,15 validation trajectories per condition",
+  "prediction": "Three observed frames, five underlying action steps per transition; full action/proprio path retained in predictor; metric visual latent only",
+  "pca": "Centered pooled TRAIN observed-delta SVD,256 windows per default/blue/green; apply basis to uncentered delta vectors so zero remains zero; no red/noise/L fit; NOT prior state PCA axes",
+  "normalization": "TRAIN/default observed-delta RMS magnitude; distinct from prior state radius",
+  "script_sha256": "a457eaa3d25961450d9286e22dfcc4d9be26d238b4cbfcbe4469f52ffd7fe629",
+  "compute": "CPU2threads cache-only; no inference/training/deployment"
+}

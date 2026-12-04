@@ -1,0 +1,53 @@
+{
+  "archived_prediction_mse_parity": [
+    {
+      "model": "D7",
+      "condition": "default",
+      "archived_mse": 0.004527776502072811,
+      "recomputed_mse": 0.004527776842983543
+    },
+    {
+      "model": "D7",
+      "condition": "redBlock",
+      "archived_mse": 0.25502175092697144,
+      "recomputed_mse": 0.2550217395624134
+    },
+    {
+      "model": "D7",
+      "condition": "snp5",
+      "archived_mse": 0.01736534759402275,
+      "recomputed_mse": 0.017365347210939294
+    },
+    {
+      "model": "D7",
+      "condition": "L",
+      "archived_mse": 0.016746724024415016,
+      "recomputed_mse": 0.016746725059743183
+    },
+    {
+      "model": "C7",
+      "condition": "default",
+      "archived_mse": 0.004957824945449829,
+      "recomputed_mse": 0.004957825263707428
+    },
+    {
+      "model": "C7",
+      "condition": "redBlock",
+      "archived_mse": 0.011247764341533184,
+      "recomputed_mse": 0.011247765636251869
+    },
+    {
+      "model": "C7",
+      "condition": "snp5",
+      "archived_mse": 0.015154307708144188,
+      "recomputed_mse": 0.01515430693233815
+    },
+    {
+      "model": "C7",
+      "condition": "L",
+      "archived_mse": 0.015075861476361752,
+      "recomputed_mse": 0.015075860716003194
+    }
+  ],
+  "rtol": 1e-05
+}
