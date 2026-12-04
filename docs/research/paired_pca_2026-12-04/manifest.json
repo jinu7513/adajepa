@@ -1,0 +1,42 @@
+{
+  "environment": "PushT",
+  "epoch": 5,
+  "models": {
+    "D7": {
+      "fraction": 0.41041010366087266,
+      "radius": 18.471343344195418,
+      "source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+        "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c"
+      },
+      "paired_rms_3d": 0.5140265934675143,
+      "paired_rms_full": 1.111902117729187
+    },
+    "S7": {
+      "fraction": 0.1695157296649869,
+      "radius": 17.79768768496061,
+      "source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+        "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+      },
+      "paired_rms_3d": 0.191366322692327,
+      "paired_rms_full": 0.9566214680671692
+    },
+    "C7": {
+      "fraction": 0.21165196881896278,
+      "radius": 18.462181365249688,
+      "source": {
+        "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+        "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa"
+      },
+      "paired_rms_3d": 0.06915159720699714,
+      "paired_rms_full": 0.18270690739154816
+    }
+  },
+  "fit": "768 TRAIN states: 256 each default/blue/green; one centered PCA per model; no red fit, no whitening, deterministic TRAIN-only sign",
+  "normalization": "All three axes divided by full-dimensional TRAIN/default centered RMS radius; no per-color centering or alignment",
+  "evaluation": "128 matched validation windows / 21 trajectories; exact physical-state and window pairing verified across colors and models",
+  "links": "All 128 pairs; gray segments link identical physical windows. Numbers identify eight uniformly spaced pair IDs, chosen without red inspection.",
+  "limitations": "PC axes are independent across models. Low-dimensional overlap or separation does not establish full-space invariance, physical readout or planning quality.",
+  "script_sha256": "e0f34f93c8997a1204a7d9abafaa78c5268e739d7f002cea7bbea78638bf9c6b"
+}

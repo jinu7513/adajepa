@@ -4,6 +4,8 @@
 
 This is a navigable review of the available AdaJEPA extension results, not a new method claim. It brings the existing public evidence together with the latest completed frozen-predictor analysis, TRAIN-color readouts, Medium training captures and Medium held-out red prediction diagnostic. Historical reports and invalidation records are preserved. The operational capture is recorded in [operational_snapshot.json](operational_snapshot.json); subsequent jobs may advance.
 
+**New paired visualization (December4):** [D7/S7/C7 3D PCA, default/red matched-state links and individual views](../paired_pca_2026-12-04/README.md).
+
 ## Start here
 
 | File | What it answers |
