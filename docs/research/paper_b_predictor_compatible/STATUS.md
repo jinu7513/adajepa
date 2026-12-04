@@ -1,3 +1,7 @@
+# Medium red diagnostic complete — December 3, 2026, 22:44 EST
+
+[Paired validation report](medium_red_validation/REPORT.md): D0/D7/S7 completed epoch20; fixed hashes match retained geometry records. On 256 matched, disjoint validation episodes, default/red prediction-to-copy MSE ratios are D0 0.01182/24.11684, D7 0.01193/56.93218, S7 0.02778/3.67999. All red values exceed copy baseline; these are visual-latent diagnostics, not physical readouts or CEM success. CPU inference completed in 285.2s; six cached-array metric checks passed. C0/C7/S0 training keeps all GPU reservations. CEM was not launched or queued by this diagnostic; S6 and additional training remain unchanged. Earlier snapshots below are historical.
+
 # Mechanism follow-up complete — December2,2026,19:04EST
 
 [New report](../paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) and [operational snapshot](../paper_b_frozen_predictor_mechanism_2026-12-02/operational_snapshot.json). Approved CPU endpoint replay completed in39.7s; no new GPU/training/deployment. All6redpaired comparisons reduce readout-weighted error while physical error rises through reduced decoder-error cancellation. Oracle and original-joint action/cost controls completed; fresh-predictor bank remains missing.13tests passed. Medium reservations unchanged, no fixed checkpoint; S6still prepared.

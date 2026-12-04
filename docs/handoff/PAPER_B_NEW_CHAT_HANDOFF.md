@@ -1,5 +1,7 @@
 # Paper B — authoritative handoff for a new research session
 
+**Latest Medium result (December 3):** [Epoch-20 paired default/red validation](../research/paper_b_predictor_compatible/medium_red_validation/REPORT.md) is complete for D0/D7/S7. Red prediction/copy ratios are 24.12/56.93/3.68, all worse than copy-current. This is CPU latent prediction diagnosis, not CEM. C0/C7/S0 retain GPU reservations. Earlier statements that no fixed Medium checkpoint exists are historical.
+
 **Epoch monitoring:** [checkpoint retention and fixed-cohort latent geometry](../research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md). Active GPU training is preserved; check the live watcher status for captured epochs.
 
 **Mechanism update:** [Completed frozen-predictor analysis](../research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md): weighted readout error decreases in all paired red fits; reduced decoder-error cancellation explains worse decoded physics. CPU-only replay approved and completed; no new training/deployment.
