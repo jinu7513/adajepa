@@ -35,3 +35,5 @@ Rows are default–red, blue–red and green–red; columns D7/S7/C7. Gray lines
 - Earlier views: [three TRAIN colors](../train_color_pca_2026-12-04/README.md), [default/red](../paired_pca_2026-12-04/README.md)
 
 All36 empirical W2 checks agree with the historical public all-color table; exact state/window pairing and W2≤paired RMS are verified. Earlier three-color coordinates are independently compared. This is a cached-data visualization, not a new independent experiment, training run or deployment; no GPU work or queue change occurs.
+
+Default-color shape/noise follow-up: [T / real L / SNP5 for D7/S7/C7](../default_shape_noise_pca_2026-12-04/README.md). Uses the same TRAIN PCA axes with a different270-window replay cohort.
