@@ -1,13 +1,20 @@
 {
-  "relative_links_checked": 102,
+  "relative_links_checked": 111,
   "broken_links": [],
   "source_hashes_verified": 21,
-  "new_figures": 3,
+  "new_figures": 5,
   "formats": [
     "png",
     "pdf"
   ],
   "markdown_files": 16,
-  "words": 14618,
-  "scope": "Documentation and public-data plotting only; no new model inference or training"
+  "words": 15368,
+  "scope": "Documentation and public-data plotting only; no new model inference or training",
+  "geometry_deployment_joins": {
+    "red_models": 8,
+    "repeated_red_models": 4,
+    "shape_noise_rows": 6,
+    "action_geometry_models": 9,
+    "unit": "model-level, not task-level"
+  }
 }

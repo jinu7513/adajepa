@@ -1,0 +1,18 @@
+comparison,x,y,n_models,models,spearman,pearson,interpretation
+red_seed100_all8,w2,success_seed100_pct,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.6666666666666669,-0.3680332258336807,Descriptive model-level association; no causal or population inference
+red_shift_seed100_all8,w2,shift_minus_default_pp,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.17964393928698885,0.30464539062022883,Descriptive model-level association; no causal or population inference
+red_seed100_without_S0_sensitivity,w2,success_seed100_pct,7,"D0,C0,D7,S7,C7,C5,C6",-0.642857142857143,-0.5898952381887427,Descriptive model-level association; no causal or population inference
+red_5seed_mean_four_models,w2,success_5seed_pct,4,"D0,D7,S7,C7",-0.39999999999999997,-0.6384165304888615,Descriptive model-level association; no causal or population inference
+red_seed100_all8,centered_w2,success_seed100_pct,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.4285714285714286,-0.49370194260208483,Descriptive model-level association; no causal or population inference
+red_shift_seed100_all8,centered_w2,shift_minus_default_pp,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.15569141404872364,-0.3193155122158182,Descriptive model-level association; no causal or population inference
+red_seed100_without_S0_sensitivity,centered_w2,success_seed100_pct,7,"D0,C0,D7,S7,C7,C5,C6",-0.4642857142857144,-0.43150239793543516,Descriptive model-level association; no causal or population inference
+red_5seed_mean_four_models,centered_w2,success_5seed_pct,4,"D0,D7,S7,C7",-0.19999999999999998,-0.41020704346689996,Descriptive model-level association; no causal or population inference
+red_seed100_all8,paired_rms,success_seed100_pct,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.6666666666666669,-0.36834018912841393,Descriptive model-level association; no causal or population inference
+red_shift_seed100_all8,paired_rms,shift_minus_default_pp,8,"D0,S0,C0,D7,S7,C7,C5,C6",-0.17964393928698885,0.3043061981862589,Descriptive model-level association; no causal or population inference
+red_seed100_without_S0_sensitivity,paired_rms,success_seed100_pct,7,"D0,C0,D7,S7,C7,C5,C6",-0.642857142857143,-0.5908890989126774,Descriptive model-level association; no causal or population inference
+red_5seed_mean_four_models,paired_rms,success_5seed_pct,4,"D0,D7,S7,C7",-0.39999999999999997,-0.6399354459248551,Descriptive model-level association; no causal or population inference
+red_H3_geometry_nine_models,actual_in_state,success_seed100_pct,9,"C0,C4,C5,C6,C7,D6,D7,S0,S7",0.2333333333333333,0.26513594696920717,Descriptive model-level association; no causal or population inference
+red_H3_geometry_nine_models,overlap_actual_pred,success_seed100_pct,9,"C0,C4,C5,C6,C7,D6,D7,S0,S7",0.48333333333333334,0.429838532327791,Descriptive model-level association; no causal or population inference
+red_H3_geometry_nine_models,response_cosine,success_seed100_pct,9,"C0,C4,C5,C6,C7,D6,D7,S0,S7",0.8666666666666667,0.8232060218712605,Descriptive model-level association; no causal or population inference
+snp5_three_models_only,w2,success_seed100_pct,3,"D7,S7,C7",-0.5,-0.825188466673014,Descriptive model-level association; no causal or population inference
+L_three_models_only,w2,success_seed100_pct,3,"D7,S7,C7",-0.8660254037844387,-0.7580367031059075,Descriptive model-level association; no causal or population inference

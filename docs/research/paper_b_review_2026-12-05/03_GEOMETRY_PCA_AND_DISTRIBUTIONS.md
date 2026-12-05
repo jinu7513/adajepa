@@ -4,14 +4,16 @@
 
 The empirical quadratic W2 study uses identical validation windows, one TRAIN-color-fitted PCA coordinate system per model, and exact assignment between equal-size empirical distributions. It is neither a Gaussian/FID approximation nor a sum of one-dimensional Wasserstein distances. The paired RMS control instead preserves the known correspondence between the same physical states.
 
-| Model | Full red/default state W2 | Centered W2 | Paired RMS |
-|---|---:|---:|---:|
-| D0 | 0.874 | 0.595 | 0.876 |
-| S0 | 6.015 | 0.834 | 6.015 |
-| C0 | 0.352 | 0.301 | 0.352 |
-| D7 | 1.110 | 0.781 | 1.112 |
-| S7 | 0.957 | 0.836 | 0.957 |
-| C7 | 0.183 | 0.169 | 0.183 |
+| Model | Full W2 | Centered W2 | Paired RMS | Default success, seed100 | Red success, seed100 | Red success, 5-seed mean |
+|---|---:|---:|---:|---:|---:|---:|
+|D0|0.874|0.595|0.876|70%|10%|4.4%|
+|D7|1.110|0.781|1.112|90%|4%|12.0%|
+|S0|6.015|0.834|6.015|18%|22%|Unavailable|
+|S7|0.957|0.836|0.957|94%|76%|66.8%|
+|C0|0.352|0.301|0.352|70%|46%|Unavailable|
+|C5|0.300|0.262|0.300|64%|58%|Unavailable|
+|C6|0.544|0.505|0.544|70%|36%|Unavailable|
+|C7|0.183|0.169|0.183|90%|84%|74.8%|
 
 These use each model's TRAIN/default radius as normalizer. C7 is much more appearance-invariant on this sample than S7. Yet S7 retains substantial red planning performance, so small full-state distribution shift cannot be a necessary explanation of every successful model here. Conversely, a permutation of physical-state identities can give W2=0 while paired error remains large; a distribution metric alone cannot certify correct action/state correspondence.
 
@@ -23,17 +25,17 @@ S0's full W2 squared is 98.1% mean-shift contribution, versus 14.3% for C7. Remo
 
 The action-bank study centers endpoints across the candidate actions at each physical start. This removes a start's common offset and asks where the *action-relative* responses lie. State PCs come from TRAIN/default; actual/predicted effect bases use grouped default-start fits. Red does not select the basis or rank.
 
-| Model | State effective rank | Actual action-response capture in top16 state PCs | Actual/predicted effect-span overlap | Red H3 response cosine |
-|---|---:|---:|---:|---:|
-| C4 | 67.41 | .388 | .755 | .665 |
-| C5 | 23.43 | .841 | .870 | .631 |
-| C6 | 93.47 | .227 | .645 | .512 |
-| C7 | 27.75 | .649 | .799 | .807 |
-| D6 | 71.33 | .277 | .677 | .164 |
-| D7 | 27.43 | .564 | .833 | .295 |
-| S0 | 1.42 | .871 | .400 | −.047 |
-| C0 | 13.97 | .783 | .687 | .645 |
-| S7 | 14.86 | .553 | .850 | .731 |
+| Model | State effective rank | Actual action-response capture in top16 state PCs | Actual/predicted effect-span overlap | Red H3 response cosine | Red deployment, seed100 |
+|---|---:|---:|---:|---:|---:|
+| C4 | 67.41 | .388 | .755 | .665 | 40% |
+| C5 | 23.43 | .841 | .870 | .631 | 58% |
+| C6 | 93.47 | .227 | .645 | .512 | 36% |
+| C7 | 27.75 | .649 | .799 | .807 | 84% |
+| D6 | 71.33 | .277 | .677 | .164 | 10% |
+| D7 | 27.43 | .564 | .833 | .295 | 4% |
+| S0 | 1.42 | .871 | .400 | −.047 | 22% |
+| C0 | 13.97 | .783 | .687 | .645 | 46% |
+| S7 | 14.86 | .553 | .850 | .731 | 76% |
 
 Residual counterparts concentrate more actual response energy into leading state PCs across the three same-loss pairs. But C4→C5 and D6→D7 also worsen response error and fixed-bank decisions. S7 has higher span overlap than C7 (.850 versus .799) but lower per-action cosine (.731 versus .807). Two predictors can use the same span yet attach the wrong vector, amplitude or sign to an action.
 
@@ -105,11 +107,11 @@ Checks pass: all features finite270x384;15 unique trajectory IDs; episode, trans
 
 Empirical distribution Wasserstein-2 (optimal equal-weight assignment), divided by the same full TRAIN/default radius in both dimensionalities:
 
-|Model|T–L W2,3D|T–L W2,384D|T–SNP5 W2,3D|T–SNP5 W2,384D|
-|---|---:|---:|---:|---:|
-|D7|0.245|1.111|0.040|0.176|
-|S7|0.317|1.077|0.078|0.245|
-|C7|0.288|1.128|0.045|0.138|
+|Model|T–L W2,3D|T–L W2,384D|L success, seed100|T–SNP5 W2,3D|T–SNP5 W2,384D|SNP5 success, seed100|
+|---|---:|---:|---:|---:|---:|---:|
+|D7|0.245|1.111|78%|0.040|0.176|76%|
+|S7|0.317|1.077|78%|0.078|0.245|68%|
+|C7|0.288|1.128|74%|0.045|0.138|74%|
 
 SNP5 same-state RMS displacement in full384D: D7 0.176, S7 0.245, C7 0.138. These values coincide with W2 to displayed precision for this cache; W2 generally permits state rematching and is not a paired-state measure. This is one cached deterministic noise realization, not a sweep over noise seeds. No confidence intervals or statistical model rankings are claimed.
 
@@ -125,3 +127,47 @@ T–L full-space distribution shifts are numerically similar across these model-
 ## Completion and open work
 
 Completed: default-color cache verification, two sets of3D figures (PNG/PDF), metric and point tables, reproducible script and provenance. Other-color L/SNP5 extraction is outside this requested subset and was not run. Whether a model's geometric displacement predicts useful planning remains unresolved.
+
+## Geometry alongside the outcome we actually want
+
+The outcome of interest is **closed-loop task success**. Geometry should be evaluated as a possible explanatory measurement, not treated as the outcome. The tables above now pair each geometric measurement with actual CEM predictor-adaptive ON deployment success for the same model and condition. W2 includes all eight models available in the source, rather than selecting only favorable examples. The five-seed column is limited to D0/D7/S7/C7; missing repetitions for S0/C0/C5/C6 are not filled by seed100.
+
+![W2 versus actual deployment](figures/04_geometry_vs_deployment.png)
+
+Geometry uses frozen seed0/epoch5 encoders,128 windows/21 trajectories for red and270 windows/15 trajectories for SNP5/L. Deployment uses50 tasks per evaluation cell and online predictor adaptation. These are **model-level joins, not per-task correlations**: geometry windows are not matched to deployment trajectories. No conclusion that a particular task fails because its W2 is large follows. Different conditions are not pooled into one correlation, and default-versus-default W2=0 is not introduced as an artificial data point.
+
+### Descriptive correlations, including sensitivities
+
+Spearman measures rank association; Pearson measures linear association on these model-specific normalized distances. Negative W2/success correlation means smaller displacement accompanies higher success in this small model set. This is not a significance test, causal effect or validated predictor of a new encoder. Five evaluation seeds reduce one source of outcome variability but do not turn four geometry values into20 independent observations. No model/metric/threshold is selected by these red correlations.
+
+|Comparison|Metric|Models|Spearman|Pearson|
+|---|---|---:|---:|---:|
+|red_seed100_all8|w2|8|-0.667|-0.368|
+|red_shift_seed100_all8|w2|8|-0.180|0.305|
+|red_seed100_without_S0_sensitivity|w2|7|-0.643|-0.590|
+|red_5seed_mean_four_models|w2|4|-0.400|-0.638|
+|red_seed100_all8|centered_w2|8|-0.429|-0.494|
+|red_seed100_all8|paired_rms|8|-0.667|-0.368|
+|red_H3_geometry_nine_models|actual_in_state|9|0.233|0.265|
+|red_H3_geometry_nine_models|overlap_actual_pred|9|0.483|0.430|
+|red_H3_geometry_nine_models|response_cosine|9|0.867|0.823|
+
+Across eight models, full W2 versus red absolute success has Spearman−0.667, but versus red-minus-default success change it is−0.180. Baseline competence therefore matters: a model can preserve a low success rate and still be a poor planner. In the separate nine-model bank, H3 action-response cosine versus red success has Spearman+0.867. This makes action fidelity a candidate explanatory measurement, not an established superior predictor: the model subsets and diagnostic cohorts differ, so these coefficients cannot be compared as a controlled metric contest.
+
+All computed coefficients, including red-minus-default success changes and three-model SNP5/L descriptions, are retained in geometry_deployment_correlations.csv. Three-model coefficients are especially unstable and are not used to rank hypotheses. S0 sensitivity is reported alongside the full set, not substituted to obtain a preferred result.
+
+![Action-response geometry versus success](figures/05_response_geometry_vs_deployment.png)
+
+### What the paired view actually shows
+
+- **C7:** small red W2 and high red success are compatible with an invariance-based account for this model.
+- **S7 versus D7:** red W2 is0.957 versus1.110, yet seed100 success is76% versus4% and five-seed means66.8% versus12.0%. W2 alone does not explain that large behavioral separation.
+- **S0 versus S7:** centered W2 is almost identical (0.834/0.836), while seed100 red success is22%/76%. Centering is not a universal solution, and low-dimensional/low-rank summaries do not identify useful information.
+- **SNP5:** S7 has the largest measured W2(0.245) and lowest success of the three(68%), whereas D7/C7 have0.176/0.138 and76%/74%. This supports checking a possible association, but the D7/C7 ordering is not monotonic and there are only three model points. The new OOD repetitions are still a separate ongoing study.
+- **Real L:** normalized full-space W2 values are similar (1.111/1.077/1.128 for D7/S7/C7), with success78%/78%/74%. This combines geometry/dynamics and state-visitation shifts; it is not a clean visual-invariance test.
+
+The useful next question is **which measurements explain success differences beyond baseline competence and training condition?** Candidate variables include task-relevant readout quality, action-response fidelity, goal-cost ranking, proprio contribution and adaptation. Across-model association cannot separate them. The new joint-training seeds can provide additional trained representations; future analysis should preserve pairing by seed/model and use prespecified metrics rather than select the best-looking correlation after red inspection. A task-level explanation additionally needs geometry and outcome measurements on matched deployment states/tasks.
+
+### Data and validation
+
+[Red joined table](geometry_deployment_red.csv), [shape/noise joined table](geometry_deployment_shape_noise.csv), [action-geometry joined table](geometry_deployment_action.csv), [all descriptive correlations](geometry_deployment_correlations.csv), [reproduction script](build_geometry_deployment.py). Sources are recorded with hashes in geometry_deployment_sources.json. Joins require unique model/condition/planner/adaptation keys and verified completion markers. Original geometry/deployment measurements remain unchanged; no new model inference, training or deployment was run for this addition.

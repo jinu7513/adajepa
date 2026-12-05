@@ -34,3 +34,7 @@ Chapters reproduce or synthesize existing evidence with explicit cohort boundari
 New figure01 reads the40 verified deployment cells, showing all five evaluation-seed rates and descriptive means. New figure02 reads published action-response summary CSVs for default/red and SNP5/L. New figure03 uses the published S7 default256 H1 block-position A/B/C estimates across conditions; it is a descriptive visualization with no pooled inference. PNG/PDF files and build_figures.py are included. Existing specialist figures embedded in chapters link to original artifacts and methods.
 
 source_inventory.csv hashes the text/CSV inputs used by this review. operational_snapshot.json captures execution state. Historical snapshot dates remain part of source filenames; their presence in references does not mean this December5 report omits later work.
+
+## Geometry–deployment companion
+
+Figures04/05 and build_geometry_deployment.py join source geometry with completed CEM-ON success by model/condition. geometry_deployment_sources.json pins their inputs; four joined/correlation CSVs expose all rows, including baseline-adjusted success changes and S0 sensitivity. This is an aggregate association across existing models, not matched task-level inference or new deployment.

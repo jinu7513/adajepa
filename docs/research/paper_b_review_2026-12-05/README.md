@@ -41,3 +41,5 @@ These figures intentionally show different evidence levels. Deployment is repeat
 Default/red repetitions:40/40 complete. OOD extension:12 seed100 cells reused plus48 registered new cells; see operational_snapshot.json for exact progress at capture. Medium D0/D7/S7/S0 training complete, C0/C7 running. S6 unexecuted; Medium research deployment unavailable. New OOD work continues independently of this documentation task.
 
 For a quick research decision, read00→02→06→08→09→13. For a full technical review, read all chapters. Current execution status is also maintained in [CURRENT_STATUS.md](../CURRENT_STATUS.md). Do not infer unreported completion from elapsed time.
+
+**Geometry linked to actual deployment:** [Chapter03](03_GEOMETRY_PCA_AND_DISTRIBUTIONS.md) now places actual success rates beside W2/rank/response metrics, with two new scatter figures and descriptive correlations. Single-seed and five-seed outcomes are separate.

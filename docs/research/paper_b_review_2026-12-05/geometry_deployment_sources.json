@@ -1,0 +1,22 @@
+[
+  {
+    "path": "paper_b_review_2026-12-03/deployment_registry.csv",
+    "sha256": "40dc7b0393cee8f99d33206dd44c8134177b7813020d1c9eff35a9b555f1deb3"
+  },
+  {
+    "path": "paper_b_review_2026-12-05/deployment_verified.json",
+    "sha256": "c7bccd680870daf76ab95f01e0788d1d64e5209f956a7c4c667a008a644494ee"
+  },
+  {
+    "path": "color_wasserstein_2026-12-02/distances.csv",
+    "sha256": "159c15a2f6f6ca48c78edf4683cdc474d8c88b9fc2f1ee4749e9c95f1e70a009"
+  },
+  {
+    "path": "default_shape_noise_pca_2026-12-04/metrics.csv",
+    "sha256": "ae386e02d3269b897a43307b9119a5e4a0cee36fc277661455e7ee0556cceedc"
+  },
+  {
+    "path": "subspace_geometry_followup_2026-12-02/matched_model_summary.csv",
+    "sha256": "a433a2aa3fc88b312ee843a5a5eb5dd03a68c6dec2b954425086ddab6f7cd7c9"
+  }
+]
