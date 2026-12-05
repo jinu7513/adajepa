@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 06. Frozen encoders: why lower loss can worsen decoded physics
 
 All12 fits are complete: C6/C7 visual encoder × Direct/Residual fresh predictor × initialization0/1/2, with10000 updates per fit. The visual encoders are frozen seed0/epoch5 models. Action/proprio encoders use the same frozen reference; within each seed, initialization, physical batches and cross-color schedules are matched. These are three **predictor initialization repeats**, not three encoder-training seeds.

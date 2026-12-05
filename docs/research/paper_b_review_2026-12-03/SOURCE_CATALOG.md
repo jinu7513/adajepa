@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Source catalog and historical evidence
 
 This index covers 389 pre-existing tracked public research/handoff artifacts. Exact files, sizes and SHA-256 identities are in [artifact_inventory.csv](artifact_inventory.csv). Inclusion is not a validity endorsement; retain dates, cohort definitions and [invalidations](../../handoff/KNOWN_ISSUES.md). Raw weights, datasets and private arrays are not part of this publication.

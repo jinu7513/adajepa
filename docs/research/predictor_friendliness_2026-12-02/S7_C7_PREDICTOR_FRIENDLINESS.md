@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Predictor-friendly representations beyond linear probing
 
 December 2, 2026 (America/New_York). D7→S7 is the domain-randomization comparison; S7→C7 tests additional cross-color pairing. All three include residual prediction, inverse learning and SIGReg. This follow-up uses existing seed-0, epoch-5 checkpoints and corrected cached observations. **No new GPU job or world-model training was launched.**

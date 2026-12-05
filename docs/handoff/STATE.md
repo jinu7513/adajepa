@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../research/CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Frozen-predictor mechanism completed — December2,2026,19:04EST
 
 [Report](../research/paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) · [short handoff](../research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md).

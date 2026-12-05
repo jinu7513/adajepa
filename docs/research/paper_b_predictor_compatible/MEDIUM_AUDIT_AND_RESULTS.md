@@ -1,3 +1,9 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
+# Historical audit log — superseded execution status
+
+Use [CURRENT_STATUS.md](../CURRENT_STATUS.md) for the December5 audit. The dated entries below preserve prior evidence. In particular, statements that no fixed Medium checkpoints exist or that deployment seeds are only queued are obsolete.
+
 # Medium audit and evaluation readiness
 
 Researcher-reported completion was checked against live outputs, not assumed. There are no completed20epoch fits and no immutable5/10/15/20epoch checkpoints at this audit. D0/D7/S7 have mutable latest checkpoints while still training; C7/S0/C0 are queued. Retraining was not started. Evaluation is blocked by unavailable matched checkpoints and GPU reservations.

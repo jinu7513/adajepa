@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 01. Research question and experimental map
 
 The hypothesis is about organizing required information so that an action-conditioned predictor can use it. It is **not** that low dimension is inherently good, that every coordinate should have larger variance, or that the leading variance PCs contain all useful physical content. A model can change its appearance-dependent coordinates without losing every useful relation, and a marginally invariant distribution can still map individual states or actions incorrectly.

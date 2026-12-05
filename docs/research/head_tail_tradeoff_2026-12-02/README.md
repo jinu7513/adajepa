@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Head/tail evidence and figure index
 
 Start with [the report](REPORT.md), or [the short GPT handoff](GPT_HANDOFF.md). This analysis separates dimensional split, realized energy fraction, and goal-score coefficient. There is no validated universal ratio.

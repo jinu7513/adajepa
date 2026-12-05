@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 07. Medium: training trajectory and held-out red prediction
 
 Medium provides an additional environment with a different initialization and physical task. It is not a direct numerical replication of the PushT setting. The existing dataset has3600 TRAIN and400 validation episodes, with exact paired render colors and TRAIN-only normalization. Full x,y,vx,vy proprioception is available, so even future planning success would not by itself establish visual state inference.

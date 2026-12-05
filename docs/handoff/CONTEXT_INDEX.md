@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../research/CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Minimal context map for the next session
 
 **Starting a fresh session:** read [Paper B new-chat handoff](PAPER_B_NEW_CHAT_HANDOFF.md). It consolidates the current hypothesis, exact result/cohort distinctions, runtime paths, implemented versus proposed work, and approval boundaries. Historical directions below remain evidence, not a request to restart old work.
@@ -13,7 +15,7 @@ Read `AGENTS.md`, then the current direction below. Follow **one relevant route*
 
 ## Paper B continuation
 
-See [verified Paper B status](../research/paper_b_predictor_compatible/STATUS.md), [charter](../research/paper_b_predictor_compatible/RESEARCH_CHARTER.md), and [next checks](../research/paper_b_predictor_compatible/NEXT_DECISIVE_CHECKS.md). S6 is bounded and ready but GPU-blocked; Medium completion must be verified live; new joint seed sweeps require explicit approval.
+See [verified Paper B status](../research/paper_b_predictor_compatible/STATUS.md), [charter](../research/paper_b_predictor_compatible/RESEARCH_CHARTER.md), and [next checks](../research/paper_b_predictor_compatible/NEXT_DECISIVE_CHECKS.md). S6 is bounded and ready but unlaunched (the earlier GPU-blocked attempt is historical); Medium D0/D7/S7/S0 are complete and C0/C7 are running at the December5 audit; new joint seed sweeps require explicit approval.
 
 ## Latest frozen-predictor mechanism
 
@@ -25,7 +27,7 @@ See [verified Paper B status](../research/paper_b_predictor_compatible/STATUS.md
 |---|---|---|
 |Compare S7 top PCs under default/red/SNP/L|[S7 top-axis short handoff](../research/s7_top_axes_ood_2026-12-02/GPT_HANDOFF.md)|[Report and figures](../research/s7_top_axes_ood_2026-12-02/REPORT.md): top16 helps red block probe but harms default/noise/L; distinguish probe, projected error, candidate score and deployment|
 |Explain poor S7 red physical probe despite useful control|[Predictor-friendliness report](../research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md)|[Technical appendix](../research/predictor_friendliness_2026-12-02/TECHNICAL_APPENDIX.md): new red calibration/alignment, completed S7 OFF controls; fresh S7/C7 predictor design only, no new fit authorized|
-|Understand all current results / draft a paper|[Consolidated GPT handoff](../research/research_status_2026-12-02/GPT_HANDOFF.md)|[Full progress report](../research/research_status_2026-12-02/README.md): deployment, interactions, adaptive controls, frozen-predictor results and scheduling|
+|Understand all current results / draft a paper|[Consolidated GPT handoff](../research/research_status_2026-12-02/GPT_HANDOFF.md)|[Current status](../research/CURRENT_STATUS.md): deployment, interactions, adaptive controls, frozen-predictor results and scheduling|
 |Analyze head/tail information or choose a split|[Head/tail short handoff](../research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md)|[Report/figures](../research/head_tail_tradeoff_2026-12-02/README.md); dimension, energy and score coefficient are different ratios|
 |Check current training / GPU use|[Authorized queue protocol](../research/long_training_2026-12-02/README.md)|`${ANALYSIS_ROOT}/long_training_20261202/REPORT.md` and `dashboard.json` are live; GitHub is a snapshot|
 |Compare color distributions /3D PCA|[Wasserstein report](../research/color_wasserstein_2026-12-02/REPORT.md)|`distances.csv`, `all_color_pairs.csv`; preserve paired-state controls and normalizers|

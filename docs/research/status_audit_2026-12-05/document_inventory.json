@@ -1,0 +1,1478 @@
+[
+  {
+    "path": "README.md",
+    "sha256_before": "3eb40af34ec9b701249e98fc204462a6394842f830a4084ed2cc399e122dea3f",
+    "lines": 137,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "**Full review (December 3):** [Detailed chapter index, all results and figures](docs/research/paper_b_review_2026-12-03/README.md). Includes the latest Medium red diagnostic and separates completed evidence from running or proposed work."
+      },
+      {
+        "line": 32,
+        "text": "**New focused follow-up:** [Predictor friendliness beyond linear probing](docs/research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md). S7 red block-position error falls from 80.51 px to 28.53 px with a red-calibrated linear readout on disjoint trajectories; this is an oracle diagnostic, not zero-shot deployment. Previously queued S7 CEM OFF also completed: default 90%, red 74%. The report separates coordinate-transfer evidence from the still-unrun matched S7/C7 fresh-predictor test. Earlier snapshots below retain their original cutoff."
+      },
+      {
+        "line": 82,
+        "text": "| S0 | Same-window random colors | Base | 18% | 22% | pending | pending |"
+      },
+      {
+        "line": 112,
+        "text": "- In progress/queued at the12:51EST evidence cut: S7 GD evaluations, additional planner/adaptation"
+      }
+    ]
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256_before": "2eccbe88076459fdb442b2bc93c912dc545d8de5db3a0d6c1fda028e9d415947",
+    "lines": 36,
+    "status_claims": [
+      {
+        "line": 18,
+        "text": "  Pending/failed evaluations are not completed experiments."
+      },
+      {
+        "line": 26,
+        "text": "- December2 training is now authorized and running/queued: Medium D/S/C0,7,"
+      }
+    ]
+  },
+  {
+    "path": "docs/QUICKSTART.md",
+    "sha256_before": "b3681474f95f8e737dcbca38719551c4c097b9907232b63bdcc64e39c8407407",
+    "lines": 43,
+    "status_claims": []
+  },
+  {
+    "path": "docs/handoff/ARTIFACTS.md",
+    "sha256_before": "e79b6ffc45e6b65f7fba12e07f5ce697bdf9dbc8c63669a0007164aa5181fdc7",
+    "lines": 52,
+    "status_claims": [
+      {
+        "line": 48,
+        "text": "- `c7_encoder_adaptation_20261201/`: queued adaptation-location controls."
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/CONTEXT_INDEX.md",
+    "sha256_before": "c52247bc7b5cebc1d776059980ac5c3459460e79c672b5ee98f2da475fe41ee1",
+    "lines": 54,
+    "status_claims": [
+      {
+        "line": 9,
+        "text": "- Lead with **domain randomization / color diversity**, using D7\u2192S7 as the primary comparison. S7\u2192C7 tests the incremental effect of cross-color source/target pairing. Same-window is a scientifically interesting candidate because appearance information can remain predictable; it is not yet proven superior."
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/KNOWN_ISSUES.md",
+    "sha256_before": "bc2e61eb5ca81b9e114d5b50b4e9ac3839eaa4bad90ebbad9d502d6bd12d2f84",
+    "lines": 104,
+    "status_claims": [
+      {
+        "line": 8,
+        "text": "- New queue admission lease prevents training/shared-evaluator startup races; only restarted GPU0 worker has loaded this revision. GPU1/2 resident workers remain exclusive. Do not infer all running processes hot-reload source edits."
+      },
+      {
+        "line": 26,
+        "text": "- On migration, queue commands contain original absolute paths. Regenerate/rebase a working copy; all GPU workers must agree on the same lock directory. Never launch a second copy merely because an old static report says pending."
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/MIGRATION.md",
+    "sha256_before": "5c302095ded997d6257358d1af176d3961777c0ee72fb09ec3ebcc18d82c200e",
+    "lines": 131,
+    "status_claims": [
+      {
+        "line": 5,
+        "text": "The destination SSH server is not yet known. Download the recovery files to a"
+      },
+      {
+        "line": 117,
+        "text": "checkpoints and planning logs before running `tests/test_medium_preparation.py`."
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/PAPER_B_NEW_CHAT_HANDOFF.md",
+    "sha256_before": "e9956fde31f20af31d9d62ead3bf0f1795c4d85ffa583b257683d8c046989c3b",
+    "lines": 221,
+    "status_claims": [
+      {
+        "line": 15,
+        "text": "**Latest Medium result (December 3):** [Epoch-20 paired default/red validation](../research/paper_b_predictor_compatible/medium_red_validation/REPORT.md) is complete for D0/D7/S7. Red prediction/copy ratios are 24.12/56.93/3.68, all worse than copy-current. This is CPU latent prediction diagnosis, not CEM. C0/C7/S0 retain GPU reservations. Earlier statements that no fixed Medium checkpoint exists are historical."
+      },
+      {
+        "line": 21,
+        "text": "**Continuation update:** See [latest verified status](../research/paper_b_predictor_compatible/STATUS.md) and [completed TRAIN-color readouts](../research/paper_b_predictor_compatible/pooled_readout/REPORT.md). The pooled-readout work marked unrun in the historical snapshot below is now complete for D0/D7/S7/C7; GPU jobs remain reserved and Medium has no fixed checkpoint at the new audit."
+      },
+      {
+        "line": 23,
+        "text": "Snapshot: December 2, 2026, 18:21 EST (America/New_York). This document consolidates the research direction and operational state; it is not a live dashboard. Start by checking the current branch HEAD and live artifacts. Do not restart experiments merely because an old report calls them pending."
+      },
+      {
+        "line": 98,
+        "text": "| Medium D0 | Running GPU1, epoch4/20 |"
+      },
+      {
+        "line": 99,
+        "text": "| Medium D7 | Running GPU0, epoch3/20 |"
+      },
+      {
+        "line": 100,
+        "text": "| Medium S7 | Running GPU2, epoch3/20 |"
+      },
+      {
+        "line": 101,
+        "text": "| Medium C7/S0/C0 | Queued |"
+      },
+      {
+        "line": 102,
+        "text": "| Medium final evaluation | Not run; no fixed5/10/15/20epoch checkpoint found at latest audit |"
+      },
+      {
+        "line": 105,
+        "text": "| S6 joint training | Prepared, **not started**; ready_waiting_for_idle_gpu |"
+      },
+      {
+        "line": 106,
+        "text": "| S7/C7 matched same-window fresh predictors | Design only, not queued |"
+      },
+      {
+        "line": 109,
+        "text": "Medium has mutable `model_latest.pth` while training. This is not evidence of a completed20epoch fit. The researcher initially believed Medium training had finished; the live audit contradicted that. Recheck because this will change."
+      },
+      {
+        "line": 111,
+        "text": "All three GPUs have active Medium reservations. A momentary0% utilization sample does not make a GPU free. No active job was stopped or restarted. The S6 safe attempt encountered `.shared-eval-gpu0.lock` and returned without training. **No S6 waiting daemon or automatic queue entry was added.** A future session must deliberately retry after checking availability."
+      },
+      {
+        "line": 117,
+        "text": "- `scripts/paper_b_s6.py`: isolated manifest/output; actual S7 row copied with only identity/output and residual\u2192direct changed; immutable execution protocol fixes deployment/gate diagnostic toepoch5; shared admission and GPU locks; no-compute-PID check; source/split/target/checkpoint hashes; existing trainer resume; original gate retained; two bounded CEM evaluations; terminal50-task validation; failed partial evaluations preserved."
+      },
+      {
+        "line": 118,
+        "text": "- `tests/test_paper_b_s6.py`: **5 passed** covering exact configuration delta, output isolation, immutable registration, deterministic color coverage/pairing, bounded scope and fixed-epoch registration. End-to-end interrupted S6 training recovery has not been tested because S6 has no checkpoint yet."
+      },
+      {
+        "line": 127,
+        "text": "- Pooled-TRAIN-color readouts, new SNP/L action banks and extra noise realizations remain unrun. Do not describe them as completed analysis."
+      },
+      {
+        "line": 139,
+        "text": "| S0 |18%|22%|pending|pending|pending|"
+      },
+      {
+        "line": 205,
+        "text": "Use an inspected GPU0/1/2. The runner exits waiting if locks/PIDs indicate use; it is not a resident waiting service. Status/output: `FACTORIAL_ROOT/paper_b_s6_seed0/S6`. Failed partial evaluations are retained and require inspection. Do not delete their logs just to make a retry pass."
+      },
+      {
+        "line": 221,
+        "text": "Use Korean for discussion and English for repository reports. Be direct about what is completed, currently running, blocked by resources and only proposed. Keep D0 and adverse results visible. Explain implications without turning hypotheses into facts. Make routine reversible progress autonomously; request approval only for the explicit additional compute budgets or truly missing decisions. Do not imply a prepared command has been executed or a new chat has already taken ownership of a queue."
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/START_HERE.md",
+    "sha256_before": "c60cb450f24c259dc74c2046c9f7361778d9ed5ee7f3ffc716bde551196bfedb",
+    "lines": 52,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "Read [the minimal context map](CONTEXT_INDEX.md). [Medium and frozen-predictor jobs are now authorized and running/queued](../research/long_training_2026-12-02/README.md). Inspect live queue/process/checkpoint state before restarting anything. Medium budget20epochs for D/S/C0,7; frozen2x2 uses3predictor initialization seeds and10,000updates/fit. Older \"not launched/ask budget\" wording below records the earlier snapshot and is superseded for these jobs."
+      },
+      {
+        "line": 24,
+        "text": "- Inspect the archive timestamp. Some training/evaluation was still running when"
+      },
+      {
+        "line": 33,
+        "text": "- Ask for the intended epoch budget if Medium training has not yet been approved;"
+      }
+    ]
+  },
+  {
+    "path": "docs/handoff/STATE.md",
+    "sha256_before": "2b6306d3ab7f5c2e2eebc4cc20c6fc77d0b798c27ed0ee652610911d4647aa10",
+    "lines": 134,
+    "status_claims": [
+      {
+        "line": 9,
+        "text": "- MediumD0/D7/S7still running onGPU1/0/2; no fixed checkpoint at this snapshot. S6prepared, no launch/daemon. Added joint seeds/S7fresh predictor training remain unapproved. Existing jobs/checkpoints/queues preserved."
+      },
+      {
+        "line": 18,
+        "text": "- Measured GD mean12.6% utilization; CEM has high bursts. Initial companion trial stopped because the utilization guard also applied after its peer finished. Fixed to check concurrent compute PIDs; interrupted attempt archived, not counted. S7 OFF is running exclusively on GPU2 at the report cut; no completed OFF rate yet."
+      },
+      {
+        "line": 38,
+        "text": "- GPU2: shared frozen C6/C7 cache completed243seconds,100-update pilot passed, first fresh Direct predictor fit running.12fits total (2encoders\u00d72predictors\u00d73initialization seeds),10,000updates each. Full encoder training seeds remain unchanged."
+      },
+      {
+        "line": 41,
+        "text": "- Shared per-GPU locks prevent overlap; waiting S7 OFF worker was restarted with the same lock protocol. Earlier launch prohibitions are superseded only for the registered budgets. No duplicate workers or unrelated expansion."
+      },
+      {
+        "line": 50,
+        "text": "-3A cached decomposition and3B H1 predicted-increment interventions complete. For fixed source/goal, their orthogonal top/tail rankings are mathematically identical (16,740 rows verified). Do not count them as independent causal evidence. H3 altered rollouts and P3b fresh-predictor training remain unrun."
+      },
+      {
+        "line": 52,
+        "text": "- Separately authorized S7 SNP5 CEM adaptive-ON completed34/50(68%) at13:20EST. L running, SNP1 queued at this snapshot. GPU0/GPU2 jobs untouched. Medium full training remains unstarted. Check live status rather than treating this static cut as a dashboard."
+      },
+      {
+        "line": 68,
+        "text": "- S7 epoch5 is complete; CEM adaptive-ON default47/50, red38/50. GD remained pending at this evidence cut."
+      },
+      {
+        "line": 73,
+        "text": "- Public metrics/figures/code: `docs/research/mechanism_analysis_2026-12-02/`. Original local immutable bundle: `${ANALYSIS_ROOT}/reports/mechanism_analysis_20261202_v1/`."
+      },
+      {
+        "line": 84,
+        "text": "- S7: epoch 3 diagnostics complete; final epoch 5 and deployments pending at capture."
+      },
+      {
+        "line": 107,
+        "text": "|Expanded planner/adaptive matrix|Registered, waiting for earlier work|`planner_adaptive_multiseed_20261201/`|"
+      },
+      {
+        "line": 109,
+        "text": "|C7 encoder-only/both adaptation|20 new cells queued|`c7_encoder_adaptation_20261201/`|"
+      },
+      {
+        "line": 126,
+        "text": "  No guaranteed ordering between these two waiting consumers; choose priority"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/CONTRIBUTIONS.md",
+    "sha256_before": "9039b6de7e0e52562365045f6d1f5cf15a1ce4bf1f780cff07ba09059fefd713",
+    "lines": 27,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/EXPERIMENTS.md",
+    "sha256_before": "ea5ad1df145caff94badfb591ae3774eb6479e8f1975bdc861309d1001dfd855",
+    "lines": 66,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/FINDINGS.md",
+    "sha256_before": "90f47f42520998262a2c332c786945f6224d86e2535aa2d1d982f25ebd1fe24e",
+    "lines": 107,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "[Full current report](research_status_2026-12-02/README.md). The frozen encoder\u00d7fresh predictor study is now running, with the first complete four-cell initialization-seed0 comparison. C7 supports Direct prediction well; adding residual lowers red latent/copy error.143\u2192.104 but raises blockXY readout error12.00\u219214.36px. Fixed-target loss/physics disagreement complements the earlier moving-target concern. Further initialization seeds remain ongoing."
+      },
+      {
+        "line": 13,
+        "text": "The [dedicated report and all figures](mechanism_analysis_2026-12-02/README.md) supersede earlier pending-S7 statements. C7 retains transferable physical readouts, but low rank/R(16), residual addition and broad rank correlations are insufficient explanations. S0 can rank candidates through proprio despite poor visual information; C4\u2192C5 and D6\u2192D7 can worsen red H3 choices. C7's full-latent readout substantially improves over top16. S7 red CEM76% challenges cross-window necessity; the84% C7 versus76% S7 difference remains uncertain."
+      },
+      {
+        "line": 50,
+        "text": "encoder/predictor controls are queued, not completed findings."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/OVERVIEW.md",
+    "sha256_before": "462c2fcd07022f1348c4d9bed4cb01f9157d46ba4ce6d5c92690c1502525a37b",
+    "lines": 47,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/REPORT_2026-12-02.md",
+    "sha256_before": "b1f5ced9313f3061c0c646adcef4da2b4c8a7c4fd447c14d5b2f149fe5609a5e",
+    "lines": 216,
+    "status_claims": [
+      {
+        "line": 9,
+        "text": "New same-window controls and frozen diagnostics show why latent loss alone is an unreliable measure of useful prediction. S0 develops a color-dominated, low-effective-rank representation. Copying its current latent nearly matches its predictor; changing the current action has little measured effect. However, S7 at epoch 3 is qualitatively different: it retains a larger spectrum and strongly uses action. S7's final deployment is still pending, so same-window color randomization cannot yet be dismissed for the full model."
+      },
+      {
+        "line": 69,
+        "text": "| S7 | Pending | Pending | Pending | Pending |"
+      },
+      {
+        "line": 151,
+        "text": "There are eight completed snapshots: one shared source reference, S0/C0/C7 at epochs 3 and 5, and S7 at epoch 3. S7 epoch 5 is pending. There are no saved branch-specific epoch-0 files. The shared reference is already pretrained (its stored upstream epoch is 3), not a scratch initialization or a matched initialized residual predictor/inverse head."
+      },
+      {
+        "line": 184,
+        "text": "C7 CEM OFF\u2192ON: default 78\u219290%, red 80\u219284%, SNP5 76\u219274%, L 72\u219274%. C7's shift robustness is not explained solely by online adaptation. Full planner/adaptation coverage, encoder-only/joint adaptation, and independent training seeds remain incomplete."
+      },
+      {
+        "line": 196,
+        "text": "- S0 training and four default/red ON deployments complete; S7 final checkpoint/deployments pending at capture."
+      },
+      {
+        "line": 202,
+        "text": "The December 1 private recovery tar files predate these new analyses and S0 completion. Download them before server closure, but refresh artifacts after running experiments complete. Public documentation is not a checkpoint/data backup."
+      },
+      {
+        "line": 214,
+        "text": "> Read this report, its linked evidence and the audit ledger. Help separate supported observations from hypotheses. In particular: (1) distinguish target simplification from genuinely improved transition prediction; (2) interpret why S0 fails while S7-e3 appears action-sensitive; (3) identify what S7 deployment must show to distinguish exposure from cross-color pairing; (4) assess whether native subspace drift and R(16) are meaningful after accounting for covariance scale and coordinate changes; (5) propose the smallest decisive experiments before adding another loss. Do not infer causality from PCA, equate low latent MSE with accurate physics, treat a pretrained reference as a saved epoch 0, or treat pending runs as results. Keep CEM/GD budgets, adaptation settings, probe protocols and training seeds separate."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/action_relative_response_2026-12-04/PROTOCOL.md",
+    "sha256_before": "163b7328c708aaea8c6bdd11a26e348f18dcf8cc1d49a0fd80f69a5fd4a082e5",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/action_relative_response_2026-12-04/README.md",
+    "sha256_before": "d7df717ecf3cbdc2e3fa8d0d5b9b448222da7a208b847c7610035b8bd2788182",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/action_relative_response_2026-12-04/RESULTS.md",
+    "sha256_before": "621d813ba24987836a41d1df499c3d271627bcbcc760b8b3878e54251852ca01",
+    "lines": 63,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/anchor_response_factorial_2026-12-04/GPT_HANDOFF.md",
+    "sha256_before": "c131aa2e488eefa9464bb8c92fcdfb922ad0aae0ef66a6c3b15f7632002adb58",
+    "lines": 21,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/anchor_response_factorial_2026-12-04/PROTOCOL.md",
+    "sha256_before": "6586b80c5500f33d3e7954477061bed8412eb3f3f1490660ab54b77d039bab11",
+    "lines": 15,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/anchor_response_factorial_2026-12-04/README.md",
+    "sha256_before": "1cf7152ab4d5ad44a8d8372893f61b8fc60febe54397fbb0e3a63f846752341e",
+    "lines": 21,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/anchor_response_factorial_2026-12-04/RESULTS.md",
+    "sha256_before": "1a2a9f6be240781a19dd5ce49fff0e71460cc72b09b829a1cfbe631e260f5093",
+    "lines": 127,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/color_wasserstein_2026-12-02/README.md",
+    "sha256_before": "fd157c7a2851e859c4bde17e444b4294fe9e9991c4e904c714379782c69f8171",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/color_wasserstein_2026-12-02/REPORT.md",
+    "sha256_before": "e18774413f8859179446c88a241164c9fbd7e3ec41d92576a4e9fc2335074c18",
+    "lines": 69,
+    "status_claims": [
+      {
+        "line": 69,
+        "text": "Keep both hypotheses distinct: **C7 achieves stronger appearance invariance** on these samples; **S7 may retain appearance-dependent variation while preserving predictor-usable physical structure**. The second is a hypothesis consistent with the combined observations, not something W2 proves. The now-authorized frozen C6/C7 encoder\u00d7fresh Direct/Residual predictor study measures accessibility under a common frozen action/proprio interface; its training results are separate and pending. A future task-conditioned distance should preserve physical correspondence or condition on movement/contact instead of relying only on marginal overlap."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/default_shape_noise_pca_2026-12-04/README.md",
+    "sha256_before": "1b67004e20db8084e8ac0cedc56267148bc66e7a4338fe43f8477711ef8b5575",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/default_shape_noise_pca_2026-12-04/REPORT.md",
+    "sha256_before": "65f9c0303b1ed01fb0d57465dbabc6748dcfa366e3e2f0ec9e5f2798d7eb4e46",
+    "lines": 40,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/domain_randomization_2026-12-02/README.md",
+    "sha256_before": "00bb078e8c7a7572d1ab1fd05f54c2644a33c787a8a05db695492b9d9ab71ee9",
+    "lines": 104,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/four_color_pca_2026-12-04/README.md",
+    "sha256_before": "4fd13d5cfce46e4f3ebcfec2db5408324e06a52f186144838b516cfa8fe6dd7f",
+    "lines": 39,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/head_tail_tradeoff_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "8d40098b28f4c44203af0c3438c4996006849d888872f0aad4ef283d1d298cba",
+    "lines": 16,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/head_tail_tradeoff_2026-12-02/PROTOCOL.md",
+    "sha256_before": "4c71cfd7e2204d68f2abfa1c7f03f265505379a74ec9f8396cbb5cfd28db84e0",
+    "lines": 16,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/head_tail_tradeoff_2026-12-02/README.md",
+    "sha256_before": "eb21177d9913716e4b01ef13c5e90728c3e2eed5965c5de1b3328c8bbdec93ee",
+    "lines": 25,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/head_tail_tradeoff_2026-12-02/REPORT.md",
+    "sha256_before": "f158fb4f8e22e248bbb06a68f12a0082329db435129fa649526e9ac7fd9d12f3",
+    "lines": 127,
+    "status_claims": [
+      {
+        "line": 115,
+        "text": "3. **Test predictor use with controlled training.** Use the already running frozen-encoder\u00d7fresh-predictor experiment to separate encoder content from predictor fit. If later testing head/tail predictor branches, preserve encoder targets, total capacity, training budget and visual/proprio scale; select rank and loss weights using TRAIN validation. The present scalar metric sweep changes the goal score, not learned dynamics."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/long_training_2026-12-02/README.md",
+    "sha256_before": "ce366a7b0a2e45035c0b455497d0c1c0260cf2db9e1b788799ecd37bf7fa4055",
+    "lines": 11,
+    "status_claims": [
+      {
+        "line": 7,
+        "text": "Medium: six seed0 models D/S/C0,7 \u00d720epochs. Frozen study: two frozen visual encoders \u00d7two fresh predictor types \u00d7three predictor initialization seeds,10,000updates each. These are not encoder-seed replications. Cache extraction and100-update pilot passed; long training is running/queued, not complete."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/long_training_2026-12-02/REPORT.md",
+    "sha256_before": "6e8f4b8f605187b137a6067bc7edc5e616af9381387d0485fbeff8892bf4f355",
+    "lines": 36,
+    "status_claims": [
+      {
+        "line": 8,
+        "text": "|medium_D0|running|1|epoch 1/20 Train 1691/9113|"
+      },
+      {
+        "line": 9,
+        "text": "|medium_D7|queued|None||"
+      },
+      {
+        "line": 10,
+        "text": "|medium_S7|queued|None||"
+      },
+      {
+        "line": 11,
+        "text": "|medium_C7|queued|None||"
+      },
+      {
+        "line": 12,
+        "text": "|medium_S0|queued|None||"
+      },
+      {
+        "line": 13,
+        "text": "|medium_C0|queued|None||"
+      },
+      {
+        "line": 16,
+        "text": "|separation_C6_direct_seed0|running|2|updates 6200/10000|"
+      },
+      {
+        "line": 17,
+        "text": "|separation_C6_residual_seed0|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 18,
+        "text": "|separation_C7_direct_seed0|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 19,
+        "text": "|separation_C7_residual_seed0|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 20,
+        "text": "|separation_C6_direct_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 21,
+        "text": "|separation_C6_residual_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 22,
+        "text": "|separation_C7_direct_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 23,
+        "text": "|separation_C7_residual_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 24,
+        "text": "|separation_C6_direct_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 25,
+        "text": "|separation_C6_residual_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 26,
+        "text": "|separation_C7_direct_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 27,
+        "text": "|separation_C7_residual_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 36,
+        "text": "Fixed new8192/1024-window train/validation cohort; readouts fit only on TRAIN/default. Interim updates are learning curves, not final conclusions. Old candidate-bank or deployment results are not directly comparable to these errors. Existing active evaluations are not preempted. GPU locks are released between queued jobs. Failed jobs remain failed for inspection rather than silently being counted as complete."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/long_training_2026-12-02/S7_OOD_COMPLETED.md",
+    "sha256_before": "dacf1a1415381daf550550ca84e82be9448844501744ee7e7cc9ebfd8020133d",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/long_training_2026-12-02/TRAINING_PROTOCOL.md",
+    "sha256_before": "96b4a16e22ed9af136caa12cdeb4324f8f645f4b939e640f8138cb06c9e925d4",
+    "lines": 52,
+    "status_claims": [
+      {
+        "line": 26,
+        "text": "- Common frozen action/proprio encoders come from the original shared initialization checkpoint. Exact action/proprio feature equality is verified across both encoder arms and all colors. Encoder and shared-module weights remain unchanged during extraction; training loads cached tensors, so no encoder gradients or running-stat changes are possible."
+      },
+      {
+        "line": 36,
+        "text": "Three workers share the original per-GPU flock paths. They also reject GPUs with any compute PID, rather than relying on a permissive memory threshold. Each job has a lock and status; GPU locks release between jobs. No duplicate job is deliberately launched. The previously waiting S7 OFF worker was restarted with shared GPU locking; no running evaluation child was interrupted. Expanded and encoder-adaptation evaluation queues retain their existing dependencies."
+      },
+      {
+        "line": 40,
+        "text": "Before migration, inspect running processes and checkpoints. Do not blindly restart every historical tmux session. Registered JSON commands contain the current host's absolute paths; preserve them as provenance and regenerate/rebase a working copy for the new host. Shared GPU locks must use one common `FACTORIAL_ROOT`. Public queue sources provide environment overrides; do not point a second queue at different lock files for the same GPUs."
+      },
+      {
+        "line": 49,
+        "text": "# The existing current-host workers are already running."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/AUDIT.md",
+    "sha256_before": "edf643ba2f54edd78b3ffcf54da5847c884faf699c960cdeb7a9d42f983c44d9",
+    "lines": 42,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "Audit date: December 2, 2026, America/New_York. Publication worktree HEAD f762f2ada608034b7b06296f2d0a096f0a91a818. Live experiment source HEAD c95ed45179c39c96e8224442c8eb3f6acb01e5f3 with dirty tracked source/untracked analysis tools. Hash live source, not only commit. Public evidence snapshot: snapshot_2026-12-02, captured12:15:15-05:00, is historical. Latest local training_geometry and spectral_diagnostics supersede its S7-pending statement."
+      },
+      {
+        "line": 7,
+        "text": "S7 checkpoint5 and frozen analyses complete. At audit, CEM default47/50 complete, red/GD pending. Medium rendering READY,1.24M frames,9 smoke tests, research training not started. No new training authorized here."
+      },
+      {
+        "line": 38,
+        "text": "S7 CEM red completed during analysis:38/50, verified against final per-task logs and the same target hash as C7. Paired C7\u2212S7 difference8percentage points,95%CI[\u22122,+20]. GD remained pending at report preparation. Medium status was reread from `/home/jinwoo/adajepa-point-maze/preparation/status.json`: READY, research training_started=false."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "596356c89cdf07d49d4b871c628c59c47b35ac1adbdaa5d2f46a511783db3dc5",
+    "lines": 25,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/HYPOTHESES.md",
+    "sha256_before": "f41baa16f7ca47b7cbeeb6b5e8a18832273e04d347c1707575af92808ecfce47",
+    "lines": 16,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/HYPOTHESIS_REVISION_AND_ENCODER_PREDICTOR_STUDY.md",
+    "sha256_before": "71779e119244456bdbdb7c0cb4e4b280682f5d085eb0d00a8f9217b24dd3bc0e",
+    "lines": 136,
+    "status_claims": [
+      {
+        "line": 42,
+        "text": "Do not describe the new hypothesis as preregistered or independently confirmed by the same observations that produced it. Preserve this dated report as the exploratory record, then specify primary comparisons and stopping rules before running new predictors or new-start banks."
+      },
+      {
+        "line": 87,
+        "text": "|Visual encoder and visual projector|Freeze E6 or E7, including running/statistical state; eval mode|"
+      },
+      {
+        "line": 122,
+        "text": "- **Interaction:** `(M_D \u2212 M_C) \u2212 (M_B \u2212 M_A)` asks whether residual helps differently depending on the frozen encoder."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/MECHANISM_REPORT.md",
+    "sha256_before": "bb0b76b33c7ca4a50353558c54c9528c54fe86f43db651ed23b26b356c6b21a4",
+    "lines": 122,
+    "status_claims": [
+      {
+        "line": 12,
+        "text": "During this analysis S7 completed CEM adaptive-ON red deployment: **38/50 (76%)**, versus C7 **42/50 (84%)**. The paired-task difference is +8 percentage points, with exploratory95% task-bootstrap interval **[-2,+20] points**. Both use the identical target hash; these are50 evaluation tasks, not50 training seeds. S7 default is47/50 (94%). At report preparation S7 GD was pending. Medium preparation is READY; no Medium or seed1 training was launched by this work."
+      },
+      {
+        "line": 14,
+        "text": "Publication HEAD: `f762f2ada608034b7b06296f2d0a096f0a91a818`. Live experiment HEAD: `c95ed45179c39c96e8224442c8eb3f6acb01e5f3`, with uncommitted source changes, so file hashes are authoritative. Public `snapshot_2026-12-02` captured12:15EST is historical; local completed S7 artifacts supersede its pending entry."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/NEXT_DECISIVE_EXPERIMENTS.md",
+    "sha256_before": "7872db79a48587c4099198f1f2f55d544ef34150b10f2defcda7d3e637bdee3a",
+    "lines": 46,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/mechanism_analysis_2026-12-02/README.md",
+    "sha256_before": "a230902b8b4774170e8a59c3791c3c7b6c4ce578d61d2c84895af116f073cbbd",
+    "lines": 89,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paired_delta_2026-12-04/METHODS.md",
+    "sha256_before": "87b5a0d64ec5b6305611f786157561605c78b94a910a9f6cb3f248bc9c99f75b",
+    "lines": 40,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paired_delta_2026-12-04/README.md",
+    "sha256_before": "83f60e4385198204cf56cba8cfa01a779e47d814f80f30a496ca5d750f175d59",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paired_delta_2026-12-04/RESULTS.md",
+    "sha256_before": "2784d8b1059cb88a55122acaee3b70bccd227972f6a3d0b51f2698c79be3a27e",
+    "lines": 61,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paired_pca_2026-12-04/README.md",
+    "sha256_before": "81b076be9c1666ff845f575a4359ee602258c313eb5704c9d68e68319a5590c5",
+    "lines": 47,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "733cb61c33e3962bc4879878cf6daedc532de147606bac6b7812c49a25aa3f27",
+    "lines": 21,
+    "status_claims": [
+      {
+        "line": 21,
+        "text": "Operations preserved: MediumD0/D7/S7running onGPU1/0/2, C7/S0/C0queued; no fixed checkpoints at19:04EST. S6 remains prepared, no daemon, no launch. Added joint seeds and S7/C7fresh fits remain unlaunched. No queue mutation, checkpoint overwrite, GPU computation, deployment or email occurred. Exact current state in operational_snapshot.json; re-audit rather than trusting this snapshot."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/METHODS.md",
+    "sha256_before": "3208e6854aef0eb811898511acc6968596b2422ede2247e35aec41658b102933",
+    "lines": 89,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/NEXT_EXPERIMENT.md",
+    "sha256_before": "015609901c1237c5b8abe5700c4fe4fdab2fc608e7a6b544c30c1f1cbef13353",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/ORACLE_PROTOCOL.md",
+    "sha256_before": "74663b85d8ebd0934ad56f4d989e5c13bbff4c2545f474d3e56f324ba5e6462a",
+    "lines": 5,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/PROTOCOL.md",
+    "sha256_before": "849c96ae59a8edefac63a6ec34a81a6c22ad6a4d9f38782cc11a693a4874ef35",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/README.md",
+    "sha256_before": "3d16d92bfe1be50cb71029f3c32a436183a91f94b7f9be85f26867b207267973",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md",
+    "sha256_before": "ffd8b4122491d04fe0613397a71a96b79706db4f0d592973eeac40313c00d3a3",
+    "lines": 151,
+    "status_claims": [
+      {
+        "line": 151,
+        "text": "Existing jobs, checkpoints, caches, original gates, invalidation records and queues were preserved. No S6 training, new seed, GPU job, CEM deployment, architecture or loss was added. Mutable Medium latest checkpoints are not treated as completed models. Public outputs contain lightweight derived data, seven PNG/PDF figures and code; raw predictions remain in a new private analysis directory. Pending fresh-predictor action/candidate and contact-rollout analyses are explicit, not filled using another cohort."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md",
+    "sha256_before": "ba28addb07bdce2a221b535ff0b47a28f6303bde5840c822b2526eb6d9f9eaf9",
+    "lines": 49,
+    "status_claims": [
+      {
+        "line": 9,
+        "text": "Already resident trainers cannot hot-load this change. A separate CPU watcher pins their atomically replaced `model_latest.pth` inode, reads its epoch/partial-batch metadata, and hard-links completed snapshots into `epoch_archive/epoch_NNN.pth`. A partial training checkpoint is never relabeled a completed epoch. Existing archives are immutable: a conflicting identity produces an error, not an overwrite. On restart the watcher discovers numbered checkpoints as well as latest. Hard links avoid duplicate physical storage; they are not an independent disk backup. An already overwritten old epoch cannot be recovered."
+      },
+      {
+        "line": 31,
+        "text": "- `epoch_archive/epoch_NNN.pth`: immutable private snapshot."
+      },
+      {
+        "line": 36,
+        "text": "On this server, watchers are tmux sessions `epoch-geometry-medium` and `epoch-geometry-pusht`. Their status and analysis logs are under `${ANALYSIS_ROOT}/epoch_geometry_20261202/{medium,pusht}`. Medium watches existing authorized D0,D7,S7 and queued C7,S0,C0 under `${MEDIUM_ROOT}/outputs/epochs20`. PushT watches the prepared S6 run under `${FACTORIAL_ROOT}/paper_b_s6_seed0/S6`; **watching does not start S6 training**. No historical experiment is relaunched. Geometry errors retry after an hour and remain visible in the watcher status and per-checkpoint log."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/EXPERIMENT_MATRIX.md",
+    "sha256_before": "9f63b20cf5998c0d9615a975d7f22fc48eaea099bf8127d4412eacc742f4d1f3",
+    "lines": 29,
+    "status_claims": [
+      {
+        "line": 19,
+        "text": "|S0|18%|22%|pending|pending|pending|"
+      },
+      {
+        "line": 23,
+        "text": "Reused seed0/epoch5,50-task evidence from ../research_status_2026-12-02 and ../s7_top_axes_ood_2026-12-02/reused_deployment_manifest.json. Pending is not zero. L changes physics."
+      },
+      {
+        "line": 28,
+        "text": "|Same-window|S6|S7|S6 pending; no invented rates|"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/FIGURE_PLAN.md",
+    "sha256_before": "40e77e3069c54837603f24ae1e63c73a67b15760855c847e7bf261ffb9c95867",
+    "lines": 8,
+    "status_claims": [
+      {
+        "line": 4,
+        "text": "2. Information transfer: full/top/tail default-trained versus pooled TRAIN-color probes, oracle red clearly separated. Claim: low-variance content and coordinate transfer are task dependent. Existing S7 OOD and red-oracle panels are available; pooled-TRAIN panel unrun."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/MEDIUM_AUDIT_AND_RESULTS.md",
+    "sha256_before": "df538a327a2fe6ea798873de39ae6426bca1a05610d17501ceacfdff25feb675",
+    "lines": 16,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "Researcher-reported completion was checked against live outputs, not assumed. There are no completed20epoch fits and no immutable5/10/15/20epoch checkpoints at this audit. D0/D7/S7 have mutable latest checkpoints while still training; C7/S0/C0 are queued. Retraining was not started. Evaluation is blocked by unavailable matched checkpoints and GPU reservations."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/NEXT_DECISIVE_CHECKS.md",
+    "sha256_before": "f34e496675c7cd798a20f9cedc51c4ec68fde32f05b755b3893a0fead33ea29c",
+    "lines": 9,
+    "status_claims": [
+      {
+        "line": 4,
+        "text": "2. Audit/evaluate first matched fixed Medium checkpoints, then finalepoch20. Current blocker is absent fixed checkpoints, not permission. Preserve the actual Medium planning/adaptation protocol and paired goals; no success claim from mutable latest weights."
+      },
+      {
+        "line": 5,
+        "text": "3. CPU pooled-TRAIN-color readouts: existing256paired TRAIN windows per color; group CV by physical trajectory, one fixed default basis, same original k grid; red untouched. Compare full/head/tail blockXY/displacement/rotation/action, with training-data-budget controls. This is prepared, not yet computed."
+      },
+      {
+        "line": 6,
+        "text": "4. Independently initialized world-model seeds: eight added fits plus16CEM cells; storage allowance96GiB, GPU-time estimate pending log audit. Requires explicit budget approval before launch."
+      },
+      {
+        "line": 9,
+        "text": "Existing candidate geometry/ranking, W2 and S7 noise/L analysis are reused with provenance; no duplicate plot suite is presented as new evidence. Additional corruption realizations and new SNP/L banks remain unrun."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/PAPER_B_SYNTHESIS.md",
+    "sha256_before": "5409f1e5b3a832b00e6ebfb6908eab6f93aa4358e9acda79de0cf29e432b80ad",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/README.md",
+    "sha256_before": "fe4df51f92ba004deb598d021035b754cbb5b916df5bad10b3bf217ead7cc8ca",
+    "lines": 7,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/RESEARCH_CHARTER.md",
+    "sha256_before": "38063fe99978bfe18087b8c988bb33a6c6a40402b32528536205b151ad1d2374",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/S6_PROTOCOL.md",
+    "sha256_before": "04df66ce2ea657cfe078258f310541e735a5bf0438343bb3b56ab589aeed6657",
+    "lines": 13,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "Copy the actual immutable S7 row; change only id S7\u2192S6, residual\u2192direct and output location. Same source hash, data split hashes, seed0,5epochs, checkpoints3/5, frameskip5/history3/prediction1,batch32, encoder LR1e-5,predictor/action LR5e-4,inverse.1,SIGReg.01. Same dataset pairing function and color seed yield identical source/target colors for a fixed epoch/episode/start. Training dynamics may still affect runtime, and bitwise determinism is not promised."
+      },
+      {
+        "line": 5,
+        "text": "Runner scripts/paper_b_s6.py imports the recorded live PushT implementation; historical S0/S7 registries are not altered. Manifest is immutable. Uses exclusive worker, shared-evaluation admission and legacy GPU reservation locks, then rejects any GPU compute PID. Source/split/checkpoint hashes are verified. Existing training resume is reused; finished checkpoints are skipped. Original selection.json remains intact. Fixed epoch5 is evaluated independent of the diagnostic gate, with the exception explicitly recorded."
+      },
+      {
+        "line": 13,
+        "text": "The attempt exits waiting if locked; it does not bypass active Medium jobs. GPU can be0/1/2 after inspection. Check status under FACTORIAL_ROOT/paper_b_s6_seed0/S6. Budget: one five-epoch joint fit plus two50-task CEM runs;12GiB free-space admission minimum. No source checkpoint is changed."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/S6_RESULTS.md",
+    "sha256_before": "929a8e47245fbfc9fb3e5a9b73594f932a09daa136e159566ce3e8481a549213",
+    "lines": 5,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "State: ready_waiting_for_idle_gpu. No training losses, gate outcome, checkpoint or task-success values exist yet. The attempted launch was blocked by `.shared-eval-gpu0.lock`; all GPUs have active Medium reservations.5 tests passed: exact S7 configuration delta/output isolation, immutable registration, same-window deterministic color coverage/epoch schedule, bounded command scope. Existing trainer checkpoint-resume code is reused; end-to-end interruption recovery remains untested for S6 until a checkpoint exists."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/SEED_REPLICATION_PROTOCOL.md",
+    "sha256_before": "c1a2bfdaa5b16d59c61e951e9deb243458846ad7609d15a1bcd90c121906288d",
+    "lines": 11,
+    "status_claims": [
+      {
+        "line": 7,
+        "text": "Budget request must cover eight joint fits plus16 default/red50-task CEM cells. Conservative storage reservation:12GiB per fit (96GiB total); measure actual source checkpoint/optimizer sizes before tightening. GPU hours are not yet reliably estimated from completed comparable S7 wall times; obtain log start/end intervals and exclude queue waiting before requesting approval. A fabricated hours estimate is worse than an explicit unresolved bound. All3 GPUs currently reserved, so no completion-time promise is made."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/STATUS.md",
+    "sha256_before": "de79d78153480da9e79e2032607f0a28a6f00be7b72b4e4e76be3f7e997e5335",
+    "lines": 37,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "[Protocol and queue snapshot](../pusht_deployment_seeds_2026-12-04/README.md). Existing joint D0/D7/S7/C7 epoch5, fixed training seed0, default/red CEM predictor-adaptive ON,50 tasks per evaluation seed100\u2013104. Eight completed seed100 cells verified and reused;32 new cells queued without preemption. Eight tests and two CPU Hydra resolution checks passed.250 evaluation instances per model/color cover230 unique segments from217 source episodes, so retain task overlap in uncertainty. No new training; C7 fresh-predictor deployment remains separate and unregistered."
+      },
+      {
+        "line": 7,
+        "text": "[Paired validation report](medium_red_validation/REPORT.md): D0/D7/S7 completed epoch20; fixed hashes match retained geometry records. On 256 matched, disjoint validation episodes, default/red prediction-to-copy MSE ratios are D0 0.01182/24.11684, D7 0.01193/56.93218, S7 0.02778/3.67999. All red values exceed copy baseline; these are visual-latent diagnostics, not physical readouts or CEM success. CPU inference completed in 285.2s; six cached-array metric checks passed. C0/C7/S0 training keeps all GPU reservations. CEM was not launched or queued by this diagnostic; S6 and additional training remain unchanged. Earlier snapshots below are historical."
+      },
+      {
+        "line": 11,
+        "text": "[New report](../paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md) and [operational snapshot](../paper_b_frozen_predictor_mechanism_2026-12-02/operational_snapshot.json). Approved CPU endpoint replay completed in39.7s; no new GPU/training/deployment. All6redpaired comparisons reduce readout-weighted error while physical error rises through reduced decoder-error cancellation. Oracle and original-joint action/cost controls completed; fresh-predictor bank remains missing.13tests passed. Medium reservations unchanged, no fixed checkpoint; S6still prepared."
+      },
+      {
+        "line": 19,
+        "text": "Running: Medium D0 on GPU1, D7 on GPU0, S7 on GPU2. Actual compute PIDs 4059033/95909/105686 and worker reservation locks agree with queue state. C7/S0/C0 remain queued. No fixed Medium epoch5/10/15/20 checkpoint exists; mutable latest files are not final models and were not hashed as such. Medium evaluation JSON remains an unvalidated template."
+      },
+      {
+        "line": 21,
+        "text": "Prepared: S6 seed0/five epochs plus default/red CEM ON only; manifest/execution protocol unchanged, no checkpoint, ready_waiting_for_idle_gpu. No S6 waiting daemon was registered. Legacy adaptation/evaluation worker processes also remain alive with their own locks; they were not restarted or terminated. Reservations must be rechecked before future S6 admission."
+      },
+      {
+        "line": 23,
+        "text": "Unresolved: S6 matched residual control, Medium matched fixed-checkpoint assessment, pooled-readout regularization sensitivity and pooled validation objective, predictor use of the newly readable information, and planning consequences. Added joint-training seeds and S7/C7 fresh predictors remain unlaunched pending explicit compute-budget approval."
+      },
+      {
+        "line": 33,
+        "text": "Running: Medium D0 GPU1 (epoch4), D7 GPU0 (epoch3), S7 GPU2 (epoch3). Queued C7/S0/C0. All3 GPU reservations occupied despite instantaneous0% samples. Only mutable model_latest checkpoints exist; no fixed5/10/15/20epoch checkpoints at this audit. No evaluation success claimed for Medium."
+      },
+      {
+        "line": 35,
+        "text": "S6: no existing S6 model_5 checkpoint found in the active factorial output tree. Prepared output paper_b_s6_seed0/S6. Run attempt acquired no training budget: admission lease was occupied, returned ready_waiting_for_idle_gpu. No waiting daemon was added and no active training was interrupted. Run the documented command once a reservation becomes available; it rechecks locks and compute PIDs."
+      },
+      {
+        "line": 37,
+        "text": "Unrun: pooled-TRAIN-color readout extension, Medium full checkpoint evaluation, additional corruption seeds, new joint training seeds and new S7/C7 fresh predictor fits. Design/preparation is not execution. No new deployment results were produced in this turn."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/medium_red_validation/REPORT.md",
+    "sha256_before": "194628ed3f90242e39f1f71ac3ab660adc57233b32087957dce030d048f9ee62",
+    "lines": 37,
+    "status_claims": [
+      {
+        "line": 37,
+        "text": "Closed-loop default/red CEM remains unrun and is not registered by this diagnostic. All three GPUs are reserved by existing Medium training. The old CEM JSON is still a template, not a validated execution queue."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/pooled_readout/PROTOCOL.md",
+    "sha256_before": "96c8adbb408e200dab0f27e610173ab16d18836bbd880f56a5a1ae751596c8be",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_predictor_compatible/pooled_readout/REPORT.md",
+    "sha256_before": "7a6393beaaff5cc5770ed0640581e8cce791919bfba57561f9bbe3d88cb40639",
+    "lines": 48,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/01_question_and_protocols.md",
+    "sha256_before": "78ac2b7e3b45e2b903b3ba495ad200c932eae07397b26e98199d5b5855cb806e",
+    "lines": 36,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/02_deployment_and_adaptation.md",
+    "sha256_before": "a6f68424dbff413ab754e96435d6e53e0c51fd31b99488215737ecea482f73b8",
+    "lines": 56,
+    "status_claims": [
+      {
+        "line": 48,
+        "text": "S7's poor absolute probe cannot be explained away by saying online adaptation alone must repair it: red OFF remains 74%. Original encoder/predictor coadaptation, proprioception, native goal weighting and MPC feedback remain possible contributors. C7 encoder-only and encoder+predictor evaluations remain waiting for a GPU reservation at this review; they are not completed evidence."
+      },
+      {
+        "line": 56,
+        "text": "Sources: [full historical deployment report](../research_status_2026-12-02/REPORT.md), [current marker registry](deployment_registry.csv), [paired task outcomes](../research_status_2026-12-02/deployment_task_outcomes.csv), [S7 ON/OFF outcomes](../predictor_friendliness_2026-12-02/completed_s7_adaptation_outcomes.csv). Historical reports' running/queued statements are superseded only by the specific verified updates here."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/03_geometry_and_information.md",
+    "sha256_before": "4c147ba68b2a2bae04988679853e1baaa2b979b6d86c3b97dda84cadc6c038f1",
+    "lines": 46,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/04_readouts_and_transfer.md",
+    "sha256_before": "823ce374db5e31d859e193351062966315652625055b3f7066560fa39b5461c1",
+    "lines": 49,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/05_prediction_and_decisions.md",
+    "sha256_before": "f00cb7bda76475d6a4e86afad5a0350cb9591a0d7bf19e17deac22b7b917e33b",
+    "lines": 37,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/06_frozen_predictor_mechanism.md",
+    "sha256_before": "20c065955f6eb0a4d34642699ded21920d7c8c2a27a3979d0e5af691cc326ea4",
+    "lines": 38,
+    "status_claims": [
+      {
+        "line": 36,
+        "text": "The original-joint action/planning bridge is separate. Fresh-predictor bank rankings, closed-loop success and causal links between weighted error and decision quality are missing. Shuffled-action sensitivity alone does not fill that gap. C7's frozen encoder supports a competent new Direct predictor, but this does not answer whether a frozen S7 encoder is equally easy for a matched fresh predictor; that study remains unlaunched pending budget approval."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/07_medium_results.md",
+    "sha256_before": "0151fbb1048fb778412a32da23d1edf098e800f49f3850047a8118a693dafec0",
+    "lines": 43,
+    "status_claims": [
+      {
+        "line": 41,
+        "text": "No Medium CEM success is available. The old evaluation JSON is a template, not a validated runner or registered queue. Its encoder+predictor adaptation differs from PushT predictor-only adaptation. Future default/red planning needs identical hard-goal states, checked feasibility, correct per-color rendering, immutable checkpoint/config/task identities, exclusive GPU admission and50 terminal outcomes. Missing success is not zero success."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/08_evidence_and_operations.md",
+    "sha256_before": "599ed4f5d8779baff23f8c6a7aa06fee905698877761838795ff83c2aac7f2f3",
+    "lines": 38,
+    "status_claims": [
+      {
+        "line": 5,
+        "text": "The review starts from the current research branch rather than resetting to a historical handoff commit. It reads the existing specialist evidence, exports current operational state, rebuilds graphs from numeric files, and publishes a connected report set. No experiment is restarted merely because an old Markdown snapshot says pending."
+      },
+      {
+        "line": 19,
+        "text": "| Running / reserved | Medium C0/C7/S0 training; existing queue workers and epoch-geometry monitoring |"
+      },
+      {
+        "line": 20,
+        "text": "| Prepared / waiting | Bounded PushT S6 seed0 fiveepoch + default/red CEM control; no S6 automatic waiting daemon registered; C7 encoder-adaptation worker waiting on reservation |"
+      },
+      {
+        "line": 30,
+        "text": "Some early reports still state that only five frozen fits completed, S7 OFF was running, or Medium had only mutable latest checkpoints. Those statements describe their capture dates and are superseded by this review's specific updates. An older proposed explanation that Residual increases decoder-sensitive error is superseded by the exact weighted-error/cross-term analysis. Historical numeric evidence is preserved; outdated interpretation is not repeated as a current conclusion."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/09_research_decisions.md",
+    "sha256_before": "c520a0325d1cbbc5150e3d1dbb020e6c7423f985f7a7124a7cf79dfd50963be5",
+    "lines": 37,
+    "status_claims": [
+      {
+        "line": 9,
+        "text": "**State variance and span overlap are incomplete explanatory metrics.** Full action readouts beat top16 for S7 in five conditions; C7 needs tails for physical readout; adverse residual pairs improve capture while decisions worsen. S7/C7 span overlap and per-action fidelity order differently. The broader useful-structure hypothesis survives, but universal low rank/top-PC sufficiency does not."
+      },
+      {
+        "line": 23,
+        "text": "| Finish already running Medium C0/C7/S0 | Does cross-color pairing or the0/7 recipe change the new red failure? | Same final epoch, same paired validation cohort, no red epoch selection | Training already authorized and running; this review launches nothing |"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/README.md",
+    "sha256_before": "cd8ca34803da28624667ad9f5cc296675d902f685725c6817e76d05aabbd5b18",
+    "lines": 40,
+    "status_claims": [
+      {
+        "line": 11,
+        "text": "**Deployment extension (December4):** [Five evaluation seeds of existing joint models](../pusht_deployment_seeds_2026-12-04/README.md), with queued/completed status clearly separated; no retraining."
+      },
+      {
+        "line": 26,
+        "text": "| [08 \u2014 Evidence quality, reproducibility and operations](08_evidence_and_operations.md) | What was audited, what is still running, which old results are invalid, and how are the plots rebuilt? |"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/paper_b_review_2026-12-03/SOURCE_CATALOG.md",
+    "sha256_before": "150e777a43aa5e5c8468632c570c7f9888e92eecbaacf0ed001bc08bc7184052",
+    "lines": 121,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/physical_action_response_2026-12-04/PROTOCOL.md",
+    "sha256_before": "44b8006e952355d3e82307bf80c5a88611cf5de9d43c05eecc8eeeac8acf3f6c",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/physical_action_response_2026-12-04/README.md",
+    "sha256_before": "15652ac8f2b0a41a0886744ad3f78d31aabb542ab1b6b5d1e07eace857881d7f",
+    "lines": 21,
+    "status_claims": [
+      {
+        "line": 5,
+        "text": "**Main result:** S7 red block-response readout depends strongly on TRAIN-color support. Mixed-color fitting with the same256 physical states reduces actual-latent response RMSE47.10\u219224.10px and predicted-latent RMSE41.54\u219219.13px. Signed error cancellation contributes. This does not yield lower diagnostic blockXY top5 regret (2.233\u21922.935; see paired intervals before inferring a difference). Accurate action-relative latent prediction is not yet equivalent to accurate physical control."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/physical_action_response_2026-12-04/RESULTS.md",
+    "sha256_before": "3cdd0310b6428f353c92c4f5fc37a9c1cc14ebda60cfe2ff95e9849f1f6a1bdf",
+    "lines": 104,
+    "status_claims": [
+      {
+        "line": 104,
+        "text": "The supported conclusion is that S7's action-sensitive latent predictions coexist with readout-dependent physical response fidelity; better decoded relative response alone did not ensure better goal-conditioned candidate selection. Accurate block dynamics and planning compatibility are not yet established by latent cosine."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/AUDIT_INVENTORY.md",
+    "sha256_before": "0f3c147ee2ece094ff8c914089f9695410ca4f7f3d7e2b95ed46fdc7ff21ebb3",
+    "lines": 21,
+    "status_claims": [
+      {
+        "line": 19,
+        "text": "|Closed-loop ON/OFF controls|Existing or already running; read-only reuse|Prior report + live verified completion markers. Fixed-bank results are not deployment success|"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/FRESH_PREDICTOR_DESIGN_ONLY.md",
+    "sha256_before": "1741fa9e73ef06b9563494ca970447edd8c165ea40e39809a4a4f27d4dd95c12",
+    "lines": 37,
+    "status_claims": [
+      {
+        "line": 3,
+        "text": "**Not launched, not queued.** This follow-up explicitly requires approval before any new predictor training or GPU job. The previously authorized C6/C7 \u00d7 Direct/Residual queue is a separate study and continues unchanged."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/PROTOCOL.md",
+    "sha256_before": "d1eeb0d2caf70358f2fa078d72fce33eae59c4595d7077127276248f36c812b1",
+    "lines": 17,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/README.md",
+    "sha256_before": "87005f009ff887dbbf2acbe94100e851e1e619cdff91d6769187b4b82265a01b",
+    "lines": 23,
+    "status_claims": [
+      {
+        "line": 5,
+        "text": "**New result:** S7 red block-position error falls from 80.51 px with the unchanged default readout to 28.53 px with a red-calibrated readout on disjoint trajectories. This is an oracle diagnostic, not zero-shot deployment. C7 alignment hurts, and some S7 relative readouts fail. Previously queued S7 OFF also completed: default 90%, red 74%."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md",
+    "sha256_before": "167f5904ac1f3773f3870926cc36663e56eb472e7be4ec32a4674705d7b2b917",
+    "lines": 78,
+    "status_claims": [
+      {
+        "line": 5,
+        "text": "**Main finding:** S7's failed default\u2192red block-position probe substantially reflects readout transfer failure. A separately calibrated red linear readout recovers useful block position on disjoint trajectories. This supports an appearance-dependent coordinate explanation, but does not yet establish that a fresh predictor learns S7's representation easily."
+      },
+      {
+        "line": 76,
+        "text": "**Single smallest discriminating next experiment:** freeze S7 and C7 visual encoders and fit one matched residual-predictor architecture with a common frozen action/proprio interface, identical physical batches and an identical **same-window** color schedule. Use three paired predictor-initialization seeds if approved; these are not encoder-training replications. Compare sample efficiency, within-model copy-normalized error, action effects and native fixed-bank regret. The [design](FRESH_PREDICTOR_DESIGN_ONLY.md) is complete, but **no new fit is queued or launched**."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/predictor_friendliness_2026-12-02/TECHNICAL_APPENDIX.md",
+    "sha256_before": "993ab4a9b379e87924fca5b69bdbedc939c8e1d9988fa74dee2726b0f568bc8b",
+    "lines": 118,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/pusht_deployment_seeds_2026-12-04/README.md",
+    "sha256_before": "4a967250b211e9e97ad67c08e6993f20297cfea73444db548226882056dc634e",
+    "lines": 64,
+    "status_claims": [
+      {
+        "line": 10,
+        "text": "| Checkpoint | Existing immutable epoch5; no retraining, gate changes or red checkpoint selection |"
+      },
+      {
+        "line": 14,
+        "text": "| Total cells | 40; eight completed seed100 cells reused,32 newly queued cells |"
+      },
+      {
+        "line": 36,
+        "text": "Eight focused tests cover terminal validation, malformed/interrupted outcomes, immutable protocol protection, native seed schedules and overlap, evaluation-only command scope, queue admission, and idempotent32-cell registration. Two representative Hydra commands are resolved on CPU without simulator/model inference. Actual CEM execution waits for exclusive GPU admission; an end-to-end new-seed cell has not yet completed at registration."
+      },
+      {
+        "line": 53,
+        "text": "Live root: `/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_deployment_seeds_20261204/`. Its `REPORT.md` and `results.json` update after completed cells; queue job statuses distinguish pending/running/failed work. Source snapshots and original outputs remain unchanged. The private runner is an immutable copy of the published script; source drift fails closed."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/pusht_deployment_seeds_2026-12-04/RESULTS.md",
+    "sha256_before": "e9bfde0086fdf37870ca3534ed52a9d6f3d7ca2751bc421de9ddf98dbf927f02",
+    "lines": 18,
+    "status_claims": [
+      {
+        "line": 18,
+        "text": "[Verification evidence](../status_audit_2026-12-05/deployment_verified.json). Protocol and registration files remain historical immutable records."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/research_status_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "d37f798e90862bc9037f661222afb3efa14986d1f434e17d1847b2c523169a9c",
+    "lines": 30,
+    "status_claims": [
+      {
+        "line": 13,
+        "text": "**Adaptation:** C7 CEM OFF\u2192ON default78\u219290%, red80\u219284%, SNP5 76\u219274%, L72\u219274%. Strong shifted performance already exists OFF. S7 OFF now runs exclusively on GPU2; incomplete resource trial is excluded. C7 encoder/both adaptation remains queued."
+      },
+      {
+        "line": 24,
+        "text": "Frozen visual encoders, common frozen action/proprio paths, matched initialization and sample/color schedule.8192train/1024val windows,21valtrajectories. Same default-trained physical readout within each encoder; targets/readouts differ across encoders. C7 also supports Direct prediction well. For both fixed encoders, lower residual latent error coexists with worse red physical error; target drift cannot explain that within-encoder discrepancy. Default C7 residual improves physical error9.49\u21927.83px. Action shuffling increases red loss substantially. Other initialization seeds remain incomplete as a full replication; none are new encoder-training seeds. No MPC of these new predictors yet."
+      },
+      {
+        "line": 28,
+        "text": "**Operations:** Low-load GD was tested with one companion CEM evaluator. CEM is much heavier. An overly broad utilization guard stopped the OFF trial after GD finished; corrected, preserved, and excluded. Medium D0/GPU1 and D7/GPU0 are training. S7 OFF is running exclusively on GPU2 after C6 Direct seed1 completed (five of12 predictor fits now complete). No active training was killed. CPU analyses can run alongside training; arbitrary evaluation concurrency is not enabled."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/research_status_2026-12-02/README.md",
+    "sha256_before": "36a929b7ced8a3973994634963bfefd87bfd4249e02c355b822a3a8f2790c303",
+    "lines": 18,
+    "status_claims": [
+      {
+        "line": 14,
+        "text": "|What is still running?|`queue_REPORT.md` snapshot; live `${ANALYSIS_ROOT}/long_training_20261202/REPORT.md`|"
+      }
+    ]
+  },
+  {
+    "path": "docs/research/research_status_2026-12-02/REPORT.md",
+    "sha256_before": "7c7189c5a9b44435b3f5713b5652de513892c9b71a806176086bf8f731212649",
+    "lines": 180,
+    "status_claims": [
+      {
+        "line": 24,
+        "text": "|Frozen C6/C7 encoder \u00d7 fresh Direct/Residual|Five of12 fits complete: all four initialization-seed0 fits plus C6 Direct seed1; remaining fits queued|"
+      },
+      {
+        "line": 26,
+        "text": "|S7 CEM OFF default/red|Running exclusively on GPU2; interrupted resource trial excluded|"
+      },
+      {
+        "line": 27,
+        "text": "|C7 encoder-only / encoder+predictor adaptation|20 new cells remain queued; existing OFF/predictor cells reused separately|"
+      },
+      {
+        "line": 30,
+        "text": "A \u201ccell\u201d is one model/training seed/environment/planner/adaptation setting with50 tasks. Counts are not numbers of trained models. The previous extended-matrix report showing107 was stale: resolving completed source evaluations produced136 without rerunning them. The80 additional PushT seed1 evaluation cells still wait for deferred full encoder training. Fresh-predictor initialization seeds do **not** fill that gap."
+      },
+      {
+        "line": 56,
+        "text": "|S0|18%|22%|pending|pending|pending|"
+      },
+      {
+        "line": 104,
+        "text": "S7 OFF is running and still needed to interpret its adaptation gain; no partial trial outcome is substituted. C7 encoder-only/both controls also remain unfinished. Full completed controls are in `deployment_cells.csv` and `paired_deployment_contrasts.csv`."
+      },
+      {
+        "line": 132,
+        "text": "C6 Direct initialization-seed1 has also finished; its rows are included in the raw tables. The other seed1/2 combinations are still queued, so there is no second complete four-cell replication yet. Do not present the first four fits as replicated encoder-training evidence. No new predictor checkpoint has been assessed in closed-loop MPC here."
+      },
+      {
+        "line": 154,
+        "text": "During that interval GPU0 correctly acquired its released reservation and began authorized **Medium D7** training. That active training was preserved. The same two S7 OFF cells are now running as `priority_s7_cem_off`, using an **exclusive GPU2 reservation before the next frozen fit**. No additional evaluation budget, checkpoint change, or target change is involved. Existing GPU1 Medium D0 and GPU2 predictor fitting are preserved."
+      },
+      {
+        "line": 160,
+        "text": "A defensible working title is **\u201cAppearance robustness through predictor-usable latent structure.\u201d** The present study is an empirical/mechanistic investigation; it has not yet established a new training objective that improves robustness."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/research_status_2026-12-02/queue_REPORT.md",
+    "sha256_before": "3118e2bded7654c544a4d88646c74e11b9d3b3a15f6e283466f88722fd1b2dbc",
+    "lines": 45,
+    "status_claims": [
+      {
+        "line": 8,
+        "text": "|medium_D0|running|1|epoch 1/20 Train 5593/9113|"
+      },
+      {
+        "line": 9,
+        "text": "|medium_D7|running|0|epoch 1/20 Train 752/9113|"
+      },
+      {
+        "line": 10,
+        "text": "|medium_S7|queued|None||"
+      },
+      {
+        "line": 11,
+        "text": "|medium_C7|queued|None||"
+      },
+      {
+        "line": 12,
+        "text": "|medium_S0|queued|None||"
+      },
+      {
+        "line": 13,
+        "text": "|medium_C0|queued|None||"
+      },
+      {
+        "line": 14,
+        "text": "|priority_s7_cem_off|running|2|S7 OFF default/red, 50 tasks each; running default|"
+      },
+      {
+        "line": 22,
+        "text": "|separation_C6_residual_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 23,
+        "text": "|separation_C7_direct_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 24,
+        "text": "|separation_C7_residual_seed1|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 25,
+        "text": "|separation_C6_direct_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 26,
+        "text": "|separation_C6_residual_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 27,
+        "text": "|separation_C7_direct_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 28,
+        "text": "|separation_C7_residual_seed2|queued|None|updates 0/10000|"
+      },
+      {
+        "line": 45,
+        "text": "Fixed new8192/1024-window train/validation cohort; readouts fit only on TRAIN/default. Interim updates are learning curves, not final conclusions. Old candidate-bank or deployment results are not directly comparable to these errors. Existing active evaluations are not preempted. GPU locks are released between queued jobs. Failed jobs remain failed for inspection rather than silently being counted as complete."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/s7_top_axes_ood_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "39a9500bc1681bdab6fa6978bbec63eb3e038e32cd390c2921be2be3304f34b8",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/s7_top_axes_ood_2026-12-02/PROTOCOL.md",
+    "sha256_before": "3597cfddac1640ab7c916642142d5602804b6bd47324e98624c7f125364a8198",
+    "lines": 13,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/s7_top_axes_ood_2026-12-02/README.md",
+    "sha256_before": "937c182d1b7fb87da740e8cdecf7ddc0fdf055afa8bd164f8f9ec19aa6ded8b8",
+    "lines": 24,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/s7_top_axes_ood_2026-12-02/REPORT.md",
+    "sha256_before": "f6423e82814f772571460bb4dd8dfa442f9909dc5fbb53c6b5b95844f1674d45",
+    "lines": 142,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/GPT_HANDOFF.md",
+    "sha256_before": "db6fd64dec2605da79cdc64b7aaaad3ba7496be99eb68ffb56b306918d9d0370",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/PHYSICAL_AND_CONTACT.md",
+    "sha256_before": "e495606ba033af7660a58c7fbc42215448c9620d02bc9c83b1914d39b65b0f3c",
+    "lines": 59,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/PROTOCOL.md",
+    "sha256_before": "09657f4a6667eafa6246093fb2510503dde95d87ac5aa1ccb4b63b36674289d9",
+    "lines": 15,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/README.md",
+    "sha256_before": "c412ae0a74a162eb830bb08dbc0baa4cffe343e39d5a129aff61141f34ad3515",
+    "lines": 17,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/RESULTS.md",
+    "sha256_before": "9a86b914124fbaf62ad93cb0890d34e9034b09f524455259283bb83780e63532",
+    "lines": 94,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/snp5_L_action_analysis_2026-12-05/VALIDATION.md",
+    "sha256_before": "4d250e1034490505954118cc676b7daf0cf55c1959fe558cb53a53737ab6ffef",
+    "lines": 11,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/subspace_geometry_followup_2026-12-02/AUDIT_UPDATE.md",
+    "sha256_before": "a2bf341188dc2d99560fc2dd5ced4acf9f9d2ef60728e72cc9effe5e51e3ac8d",
+    "lines": 33,
+    "status_claims": [
+      {
+        "line": 15,
+        "text": "|3A visual error/cost top-tail|Not yet done|CPU projections, native visual normalization, fixed proprio, tie-aware elites|"
+      },
+      {
+        "line": 16,
+        "text": "|3B one-step increment edit|Not yet done|H1 cached endpoints/current states suffice; no GPU inference or weight update needed|"
+      },
+      {
+        "line": 19,
+        "text": "At audit, S7 epoch5/CEM default94% and red76% are verified from prior completed markers. S7 GD is still on GPU0; new SNP5/L/SNP1 CEM-ON queue is running on GPU2 (SNP5 first). Medium preparation remains READY with training_started=false. GPU1 is reserved by unrelated queues; use CPU for this task. Recheck completion at report time."
+      },
+      {
+        "line": 33,
+        "text": "The CPU extraction and cached analysis completed.17 numerical/render/replay tests passed.540 cached endpoints,30 physical banks and all9 checkpoint identities were checked.3A decompositions and3B H1 edits are complete; no H3 intervened rollouts or new training/deployment. H1 unscaled projection rankings are mathematically identical to corresponding3A metric rankings, verified16,740 rows: do not double-count this evidence. S0/S7 lack the864-window auxiliary intervention physical-readout cache, so those optional cells stay unavailable. Existing P2 readouts remain separate. S7 SNP5 finished34/50 at13:20EST; L continues and SNP1 is queued in the separately authorized worker."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/subspace_geometry_followup_2026-12-02/GPT_HANDOFF.md",
+    "sha256_before": "a5a0a2658a8bea8364a37a5c8f034ac4604ffbf3317dc9fb92163cd594ca4f02",
+    "lines": 17,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/subspace_geometry_followup_2026-12-02/HYPOTHESES.md",
+    "sha256_before": "9455c33e0f11c4bcd168c2222635086559efacd3f70f71f31076f575def30d41",
+    "lines": 8,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/subspace_geometry_followup_2026-12-02/README.md",
+    "sha256_before": "ef064a2d77eb4757848dba4202da26a95571d315606b27faafed3962d18d5e76",
+    "lines": 21,
+    "status_claims": []
+  },
+  {
+    "path": "docs/research/subspace_geometry_followup_2026-12-02/SUBSPACE_MECHANISM_REPORT.md",
+    "sha256_before": "7e0c0fc36ecc82248c79cacc4feaa8e9eec98b88f5d404856097c8a10764d429",
+    "lines": 135,
+    "status_claims": [
+      {
+        "line": 135,
+        "text": "At13:20EST, the already authorized S7 CEM/adaptive-ON SNP5 evaluation completed34/50(68%); L was running and SNP1 remained queued. D7/C7 references are38/50(76%)/37/50(74%) on SNP5. This single checkpoint/task-cohort result is not additional training-seed replication. Consult the current worker status for later completion; these deployments are separate from the frozen red/default analysis above. Medium training remains unstarted."
+      }
+    ]
+  },
+  {
+    "path": "docs/research/train_color_pca_2026-12-04/README.md",
+    "sha256_before": "cc19c4fb4777038979eefdff961e1a7df2800df4070ca56a20a1625b9b239da7",
+    "lines": 44,
+    "status_claims": []
+  },
+  {
+    "path": "docs/transition_conditioned_film_spec.md",
+    "sha256_before": "af28fd7ec81e0d1b9363dd57d41ab38f1b7c5bfe01bcb8b48c7a19285002ff3b",
+    "lines": 258,
+    "status_claims": [
+      {
+        "line": 77,
+        "text": "  record and verify the immutable source encoder checkpoint at evaluation;"
+      },
+      {
+        "line": 249,
+        "text": "  running GD/CEM candidate rollouts in another order gives identical context."
+      }
+    ]
+  },
+  {
+    "path": "docs/transition_film_a5500_batch16_handoff.md",
+    "sha256_before": "b917f5aba765673b9194847758dc4105e694db063dc085d5638194e7bf699929",
+    "lines": 199,
+    "status_claims": [
+      {
+        "line": 29,
+        "text": "pending or running. **Do not pull, edit, or reuse that checkout or its run"
+      }
+    ]
+  },
+  {
+    "path": "docs/transition_film_logging_recovery.md",
+    "sha256_before": "f2aa1a56682399f4f6fcddf025268337c4e046e034ae167bad104c7ed0308324",
+    "lines": 60,
+    "status_claims": [
+      {
+        "line": 46,
+        "text": "jobs keep running after SSH disconnect. Check progress with:"
+      }
+    ]
+  },
+  {
+    "path": "docs/transition_film_slurm.md",
+    "sha256_before": "43a0f395f250a150c82038c5976643a383a82bdf9a10b7f324b02dba615eccca",
+    "lines": 118,
+    "status_claims": [
+      {
+        "line": 102,
+        "text": "running copy of the same stage holds a lock and will reject a duplicate:"
+      }
+    ]
+  },
+  {
+    "path": "docs/transition_support_slurm.md",
+    "sha256_before": "276a7db5ba4468722dfc02197288a0d210be07cffd0c92c58ea28a8a1411d197",
+    "lines": 139,
+    "status_claims": [
+      {
+        "line": 123,
+        "text": "under a running DAG. This workflow uses a re-runnable script, not an"
+      }
+    ]
+  }
+]

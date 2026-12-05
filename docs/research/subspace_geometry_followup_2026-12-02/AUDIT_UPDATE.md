@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Audit update before computation — December 2, 2026
 
 Public worktree HEAD: ac96a64eabaed51f98ecdf4141f23338362229b9 (newer than the handoff reference fb3e1c7). Live source remains separately hashed. Read the current AGENTS/context route, STATE/KNOWN_ISSUES/START_HERE, prior dated report and mechanistic report/design; the researcher clarified that useful directions need not equal leading variance PCs, and smaller rank is not assumed better.

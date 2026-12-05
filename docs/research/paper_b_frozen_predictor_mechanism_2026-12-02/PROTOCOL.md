@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Prospective mechanism analysis protocol
 
 December 2, 2026. Registered before endpoint inference. User approved at most 15 minutes CPU inference, two threads, starting with a small pilot; no GPU, training, deployment or queue changes. Work remains on research/paper-b-predictor-compatible, the active continuation branch rather than the historical branch named in the attached task.

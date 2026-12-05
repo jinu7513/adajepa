@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Next decisive experiments, ranked after the results
 
 No experiment in this file is launched. P3b new predictor training requires explicit researcher approval, as requested in the handoff. Expanded banks and planner evaluation also require an agreed budget. Estimates below are planning envelopes, not measured runtime promises.

@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Physical action response and fixed-bank decisions
 
 Written before calculation. Reuse joint D7/S7/C7 seed0 epoch5 H1 bank:15 held-out starts x32 actions, default/red. No fresh predictor, encoder inference, training, simulation or deployment. CPU2threads only; fit diagnostic linear physical readouts, not world-model predictors.

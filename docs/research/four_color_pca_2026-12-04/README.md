@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Four-color PCA: default, blue, green and held-out red
 
 PushT joint-training seed0, epoch5, D7/S7/C7. Red is added to the previous three-color plot **without changing the PCA fit**. One centered PCA per model uses768 TRAIN states:256 each default/blue/green. No red fitting, per-color centering, whitening or coordinate alignment is used. All1152 previously published default/blue/green point coordinates remain unchanged to numerical tolerance.

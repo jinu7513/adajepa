@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Domain randomization and predictor-usable representation structure
 
 **Current research direction, clarified by the researcher after the mechanistic report.** This note adds a focused CPU-only comparison of existing D7/S7/C7 caches. No new world model, predictor, loss or deployment was trained here. For minimal reading routes, use the [context index](../../handoff/CONTEXT_INDEX.md).

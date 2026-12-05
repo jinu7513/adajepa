@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # S7 leading-axis transfer: default, red, salt-and-pepper and real L
 
 December 2, 2026, America/New_York. Frozen S7 epoch 5, one encoder-training seed. New CPU inference and fixed readout analysis; no encoder/predictor training, adaptation or planner deployment was launched.

@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Competing explanations, declared before new computations
 
 - **H1 — generic concentration:** residual counterparts capture more realized and predicted action-effect energy in state PCs, but physical response fidelity and candidate choice need not improve. Contradicted as a sufficient explanation by consistent physical gains after controlling scale, proprio and useful tail information; concentration alone cannot establish usefulness.

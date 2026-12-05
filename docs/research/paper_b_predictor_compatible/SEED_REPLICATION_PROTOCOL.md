@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Joint training replication — approval required
 
 Minimum requested design: D0/D7/S7/C7 at seeds0,1,2; originalseed0 reused, eight new five-epoch joint fits. Add D6/S6/C6 only later. Preserve source pretrained checkpoint, splits, optimizer/batch/history and fixedepoch5 selection; record initialization, physical sample order and color-schedule seed. Existing predictor seeds0/1/2 do not satisfy this.

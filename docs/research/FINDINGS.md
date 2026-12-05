@@ -1,6 +1,8 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Latest consolidated findings — December2
 
-[Full current report](research_status_2026-12-02/README.md). The frozen encoder×fresh predictor study is now running, with the first complete four-cell initialization-seed0 comparison. C7 supports Direct prediction well; adding residual lowers red latent/copy error.143→.104 but raises blockXY readout error12.00→14.36px. Fixed-target loss/physics disagreement complements the earlier moving-target concern. Further initialization seeds remain ongoing.
+[Full current report](research_status_2026-12-02/README.md). The frozen encoder×fresh predictor study is complete: all 12 fits across three predictor initialization seeds. C7 supports Direct prediction well; adding residual lowers red latent/copy error.143→.104 but raises blockXY readout error12.00→14.36px. Fixed-target loss/physics disagreement complements the earlier moving-target concern. All three predictor initialization seeds are complete.
 
 S7 CEM red76%, C7 OFF red80%, and conditional residual×inverse interactions constrain a universal explanation. The report consolidates147 completed deployment cells, all16 OOD results, adaptive controls, geometry evidence and explicit counterexamples. Prior proposed/unlaunched wording below is historical.
 

@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Next research discussion: decoder cancellation, not increased sensitive error
 
 December2,2026,19:04EST audit. Active branch research/paper-b-predictor-compatible; entry HEAD5cfad57 includes the independently added epoch-preservation monitor. This analysis preserves that work. Read REPORT.md and METHODS.md; all numeric provenance is in the adjacent CSV/JSON files.

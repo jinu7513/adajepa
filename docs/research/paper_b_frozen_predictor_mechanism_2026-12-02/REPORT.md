@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Why lower latent loss can worsen decoded physical prediction
 
 **The proposed readout-sensitive error-allocation mechanism is contradicted for the tested decoder.** Across both frozen encoders and all three paired predictor initializations on red, Residual reduces aggregate latent error **and** the readout-weighted prediction-versus-target discrepancy. Physical RMSE still worsens because Direct prediction errors cancel more of the default-trained decoder's error on actual red endpoints. The exact cross term explains the reversal; latent loss alone does not measure physical prediction quality.

@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Smallest discriminating follow-up — specified, not executed
 
 Evaluate existing frozen C6/C7 × Direct/Residual ×init0/1/2predictors on matched H1counterfactual actions. No additional training. Register the protocol before any new inference; a future operator must audit reservations and obtain approval for extraction/inference beyond the completed39.7sreplay.

@@ -1,6 +1,6 @@
 # Appearance-Robust Latent World Models
 
-**Full review (December 3):** [Detailed chapter index, all results and figures](docs/research/paper_b_review_2026-12-03/README.md). Includes the latest Medium red diagnostic and separates completed evidence from running or proposed work.
+**Historical detailed review (December 3):** [Detailed chapter index, all results and figures](docs/research/paper_b_review_2026-12-03/README.md). Includes the December3 Medium red diagnostic and separates completed evidence from running or proposed work.
 
 **Epoch monitoring:** [checkpoint retention and fixed-cohort latent geometry](docs/research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md). Active GPU training is preserved; check the live watcher status for captured epochs.
 
@@ -25,21 +25,16 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 **[D7 / S7 / C7 comparison and new PCA figures](docs/research/domain_randomization_2026-12-02/README.md)**
 
-## Latest research progress — December 2, 2026
+## Latest research progress — December 5, 2026
 
-**[S7 top axes across default, red, SNP and real L](docs/research/s7_top_axes_ood_2026-12-02/REPORT.md):** fixed default-trained top16 features improve the red block-position probe but lose to full384 on default, SNP1, SNP5 and L. New matched replay analysis includes rank curves, action/motion probes and paired uncertainty; top-k closed-loop success remains unmeasured.
+**[Current results, completed work and remaining questions](docs/research/CURRENT_STATUS.md)** is the status entrypoint. The December3 review is a historical synthesis, not the latest queue snapshot.
 
-**New focused follow-up:** [Predictor friendliness beyond linear probing](docs/research/predictor_friendliness_2026-12-02/S7_C7_PREDICTOR_FRIENDLINESS.md). S7 red block-position error falls from 80.51 px to 28.53 px with a red-calibrated linear readout on disjoint trajectories; this is an oracle diagnostic, not zero-shot deployment. Previously queued S7 CEM OFF also completed: default 90%, red 74%. The report separates coordinate-transfer evidence from the still-unrun matched S7/C7 fresh-predictor test. Earlier snapshots below retain their original cutoff.
-
-**[Consolidated report, figures and results](docs/research/research_status_2026-12-02/README.md)** · **[Short handoff for GPT / Codex](docs/research/research_status_2026-12-02/GPT_HANDOFF.md)**
-
-- **Same-window color diversity works in the full model:** D7→S7 red CEM success rises4%→76%; C7 reaches84%, with an uncertain8pp advantage over S7. S0 and adverse component interactions limit universal claims.
-- **Latent error and physical usefulness can disagree even with fixed targets.** The first frozen-encoder×fresh-predictor four-cell study is complete. For C7 on red, a residual predictor lowers prediction/copy error.143→.104 but worsens decoded block-position error12.00→14.36px. Other predictor initialization seeds continue.
-- **Useful information extends beyond the leading variance axes.** C7 full versus head16 red block readout15.33 versus47.01px; head/tail score tuning does not establish a universal best ratio.
-
-The refreshed extended matrix has136/320 seed0 cells complete; its historical400-cell registry includes80 deferred encoder-seed1 cells. Including S0/S7, this report consolidates147 completed deployment cells. S7 GD red has now finished37/50(74%). Medium D0/D7 are training; S7 OFF now runs exclusively on GPU2 after a measured concurrency trial showed CEM is heavier than GD. Missing or interrupted evaluations are not zero-success results.
-
-Focused evidence: [Head/tail](docs/research/head_tail_tradeoff_2026-12-02/README.md) · [Wasserstein](docs/research/color_wasserstein_2026-12-02/README.md) · [Subspace mechanisms](docs/research/subspace_geometry_followup_2026-12-02/README.md) · [Training budgets](docs/research/long_training_2026-12-02/README.md). The consolidated report links older analyses with their original scope and limitations.
+- All five deployment seeds are complete: **40/40 cells** for existing D0/D7/S7/C7, default/red, CEM ON. [Per-seed results and averages](docs/research/pusht_deployment_seeds_2026-12-04/RESULTS.md). These are evaluation seeds, not retrained models.
+- S7 joint training, CEM ON/OFF and SNP/L evaluations are complete. The seed100 table below retains its original cohort.
+- All **12 frozen C6/C7 Direct/Residual predictor fits** are complete. [Error-cancellation mechanism](docs/research/paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md).
+- Medium **D0/D7/S7/S0** completed20epochs. C0/C7 are running. D0/D7/S7 paired red latent diagnosis is complete; this is not closed-loop success.
+- [D7/S7/C7 SNP5 and real-L action responses, physical readouts and oracle ranking](docs/research/snp5_L_action_analysis_2026-12-05/README.md) are complete, with three figures. S7 is not universally limited by anchor error.
+- S6 remains prepared; independent joint-training repetitions and fresh-predictor deployment are not completed.
 
 ## The problem
 
@@ -105,20 +100,7 @@ See [the evidence and counterexamples](docs/research/FINDINGS.md).
 
 ## Status
 
-Snapshot: **December 2, 2026, America/New_York**. Ongoing research.
-
-- Completed: 64/64 default/red adaptive-ON deployments; 48/48 CEM-ON noise/L
-  deployments; 80 frozen model/environment representation analyses.
-- In progress/queued at the12:51EST evidence cut: S7 GD evaluations, additional planner/adaptation
-  combinations, and encoder-versus-predictor adaptation controls.
-- Completed: S0/S7 epoch5 training, S0 four deployments, S7 CEM default/red94%/76%; nine frozen training snapshots.
-- New analysis: nine frozen checkpoints, paired native-cost diagnostics, physical/action probes and same-loss residual comparisons. See the dedicated mechanistic report.
-- Deferred: additional PushT training seed, to prioritize Medium after S training.
-- Medium: all four configurations pass small CPU training/checkpoint tests;
-  CEM/GD execution and adaptation pass smoke tests. Full paired rendering is complete (1.24 million frames).
-  **No Medium research success rate is available yet.**
-- Next visual robustness directions: observation corruption/occlusion and layout
-  changes. Layout changes are a separate structural generalization test.
+See the [December5 verified status](docs/research/CURRENT_STATUS.md), including live evidence and separate completed/running/prepared categories. Historical reports and registration snapshots must not be used as current queue state.
 
 ## Interpretation and reproducibility
 

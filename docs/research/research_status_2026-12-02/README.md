@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Consolidated research progress — December 2, 2026
 
 Read [the full report](REPORT.md), or give [GPT_HANDOFF.md](GPT_HANDOFF.md) to another assistant. Exact capture times and completion identities are in `snapshot_manifest.json`; operational scheduling was updated separately after the measurement cut.

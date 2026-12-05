@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Default-color T, real L and SNP5: D7/S7/C7 PCA
 
 Completed December 4, 2026. Requested default-color subset, using existing PushT joint seed0 / epoch5 caches only. No new training, inference, queue registration or deployment.

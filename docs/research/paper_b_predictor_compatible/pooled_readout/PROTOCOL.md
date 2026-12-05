@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # TRAIN-color readout protocol
 
 Registered before computation on December 2, 2026. CPU-only reuse of hashed, corrected training-geometry caches for D0 (primary baseline), D7, S7 and C7, epoch 5, joint seed 0. Same 256 TRAIN windows and 128 validation windows / 21 validation trajectories across models and colors. This is a new probe protocol, not a replication of the published fixed-alpha P2 readout or the 270-window OOD cohort.

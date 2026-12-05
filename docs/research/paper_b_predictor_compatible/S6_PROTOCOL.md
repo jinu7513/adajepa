@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Bounded S6 protocol
 
 Copy the actual immutable S7 row; change only id S7→S6, residual→direct and output location. Same source hash, data split hashes, seed0,5epochs, checkpoints3/5, frameskip5/history3/prediction1,batch32, encoder LR1e-5,predictor/action LR5e-4,inverse.1,SIGReg.01. Same dataset pairing function and color seed yield identical source/target colors for a fixed epoch/episode/start. Training dynamics may still affect runtime, and bitwise determinism is not promised.

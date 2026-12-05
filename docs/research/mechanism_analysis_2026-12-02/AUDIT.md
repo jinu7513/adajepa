@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Audit before computation
 
 Audit date: December 2, 2026, America/New_York. Publication worktree HEAD f762f2ada608034b7b06296f2d0a096f0a91a818. Live experiment source HEAD c95ed45179c39c96e8224442c8eb3f6acb01e5f3 with dirty tracked source/untracked analysis tools. Hash live source, not only commit. Public evidence snapshot: snapshot_2026-12-02, captured12:15:15-05:00, is historical. Latest local training_geometry and spectral_diagnostics supersede its S7-pending statement.

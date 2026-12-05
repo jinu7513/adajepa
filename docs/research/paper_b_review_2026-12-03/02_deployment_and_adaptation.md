@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 02. Closed-loop deployment and online adaptation
 
 PushT provides the completed planning evidence. The table below reports epoch5, seed0, 50 tasks per cell, CEM with predictor-only online adaptation ON. All original gate decisions remain preserved. A model's gate failure is not automatically a measured zero success; zeros in this table are actual completed evaluation outcomes.

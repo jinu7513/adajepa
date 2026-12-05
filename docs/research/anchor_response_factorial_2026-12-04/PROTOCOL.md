@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Oracle anchor/response factorial and goal-relative ranking
 
 Prespecified cache-only follow-up, December4,2026. Reuse the exact default256/mixed256 readout protocol from physical_action_response_2026-12-04: fixedalpha1, same256 TRAIN states, deterministic color assignment, full384D visual inputs, no red tuning. Existing joint D7/S7/C7, seed0 epoch5, default/red. No fresh predictor training/inference, simulator run or deployment. CPU2threads.

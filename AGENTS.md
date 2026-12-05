@@ -1,3 +1,5 @@
+**December 5 status:** Read [CURRENT_STATUS.md](docs/research/CURRENT_STATUS.md) before interpreting older operational instructions. S7 evaluations and 40/40 deployment-seed cells are complete; frozen fits12/12 complete; Medium D0/D7/S7/S0 complete, C0/C7 running. S6 remains prepared, with no automatic daemon. This update changes no compute authorization.
+
 # Research continuation instructions
 
 For the current Paper B continuation, read `docs/handoff/PAPER_B_NEW_CHAT_HANDOFF.md` first, then follow its task-specific links and verify live status. Paper B studies predictor-compatible representations across distribution geometry, task/action content, prediction and planning; it is not a residual-only or universal low-rank claim. The bounded PushT S6 seed0 five-epoch control plus default/red CEM ON is authorized, but its safe launch was GPU-blocked. Additional joint training seeds and the matched S7/C7 fresh-predictor study require explicit budget approval. Prepared templates are not completed experiments.

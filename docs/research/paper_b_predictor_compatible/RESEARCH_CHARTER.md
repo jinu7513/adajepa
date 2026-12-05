@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Paper B research charter
 
 Scientific question (refined December4): **When does accurate action-conditioned prediction in latent space translate into reliable goal-conditioned decisions under appearance shifts?** D0 remains the primary baseline. Domain randomization (D→S), extra cross-color pairing (S→C), joint residual configuration (6→7), and frozen-encoder fresh-predictor comparisons answer different questions.

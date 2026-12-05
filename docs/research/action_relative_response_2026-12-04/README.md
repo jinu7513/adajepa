@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Does S7 use future actions beyond a fixed history?
 
 **On this existing counterfactual bank, S7 is action-sensitive and predicts meaningful action-relative visual responses, including red.** This is stronger evidence than ordinary temporal-delta predictability. It does not establish accurate block-only dynamics or planning utility.

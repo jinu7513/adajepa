@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Beyond latent invariance: predictor-compatible representations
 
 Question: can appearance-dependent representations support robust control through action-conditioned predictability and useful decisions, without globally aligned absolute coordinates? Motivation: S7's red probe transfer fails while control remains useful; C7 transfers absolute coordinates better but does not establish superior fixed-bank decisions. Distribution distance alone cannot explain these outcomes.

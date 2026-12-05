@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Paper B frozen-predictor mechanism analysis
 
 **Lower latent error and worse decoded physical error are explained here by reduced cancellation of decoder error—not increased readout-weighted predictor error.** All six paired red comparisons contradict the proposed rank2readout-sensitive error-allocation mechanism. This is conditional on the decoder, not a planning conclusion.

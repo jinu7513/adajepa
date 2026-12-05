@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Figure-to-claim map
 
 1. Domain geometry: D0/S0/C0 and D7/S7/C7 paired default/red PCA/W2 with one TRAIN-only basis and model-radius normalization. Claim: distribution shift and useful control need not coincide. Reuse domain_randomization/color_wasserstein reports; D0 missing matched candidate cache is not substituted.

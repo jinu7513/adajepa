@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Matched observations/actions: temporal delta geometry and prediction
 
 Completed December4,2026. Existing PushT joint D7/S7/C7 seed0, epoch5;270 windows/15 trajectories per condition. Cache-only CPU analysis; no new inference, training or deployment.

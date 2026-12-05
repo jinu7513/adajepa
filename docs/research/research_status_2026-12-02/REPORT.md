@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Research progress: appearance robustness and predictor-usable latent structure
 
 Evidence cut: **2026-12-02 14:17 America/New_York**. Scheduling notes are updated separately below. This is an AdaJEPA research extension, not authorship of the original method. All published outcomes are distinguished from unfinished work and hypotheses.

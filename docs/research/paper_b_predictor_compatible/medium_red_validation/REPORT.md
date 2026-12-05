@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Medium epoch-20 paired default/red validation
 
 This is a frozen, one-step visual-latent prediction diagnostic for D0, D7 and S7, not a closed-loop CEM evaluation. All three seed-0 training runs completed 20 epochs. Checkpoint SHA-256 identities match their existing epoch-20 geometry records and were checked again after inference. The other Medium runs C0/C7/S0 retained their GPU reservations; no training was stopped, restarted or added.

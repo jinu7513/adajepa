@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Mechanistic analysis: results, hypothesis revision and figures
 
 **December 2, 2026, 12:51 EST evidence cut.** Frozen analysis is complete; the proposed fresh-predictor study has not run. This is a curated public copy of the versioned local analysis bundle.

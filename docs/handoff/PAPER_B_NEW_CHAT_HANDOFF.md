@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../research/CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Paper B — authoritative handoff for a new research session
 
 **December 5 SNP5 / real L extension:** [D7/S7/C7 results, figures and continuation note](../research/snp5_L_action_analysis_2026-12-05/README.md). Completed original-joint H1 CPU analysis. All three retain action-relative latent fidelity; L block-ranking diagnostics benefit more numerically from oracle response than oracle anchor. S7 red anchor dominance is not universal; predictor/readout attribution remains unresolved. No new training/deployment; L has its own replayed states/goals.
@@ -8,7 +10,7 @@
 
 **December4 action-relative follow-up:** [Fixed-history candidate actions, original joint D7/S7/C7](../research/action_relative_response_2026-12-04/README.md). Reused H1 default/red bank: S7 red reference-action response cosine0.831, amplitude0.729, NSE0.345; centered paired NSE0.378 versus shuffle expectation1.544. Supports action-specific visual-response use beyond action-independent temporal prediction on this bank; not block-only dynamics, fresh predictors or planning. No new GPU work.
 
-**Deployment-seed extension (December4):** [Existing joint D0/D7/S7/C7, five evaluation seeds](../research/pusht_deployment_seeds_2026-12-04/README.md). User clarified deployment randomness, not training seeds. Eight seed100 default/red CEM ON cells reused;32 new cells registered in the shared queue for seeds101–104. No new joint training or fresh-predictor deployment. Recheck live statuses.
+**Deployment-seed extension (completed, verified December5):** [Existing joint D0/D7/S7/C7, five evaluation seeds](../research/pusht_deployment_seeds_2026-12-04/README.md). User clarified deployment randomness, not training seeds. Eight seed100 default/red CEM ON cells reused;32 new cells for seeds101–104 are now complete, verified against 50 terminal outcomes per cell. See the updated per-seed RESULTS table. No new joint training or fresh-predictor deployment. Recheck live statuses.
 
 **Researcher review package:** [Nine detailed chapters, six new figures and source catalog](../research/paper_b_review_2026-12-03/README.md). Prepared for choosing the next research direction; it adds no experiment queue.
 

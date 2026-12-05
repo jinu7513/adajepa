@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # What residual training changes, and whether the changed directions matter
 
 December 2, 2026. Analysis-only follow-up to the mechanistic report. Nine seed-0 checkpoints, no world-model training, new candidate bank, adaptive update, or closed-loop deployment in this study. Existing separately authorized S7 deployments continue independently.

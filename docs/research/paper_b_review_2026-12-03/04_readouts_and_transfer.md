@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 04. Physical/action readouts and appearance-dependent transfer
 
 A probe tests whether a specified fitted decoder can recover a target. Failure of a default-trained decoder on red need not mean that the representation contains no physical information. Equally, fitting a successful diagnostic decoder does not prove that the native predictor or planner uses that information.

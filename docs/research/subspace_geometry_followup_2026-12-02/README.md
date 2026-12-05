@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Residual geometry and useful action directions — December 2, 2026
 
 Start with [the report](SUBSPACE_MECHANISM_REPORT.md) or the shorter [GPT handoff](GPT_HANDOFF.md). This is a completed CPU/cache analysis, not new world-model training or deployment. It complements the prior mechanistic report without replacing its evidence.

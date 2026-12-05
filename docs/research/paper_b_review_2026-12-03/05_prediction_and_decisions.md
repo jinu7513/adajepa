@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # 05. Action-conditioned prediction and fixed-bank decisions
 
 The original joint predictors are evaluated on matched physical starts and candidate actions. This tests their existing encoder/predictor systems; it does not by itself establish that a new predictor can easily learn the frozen representation. D0 remains the deployment baseline but has no matched action bank in this audited bundle; missing D0 action metrics are not filled with another model.

@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # GPT continuation: residual concentration is real, its usefulness is conditional
 
 New completed analysis: `SUBSPACE_MECHANISM_REPORT.md`. No new world-model training or deployment. Nine seed0 models;256 identical train/default states;15 independent starts×32 shared actions at H1/H3, default/red. Candidate effect bases use3-fold default-only grouped crossfit. H3's exact-goal candidate is excluded in the primary31-candidate analysis. Ties are uniformly averaged.10,000 start bootstraps, exploratory/unadjusted/conditional on fitted bases.

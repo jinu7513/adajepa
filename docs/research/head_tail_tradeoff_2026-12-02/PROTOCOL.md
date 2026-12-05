@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Head/tail trade-off protocol, declared before new computation
 
 CPU/cache analysis; do not change active training or deployment. Existing source bundle: `../subspace_geometry_followup_20261202`. This study reuses previously analyzed trajectories; held-out folds are held out from this parameter selection, not a newly untouched research test set.

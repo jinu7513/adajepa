@@ -1,6 +1,8 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Research overview
 
-**Current evidence:** [Consolidated progress report](research_status_2026-12-02/README.md), including completed S7 evaluations and the first frozen-encoder×fresh-predictor four-cell comparison. The research is a mechanistic investigation; no new superior training objective is established.
+**Current evidence:** [Consolidated progress report](research_status_2026-12-02/README.md), including completed S7 evaluations; all12 frozen-encoder×fresh-predictor fits and all40 deployment-seed cells are now complete (see current-status link above). The research is a mechanistic investigation; no new superior training objective is established.
 
 The model learns from images/actions, predicts future states in a latent space,
 and uses those predictions to plan. The study separates three questions:

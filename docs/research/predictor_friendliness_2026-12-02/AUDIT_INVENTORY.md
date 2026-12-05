@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Inventory before computation — predictor friendliness beyond linear probing
 
 Starting public HEAD:7e22841d7b2088108c9bceb0b17d964179c4044e. Existing reports/checkpoints remain unchanged. New work below is CPU-only and uses validated frozen caches. No new GPU job, world-model objective, architecture or predictor training is authorized by this follow-up.

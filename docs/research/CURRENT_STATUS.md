@@ -1,0 +1,34 @@
+# Current research results and execution status
+
+Verified December 5, 2026 (America/New_York). This dated audit supersedes operational claims in older reports; it does not replace their numerical cohorts or erase invalidated measurements. [Audit evidence](status_audit_2026-12-05/live_audit.json) and [document inventory](status_audit_2026-12-05/document_inventory.json).
+
+## Completed
+
+|Study|Verified result / scope|Detailed evidence|
+|---|---|---|
+|PushT S7 joint model|Seed0 epoch5 training complete; seed100 CEM ON default94%, red76%; CEM OFF90%/74%; SNP1 82%, SNP5 68%, real L78%|[S7 controls](predictor_friendliness_2026-12-02/README.md), [OOD](long_training_2026-12-02/S7_OOD_COMPLETED.md)|
+|Five deployment seeds|D0/D7/S7/C7 × default/red × seeds100–104: **40/40 complete**, 2,000 outcomes including400 reused|[All seed-specific outcomes](pusht_deployment_seeds_2026-12-04/RESULTS.md)|
+|Frozen predictors|C6/C7 × Direct/Residual ×3 initialization seeds: **12/12 complete**, 10,000 updates each; not encoder-training repetitions|[Mechanism and cancellation](paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md)|
+|Medium training|D0/D7/S7/**S0** complete epoch20, final checkpoints present and hashed in this audit|[Live verification](status_audit_2026-12-05/live_audit.json)|
+|Medium held-out red diagnosis|D0/D7/S7 completed paired latent evaluation; red prediction/copy24.12/56.93/3.68, all worse than copy. S0 has not been added to this paired evaluation|[Paired report](paper_b_predictor_compatible/medium_red_validation/REPORT.md)|
+|Readout and geometry|TRAIN-color readouts, full/top16, color/shape/noise PCA, Wasserstein and temporal deltas complete for their documented cohorts|[Readouts](paper_b_predictor_compatible/pooled_readout/REPORT.md), [PCA](four_color_pca_2026-12-04/README.md), [shape/noise](default_shape_noise_pca_2026-12-04/README.md), [deltas](paired_delta_2026-12-04/RESULTS.md)|
+|Action-relative and physical diagnostics|Default/red joint H1, anchor/response factorial, H3 with documented bank differences, plus D7/S7/C7 SNP5/real-L H1 complete|[Action responses](action_relative_response_2026-12-04/RESULTS.md), [physical](physical_action_response_2026-12-04/RESULTS.md), [factorial](anchor_response_factorial_2026-12-04/RESULTS.md), [SNP5/L](snp5_L_action_analysis_2026-12-05/RESULTS.md)|
+
+## Running, prepared and unresolved
+
+- **Running:** Medium C0 on GPU0 and C7 on GPU1, verified live processes and queue status. GPU2 worker is waiting; instantaneous idle status is not an instruction to launch work. No job was changed by this documentation audit.
+- **Prepared, not executed:** bounded S6 five-epoch control and default/red CEM. No S6 epoch5 checkpoint; last admission attempt was blocked. No automatic S6 waiting daemon. Do not describe the old three-GPU blockage as today's resource state.
+- **Not completed:** Medium closed-loop research evaluation; matched S7/C7 fresh-predictor study and fresh C7 predictor deployment; additional independent joint-training seeds. Existing C6/C7 fresh-predictor training is complete and is a different study.
+- **Open scientific questions:** predictor versus readout attribution, reliable goal-conditioned decisions, independent training/noise realizations, and H3 SNP5/L replication. Prepared proposals are not executed results.
+
+## Interpretation that remains current
+
+D0 is the main performance baseline. S7 retains useful red planning despite poor default-trained physical readout; red calibration is an oracle diagnostic. Full representations outperform top16 in action probes across all five conditions; top16's red-position advantage is not universal. Low latent loss, effect-subspace overlap, physical readout accuracy and planning success are distinct metrics.
+
+S7 predicts action-relative latent changes in red/SNP5/L. Red block-ranking diagnostics benefit from oracle anchor; in L, oracle response gives the larger mean benefit for all three models. Direct repair-comparison intervals still include zero. Thus S7 is not universally an anchor-only failure. Physical oracle rescoring uses privileged simulator information and is not deployment. L replays change physical histories/goals; SNP5 fixes a shared noise realization across candidates.
+
+The current question is: **When does accurate action-conditioned prediction in latent space translate into reliable goal-conditioned decisions under appearance shifts?** Keep representation distribution, task/action information, predictor compatibility and planning utility separate.
+
+## Reading guide
+
+Use this page for status, the linked result reports for measurements, and the [December3 review](paper_b_review_2026-12-03/README.md) for the earlier detailed synthesis. Older dated reports retain historical evidence; status annotations identify superseded execution claims. Check live artifacts again before scheduling. No checkpoint, gate, invalidation ledger or protocol was overwritten.

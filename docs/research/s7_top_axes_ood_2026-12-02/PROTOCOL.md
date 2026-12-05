@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # S7 leading-axis transfer across default, red, SNP and real L
 
 Declared before new feature extraction. Primary contrast: existing TRAIN/default state PCA top16 versus full384, using the original S7 head/tail ridge choices. Auxiliary top4/8/32/64/128 and tails are descriptive; no OOD-driven rank selection or retraining. Reuse original 256 TRAIN/default states and grouped TRAIN-CV hyperparameters exactly. Verify reconstructed probes on the original128-state validation cohort before extending to OOD.

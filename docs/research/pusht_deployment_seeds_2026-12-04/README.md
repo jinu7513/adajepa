@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # PushT joint models: five deployment seeds, no retraining
 
 The researcher clarified that "multiple seeds" means **deployment/evaluation seeds of existing joint models**, not new encoder training or new fresh-predictor fits. This protocol covers D0/D7/S7/C7, fixed joint-training seed0, epoch5, default/red, CEM with predictor-only online adaptation ON. It retains the original readout/planning distinction: these are closed-loop evaluations, not probes or candidate-bank rescoring.
@@ -33,7 +35,7 @@ Eight seed100 results are reused only after checking saved Hydra settings, check
 
 Before and after every new cell, the runner rechecks checkpoint, training config, selection record, target-bank and planning/model/environment source hashes. New outputs use an isolated folder. Every cell must have50 terminal outcomes: successful termination or step20 failure, plus a matching final success-rate log. Actual physical initial/goal arrays are compared under a per-seed lock across completed models/colors. A mismatch or partial/failed result is retained for inspection and is not automatically retried or counted as zero.
 
-Eight focused tests cover terminal validation, malformed/interrupted outcomes, immutable protocol protection, native seed schedules and overlap, evaluation-only command scope, queue admission, and idempotent32-cell registration. Two representative Hydra commands are resolved on CPU without simulator/model inference. Actual CEM execution waits for exclusive GPU admission; an end-to-end new-seed cell has not yet completed at registration.
+Eight focused tests cover terminal validation, malformed/interrupted outcomes, immutable protocol protection, native seed schedules and overlap, evaluation-only command scope, queue admission, and idempotent32-cell registration. Two representative Hydra commands are resolved on CPU without simulator/model inference. Actual CEM execution waits for exclusive GPU admission; no new-seed cell had completed at registration; all 32 new cells have now completed and passed terminal-outcome verification.
 
 ## Queue behavior
 
@@ -46,7 +48,7 @@ The runner requires the queue-owned GPU assignment and verifies its parent worke
 - [Registered protocol and input hashes](protocol.json)
 - [Task identities and RNG mapping](task_schedule.csv)
 - [Registration snapshot](registration.json)
-- [Initial result table](RESULTS.md); a dated snapshot, not a live dashboard
+- [Completed result table](RESULTS.md); a dated snapshot, not a live dashboard
 - [CPU preflight](preflight.json)
 - [Runner](../../../scripts/pusht_deployment_seeds.py) and [tests](../../../tests/test_pusht_deployment_seeds.py)
 

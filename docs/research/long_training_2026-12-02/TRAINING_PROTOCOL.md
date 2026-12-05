@@ -1,3 +1,5 @@
+> **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
+
 # Authorized long-training queue — December 2,2026
 
 The researcher explicitly requested use of idle GPUs for PointMaze medium D/S/C0,7 and/or encoder–predictor separation. This supersedes earlier "do not launch" notes for these specified studies. Existing active work is not preempted. The earlier20-epoch Medium proposal is used as the concrete budget; the frozen study has the bounded update budget below.
