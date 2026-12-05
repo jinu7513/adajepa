@@ -1,0 +1,22 @@
+[
+  {
+    "path": "paper_b_review_2026-12-05/deployment_verified.json",
+    "sha256": "c7bccd680870daf76ab95f01e0788d1d64e5209f956a7c4c667a008a644494ee"
+  },
+  {
+    "path": "action_relative_response_2026-12-04/summary.csv",
+    "sha256": "3f1e8378f17b4e00e3cd347aa7f23196b7586049860e4e1f3805ec172c233538"
+  },
+  {
+    "path": "snp5_L_action_analysis_2026-12-05/action_response_summary.csv",
+    "sha256": "4db92a0e7542fcfa844a359ac723a14a9367be3b367589e4b57e717a414accd6"
+  },
+  {
+    "path": "anchor_response_factorial_2026-12-04/factorial_summary.csv",
+    "sha256": "70158ff64295c7d6714ee405f3222121388cdd572b8429f51aca1207f4a13431"
+  },
+  {
+    "path": "snp5_L_action_analysis_2026-12-05/factorial_summary.csv",
+    "sha256": "c80c64672d90da3cb5fc5e41118786d9f3029997acb7c5c12c1e64312787efc2"
+  }
+]

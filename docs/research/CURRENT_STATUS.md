@@ -1,3 +1,5 @@
+**Latest comprehensive synthesis (December 5):** [14-chapter report with all subsequent analyses, deployment repetitions and research-direction decisions](paper_b_review_2026-12-05/README.md). Use this for the current narrative; older reports retain their original evidence and scope.
+
 # Current research results and execution status
 
 Verified December 5, 2026 (America/New_York). This dated audit supersedes operational claims in older reports; it does not replace their numerical cohorts or erase invalidated measurements. [Audit evidence](status_audit_2026-12-05/live_audit.json) and [document inventory](status_audit_2026-12-05/document_inventory.json).

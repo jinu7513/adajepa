@@ -1,0 +1,424 @@
+{
+  "captured_at": "2026-12-05T14:39:02.592877-05:00",
+  "base_commit": "8a6834709263243f181525ddba266301640ee615",
+  "jobs": {
+    "pusht_ood_seed101_D0_snp1": {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_ood_seed101_D0_snp1",
+      "started": 1796499256.0574408,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_ood_seed101_D0_snp1"
+      ],
+      "child_pid": 335169,
+      "updated": 1796499541.3757052
+    },
+    "medium_C0": {
+      "state": "running",
+      "gpu": 0,
+      "job": "medium_C0",
+      "started": 1796347628.9931343,
+      "pid": 90818,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=cross_window_random",
+        "training.factorial_inverse_weight=0",
+        "training.factorial_sigreg_weight=0",
+        "model.forward_mode=direct",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-C0-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0"
+      ],
+      "child_pid": 207733,
+      "updated": 1796499532.6993055
+    },
+    "medium_D7": {
+      "state": "complete",
+      "gpu": 0,
+      "job": "medium_D7",
+      "started": 1796238635.706637,
+      "pid": 90818,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=default_only",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-D7-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7"
+      ],
+      "child_pid": 95909,
+      "updated": 1796347609.3488073,
+      "exit_code": 0,
+      "finished": 1796347626.9120095,
+      "elapsed_seconds": 108991.20537257195
+    },
+    "medium_S0": {
+      "state": "complete",
+      "gpu": 2,
+      "job": "medium_S0",
+      "started": 1796346480.3801513,
+      "pid": 4059796,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=same_window_random",
+        "training.factorial_inverse_weight=0",
+        "training.factorial_sigreg_weight=0",
+        "model.forward_mode=direct",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-S0-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0"
+      ],
+      "child_pid": 207089,
+      "updated": 1796455740.0326715,
+      "exit_code": 0,
+      "finished": 1796455755.4216194,
+      "elapsed_seconds": 109275.04146838188
+    },
+    "medium_C7": {
+      "state": "running",
+      "gpu": 1,
+      "job": "medium_C7",
+      "started": 1796342357.2703223,
+      "pid": 4059021,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=cross_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-C7-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7"
+      ],
+      "child_pid": 205917,
+      "updated": 1796499534.4901707
+    },
+    "medium_D0": {
+      "state": "complete",
+      "gpu": 1,
+      "job": "medium_D0",
+      "started": 1796236352.6832137,
+      "pid": 4059021,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=default_only",
+        "training.factorial_inverse_weight=0",
+        "training.factorial_sigreg_weight=0",
+        "model.forward_mode=direct",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-D0-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0"
+      ],
+      "child_pid": 4059033,
+      "updated": 1796342337.7051497,
+      "exit_code": 0,
+      "finished": 1796342355.1841605,
+      "elapsed_seconds": 106002.5009469986
+    },
+    "medium_S7": {
+      "state": "complete",
+      "gpu": 2,
+      "job": "medium_S7",
+      "started": 1796242803.4537547,
+      "pid": 4059796,
+      "command": [
+        "bash",
+        "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+        "train.py",
+        "--config-name",
+        "train",
+        "env=medium_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.seed=0",
+        "training.epochs=20",
+        "training.checkpoint_epochs=[5,10,15,20]",
+        "training.initial_checkpoint=null",
+        "training.color_pair_mode=same_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "+wandb_project=adajepa_medium_factorial",
+        "+wandb_run_name=medium-S7-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7"
+      ],
+      "child_pid": 105686,
+      "updated": 1796346460.8923354,
+      "exit_code": 0,
+      "finished": 1796346478.2996008,
+      "elapsed_seconds": 103674.84584641457
+    }
+  },
+  "ood_new_cells": [
+    {
+      "id": "pusht_ood_seed101_D0_snp1",
+      "state": "running"
+    },
+    {
+      "id": "pusht_ood_seed101_D0_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_D0_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_D7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_D7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_D7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_S7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_S7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_S7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_C7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_C7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed101_C7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D0_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D0_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D0_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_D7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_S7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_S7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_S7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_C7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_C7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed102_C7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D0_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D0_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D0_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_D7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_S7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_S7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_S7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_C7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_C7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed103_C7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D0_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D0_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D0_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_D7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_S7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_S7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_S7_L",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_C7_snp1",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_C7_snp5",
+      "state": "queued"
+    },
+    {
+      "id": "pusht_ood_seed104_C7_L",
+      "state": "queued"
+    }
+  ],
+  "ood_reused_cells": 12,
+  "ood_new_complete": 0,
+  "s6": {
+    "state": "ready_waiting_for_idle_gpu",
+    "updated": 1796253285.7370598,
+    "blocker": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/.shared-eval-gpu0.lock",
+    "gpu": 0
+  },
+  "gpu": "0, 0 %, 9481 MiB\n1, 100 %, 10989 MiB\n2, 99 %, 3375 MiB\n"
+}

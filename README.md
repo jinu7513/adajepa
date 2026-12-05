@@ -1,6 +1,6 @@
 # Appearance-Robust Latent World Models
 
-**Historical detailed review (December 3):** [Detailed chapter index, all results and figures](docs/research/paper_b_review_2026-12-03/README.md). Includes the December3 Medium red diagnostic and separates completed evidence from running or proposed work.
+**Comprehensive review — December 5:** [Start here: 14 detailed chapters, current results, figures and research decisions](docs/research/paper_b_review_2026-12-05/README.md). Rebuilt from the original question through the December4/5 mechanistic analyses and completed five-seed deployment results. [Executive synthesis](docs/research/paper_b_review_2026-12-05/00_EXECUTIVE_SYNTHESIS.md) · [Research direction](docs/research/paper_b_review_2026-12-05/13_RESEARCH_DIRECTION_AND_DECISIONS.md).
 
 **Epoch monitoring:** [checkpoint retention and fixed-cohort latent geometry](docs/research/paper_b_predictor_compatible/EPOCH_GEOMETRY_LOGGING.md). Active GPU training is preserved; check the live watcher status for captured epochs.
 
