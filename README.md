@@ -1,3 +1,5 @@
+**New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](docs/research/pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
+
 # Appearance-Robust Latent World Models
 
 **Comprehensive review — December 5:** [Start here: 14 detailed chapters, current results, figures and research decisions](docs/research/paper_b_review_2026-12-05/README.md). Rebuilt from the original question through the December4/5 mechanistic analyses and completed five-seed deployment results. [Executive synthesis](docs/research/paper_b_review_2026-12-05/00_EXECUTIVE_SYNTHESIS.md) · [Research direction](docs/research/paper_b_review_2026-12-05/13_RESEARCH_DIRECTION_AND_DECISIONS.md).

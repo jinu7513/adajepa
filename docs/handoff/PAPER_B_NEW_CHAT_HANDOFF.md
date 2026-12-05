@@ -1,3 +1,5 @@
+**New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](../research/pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
+
 **Latest comprehensive synthesis (December 5):** [14-chapter report with all subsequent analyses, deployment repetitions and research-direction decisions](../research/paper_b_review_2026-12-05/README.md). Use this for the current narrative; older reports retain their original evidence and scope.
 
 **New December5 authorization and registration:** [SNP1/SNP5/L five-seed deployment](../research/pusht_ood_deployment_seeds_2026-12-05/README.md). Existing joint D0/D7/S7/C7, seeds100–104;12 reused +48 new queue cells. Do not register duplicates or confuse these with40 completed default/red cells.

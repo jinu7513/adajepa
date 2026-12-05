@@ -1,0 +1,626 @@
+{
+  "protocol": "pusht-joint-training-seeds-v1",
+  "models": [
+    "D0",
+    "D7",
+    "S7",
+    "C7"
+  ],
+  "new_seeds": [
+    1,
+    2
+  ],
+  "total_seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 5,
+  "checkpoint_epochs": [
+    3,
+    5
+  ],
+  "rows": [
+    {
+      "id": "D0",
+      "appearance": "default_only",
+      "forward": "direct",
+      "inverse": false,
+      "sigreg": false,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.0,
+      "sigreg_weight": 0.0,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D0",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "D7",
+      "appearance": "default_only",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "S7",
+      "appearance": "same_window_random",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "C7",
+      "appearance": "cross_window",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 1,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "D0",
+      "appearance": "default_only",
+      "forward": "direct",
+      "inverse": false,
+      "sigreg": false,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.0,
+      "sigreg_weight": 0.0,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D0",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "D7",
+      "appearance": "default_only",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "S7",
+      "appearance": "same_window_random",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    },
+    {
+      "id": "C7",
+      "appearance": "cross_window",
+      "forward": "residual",
+      "inverse": true,
+      "sigreg": true,
+      "seed": 2,
+      "epochs": 5,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initialization": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "initialization_sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+      "data_root": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise",
+      "train_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train",
+      "validation_split": "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val",
+      "split_sha256": {
+        "train": {
+          "states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+          "rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+          "seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1"
+        },
+        "val": {
+          "states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+          "rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+          "seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f"
+        }
+      },
+      "evaluation_targets_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "selection_colors": [
+        "default",
+        "blue",
+        "green"
+      ],
+      "test_colors": [
+        "default",
+        "redBlock"
+      ],
+      "frameskip": 5,
+      "num_hist": 3,
+      "num_pred": 1,
+      "batch_size": 32,
+      "encoder_lr": 1e-05,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "inverse_weight": 0.1,
+      "sigreg_weight": 0.01,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7",
+      "evaluation_seed": 100,
+      "evaluation_episodes_per_color": 50
+    }
+  ],
+  "seed0_reused": [
+    {
+      "model": "D0",
+      "seed": 0,
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D0/checkpoints/model_5.pth",
+      "sha256": "37a2956303536e5fcba207b44dc600ac6f8b522678e29e49c62e338a07792d51",
+      "selection": null,
+      "config_sha256": "950b4aa358d291037d1ba3a88fd43e3cad13261019e2246ab5040b28f7cc2ce1"
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth",
+      "sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+      "selection": 5,
+      "config_sha256": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569"
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth",
+      "sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+      "selection": 5,
+      "config_sha256": "1ea8ebf8c4136fb05e20787f4157f5b5ab6a12696733bf2cd06dfac4602728bf"
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth",
+      "sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+      "selection": 5,
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    }
+  ],
+  "pinned_files": {
+    "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train/states.pth": "e539d89d18637f5d35cf429c13ba04ce9a578d208e3e8a8d93043ea60213042e",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train/rel_actions.pth": "99a023838d0a9215848c1640cedf3e53c3ae241cfc5365bc642d508c02dcf53c",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/train/seq_lengths.pkl": "60b98f3e84b05717f088948b895a8c37debc93a0f46f16887bd749fbb87681a1",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val/states.pth": "7ef3ab74983415802e342642e41bf6429b927d3fff7a54db15da74745dd2fcb0",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val/rel_actions.pth": "c5e04761f261db6f96b2d16db35e5f1d7e42b8d2c507994713c98343d0f685dc",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/val/seq_lengths.pkl": "ed0218e14c639d254f318419e314799cc063499e6984cd4c080555a004fba40f",
+    "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/hydra.yaml": "453b201d220e362fcf5df85b116b0f369419b65fec49951f9678a6856db5053a",
+    "/home/jinwoo/adajepa-two-track/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jinwoo/adajepa-two-track/models/vit.py": "2ddb0c896c3ef9542d5eead4cfa62a788f1aac8b70f1f5b91d2cf37b31ed72d2",
+    "/home/jinwoo/adajepa-two-track/models/dummy.py": "fbd952110ec97aa24e8df1c1725e8f2235de78ee9672ff9e04c5a0119d4fe097",
+    "/home/jinwoo/adajepa-two-track/models/dino.py": "2ea5ce0df835c71cff913492caf1ffc8c7c03827921541074007ffe295d9a45b",
+    "/home/jinwoo/adajepa-two-track/models/sigreg.py": "86fea6bb74687b2e18cb5dd7e1bb44abb363cdb7e7f02296124de859d5b33da9",
+    "/home/jinwoo/adajepa-two-track/models/visual_world_model.py": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+    "/home/jinwoo/adajepa-two-track/models/inverse_action.py": "e9295e5ce94be5be273b297b3ed93e352688b731edd392a9d61b0e51fd38cf5f",
+    "/home/jinwoo/adajepa-two-track/models/observed_delta_inverse.py": "a197a27af148192a83e89938c42144f77ddf9350ef0b3f9ceef414c40d0d8acd",
+    "/home/jinwoo/adajepa-two-track/models/vqvae.py": "20749b849df84655c2b00e3ef35a01216b5ba02e82486b7971b6be6bb108d881",
+    "/home/jinwoo/adajepa-two-track/models/support_transition.py": "6f6e960b70b27bd22e5dedd395a0495c76bbc916a47aaa543572521da13f5341",
+    "/home/jinwoo/adajepa-two-track/models/proprio.py": "3d50f7df7329985eceebd819effb37d2765a5734c921545208041df3e80c925b",
+    "/home/jinwoo/adajepa-two-track/models/direct_horizon_predictor.py": "e3daf953f3359cf8f1d954416f1c681c6f67a2d4d1c92429cd91e56b0c0fa2ff",
+    "/home/jinwoo/adajepa-two-track/models/decoder/transposed_conv.py": "c1327257b0f964edb60c66ff528d6c9d24ae5d43322a13ef72eacd716374b0ac",
+    "/home/jinwoo/adajepa-two-track/models/encoder/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jinwoo/adajepa-two-track/models/encoder/vit.py": "72f4a053d9b8b24314cbd01ebb244172fe495a565bf6d150306b16c187429fb6",
+    "/home/jinwoo/adajepa-two-track/models/encoder/resnet.py": "7da73904ced6cdcb17f2f27b8986110e38fe2a9ecb3cdee7cb254148ec2ba7c2",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/__init__.py": "395ca491adf7e473b1c7caecf98cb026d6ad4faf059ffb83df105edf398ce5ed",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/r3m_base.yaml": "6648b78129b20e929549e28e3e1851971fbd438c22de7c813d96b8573905ef99",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/cfgs/config_rep.yaml": "2b5c0651227610fcc221df9a98e273721f040b6f793a0bc81efa7c9890a7169d",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/cfgs/hydra/launcher/local.yaml": "5d6bb578e5e014fba00e8092fee8b432115339bfead32324fd1051cfdcba1efb",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/cfgs/hydra/output/local.yaml": "387f3f6d8222a48f0ecb4de71bfec73dfe22ee3a286085355fb8a57e3c35a0d8",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/utils/utils.py": "12fdf10eb658bcd4590f3239a1969412c799c6ac603dfdc0dc5e04175b9e24ac",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/utils/data_loaders.py": "3172ac99d742197eab78f5cc3c482194e55cb52cfdb79cb0731932489f62ec67",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/utils/logger.py": "d93674aab6943d09fe168d2d3702e0a8589a980515ea672c1fff12da3da5d62b",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/models/models_language.py": "98a84a98f1a06c1aaec4685b3489885bd08e33fe586da67b2aa6f605d729eae3",
+    "/home/jinwoo/adajepa-two-track/models/encoder/r3m/models/models_r3m.py": "cfcadadb8d8a58b561c3ef37f185c5b6841c7330fe4e34925df9c328bd3bcc36",
+    "/home/jinwoo/adajepa-two-track/datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/jinwoo/adajepa-two-track/datasets/pusht_dset.py": "3a556f7bd416d5f873ccd6d7e2691ca4fd65c8544616a3892854cdede8a78e16",
+    "/home/jinwoo/adajepa-two-track/datasets/wall_dset.py": "4359f8d19b58b72c0bef202b3bbf72aa8b8012217f98d2bff7f4214067613d96",
+    "/home/jinwoo/adajepa-two-track/datasets/diverse_maze_dset.py": "25e48711920b85e41ecbb2dddb563092e4f7d720e20c53603670efa5d2908914",
+    "/home/jinwoo/adajepa-two-track/datasets/img_transforms.py": "973ab63f5ff29ef371bb4ec0a6bff81f903c8a8bea7eaac14d62c9dace477c57",
+    "/home/jinwoo/adajepa-two-track/datasets/traj_dset.py": "01d1a914f93198c228917453dae8aae57af7b788c80bb01b84fb0fd1b1988f66",
+    "/home/jinwoo/adajepa-two-track/datasets/diverse_maze_goals.py": "bc7f2ca796668b12fe97c2c9df01b91fadf698f8ba809d1c350bea5c5a6a52de",
+    "/home/jinwoo/adajepa-two-track/datasets/deformable_env_dset.py": "1380a909f5579a4eb69271ef98f16dfd0517829b219c9990ea61f82340035b3f",
+    "/home/jinwoo/adajepa-two-track/datasets/point_maze_dset.py": "267cbdf731052f96fce385e29a3bd9d1d8afcc467ab6be910a2c95e2f9f4e11d",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_cem_pushobj.yaml": "a4d43054a28c81379791fa0238cf1db7ccfdb39e51249c2ac30fa2a39a508591",
+    "/home/jinwoo/adajepa-two-track/conf/transition_support.yaml": "2c4a0e64f651daf891a87bccdefb5bd5d0bb70dfac0773a7a1c2774dcfe72db3",
+    "/home/jinwoo/adajepa-two-track/conf/plan_gd_mpc.yaml": "f3886519e37ca83c80573213d741d3ef49bbf37f39b6c723b2a414c4ec4f7232",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_gd_pushobj.yaml": "ac6874ca934f8b088cd53b00aafe9cafddeb5f1392b6e18911a7f6a760b0c560",
+    "/home/jinwoo/adajepa-two-track/conf/plan_cem.yaml": "03ef43f18d3f1960fc0443080dd8cb2d8ffa1e894743a58746fdd814f271be5c",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_cem_maze.yaml": "9dc8e6df621b78462125210e93939a980ba4ca0a88bfa7fdf499c1207c49af4c",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_gd_diversemaze.yaml": "21d7248988ac8aea6e87028f5fdc592608050f50d6ca7c39ac6659580fae487d",
+    "/home/jinwoo/adajepa-two-track/conf/train.yaml": "ef11749762fa3150df0f31da1cdd6f4a837405d0647821766fd23a43cb1a8f59",
+    "/home/jinwoo/adajepa-two-track/conf/plan_gd.yaml": "96d52b2d427e1b7074a84c598385d1bcaf85c802d0f6f68f66d5780e31757451",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_gd_maze.yaml": "f9aa80aec22072bb8653007f6b7388a389fc0f3e1597ee92f14cfe65e2d42e65",
+    "/home/jinwoo/adajepa-two-track/conf/adajepa_plan_cem_diversemaze.yaml": "f62af1e3f71d02485bd0f6adfa7c80f4f06dc17ea33e609d257a7c9b32f43bfc",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/gradient_p.yaml": "9ce07dbf8487ba55ff2ea293594ae09b84312b5471585af81d8565ba34afbbd0",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/gradient_j.yaml": "19c31be5b1c7a454fb12421338a47ac57c09cf2fcfcd0cec1d5cf0e20e5f27df",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/mi_jepa/default_jepa_baseline.yaml": "1bdd54b9f0093c8b91dc827ce537afe6253636a5b7ff88958bf71970bca9bcb5",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/mi_jepa/default_jepa_plus_inverse.yaml": "df9d450ce9e68cd58171ecc86e88445d400b7d7d1eff1311250628b8fcc182ed",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/factorial16/base.yaml": "3fa67a61ea41bcfb6225c16cdce5fc31da4b40278a52b3d317ebd1d6846c2404",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/cross_color_jepa/same_fixed.yaml": "8e69506518f4d6e4e63879254c3ed023bb0302f15e098b473d86a9388f59596b",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/cross_color_jepa/cross_fixed.yaml": "0f4805cb2455b20c1d8266722218245987a154efb6bf1f17e0960f2c8a70a69b",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/cross_color_jepa/cross_window_random.yaml": "86d3da8f30cc1b58cc0d22f4f5ac5adceac8ac19955c29d7017b53fd7bb94ed3",
+    "/home/jinwoo/adajepa-two-track/conf/experiment/cross_color_jepa/same_window_random.yaml": "03f11df9c9ea7b89f4d26a945053136186d8c799be44078146ab25262c5f27a7",
+    "/home/jinwoo/adajepa-two-track/conf/proprio_encoder/proprio.yaml": "1ef214eb080ad3fc9fbf19a1a7809b64b8d9eb1f216060797a5925103ba70cb3",
+    "/home/jinwoo/adajepa-two-track/conf/proprio_encoder/dummy.yaml": "d030b95c1bfbd36e233b6a3cf2ff81e03532242e7e479618943d8ecc346c5612",
+    "/home/jinwoo/adajepa-two-track/conf/planner/mpc_cem.yaml": "404ecd95108420740829da30141dcc43dcc06bcd1724b570804481e14bd36e4d",
+    "/home/jinwoo/adajepa-two-track/conf/planner/gd.yaml": "619e4c9d99274f2b392d34fe1a20bc6cb7ac5597f5800a20718f5697a486378b",
+    "/home/jinwoo/adajepa-two-track/conf/planner/cem.yaml": "b48fe1f400327ab73b3064ca2ce768ee35dd6c93104eca7fe8d0db08cc1a7d34",
+    "/home/jinwoo/adajepa-two-track/conf/planner/mpc_gd.yaml": "c75e427828e054ad3e2969670a31343e6a97ea548539fbabb2e954fb562ad6db",
+    "/home/jinwoo/adajepa-two-track/conf/action_encoder/proprio.yaml": "1ef214eb080ad3fc9fbf19a1a7809b64b8d9eb1f216060797a5925103ba70cb3",
+    "/home/jinwoo/adajepa-two-track/conf/action_encoder/dummy.yaml": "d030b95c1bfbd36e233b6a3cf2ff81e03532242e7e479618943d8ecc346c5612",
+    "/home/jinwoo/adajepa-two-track/conf/predictor/vit_transition.yaml": "2223a0e366159a07547ba5e58e3e72980721b99cbb071b5bb50d784e09f6d7ad",
+    "/home/jinwoo/adajepa-two-track/conf/predictor/vit.yaml": "026795ef35aef42502ddbe1a3f6a39b92fa542e014f4c6514a932168416bb608",
+    "/home/jinwoo/adajepa-two-track/conf/decoder/vqvae.yaml": "b0bd4953a459774267ea6f4064019ad4a392c6a995cb41654f1a9d505558e1f9",
+    "/home/jinwoo/adajepa-two-track/conf/decoder/transposed_conv.yaml": "6b294a7dd2dae90e5daa439bbcb420e0ea558e391b66a8463be34c9ef95c1628",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/scratch_resnet.yaml": "36bd002dbaa1c12d46256b41090ededf867283b5a062ac3087a175629c6264c4",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/scratch_resnet_spatial.yaml": "f747bf98303599ec450763dbcdc0c9bd095499bcad3d76f866de69e9c6439337",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/dino_cls.yaml": "65421fd0bbb414eba3d1a2a6cf98e14f109cec000ef198d71399c94e8cf5ae71",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/resnet.yaml": "bdfeee75091c53ff8022e61b9d189cff75d3b4aad7992d86738b26f607deaad1",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/r3m.yaml": "fd6287af26e6da36659b4d8793eae9492154cbe5bb77ef1d230f80d2da75b254",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/dino_global.yaml": "0c867a938ad010b44afdeab4dd2a1b4d8db6e49b9432054af310a91077d34b68",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/dino_channel.yaml": "0708155c0629521a7aef866f72d2e5e5de0d9e489c96803132d15afc78cf9825",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/dummy.yaml": "76b681749febe154369a1c237b44564c51ad3b87a1d288cd8f5c3dcc42f2ec98",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/dino.yaml": "61096e0de72faa0f1ca7273b5088e42ebd69b8b13663db4fc9d87fd058a28e19",
+    "/home/jinwoo/adajepa-two-track/conf/encoder/scratch_resnet_gem.yaml": "af5c433dfff23a99a2dc40f3484338014e50a21e6b1abb2724cc93ae74048b21",
+    "/home/jinwoo/adajepa-two-track/conf/env/point_maze.yaml": "4dc2effad1f9b4e2e25c2b26ee42ca6584973baf6a97755956b3aeb894abe71d",
+    "/home/jinwoo/adajepa-two-track/conf/env/pusht.yaml": "506a2039d0164ff9928855928faa4ee1a33b2030888420b588bdf78f3a4859de",
+    "/home/jinwoo/adajepa-two-track/conf/env/pusht_gradient.yaml": "8b9b466ff4354977784baa4923606b7282e528ab8f0247f0c36f2826e2a4ef6f",
+    "/home/jinwoo/adajepa-two-track/conf/env/point_maze_medium.yaml": "65f451be6902962a7a45bf18ff2b1559fe0759b2e27d6fc614990aa188ecdc82",
+    "/home/jinwoo/adajepa-two-track/conf/env/deformable_env.yaml": "87ba2355fba8049d961ae524dce9b79414c8a698aef298fe04c8f276e953739b",
+    "/home/jinwoo/adajepa-two-track/conf/env/granular.yaml": "cf9da797d1f1413a080aa8e976a5829705bdf20b30436decede0ec2e2532fdfe",
+    "/home/jinwoo/adajepa-two-track/conf/env/wall.yaml": "34e56069091f0077f8e3ded2302841ed4f5375917fca5736b747f2f60197c2e3",
+    "/home/jinwoo/adajepa-two-track/conf/env/pusht_cross_color.yaml": "900ed8b282edac852e0f3df2b8edce2f392de0bdaabb13cca286ec95051cb7ef",
+    "/home/jinwoo/adajepa-two-track/conf/env/rope.yaml": "69fcbbf32f710718f8669a01e1369747cc2a2ad182bdb0274c9cdf1a53e9b629",
+    "/home/jinwoo/adajepa-two-track/conf/env/pusht_transition.yaml": "862c351e07c73adc1c5efc84bdfcf8f7910cbc0e7ea77261f2bd7bf16076b4cb",
+    "/home/jinwoo/adajepa-two-track/conf/env/pusht_mi.yaml": "b362672921ee7afe65fb44de4447feed78405ba85a06875c35433d726d43f430",
+    "/home/jinwoo/adajepa-two-track/conf/env/diverse_maze.yaml": "5a3cc61d3437dbc6d51241f8dc981c02a6f4b9b9649e230be296e46e2efc3b02",
+    "/home/jinwoo/adajepa-two-track/train.py": "1eeba31e43ba0e15f98ec7a734dd291e9a9d81523ba3c922600b9c5ead66aeb5",
+    "/home/jinwoo/adajepa-two-track/utils.py": "dd9ab7aeac2a70beac4733dccc8dfc3fad4a96803cf7cf1844f79252b1b984d4",
+    "/home/jinwoo/adajepa-two-track/preprocessor.py": "c5ad3949628bec91ecdc6f8e011d4cc9f0c8cc9231f2291a77e5daf7e4fd27f3",
+    "/home/jinwoo/adajepa-two-track/scripts/select_factorial16.py": "5b7b89745e2c37e58221115c614e0abe2f7b20b1446bd94d487be982056d2efa",
+    "/home/jinwoo/adajepa-two-track/scripts/factorial16.py": "1a4b18a71afd8c27f1bd66b03180bf3ea2b5171123d9324cce4c52825622b3a3",
+    "/home/jinwoo/adajepa-two-track/plan.py": "e6ef7a3f84d4acabbfd20ec92d0f8c7536c128b87d5ee9ba2b4c64a729d403dc"
+  },
+  "runner_sha256": "5819f4e1c0c5a1fde493bf5e7181d6b8674602d9a5adf44942b18334784d04cd",
+  "scope": "Joint encoder/predictor repeats from common pretrained checkpoint; training plus original TRAIN-color gate diagnostic only; no deployment",
+  "selection": "Fixed epoch5 for comparison; preserve gate outcome, no red selection",
+  "queue_policy": "After previously registered deployment priorities; never preempt running jobs"
+}

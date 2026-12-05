@@ -1,0 +1,318 @@
+{
+  "cells": [
+    {
+      "model": "D0",
+      "seed": 1,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-D0-seed0",
+          "new": "factorial16-D0-seed1"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D0",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "dpc5622g",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 1
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 1
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-D7-seed0",
+          "new": "factorial16-D7-seed1"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "evtfqp80",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 1
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 1
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-S7-seed0",
+          "new": "factorial16-S7-seed1"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "i1n95500",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 1
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 1
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-C7-seed0",
+          "new": "factorial16-C7-seed1"
+        },
+        "training.checkpoint_epochs": {
+          "original": [
+            3,
+            5,
+            10
+          ],
+          "new": [
+            3,
+            5
+          ]
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "33rinme6",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 1
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 1
+        },
+        "training.epochs": {
+          "original": 10,
+          "new": 5
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "D0",
+      "seed": 2,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-D0-seed0",
+          "new": "factorial16-D0-seed2"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D0",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "dpc5622g",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 2
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 2
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-D7-seed0",
+          "new": "factorial16-D7-seed2"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "evtfqp80",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 2
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 2
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-S7-seed0",
+          "new": "factorial16-S7-seed2"
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "i1n95500",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 2
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 2
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "differences": {
+        "wandb_run_name": {
+          "original": "factorial16-C7-seed0",
+          "new": "factorial16-C7-seed2"
+        },
+        "training.checkpoint_epochs": {
+          "original": [
+            3,
+            5,
+            10
+          ],
+          "new": [
+            3,
+            5
+          ]
+        },
+        "saved_folder": {
+          "original": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7",
+          "new": null
+        },
+        "gpu_batch_size": {
+          "original": 32,
+          "new": null
+        },
+        "wandb_run_id": {
+          "original": "33rinme6",
+          "new": null
+        },
+        "env.dataset.color_seed": {
+          "original": 0,
+          "new": 2
+        },
+        "training.seed": {
+          "original": 0,
+          "new": 2
+        },
+        "training.epochs": {
+          "original": 10,
+          "new": 5
+        },
+        "effective_batch_size": {
+          "original": 32,
+          "new": null
+        }
+      },
+      "resolved": true
+    }
+  ],
+  "tests_passed": 6,
+  "config_checks": 8,
+  "all_unexpected_semantic_differences_rejected": true,
+  "c7_legacy_note": "C7 saved config retains10epochs; actual comparison is epoch5 under historical execution_protocol.json. Current trainer has no epoch-budget-dependent LR scheduler. New runs explicitly stop at5; source version is pinned, not claimed bitwise identical to historical training."
+}

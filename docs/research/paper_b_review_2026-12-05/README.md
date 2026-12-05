@@ -1,3 +1,5 @@
+**New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](../pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
+
 # Paper B — comprehensive research review, December 5, 2026
 
 **Start here for the current research synthesis.** This report rebuilds the narrative from the original question through the December4/5 additions. It is not merely an addendum to December2. English chapters preserve detailed tables, methods, adverse results and uncertainty; original reports remain source evidence.

@@ -1,0 +1,214 @@
+{
+  "captured_at": "2026-12-05T14:48:53.245354-05:00",
+  "registered": 8,
+  "jobs": [
+    {
+      "id": "pusht_joint_seed1_D0",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 200,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_D0"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D0/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed1_D7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 201,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_D7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed1_S7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 202,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_S7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed1_C7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 203,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_C7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed2_D0",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 204,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_D0"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D0/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed2_D7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 205,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_D7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed2_S7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 206,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_S7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    },
+    {
+      "id": "pusht_joint_seed2_C7",
+      "family": "pusht_joint",
+      "kind": "training",
+      "priority": 207,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_C7"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "Explicit December5 user request: D0/D7/S7/C7 total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion.",
+      "status": {
+        "state": "queued"
+      }
+    }
+  ]
+}
