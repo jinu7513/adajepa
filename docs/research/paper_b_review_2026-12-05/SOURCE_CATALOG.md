@@ -38,3 +38,7 @@ source_inventory.csv hashes the text/CSV inputs used by this review. operational
 ## Geometry–deployment companion
 
 Figures04/05 and build_geometry_deployment.py join source geometry with completed CEM-ON success by model/condition. geometry_deployment_sources.json pins their inputs; four joined/correlation CSVs expose all rows, including baseline-adjusted success changes and S0 sensitivity. This is an aggregate association across existing models, not matched task-level inference or new deployment.
+
+## December5 H3 magnitude/variance extension
+
+[Report](../h3_magnitude_variance_2026-12-05/RESULTS.md) · [Per-start measurements](../h3_magnitude_variance_2026-12-05/per_start.csv) · [Default/red deployment join](../h3_magnitude_variance_2026-12-05/deployment_joined.csv) · [Provenance](../h3_magnitude_variance_2026-12-05/manifest.json). Reuses270 audited endpoint caches; no new model execution. Includes two PNG/PDF figures and four synthetic checks.

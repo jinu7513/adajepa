@@ -121,3 +121,9 @@ The score search fits on10 default starts and tests five held-out starts per fol
 These are fixed-bank rescoring results, not deployed planners. The controlled fresh predictors have no matching candidate bank yet, and their action/proprio interface differs from the original joint systems. Their bank results cannot be borrowed from these tables.
 
 Sources: [mechanistic P1/P2/P3 study](../mechanism_analysis_2026-12-02/MECHANISM_REPORT.md), [subspace follow-up](../subspace_geometry_followup_2026-12-02/SUBSPACE_MECHANISM_REPORT.md), [score-weight search](../head_tail_tradeoff_2026-12-02/REPORT.md), [original/fresh predictor bridge](../paper_b_frozen_predictor_mechanism_2026-12-02/REPORT.md).
+
+## H3 follow-up: magnitude, variance and common-location error
+
+[New cache-only analysis and two figures](../h3_magnitude_variance_2026-12-05/RESULTS.md) separates response direction, per-action magnitude error, candidate variance/covariance and common centroid error. On red, D7 amplitude/variance ratios are2.110/4.671; S7 1.045/1.099; C7 1.027/1.060. C6 also has approximately correct scale (0.955/0.921) but lower cosine0.512 and seed100 success36%. Increasing predicted spread is not supported: TRAIN-normalized predicted variance has Spearman−0.050 with success across9 fixed models.
+
+Variance is invariant to a common translation, and covariance can remain identical after action permutation. The new report therefore includes exact magnitude/direction and centroid/response error decompositions, goal-relative cost terms, default references and counterexamples. These are descriptive associations using15-start visual banks and separate50-task deployment cohorts, not causal or independent-training-seed evidence. D0 remains the performance baseline but has no audited H3 bank in this comparison.

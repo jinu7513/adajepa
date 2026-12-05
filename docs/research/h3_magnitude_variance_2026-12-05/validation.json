@@ -1,0 +1,13 @@
+{
+  "cache_hashes_verified": 270,
+  "per_start_identities": 270,
+  "decompositions": [
+    "response=magnitude+direction",
+    "endpoint=centroid+response",
+    "centered_goal_cost_error=anchor+response+interaction"
+  ],
+  "historical_metric_parity": true,
+  "training_or_inference": false,
+  "synthetic_tests_passed": 4,
+  "test_python": "/home/jinwoo/.venvs/adajepa/bin/python"
+}

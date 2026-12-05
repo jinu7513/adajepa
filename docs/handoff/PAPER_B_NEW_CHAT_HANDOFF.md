@@ -1,3 +1,5 @@
+**December 5 H3 magnitude/variance follow-up:** [Cache-only results and figures](../research/h3_magnitude_variance_2026-12-05/RESULTS.md). D7 red response scale is inflated; S7/C7 are close to actual scale, but C6 shows calibration alone is insufficient. Predicted variance has little model-level association with success; common centroid bias and action correspondence are separate. All270 caches verified; no new inference/training/deployment.
+
 **New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](../research/pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
 
 **Latest comprehensive synthesis (December 5):** [14-chapter report with all subsequent analyses, deployment repetitions and research-direction decisions](../research/paper_b_review_2026-12-05/README.md). Use this for the current narrative; older reports retain their original evidence and scope.

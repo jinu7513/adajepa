@@ -43,3 +43,5 @@ Default/red repetitions:40/40 complete. OOD extension:12 seed100 cells reused pl
 For a quick research decision, read00→02→06→08→09→13. For a full technical review, read all chapters. Current execution status is also maintained in [CURRENT_STATUS.md](../CURRENT_STATUS.md). Do not infer unreported completion from elapsed time.
 
 **Geometry linked to actual deployment:** [Chapter03](03_GEOMETRY_PCA_AND_DISTRIBUTIONS.md) now places actual success rates beside W2/rank/response metrics, with two new scatter figures and descriptive correlations. Single-seed and five-seed outcomes are separate.
+
+**Magnitude and variance added:** [H3 follow-up](../h3_magnitude_variance_2026-12-05/RESULTS.md) tests scale calibration, candidate spread, centroid error and success associations, including C6 and C4/C5 counterexamples.

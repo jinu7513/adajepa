@@ -171,3 +171,9 @@ The useful next question is **which measurements explain success differences bey
 ### Data and validation
 
 [Red joined table](geometry_deployment_red.csv), [shape/noise joined table](geometry_deployment_shape_noise.csv), [action-geometry joined table](geometry_deployment_action.csv), [all descriptive correlations](geometry_deployment_correlations.csv), [reproduction script](build_geometry_deployment.py). Sources are recorded with hashes in geometry_deployment_sources.json. Joins require unique model/condition/planner/adaptation keys and verified completion markers. Original geometry/deployment measurements remain unchanged; no new model inference, training or deployment was run for this addition.
+
+## H3 follow-up: magnitude, variance and common-location error
+
+[New cache-only analysis and two figures](../h3_magnitude_variance_2026-12-05/RESULTS.md) separates response direction, per-action magnitude error, candidate variance/covariance and common centroid error. On red, D7 amplitude/variance ratios are2.110/4.671; S7 1.045/1.099; C7 1.027/1.060. C6 also has approximately correct scale (0.955/0.921) but lower cosine0.512 and seed100 success36%. Increasing predicted spread is not supported: TRAIN-normalized predicted variance has Spearman−0.050 with success across9 fixed models.
+
+Variance is invariant to a common translation, and covariance can remain identical after action permutation. The new report therefore includes exact magnitude/direction and centroid/response error decompositions, goal-relative cost terms, default references and counterexamples. These are descriptive associations using15-start visual banks and separate50-task deployment cohorts, not causal or independent-training-seed evidence. D0 remains the performance baseline but has no audited H3 bank in this comparison.
