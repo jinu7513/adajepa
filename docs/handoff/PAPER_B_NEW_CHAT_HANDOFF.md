@@ -1,5 +1,7 @@
 # Paper B — authoritative handoff for a new research session
 
+**December 5 SNP5 / real L extension:** [D7/S7/C7 results, figures and continuation note](../research/snp5_L_action_analysis_2026-12-05/README.md). Completed original-joint H1 CPU analysis. All three retain action-relative latent fidelity; L block-ranking diagnostics benefit more numerically from oracle response than oracle anchor. S7 red anchor dominance is not universal; predictor/readout attribution remains unresolved. No new training/deployment; L has its own replayed states/goals.
+
 **December4 anchor/response factorial:** [Latest results and short continuation note](../research/anchor_response_factorial_2026-12-04/GPT_HANDOFF.md). S7 red H1 block ranking strongly benefits from oracle anchor; combined cost has response/anchor interaction and preserves adverse mixed-readout+9.016[0.248,19.845]. No-contact neutralization does not consistently help; H3 has important counterexamples and bank differences. Cache-only, no new model/deployment. Research question now explicitly links action-conditioned latent prediction to goal-conditioned decisions.
 
 **December4 physical-response follow-up:** [Agent/block readouts, contact strata and action ranking](../research/physical_action_response_2026-12-04/README.md). Same joint H1 bank: S7 red block response is strongly readout-dependent; matched-budget TRAIN-color probe reduces decoded error, with signed cancellation, but does not improve diagnostic ranking. Native visual/proprio/full costs remain separate; no fresh predictor or deployment.
