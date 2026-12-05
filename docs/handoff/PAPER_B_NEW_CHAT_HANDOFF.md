@@ -1,3 +1,5 @@
+**New December5 authorization and registration:** [SNP1/SNP5/L five-seed deployment](../research/pusht_ood_deployment_seeds_2026-12-05/README.md). Existing joint D0/D7/S7/C7, seeds100–104;12 reused +48 new queue cells. Do not register duplicates or confuse these with40 completed default/red cells.
+
 > **Status reconciled December 5, 2026:** [Current results and execution status](../research/CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
 
 # Paper B — authoritative handoff for a new research session

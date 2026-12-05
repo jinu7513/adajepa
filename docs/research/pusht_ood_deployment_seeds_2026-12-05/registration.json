@@ -1,0 +1,24 @@
+{
+  "captured_at": "2026-12-05T14:34:29.399953-05:00",
+  "registered": 48,
+  "reused": 12,
+  "total": 60,
+  "first_job": {
+    "state": "running",
+    "gpu": 2,
+    "job": "pusht_ood_seed101_D0_snp1",
+    "started": 1796499256.0574408,
+    "pid": 4059796,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/runner.py",
+      "run",
+      "--cell",
+      "pusht_ood_seed101_D0_snp1"
+    ],
+    "child_pid": 335169,
+    "updated": 1796499256.0605571
+  },
+  "queue_registry": "/home/jinwoo/adajepa-visual-robustness/long_training_20261202/pusht_ood_evaluation_seeds_jobs.json"
+}

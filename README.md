@@ -27,6 +27,8 @@ my additional experiments, implementation changes, diagnostics, and reproducibil
 
 ## Latest research progress — December 5, 2026
 
+**New evaluation extension:** [SNP1/SNP5/real L across five seeds](docs/research/pusht_ood_deployment_seeds_2026-12-05/README.md),12 reused +48 new evaluations registered; existing joint D0/D7/S7/C7, no retraining.
+
 **[Current results, completed work and remaining questions](docs/research/CURRENT_STATUS.md)** is the status entrypoint. The December3 review is a historical synthesis, not the latest queue snapshot.
 
 - All five deployment seeds are complete: **40/40 cells** for existing D0/D7/S7/C7, default/red, CEM ON. [Per-seed results and averages](docs/research/pusht_deployment_seeds_2026-12-04/RESULTS.md). These are evaluation seeds, not retrained models.

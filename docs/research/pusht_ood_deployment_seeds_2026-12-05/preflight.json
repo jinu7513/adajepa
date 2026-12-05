@@ -1,0 +1,20 @@
+{
+  "tests_passed": 8,
+  "hydra_checks": [
+    {
+      "condition": "snp1",
+      "resolved": true,
+      "seed": 101
+    },
+    {
+      "condition": "snp5",
+      "resolved": true,
+      "seed": 101
+    },
+    {
+      "condition": "L",
+      "resolved": true,
+      "seed": 101
+    }
+  ]
+}

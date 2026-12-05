@@ -16,6 +16,8 @@ Verified December 5, 2026 (America/New_York). This dated audit supersedes operat
 
 ## Running, prepared and unresolved
 
+- **Newly registered December5:** [SNP1/SNP5/L five-seed deployment extension](pusht_ood_deployment_seeds_2026-12-05/README.md):4 existing joint models ×3 conditions ×5 evaluation seeds =60 cells,12 reused and48 new. This is separate from the completed40 default/red cells. No retraining.
+
 - **Running:** Medium C0 on GPU0 and C7 on GPU1, verified live processes and queue status. GPU2 worker is waiting; instantaneous idle status is not an instruction to launch work. No job was changed by this documentation audit.
 - **Prepared, not executed:** bounded S6 five-epoch control and default/red CEM. No S6 epoch5 checkpoint; last admission attempt was blocked. No automatic S6 waiting daemon. Do not describe the old three-GPU blockage as today's resource state.
 - **Not completed:** Medium closed-loop research evaluation; matched S7/C7 fresh-predictor study and fresh C7 predictor deployment; additional independent joint-training seeds. Existing C6/C7 fresh-predictor training is complete and is a different study.
