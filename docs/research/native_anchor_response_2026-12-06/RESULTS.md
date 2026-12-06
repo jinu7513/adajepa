@@ -1,3 +1,5 @@
+**December6 partial-modality follow-up:** [Repair visual endpoints while retaining predicted proprio cost, and vice versa](MODALITY_CONTROLS.md). S7 red H1 full native regret: A0.10637, visual-anchor B0.10623, visual-response C0.00491 (reference0). C7 shows the same qualitative contrast. Partial D is not a full latent oracle. All reference controls, full cost-gap errors and D physical sanity checks are recorded; no new inference/deployment.
+
 # Native latent anchor/response diagnostics
 
 **Main finding: S7 red anchor dominance does not reproduce in native visual goal-cost ranking.** On H1, reference0 anchor repair changes normalized top1 native regret only0.1052→0.1043, whereas response repair gives0.0017. Averaging over references weakens the response-repair improvement and leaves anchor repair essentially unchanged. H3 oracle repair can worsen ranking when the privileged exact-goal reference is replaced. These are counterexamples to a universal anchor-bottleneck interpretation.

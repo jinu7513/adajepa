@@ -1,0 +1,12 @@
+{
+  "cache_checks": 180,
+  "physical_bank_checks": 180,
+  "references": 33,
+  "controls": 2,
+  "rows": 47520,
+  "A_equals_original_full_native": true,
+  "D_partial_is_not_full_oracle": true,
+  "code_sha256": "232eaaaa235dfa9f998455986bc8e3da97618ea2b179181e630070b67889afbb",
+  "bootstrap_unit": "15starts after within-start reference averaging",
+  "inference_or_deployment": false
+}

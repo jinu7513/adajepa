@@ -22,3 +22,12 @@ def test_tie_weights_and_oracle_native_vs_physical():
  native=np.array([0.,0.,2.]);physical=np.array([3.,1.,0.]);w=m.elite(native,1)
  np.testing.assert_allclose(w,[.5,.5,0]);assert w@native==0 and w@physical>physical.min()
  assert m.ranking(np.zeros(3),np.arange(3.))['disagreement']==.5
+
+def test_partial_visual_oracle_retains_proprio_prediction_error():
+ y=np.array([[0.,0.],[1.,0.]]);p=np.array([[3.,5.],[4.,0.]]);g=np.zeros_like(y)
+ cs,_,_=m.factorial(p[:,:1],y[:,:1],g[:,:1],0)
+ fixed=(p[:,1:]**2).sum(1);full_true=(y*y).sum(1)
+ np.testing.assert_allclose(cs['A']+fixed,(p*p).sum(1))
+ partial_D=cs['D']+fixed
+ assert np.argmin(partial_D)==1 and np.argmin(full_true)==0
+ assert m.elite(partial_D,1)@full_true-full_true.min()>0
