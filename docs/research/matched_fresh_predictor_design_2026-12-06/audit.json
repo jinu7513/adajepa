@@ -1,0 +1,265 @@
+{
+  "state": "cpu_compatibility_passed_not_deployed",
+  "fits": [
+    {
+      "fit": "C6_direct_seed0",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed0/predictor_step10000.pt",
+      "checkpoint_sha256": "57a3ffd6639e45c6ea4ada9f2d0555570f732145f51b12d946813fe9633dcf94",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 0,
+      "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": true,
+      "fit_hours": 0.10965889394283294
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed1/predictor_step10000.pt",
+      "checkpoint_sha256": "6e4ae3d6a5f239f72463c68dc61ce72c4b9c772ca57822726cdbaa623419540a",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 1,
+      "initial_predictor_hash": "01c4c60b9319b8162d33c3aa668c6f98f02d1b73d9cb3d90f1a2f7acbf67a9b6",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.10851888530784183
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_direct_seed2/predictor_step10000.pt",
+      "checkpoint_sha256": "ab9a710a94796c9affe349883c1e411105b64a12dca1e83e7aef1b24ba29616e",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 2,
+      "initial_predictor_hash": "7953415086d79abb4dee68092bf5c6075bf4fb85b89f84e5dee282db89b01e42",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.1109284887711207
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed0/predictor_step10000.pt",
+      "checkpoint_sha256": "fb6f140db844c36378264cb8db3323060db937743f2c01d02601cbe440b83694",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 0,
+      "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": true,
+      "fit_hours": 0.11010618428389231
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed1/predictor_step10000.pt",
+      "checkpoint_sha256": "f106df946d4a982f0c351b0d7f956e911b3bae9660b811c4d24a1be53a8804ed",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 1,
+      "initial_predictor_hash": "01c4c60b9319b8162d33c3aa668c6f98f02d1b73d9cb3d90f1a2f7acbf67a9b6",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.11246811568737031
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C6_residual_seed2/predictor_step10000.pt",
+      "checkpoint_sha256": "a57bafda43d0ae1c1ff247a0bc3bd9996daca11df94bc4203c0f1d39799c036e",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 2,
+      "initial_predictor_hash": "7953415086d79abb4dee68092bf5c6075bf4fb85b89f84e5dee282db89b01e42",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.11217675652768877
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed0/predictor_step10000.pt",
+      "checkpoint_sha256": "c69682d3d937ac9012bec0b397dfb03e957ca5527fcb2e019464c5a687211297",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 0,
+      "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": true,
+      "fit_hours": 0.10765549891524845
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed1/predictor_step10000.pt",
+      "checkpoint_sha256": "f3e3b1203dc64bdda30f6ea2927bb6f48a6ad82ba4e7c28b0f7f05d4cd7f149f",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 1,
+      "initial_predictor_hash": "01c4c60b9319b8162d33c3aa668c6f98f02d1b73d9cb3d90f1a2f7acbf67a9b6",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.11163211312558916
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_direct_seed2/predictor_step10000.pt",
+      "checkpoint_sha256": "da9ad2f6520d8f332abda90368221cc12baf48e3c6201c76d143da005e91faa6",
+      "steps": 10000,
+      "mode": "direct",
+      "predictor_seed": 2,
+      "initial_predictor_hash": "7953415086d79abb4dee68092bf5c6075bf4fb85b89f84e5dee282db89b01e42",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.11330606977144878
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed0/predictor_step10000.pt",
+      "checkpoint_sha256": "b074b06700bb80c097add0028e67fffaf6dd75efaf30eb88a9e53db6c36b8c1a",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 0,
+      "initial_predictor_hash": "2d91f5009b873b2d026028b3e20f7f66559d687723a0861d56f88baae0c47364",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": true,
+      "fit_hours": 0.10729660431543986
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed1/predictor_step10000.pt",
+      "checkpoint_sha256": "7a781da8af9f6aa97a541053736450ae4fba9004916b7f1cf2fd59559747db69",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 1,
+      "initial_predictor_hash": "01c4c60b9319b8162d33c3aa668c6f98f02d1b73d9cb3d90f1a2f7acbf67a9b6",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.10846712112426758
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "checkpoint": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/frozen_predictor_2x2_20261202/fits/C7_residual_seed2/predictor_step10000.pt",
+      "checkpoint_sha256": "340ccd3f5043dfc378089d52e1fbf5bb642ad5c56deae22d6e008df0750ef456",
+      "steps": 10000,
+      "mode": "residual",
+      "predictor_seed": 2,
+      "initial_predictor_hash": "7953415086d79abb4dee68092bf5c6075bf4fb85b89f84e5dee282db89b01e42",
+      "shared_action_hash": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "shared_proprio_hash": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96",
+      "native_predict_max_abs_error": 0.0,
+      "native_cem_synthetic_cpu_smoke": false,
+      "fit_hours": 0.11289332615004645
+    }
+  ],
+  "encoder_checkpoints": {
+    "C6": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth",
+      "sha256": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728"
+    },
+    "C7": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth",
+      "sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77"
+    },
+    "S7": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth",
+      "sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449"
+    }
+  },
+  "shared_reference": {
+    "path": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+    "sha256": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+    "module_hashes": {
+      "action": "4bf04107f1388de88dd929019e43ed955ededf20b67dbda86b17a109438a7121",
+      "proprio": "019aa51c8acf6089c41f81ebdf009050402a62f32942654ae2e8a1b44b81be96"
+    }
+  },
+  "predictor_initializations_match_s7_c7": true,
+  "training_rows": 8192,
+  "unique_physical_window_tuples": 8192,
+  "distinct_dataset_episode_indices": 8192,
+  "nested_row_file": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_preparation_20261206/nested_training_rows.json",
+  "nested_row_sha256": "8b33584ef6e1eaf7c972f26afe59e7e854f6fcd354ef1773e773cf76f015fd17",
+  "gpu_status": {
+    "0": {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed1_D7",
+      "started": 1796518154.8292224,
+      "pid": 90818,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_D7"
+      ],
+      "child_pid": 387347,
+      "updated": 1796578413.4450648
+    },
+    "1": {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed1_S7",
+      "started": 1796540151.7414567,
+      "pid": 4059021,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_S7"
+      ],
+      "child_pid": 313356,
+      "updated": 1796578412.731918
+    },
+    "2": {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed1_C7",
+      "started": 1796573593.0511308,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_C7"
+      ],
+      "child_pid": 1612188,
+      "updated": 1796578413.1852908
+    }
+  },
+  "training_hours_12": 1.3251080579227872,
+  "historical_on_deployment_hours": {
+    "n": 32,
+    "minimum": 0.11261823813120524,
+    "median": 0.16685081866052415,
+    "maximum": 0.29199077036645676
+  },
+  "cpu_seconds": 35.9667022228241,
+  "code_sha256": "4fd04472b6e15b1ce0760eb923ec70816c0c97084d48c3002b359563da01cef4",
+  "new_training": false,
+  "new_deployment": false
+}

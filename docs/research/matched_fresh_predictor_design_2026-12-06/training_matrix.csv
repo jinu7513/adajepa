@@ -1,0 +1,37 @@
+id,encoder,encoder_training_seed,encoder_epoch,predictor_mode,predictor_seed,train_windows,steps,batch,schedule_seed,color_schedule,scope,state
+S7_direct_seed0_n1024,S7,0,5,direct,0,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed1_n1024,S7,0,5,direct,1,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed2_n1024,S7,0,5,direct,2,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed0_n1024,S7,0,5,residual,0,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed1_n1024,S7,0,5,residual,1,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed2_n1024,S7,0,5,residual,2,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed0_n1024,C7,0,5,direct,0,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed1_n1024,C7,0,5,direct,1,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed2_n1024,C7,0,5,direct,2,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed0_n1024,C7,0,5,residual,0,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed1_n1024,C7,0,5,residual,1,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed2_n1024,C7,0,5,residual,2,1024,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed0_n4096,S7,0,5,direct,0,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed1_n4096,S7,0,5,direct,1,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed2_n4096,S7,0,5,direct,2,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed0_n4096,S7,0,5,residual,0,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed1_n4096,S7,0,5,residual,1,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_residual_seed2_n4096,S7,0,5,residual,2,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed0_n4096,C7,0,5,direct,0,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed1_n4096,C7,0,5,direct,1,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_direct_seed2_n4096,C7,0,5,direct,2,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed0_n4096,C7,0,5,residual,0,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed1_n4096,C7,0,5,residual,1,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+C7_residual_seed2_n4096,C7,0,5,residual,2,4096,10000,32,20261206,same-window default/blue/green,data-efficiency extension,proposed_not_registered
+S7_direct_seed0_n8192,S7,0,5,direct,0,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+S7_direct_seed1_n8192,S7,0,5,direct,1,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+S7_direct_seed2_n8192,S7,0,5,direct,2,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+S7_residual_seed0_n8192,S7,0,5,residual,0,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+S7_residual_seed1_n8192,S7,0,5,residual,1,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+S7_residual_seed2_n8192,S7,0,5,residual,2,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_direct_seed0_n8192,C7,0,5,direct,0,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_direct_seed1_n8192,C7,0,5,direct,1,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_direct_seed2_n8192,C7,0,5,direct,2,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_residual_seed0_n8192,C7,0,5,residual,0,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_residual_seed1_n8192,C7,0,5,residual,1,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered
+C7_residual_seed2_n8192,C7,0,5,residual,2,8192,10000,32,20261206,same-window default/blue/green,core,proposed_not_registered

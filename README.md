@@ -1,3 +1,5 @@
+**December 6 matched fresh-predictor preparation:** [S7/C7 protocol and CPU compatibility audit](docs/research/matched_fresh_predictor_design_2026-12-06/README.md). All12 legacy snapshots passed native prediction/interface checks; four tiny synthetic CPU CEM checks passed. Proposed same-color main comparison:12 fits, or36 with nested data budgets;24 adaptation-OFF deployment cells. No new training/deployment is queued; explicit compute-budget selection remains pending. Existing cross-color C6/C7 results remain separate controls.
+
 **New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](docs/research/pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
 
 # Appearance-Robust Latent World Models
