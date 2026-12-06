@@ -1,3 +1,5 @@
+**December6 native-latent follow-up:** [Visual/proprio/full A/B/C/D with all reference actions](../native_anchor_response_2026-12-06/RESULTS.md). S7 red H1 visual native top1 regret is A0.1052, B0.1043, C0.0017 (reference0); reference averaging gives B0.1066/C0.0650. Thus the decoded block-position anchor finding does not generalize to native visual cost. H3 reference sensitivity and adverse oracle repairs are retained. Cache-only original-joint analysis, not fresh-predictor deployment.
+
 # 08. Absolute anchors, relative responses and goal-conditioned decisions
 
 ## Why accurate relative responses can still rank actions incorrectly

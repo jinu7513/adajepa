@@ -1,0 +1,8 @@
+{
+  "synthetic_tests_passed": 3,
+  "legacy_H1_full_centroid_rows": 360,
+  "legacy_physical_regret_max_abs_difference": 1.1444091796875e-05,
+  "difference_note": "float64 physical-cost arithmetic versus historical float32",
+  "cache_endpoints_verified": 180,
+  "bank_files_verified": 30
+}
