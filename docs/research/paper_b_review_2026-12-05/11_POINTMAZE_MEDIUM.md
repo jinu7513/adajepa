@@ -1,3 +1,5 @@
+**December 6 continuation:** All six epoch20 checkpoints are now complete. [Bounded default/red deployment registered](../medium_deployment_2026-12-06/README.md), with CPU target/render checks. No closed-loop success result yet. The original Medium objective is visual-only (alpha0), although the predictor receives proprio and both encoder/predictor adapt. Older operational snapshots below are historical.
+
 # 11. Medium: training trajectory and held-out red prediction
 
 Medium provides an additional environment with a different initialization and physical task. It is not a direct numerical replication of the PushT setting. The existing dataset has3600 TRAIN and400 validation episodes, with exact paired render colors and TRAIN-only normalization. Full x,y,vx,vy proprioception is available, so even future planning success would not by itself establish visual state inference.

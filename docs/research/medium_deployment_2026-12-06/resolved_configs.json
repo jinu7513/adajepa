@@ -1,0 +1,614 @@
+{
+  "medium_deploy_D0_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0",
+    "model_name": "D0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_D0_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0",
+    "model_name": "D0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_D7_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7",
+    "model_name": "D7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_D7_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D7",
+    "model_name": "D7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_S7_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7",
+    "model_name": "S7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_S7_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S7",
+    "model_name": "S7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_C7_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "model_name": "C7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_C7_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C7",
+    "model_name": "C7",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_S0_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "model_name": "S0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_S0_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/S0",
+    "model_name": "S0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_C0_default": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "model_name": "C0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": null,
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  },
+  "medium_deploy_C0_redBlock": {
+    "ckpt_base_path": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/C0",
+    "model_name": "C0",
+    "model_epoch": 20,
+    "seed": 100,
+    "n_evals": 50,
+    "goal_source": "hard",
+    "eval_data_path": "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium",
+    "eval_use_frame_files": false,
+    "env_kwargs_override": {
+      "color": "redBlock"
+    },
+    "goal_H": 50,
+    "n_plot_samples": 10,
+    "decode_for_viz": false,
+    "num_start_frames": 1,
+    "debug_dset_init": false,
+    "objective": {
+      "_target_": "planning.objectives.create_objective_fn",
+      "alpha": 0,
+      "base": 2,
+      "mode": "all"
+    },
+    "planner": {
+      "_target_": "planning.adajepa_mpc.AdaJEPAMPCPlanner",
+      "max_iter": 20,
+      "n_taken_actions": 5,
+      "adapt": {
+        "lr": 0.0005,
+        "steps": 1,
+        "optimizer": "adam",
+        "finetune_every": 1,
+        "replay_buffer": "recent5",
+        "finetune_encoder": true,
+        "encoder_lr": 1e-05,
+        "last_layer_only": true,
+        "encoder_last_layer_only": true
+      },
+      "reuse_actions": true,
+      "sub_planner": {
+        "target": "planning.cem.CEMPlanner",
+        "horizon": 25,
+        "topk": 30,
+        "num_samples": 200,
+        "var_scale": 1,
+        "opt_steps": 10,
+        "eval_every": -1
+      },
+      "name": "adajepa_plan_cem_maze"
+    },
+    "wandb_logging": false
+  }
+}

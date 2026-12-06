@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "checkpoint_count": 6,
+  "resolved_configs": 12,
+  "paired_tasks": 50,
+  "rendered_images": 200,
+  "connected_free_cells": 26,
+  "success_xy_threshold": 0.5,
+  "reachability_within_budget": "not established",
+  "new_gpu_work": false
+}
