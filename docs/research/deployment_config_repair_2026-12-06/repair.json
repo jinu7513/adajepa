@@ -1,0 +1,60 @@
+{
+  "reason": "Imported plan.main resolved conf as a Python package; explicitly use the original absolute conf directory. User requested repair.",
+  "gpu_work": false,
+  "config_checks": {
+    "medium": 12,
+    "medium_ood": 18,
+    "fresh": 24
+  },
+  "revisions": [
+    {
+      "root": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206",
+      "archive": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/repair_history/hydra_config_path_repair_20261206",
+      "old_protocol_sha256": "491e04d803b779315b44e9f15bfb03953f91ea6cccbe249ae5962034d4f69284",
+      "new_protocol_sha256": "b0e1261ce58c8ed61d926fa4184318b8ff2742cf0c9a37c2077c7edeaff3deff",
+      "runner_sha256": "a69fd2a8d1cb32de644e6ef146d2c37e87f60ca8a29866bd41b7fe8b983f8521",
+      "changed_pins": []
+    },
+    {
+      "root": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206",
+      "archive": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/repair_history/hydra_config_path_repair_20261206",
+      "old_protocol_sha256": "35568fef08cf65e3ec1280a1862554130e44d37f0525e1f97694e3f5cf821671",
+      "new_protocol_sha256": "4a7be9b69c28f73c7b3be8f419e4d653f1035f6569605ca9a4d93cc3647216de",
+      "runner_sha256": "30cd09a702251d0e3dc0ec17dd71fbd36327615f331b386b361f3716ae7358f9",
+      "changed_pins": [
+        {
+          "path": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/runner.py",
+          "old": "a92e0be7ed1efebc52c3e32d3ee82408e40785965523336e204bf08545c68931",
+          "new": "a69fd2a8d1cb32de644e6ef146d2c37e87f60ca8a29866bd41b7fe8b983f8521"
+        },
+        {
+          "path": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/protocol.json",
+          "old": "491e04d803b779315b44e9f15bfb03953f91ea6cccbe249ae5962034d4f69284",
+          "new": "b0e1261ce58c8ed61d926fa4184318b8ff2742cf0c9a37c2077c7edeaff3deff"
+        }
+      ]
+    },
+    {
+      "root": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206",
+      "archive": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/repair_history/hydra_config_path_repair_20261206",
+      "old_protocol_sha256": "a808ff1d61ee6acba63eb08b6591675e916722556cf50a5e61ae313b91e555a8",
+      "new_protocol_sha256": "d468d78da4213313b4e92773997300bb71f39479bee2c300f7a7966a486e977b",
+      "runner_sha256": "3ead70050d40f0adf7284b8bf1e24bf720274db6e3cb28b881e278d592aa74d8",
+      "changed_pins": [
+        {
+          "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/runner.py",
+          "old": "8d63f71de7d18a8b11541281a62ee9490c2189c6c99f0e3b6688ec28f1c384d0",
+          "new": "3ead70050d40f0adf7284b8bf1e24bf720274db6e3cb28b881e278d592aa74d8"
+        }
+      ]
+    }
+  ],
+  "pilot": {
+    "state": "pending",
+    "original_attempt": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/repair_history/hydra_config_path_repair_20261206/failed_D0_default",
+    "registry_unchanged": true,
+    "workers_restarted": false
+  },
+  "full_pinned_input_validation": "passed for all three private runners",
+  "targeted_tests_passed": 15
+}

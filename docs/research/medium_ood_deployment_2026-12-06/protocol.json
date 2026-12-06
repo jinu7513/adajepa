@@ -504,8 +504,8 @@
     "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium/actions.pth": "5b7435a19655b8cac0f4aa05e976269f02a2bc2fa438a080317b86e4b7ebb5ec",
     "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium/seq_lengths.pth": "3be33d223f073589202b93676d786aabb07df673b75b8f7568b413891e23ebff",
     "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/resolved_configs.json": "61741b503ab23b19b1d0efb61a15fa5046922a29908ed118e691fe92b4041591",
-    "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/runner.py": "a92e0be7ed1efebc52c3e32d3ee82408e40785965523336e204bf08545c68931",
-    "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/protocol.json": "491e04d803b779315b44e9f15bfb03953f91ea6cccbe249ae5962034d4f69284",
+    "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/runner.py": "a69fd2a8d1cb32de644e6ef146d2c37e87f60ca8a29866bd41b7fe8b983f8521",
+    "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/protocol.json": "b0e1261ce58c8ed61d926fa4184318b8ff2742cf0c9a37c2077c7edeaff3deff",
     "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/targets.json": "5410503a949a0038f5403249774f249f5e9e5ac51f491d3c1a38f3b894fa7516",
     "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/resolved_configs.json": "6ef854c736ea9f262f727b6a801e1eadd75da74f7b1dacc5ff87c926d29228e1"
   },
@@ -541,6 +541,6 @@
       "sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
     }
   },
-  "runner_sha256": "ca3979777a17f55994414b91c0a03db71b1e910f086a8b8a861c35ce58632f7b",
+  "runner_sha256": "30cd09a702251d0e3dc0ec17dd71fbd36327615f331b386b361f3716ae7358f9",
   "notes": "Three added conditions,18 cells900 tasks. Existing default/red protocol unchanged. Medium_eval is one predefined held-out layout with its own valid start/goal bank, not paired physical tasks with original Medium. SNP uses original Medium targets; initial,goal and feedback images corrupted; proprio unchanged."
 }

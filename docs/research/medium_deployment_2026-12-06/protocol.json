@@ -354,7 +354,7 @@
     "/home/jinwoo/adajepa-experiments/data_full/point_maze_medium/seq_lengths.pth": "3be33d223f073589202b93676d786aabb07df673b75b8f7568b413891e23ebff",
     "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/resolved_configs.json": "61741b503ab23b19b1d0efb61a15fa5046922a29908ed118e691fe92b4041591"
   },
-  "runner_sha256": "a92e0be7ed1efebc52c3e32d3ee82408e40785965523336e204bf08545c68931",
+  "runner_sha256": "a69fd2a8d1cb32de644e6ef146d2c37e87f60ca8a29866bd41b7fe8b983f8521",
   "checkpoint_meta": {
     "D0": {
       "epoch": 20,

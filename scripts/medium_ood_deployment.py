@@ -133,7 +133,7 @@ def plan_entry(cid):
    np.savez_compressed('physical_trajectories.npz',actions=actions.detach().cpu().numpy(),action_len=action_len,states=states,success=success,state_0=self.state_0,state_g=self.state_g)
   return result
  plan.PlanEvaluator.eval_actions=capture
- sys.argv=[str(b.LIVE/'plan.py')]+c['arguments'];plan.main()
+ sys.argv=[str(b.LIVE/'plan.py'),'--config-path',str(b.LIVE/'conf')]+c['arguments'];plan.main()
 if __name__=='__main__':
  a=argparse.ArgumentParser();a.add_argument('mode',choices=['prepare','register','run','plan']);a.add_argument('--cell');args=a.parse_args()
  if args.mode=='prepare':prepare()

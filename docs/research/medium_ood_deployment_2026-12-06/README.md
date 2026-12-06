@@ -1,3 +1,5 @@
+**December6 configuration repair:** [Entry-point fix, validation and queue recovery](../deployment_config_repair_2026-12-06/README.md). Original failed pilot retained; retry awaits an exclusive GPU. Scientific settings unchanged.
+
 # Medium deployment: one held-out maze and salt-and-pepper observations
 
 December6 user request: add one maze-layout change and SNP. Scope is **SNP1, SNP5, and the existing MEDIUM_MAZE_EVAL layout** for D0/D7/S7/C7/S0/C0 epoch20, training seed0, evaluation seed100,50 tasks each. This adds18 cells/900 outcomes to the original12 default/red cells/600 outcomes. No blue/green sweep, training, additional seeds or second layout is added.

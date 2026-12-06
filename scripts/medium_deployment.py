@@ -129,7 +129,7 @@ def plan_entry(cid):
    np.savez_compressed('physical_trajectories.npz',actions=actions.detach().cpu().numpy(),action_len=action_len,states=states,success=success,state_0=self.state_0,state_g=self.state_g)
   return result
  plan.PlanEvaluator.eval_actions=capture
- sys.argv=[str(LIVE/'plan.py')]+c['arguments'];plan.main()
+ sys.argv=[str(LIVE/'plan.py'),'--config-path',str(LIVE/'conf')]+c['arguments'];plan.main()
 def run(cid):
  p=read(DEST/'protocol.json');c=next(c for c in p['cells'] if c['id']==cid)
  gpu=os.environ.get('CUDA_VISIBLE_DEVICES');s=read(QUEUE/'jobs'/cid/'status.json')

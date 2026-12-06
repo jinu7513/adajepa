@@ -290,7 +290,7 @@ def plan_entry():
    np.savez_compressed('physical_trajectories.npz',actions=actions.detach().cpu().numpy(),action_len=action_len,states=states,success=success,state_0=self.state_0,state_g=self.state_g)
   return result
  plan.PlanEvaluator.eval_actions=capture
- sys.argv=[str(LIVE/'plan.py')]+sys.argv[2:];plan.main()
+ sys.argv=[str(LIVE/'plan.py'),'--config-path',str(LIVE/'conf')]+sys.argv[2:];plan.main()
 
 def pipeline():
  assert os.environ.get('MATCHED_SUPERVISOR_PID')==str(os.getppid()),'Bounded supervisor required'
