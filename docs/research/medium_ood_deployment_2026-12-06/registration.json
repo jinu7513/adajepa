@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-06",
+  "state": "registered_not_executed",
+  "new_cells": 18,
+  "new_tasks": 900,
+  "total_with_default_red": 1500,
+  "tests_passed": 5,
+  "queue_registry": "/home/jinwoo/adajepa-visual-robustness/long_training_20261202/medium_ood_deployment_jobs.json",
+  "gpu_status": {
+    "0": {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed1_D7",
+      "started": 1796518154.8292224,
+      "pid": 90818,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_D7"
+      ],
+      "child_pid": 387347,
+      "updated": 1796574839.6018977
+    },
+    "1": {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed1_S7",
+      "started": 1796540151.7414567,
+      "pid": 4059021,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_S7"
+      ],
+      "child_pid": 313356,
+      "updated": 1796574838.8963065
+    },
+    "2": {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed1_C7",
+      "started": 1796573593.0511308,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_C7"
+      ],
+      "child_pid": 1612188,
+      "updated": 1796574839.3966854
+    }
+  }
+}

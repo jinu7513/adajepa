@@ -1,3 +1,5 @@
+**December 6 extension:** [One held-out Medium maze plus SNP1/SNP5](../medium_ood_deployment_2026-12-06/README.md) adds18 queued cells/900 outcomes on the same six epoch20 models. Original default/red stays unchanged;30 total cells/1500 outcomes. No deployment result yet.
+
 **December 6 continuation:** All six epoch20 checkpoints are now complete. [Bounded default/red deployment registered](../medium_deployment_2026-12-06/README.md), with CPU target/render checks. No closed-loop success result yet. The original Medium objective is visual-only (alpha0), although the predictor receives proprio and both encoder/predictor adapt. Older operational snapshots below are historical.
 
 # 11. Medium: training trajectory and held-out red prediction

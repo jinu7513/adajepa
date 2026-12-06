@@ -1,0 +1,17 @@
+{
+  "state": "passed",
+  "configs": 18,
+  "tasks_per_condition": 50,
+  "rendered_endpoints": 300,
+  "noise_deterministic": true,
+  "proprio_unchanged": true,
+  "snp_targets_match_default": true,
+  "all_layout_pairs_connected": true,
+  "layout_free_cells": 26,
+  "layout_bfs_distance_range": [
+    3,
+    12
+  ],
+  "budget_reachability": "not established",
+  "gpu_work": false
+}

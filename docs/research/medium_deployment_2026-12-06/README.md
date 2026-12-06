@@ -1,3 +1,5 @@
+**December 6 extension:** [One held-out Medium maze plus SNP1/SNP5](../medium_ood_deployment_2026-12-06/README.md) adds18 queued cells/900 outcomes on the same six epoch20 models. Original default/red stays unchanged;30 total cells/1500 outcomes. No deployment result yet.
+
 # PointMaze Medium: bounded closed-loop deployment
 
 Authorized and registered December 6, 2026. **Prepared and queued, not a completed deployment result.** All six scratch-trained seed0 models (D0/D7/S7/C7/S0/C0) have validated epoch20 checkpoints. Twelve cells evaluate default/red with50 hard tasks each, evaluation seed100:600 total outcomes. No new training, extra evaluation seeds, noise or layout sweep.
