@@ -1,3 +1,5 @@
+**December 6 approved and registered:** [Matched S7/C7 fresh predictor + data efficiency](docs/research/matched_fresh_predictor_design_2026-12-06/EXECUTION.md):36 fits,24 adaptation-OFF cells (1200 tasks),16 exclusive GPU-hour/40GiB ceiling. New explicit user approval supersedes earlier budget-pending instructions for this scope only. Six CPU tests passed; execution is queued behind existing work, not completed training/deployment.
+
 **New December5 authorization:** [D0/D7/S7/C7 joint-training seeds0/1/2](docs/research/pusht_joint_training_seeds_2026-12-05/README.md): seed0 reused,8 new five-epoch fits registered for seeds1/2. This explicitly supersedes the earlier unapproved status for these specific runs; no extra seeds or deployment sweep are implied.
 
 **December 5 status:** Read [CURRENT_STATUS.md](docs/research/CURRENT_STATUS.md) before interpreting older operational instructions. S7 evaluations and 40/40 deployment-seed cells are complete; frozen fits12/12 complete; Medium D0/D7/S7/S0 complete, C0/C7 running. S6 remains prepared, with no automatic daemon. This update changes no compute authorization.

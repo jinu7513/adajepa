@@ -1,3 +1,5 @@
+**December 6 authorization update:** The user approved the data-efficiency-inclusive scope:36 fits at nested1024/4096/8192 windows and24 full-data adaptation-OFF deployments, capped at16 exclusive GPU-hours and40GiB. The bounded serial study is now registered behind existing queue work. See [execution details](EXECUTION.md) and [registration snapshot](registration.json). No new GPU result exists yet. Earlier budget-pending statements describe the preparation snapshot.
+
 # Matched fresh-predictor study: concrete design and CPU compatibility audit
 
 **Prepared, not trained, deployed or queued.** Main comparison:S7/C7 frozen encoders ×fresh Direct/Residual, initialization seeds0/1/2, same-window TRAIN-color targets, followed by default/red adaptation-OFF deployment. Existing cross-color C6/C7 fits remain separate controls.

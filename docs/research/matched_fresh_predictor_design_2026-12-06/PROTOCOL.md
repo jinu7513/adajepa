@@ -1,3 +1,5 @@
+**December 6 authorization update:** The user approved the data-efficiency-inclusive scope:36 fits at nested1024/4096/8192 windows and24 full-data adaptation-OFF deployments, capped at16 exclusive GPU-hours and40GiB. The bounded serial study is now registered behind existing queue work. See [execution details](EXECUTION.md) and [registration snapshot](registration.json). No new GPU result exists yet. Earlier budget-pending statements describe the preparation snapshot.
+
 # Matched S7/C7 frozen encoder → fresh predictor → OFF deployment
 
 Prepared December6. **No new predictor training or deployment is registered.** CPU compatibility has been checked against all12 existing C6/C7 fits. This is a concrete proposed execution scope; the earlier explicit fresh-training budget boundary remains in force pending selection of the scope below.

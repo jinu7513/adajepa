@@ -1,0 +1,100 @@
+{
+  "state": "registered_waiting_for_exclusive_gpu",
+  "date": "2026-12-06",
+  "authorization": {
+    "date": "2026-12-06",
+    "scope": "User approved data-efficiency-inclusive scope on December6:36 fits,24 OFF cells,16 exclusive GPU-hours,40GiB. No new encoder training.",
+    "user_confirmation": "\uadf8\ub7ec\uba74 \uadf8\ub807\uac8c \ud574\ubcf4\uc790"
+  },
+  "queue_jobs": [
+    {
+      "id": "matched_fresh_s7_c7_data_efficiency_20261206",
+      "family": "fresh",
+      "kind": "bounded_training_and_deployment",
+      "priority": 10000,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/runner.py",
+        "run"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+      },
+      "depends": [],
+      "authorization": "User approved data-efficiency-inclusive scope on December6:36 fits,24 OFF cells,16 exclusive GPU-hours,40GiB. No new encoder training."
+    }
+  ],
+  "protocol_sha256": "a808ff1d61ee6acba63eb08b6591675e916722556cf50a5e61ae313b91e555a8",
+  "runner_sha256": "8d63f71de7d18a8b11541281a62ee9490c2189c6c99f0e3b6688ec28f1c384d0",
+  "pinned_input_count": 225,
+  "training_fits": 36,
+  "deployment_cells": 24,
+  "deployment_tasks": 1200,
+  "exclusive_gpu_hour_ceiling": 16,
+  "storage_gib_ceiling": 40,
+  "tests": {
+    "passed": 6,
+    "seconds": 6.37,
+    "scope": "CPU scientific contracts, real native rollout parity, supervisor budget termination"
+  },
+  "resolved_off_configs": 24,
+  "gpu_snapshot": {
+    "0": {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed1_D7",
+      "started": 1796518154.8292224,
+      "pid": 90818,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_D7"
+      ],
+      "child_pid": 387347,
+      "updated": 1796579149.2180583
+    },
+    "1": {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed1_S7",
+      "started": 1796540151.7414567,
+      "pid": 4059021,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_S7"
+      ],
+      "child_pid": 313356,
+      "updated": 1796579148.5212946
+    },
+    "2": {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed1_C7",
+      "started": 1796573593.0511308,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed1_C7"
+      ],
+      "child_pid": 1612188,
+      "updated": 1796579148.9691553
+    }
+  },
+  "new_gpu_work_started": false
+}
