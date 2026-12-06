@@ -1,0 +1,11 @@
+direct,residual,color,metric,difference,ci_low,ci_high,episodes
+D6,D7,default,full_block_xy_rmse_residual_minus_direct,-8.810460516928204,-13.24551176929157,-4.129553087469017,15
+D6,D7,redBlock,full_block_xy_rmse_residual_minus_direct,2.839029036905437,-4.201203030048453,9.804474939241896,15
+D6,D7,snp1,full_block_xy_rmse_residual_minus_direct,-8.964679320154712,-15.359157280221867,-2.6659441964641983,15
+D6,D7,snp5,full_block_xy_rmse_residual_minus_direct,-8.648485902020534,-16.110836828089358,-1.645354496319896,15
+D6,D7,L,full_block_xy_rmse_residual_minus_direct,-10.939239261487408,-29.924656415023282,11.105296363994956,15
+C6,C7,default,full_block_xy_rmse_residual_minus_direct,-8.78229702523374,-11.848238775697977,-5.5467859220328775,15
+C6,C7,redBlock,full_block_xy_rmse_residual_minus_direct,-6.208666332183643,-8.184030493725942,-4.128176280018772,15
+C6,C7,snp1,full_block_xy_rmse_residual_minus_direct,-9.736668339308126,-12.734440129076784,-6.776746061039837,15
+C6,C7,snp5,full_block_xy_rmse_residual_minus_direct,-9.33009503060044,-11.642272379785922,-7.11567761520492,15
+C6,C7,L,full_block_xy_rmse_residual_minus_direct,-13.923800790128752,-32.957113816462375,8.4458646282724,15

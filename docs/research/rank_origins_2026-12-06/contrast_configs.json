@@ -1,0 +1,54 @@
+[
+  {
+    "model": "D6",
+    "config_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/hydra.yaml",
+    "config_sha256": "1ad9a5b749e5ab83c068cdc486128fa69d35022beff6930084d86181e69605ca",
+    "forward_mode": "direct",
+    "training_seed": 0,
+    "inverse_weight": 0.1,
+    "sigreg_weight": 0.01,
+    "color_pair_mode": "default_only",
+    "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+    "recorded_epoch_budget": 5,
+    "analyzed_epoch": 5
+  },
+  {
+    "model": "D7",
+    "config_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/hydra.yaml",
+    "config_sha256": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569",
+    "forward_mode": "residual",
+    "training_seed": 0,
+    "inverse_weight": 0.1,
+    "sigreg_weight": 0.01,
+    "color_pair_mode": "default_only",
+    "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+    "recorded_epoch_budget": 5,
+    "analyzed_epoch": 5
+  },
+  {
+    "model": "C6",
+    "config_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/hydra.yaml",
+    "config_sha256": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128",
+    "forward_mode": "direct",
+    "training_seed": 0,
+    "inverse_weight": 0.1,
+    "sigreg_weight": 0.01,
+    "color_pair_mode": "cross_window_random",
+    "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+    "recorded_epoch_budget": 5,
+    "analyzed_epoch": 5
+  },
+  {
+    "model": "C7",
+    "config_path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/hydra.yaml",
+    "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff",
+    "forward_mode": "residual",
+    "training_seed": 0,
+    "inverse_weight": 0.1,
+    "sigreg_weight": 0.01,
+    "color_pair_mode": "cross_window_random",
+    "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+    "recorded_epoch_budget": 10,
+    "analyzed_epoch": 5
+  }
+]

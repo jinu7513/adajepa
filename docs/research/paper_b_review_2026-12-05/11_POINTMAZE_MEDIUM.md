@@ -45,3 +45,7 @@ Default here is **validation**, unlike the TRAIN table above. Ratios have appear
 No Medium CEM success is available. The old evaluation JSON is a template, not a validated runner or registered queue. Its encoder+predictor adaptation differs from PushT predictor-only adaptation. Future default/red planning needs identical hard-goal states, checked feasibility, correct per-color rendering, immutable checkpoint/config/task identities, exclusive GPU admission and50 terminal outcomes. Missing success is not zero success.
 
 There is no completed Medium physical readout, action-counterfactual bank, visual/proprio ablation or additional encoder seed in this review. PushT's S7 red success cannot be transferred to Medium as evidence. This new negative prediction result narrows the current generalization claim and motivates checking physical consequences before changing a loss or choosing red-tuned hyperparameters.
+
+## December6 rank-origin analysis
+
+[Three new chapters and figures](../rank_origins_2026-12-06/README.md) analyze113 Medium epoch caches, local/pooled fixed-history PushT action covariance, paired appearance components and matched physical probes. Medium C7 rank increases7.99→23.08 while prediction improves; its0/7 contrast is objective-confounded. PushT C6→C7 color-averaged rank falls93.51→27.76 while red block readout/action fidelity improve. D6→D7 is an adverse red contrast. This does not support universal low-rank causality or pure color-nuisance removal. No new training, inference or deployment was run.

@@ -45,3 +45,5 @@ For a quick research decision, read00→02→06→08→09→13. For a full techn
 **Geometry linked to actual deployment:** [Chapter03](03_GEOMETRY_PCA_AND_DISTRIBUTIONS.md) now places actual success rates beside W2/rank/response metrics, with two new scatter figures and descriptive correlations. Single-seed and five-seed outcomes are separate.
 
 **Magnitude and variance added:** [H3 follow-up](../h3_magnitude_variance_2026-12-05/RESULTS.md) tests scale calibration, candidate spread, centroid error and success associations, including C6 and C4/C5 counterexamples.
+
+**December6:** [Effective-rank origins](../rank_origins_2026-12-06/README.md): epoch trajectories, state/action covariance and physical information, including counterexamples to a universal rank-reduction story.

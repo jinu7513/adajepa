@@ -42,3 +42,7 @@ Figures04/05 and build_geometry_deployment.py join source geometry with complete
 ## December5 H3 magnitude/variance extension
 
 [Report](../h3_magnitude_variance_2026-12-05/RESULTS.md) · [Per-start measurements](../h3_magnitude_variance_2026-12-05/per_start.csv) · [Default/red deployment join](../h3_magnitude_variance_2026-12-05/deployment_joined.csv) · [Provenance](../h3_magnitude_variance_2026-12-05/manifest.json). Reuses270 audited endpoint caches; no new model execution. Includes two PNG/PDF figures and four synthetic checks.
+
+## December6 rank-origin analysis
+
+[Three new chapters and figures](../rank_origins_2026-12-06/README.md) analyze113 Medium epoch caches, local/pooled fixed-history PushT action covariance, paired appearance components and matched physical probes. Medium C7 rank increases7.99→23.08 while prediction improves; its0/7 contrast is objective-confounded. PushT C6→C7 color-averaged rank falls93.51→27.76 while red block readout/action fidelity improve. D6→D7 is an adverse red contrast. This does not support universal low-rank causality or pure color-nuisance removal. No new training, inference or deployment was run.
