@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "/home/jinwoo/adajepa-paper-b/docs/research/status_audit_2026-12-05/deployment_verified.json": "c7bccd680870daf76ab95f01e0788d1d64e5209f956a7c4c667a008a644494ee",
+    "/home/jinwoo/adajepa-paper-b/docs/research/subspace_geometry_followup_2026-12-02/matched_model_summary.csv": "a433a2aa3fc88b312ee843a5a5eb5dd03a68c6dec2b954425086ddab6f7cd7c9"
+  },
+  "verified_cells": 15,
+  "verified_tasks": 750,
+  "statistics": "Context only; no three-model correlation significance or causal claim",
+  "code_sha256": "5f9c62f75905e22491001da06c8d3fb8687993f5deb8c8d5368ca1b249ef31c4"
+}

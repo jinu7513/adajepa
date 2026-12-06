@@ -1,0 +1,56 @@
+{
+  "entry_head": "4b945b1849933d7298204e50dfdba8e946fe55fe",
+  "sources": {
+    "D7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz",
+      "sha256": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c"
+    },
+    "S7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz",
+      "sha256": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e"
+    },
+    "C7": {
+      "path": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz",
+      "sha256": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa"
+    }
+  },
+  "hashes": {
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_features.npz": "6992b8aaff8d5e8f9fee56ce14ff3044f2d2393a15f7d1bfa16b4218fe93c66c",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/features.npz": "9c1aa3e34f75e4ad89ef858aa6241c1599e2f776152df02a7e8d23967b921d3e",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/features.npz": "17dfb41027222aea52cfb05f1329314a6e3908f133ae5462de1c553f1138b1aa",
+    "/home/jinwoo/adajepa-paper-b/docs/research/four_color_pca_2026-12-04/manifest.json": "4e6ea652c03c4e6773468c85580d9b849391a405c1cb5847d3a641da5e659656",
+    "/home/jinwoo/adajepa-paper-b/docs/research/four_color_pca_2026-12-04/metrics.csv": "a37b6454615ecf696f6f5ad294bc2bcb3e167fda5415f09230db2b41a4505ca1",
+    "/home/jinwoo/adajepa-paper-b/docs/research/four_color_pca_2026-12-04/projected_points.csv": "bd6a0ac57aeba050d32938722679bd29859ffe46489af9fd24bb19065da637d9",
+    "/home/jinwoo/adajepa-paper-b/docs/research/full384_color_geometry_2026-12-06/PROTOCOL.md": "e2e1092c1c407967827060fea66d7834e0569641938db2d257eec7a69472e310",
+    "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/analyze.py": "2ef9e82896275e2a63c935bd85afb21ee71a913414eac26ea04c2221a297fc8b",
+    "/home/jinwoo/adajepa-two-track/datasets/pusht_dset.py": "3a556f7bd416d5f873ccd6d7e2691ca4fd65c8544616a3892854cdede8a78e16",
+    "/home/jinwoo/adajepa-experiments/data_full/pusht_noise/diagnostic_val_colors_manifest.json": "53c79cd326241702c53756217774a91d543c96d7f14c1ac078a2c395bedad065"
+  },
+  "checkpoints": {
+    "D7": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth",
+      "sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+      "config_sha256": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569"
+    },
+    "S7": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth",
+      "sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+      "config_sha256": "1ea8ebf8c4136fb05e20787f4157f5b5ab6a12696733bf2cd06dfac4602728bf"
+    },
+    "C7": {
+      "path": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth",
+      "sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+      "config_sha256": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff"
+    }
+  },
+  "cohort": "256TRAIN physical windows per color,128VAL windows/21 trajectories; original joint seed0epoch5",
+  "bootstrap_seed": 20261206,
+  "bootstrap_draws": 500,
+  "calibration_folds": 5,
+  "ridge_lambda": 1,
+  "normalizer": "full384 TRAIN/default RMS radius",
+  "cache_path": "FixedColorPushTDataset uses stored paired color videos; no legacy _set_state render cache consumed",
+  "pixel_limitation": "No raw images in feature cache. Manifest and loader provenance checked; no new pixel extraction or encoding.",
+  "analysis_sha256": "c1a4821c7a7c0b3149a2114f7fd3cbc886dabe1194e9c3e500e80e4bb58991b9",
+  "new_inference_training_or_deployment": false
+}

@@ -1,0 +1,22 @@
+{
+  "max_coordinate_error": 2.220446049250313e-16,
+  "max_metric_error": 1.1102230246251565e-16,
+  "matched_rows": 3840,
+  "checkpoint_hashes_verified": 3,
+  "sources": 3,
+  "matched_validation_states": 128,
+  "validation_trajectories": 21,
+  "metric_rows_reproduced": 36,
+  "raw_images_in_cache": false,
+  "pixel_reencoding_performed": false,
+  "seconds": 56.113707542419434,
+  "svd_fallbacks": [
+    {
+      "shape": [
+        384,
+        384
+      ],
+      "reason": "gesdd convergence failure; gesvd reconstruction verified"
+    }
+  ]
+}

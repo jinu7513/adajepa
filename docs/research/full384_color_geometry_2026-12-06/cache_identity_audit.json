@@ -1,0 +1,25 @@
+{
+  "identity_records": [
+    {
+      "model": "D7",
+      "metadata": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/color_baseline_comparison/D7_identity.json",
+      "sha256": "be01ce0c4f9d0f5605f547674967a706e51bf29986687cfb5cb7f333451ea4a9",
+      "checkpoint_sha256": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73"
+    },
+    {
+      "model": "S7",
+      "metadata": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/S7_e5/metrics.json",
+      "sha256": "dfb27f37625a8841579087540574fc9e359bbc0113c900ecfde9510eee999873",
+      "checkpoint_sha256": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449"
+    },
+    {
+      "model": "C7",
+      "metadata": "/home/jinwoo/adajepa-visual-robustness/reports/training_geometry_20261202/C7_e5/metrics.json",
+      "sha256": "bac213789367863ebadec4917d78e322b9ee130417f9aa62afd4a4130621e664",
+      "checkpoint_sha256": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77"
+    }
+  ],
+  "raw_pixels_present": false,
+  "pixel_audit": "Unavailable from cached arrays; no new image decoding or inference",
+  "synthetic_and_parity_tests_passed": 6
+}
