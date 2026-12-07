@@ -1,0 +1,33 @@
+{
+  "epoch": 20,
+  "classes": {
+    "encoder": "SmallResNet",
+    "predictor": "ViTPredictor",
+    "decoder": "VQVAE",
+    "action_encoder": "ProprioceptiveEmbedding",
+    "proprio_encoder": "ProprioceptiveEmbedding"
+  },
+  "optimizer_lr": {
+    "encoder_optimizer": [
+      0.0005
+    ],
+    "predictor_optimizer": [
+      0.0005
+    ],
+    "decoder_optimizer": [
+      0.0003
+    ]
+  },
+  "bn_batches": [
+    182280,
+    182280,
+    182280,
+    182280,
+    182280,
+    182280,
+    182280,
+    182280,
+    182280,
+    182280
+  ]
+}

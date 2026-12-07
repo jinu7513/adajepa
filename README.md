@@ -2,6 +2,8 @@
 
 Research extension of [AdaJEPA](https://github.com/agentic-learning-ai-lab/adajepa) by jinu7513. Upstream method and infrastructure remain credited to their authors.
 
+**December7 update:** [Released Medium checkpoint recipe and matched D0/D7/S7/C7 retraining](docs/research/medium_release_recipe_2026-12-07/README.md).
+
 **Current review: December 6, 2026.** [Read the rebuilt report](docs/research/paper_b_review_2026-12-06/README.md) · [Execution status](docs/research/CURRENT_STATUS.md) · [Checkpoint preservation and recovery](docs/research/preservation_2026-12-06/README.md).
 
 > **Server preservation is in progress.** Large artifacts are uploaded as [GitHub Release assets](https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06), not Git blobs. A release existing does not mean every checkpoint has been uploaded. Use its latest manifest and the preservation status to determine coverage. Raw training data is excluded by request; recovery sources are documented.

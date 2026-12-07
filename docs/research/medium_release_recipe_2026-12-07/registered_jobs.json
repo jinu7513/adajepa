@@ -1,0 +1,86 @@
+[
+  {
+    "id": "medium_release_v2_D0_seed0",
+    "family": "medium_release",
+    "priority": 13000,
+    "command": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "/home/jinwoo/adajepa-point-maze/preparation/original_medium_recipe_20261207/runner.py",
+      "run",
+      "--model",
+      "D0"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "completion": "/home/jinwoo/adajepa-point-maze/outputs/release_recipe_v2_20261207/D0/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1"
+    },
+    "authorization": "User requested source-matched D0 and matched D7/S7/C7, December7; seed0,20epochs each"
+  },
+  {
+    "id": "medium_release_v2_D7_seed0",
+    "family": "medium_release",
+    "priority": 13001,
+    "command": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "/home/jinwoo/adajepa-point-maze/preparation/original_medium_recipe_20261207/runner.py",
+      "run",
+      "--model",
+      "D7"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "completion": "/home/jinwoo/adajepa-point-maze/outputs/release_recipe_v2_20261207/D7/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1"
+    },
+    "authorization": "User requested source-matched D0 and matched D7/S7/C7, December7; seed0,20epochs each"
+  },
+  {
+    "id": "medium_release_v2_S7_seed0",
+    "family": "medium_release",
+    "priority": 13002,
+    "command": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "/home/jinwoo/adajepa-point-maze/preparation/original_medium_recipe_20261207/runner.py",
+      "run",
+      "--model",
+      "S7"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "completion": "/home/jinwoo/adajepa-point-maze/outputs/release_recipe_v2_20261207/S7/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1"
+    },
+    "authorization": "User requested source-matched D0 and matched D7/S7/C7, December7; seed0,20epochs each"
+  },
+  {
+    "id": "medium_release_v2_C7_seed0",
+    "family": "medium_release",
+    "priority": 13003,
+    "command": [
+      "bash",
+      "/home/jinwoo/adajepa-point-maze/maze_python.sh",
+      "/home/jinwoo/adajepa-point-maze/preparation/original_medium_recipe_20261207/runner.py",
+      "run",
+      "--model",
+      "C7"
+    ],
+    "cwd": "/home/jinwoo/adajepa-point-maze",
+    "completion": "/home/jinwoo/adajepa-point-maze/outputs/release_recipe_v2_20261207/C7/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1"
+    },
+    "authorization": "User requested source-matched D0 and matched D7/S7/C7, December7; seed0,20epochs each"
+  }
+]

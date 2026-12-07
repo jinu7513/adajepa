@@ -1,0 +1,68 @@
+{
+  "state": "passed",
+  "device": "CPU",
+  "checks": {
+    "released_architecture_and_hyperparameters": "passed",
+    "resume_total_epoch_budget": "passed",
+    "native_normalization_split_and_physical_inputs": "passed",
+    "color_controls_and_complete_training_cache": "passed",
+    "target_batch_statistics_and_gradients": "passed",
+    "D0_forward_exact_native_parity": "passed",
+    "four_actual_training_validation_checkpoint_smokes": "passed",
+    "same_batchnorm_update_counts": {
+      "D0": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "D7": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "S7": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "C7": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "limitations": [
+    "Batch2 smoke does not validate GPU batch32 memory or throughput.",
+    "Native normalization/physical input parity does not verify unavailable original rendered images.",
+    "Exact released split IDs are unavailable; use native loader split seed42."
+  ]
+}

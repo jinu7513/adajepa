@@ -1,0 +1,83 @@
+{
+  "timestamp_utc": "2026-12-07T17:52:21.609998+00:00",
+  "registered_jobs": [
+    "medium_release_v2_D0_seed0",
+    "medium_release_v2_D7_seed0",
+    "medium_release_v2_S7_seed0",
+    "medium_release_v2_C7_seed0"
+  ],
+  "states": {
+    "medium_release_v2_D0_seed0": {
+      "state": "pending",
+      "registered": true
+    },
+    "medium_release_v2_D7_seed0": {
+      "state": "pending",
+      "registered": true
+    },
+    "medium_release_v2_S7_seed0": {
+      "state": "pending",
+      "registered": true
+    },
+    "medium_release_v2_C7_seed0": {
+      "state": "pending",
+      "registered": true
+    }
+  },
+  "existing_workers": [
+    {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed2_D7",
+      "started": 1796658833.712843,
+      "pid": 90818,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_D7"
+      ],
+      "child_pid": 3954875,
+      "updated": 1796665936.2624688
+    },
+    {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed2_C7",
+      "started": 1796660068.3771448,
+      "pid": 4059021,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_C7"
+      ],
+      "child_pid": 246960,
+      "updated": 1796665939.597613
+    },
+    {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed2_S7",
+      "started": 1796659158.0729861,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_S7"
+      ],
+      "child_pid": 4027123,
+      "updated": 1796665930.2521853
+    }
+  ],
+  "gpu": "0, 99 %, 10875 MiB\n1, 99 %, 10991 MiB\n2, 91 %, 10875 MiB\n",
+  "validation": "passed; four CPU training/validation/checkpoint smokes and scientific contract checks",
+  "production_results": null
+}

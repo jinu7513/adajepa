@@ -1,0 +1,20 @@
+{
+  "drive_file_id": "1Z6gdqEcXrRb4NqHMV9AR0dZIUPL5grf2",
+  "files": {
+    "release/mediummaze_dynamics_shift/hydra.yaml": {
+      "sha256": "407b2a356fcff07e2888a8f0ba6328fe25c7882ac0065e81d9e29bac31d49c46",
+      "bytes": 2094
+    },
+    "release/mediummaze_dynamics_shift/checkpoints/model_latest.pth": {
+      "sha256": "df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528",
+      "bytes": 458127735
+    },
+    "released_medium.zip": {
+      "sha256": "aabeed20d4aa52e0d4b5ce91bfa0ce1f2660e2f703b885ac9389ca21623189d2",
+      "bytes": 403112822
+    }
+  },
+  "scope": "PointMaze Medium, four fresh seed0 fits,20 total epochs; not PushT",
+  "normalization": "all4000 source trajectories, native-loader convention",
+  "split_seed": 42
+}

@@ -1,3 +1,5 @@
+**December7 released Medium recipe correction:** [Actual checkpoint audit and four-model retraining](medium_release_recipe_2026-12-07/README.md). Released SmallResNet,encoder LR5e-4,cos1e-1,batch32,20epochs,decoder ON supersede paper/README guesses. Four CPU-validated seed0×20epoch jobs are now registered and pending. The new D0/D7/S7/C7 recipe-matched cohort is separate from existing Medium and PushT results; no new success rates.
+
 **December7 baseline clarification:** [Medium D0 audit](medium_deployment_results_2026-12-07/BASELINE_AUDIT.md): D0 is an internal from-scratch factorial control, not a verified original AdaJEPA reproduction. Straightening is disabled. The large paper-to-D0 success gap is unresolved; no new training/evaluation was launched.
 
 **December7 live result update:** [PointMaze deployment:30/30 cells,1,500 outcomes](medium_deployment_results_2026-12-07/README.md). S7 Default/SNP1/SNP5/Red:60%/60%/56%/0%. Original joint epoch20, adaptation ON; not fresh predictors. PushT S7/C7 seed1 and D0 seed2 also completed; D7/S7/C7 seed2 now run. Fresh/oracle/five-step studies remain pending. Earlier operational snapshots below are historical.
