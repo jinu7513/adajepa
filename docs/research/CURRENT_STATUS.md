@@ -1,3 +1,5 @@
+**New design only:** [Matched fresh five-step open-loop evaluation](fresh_open_loop_5step_design_2026-12-06/README.md). Existing H1/H3 endpoint caches are insufficient for a complete25-control trajectory; no new inference or queue change.
+
 # Current results and execution status — December 6, 2026
 
 This page supersedes older operational summaries. [Full rebuilt report](paper_b_review_2026-12-06/README.md) · [Live audit snapshot](paper_b_review_2026-12-06/live_audit.json) · [Preservation status](preservation_2026-12-06/README.md).
