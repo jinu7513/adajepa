@@ -1,23 +1,23 @@
 {
-  "captured_at": "2026-12-06T20:22:55.091711-05:00",
-  "state": "partial_upload_in_progress",
-  "verified_assets": 16,
-  "verified_bytes": 23821598720,
-  "all_checkpoints_remote_verified": false,
+  "state": "verified",
+  "assets": 52,
+  "errors": [],
   "release": "https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06",
-  "watcher": {
-    "state": "running",
-    "pid": 1865813,
-    "deadline_utc": "2026-12-11T01:10:58Z",
-    "interval_seconds": 7200
-  },
-  "raw_data_excluded": true,
-  "roundtrip_test": "passed",
-  "snapshot_files": 13362,
-  "checkpoint_paths": 368,
-  "unique_checkpoints": 265,
-  "local_unique_bytes": 71310290064,
-  "local_packs": 49,
-  "skipped": [],
-  "manifest": "manifest-20261207T011058Z.json"
+  "manifest": "manifest-20261207T012255Z-276138510.json",
+  "verified_bytes": 72300573372,
+  "all_checkpoints_remote_verified": true,
+  "all_manifest_objects_remote_verified": true,
+  "coverage": "All files in the named manifest; excludes later writes and any skipped paths.",
+  "files": 13525,
+  "skipped": [
+    {
+      "path": "adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7/train.log",
+      "reason": "changed_during_copy"
+    },
+    {
+      "path": "adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7/train.log",
+      "reason": "changed_during_copy"
+    }
+  ],
+  "captured_at": "20261207T012255Z-276138510"
 }
