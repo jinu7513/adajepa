@@ -6,6 +6,8 @@ Research extension of [AdaJEPA](https://github.com/agentic-learning-ai-lab/adaje
 
 > **Server preservation is in progress.** Large artifacts are uploaded as [GitHub Release assets](https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06), not Git blobs. A release existing does not mean every checkpoint has been uploaded. Use its latest manifest and the preservation status to determine coverage. Raw training data is excluded by request; recovery sources are documented.
 
+**New queued analysis:** [Five-step fresh-predictor evaluation](docs/research/fresh_open_loop_5step_design_2026-12-06/EXECUTION.md), S7/C7 × Direct/Residual ×3 predictor initializations × Default/Red. CPU gates passed; separate bounded job waits for the existing fresh study. No rollout-performance results yet.
+
 ## Research question
 
 When does accurate action-conditioned prediction in latent space translate into reliable goal-conditioned decisions under appearance shifts?

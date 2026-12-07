@@ -1,18 +1,18 @@
-# Five-step fresh-predictor evaluation — separate design
+# Five-step fresh-predictor evaluation — implemented and queued
 
-**Design complete; no new evaluation runner, simulator bank or queue entry created.** Existing fresh predictor training/deployment is unchanged.
+**Implemented and queued; scientific evaluation has not started.** [Execution and validation](EXECUTION.md) · [Audited queue/gates](execution_audit.json). Existing fresh predictor training/deployment is unchanged.
 
 The user requested a single-hypothesis follow-up: compare S7/C7 fresh predictors on identical Default/Red physical trajectories and action sequences over1–5 model steps (5–25 simulator controls), recording raw MSE, copy-normalized error and action-relative cosine/NSE.
 
-[Full pre-analysis protocol](PROTOCOL.md) specifies the12 full-data final predictors,24 model/color cells, one shared15-start×32-action bank, predicted-proprio autoregression, native indexing checks, clustered uncertainty and artifact schema. The additional evaluation has no assigned GPU budget or registered job.
+[Full pre-analysis protocol](PROTOCOL.md) specifies the12 full-data final predictors,24 model/color cells, one shared15-start×32-action bank, predicted-proprio autoregression, native indexing checks, clustered uncertainty and artifact schema. A separate four-hour exclusive GPU /10GiB ceiling is registered. The job waits for the entire matched fresh study, including its deployment cells, to complete.
 
-## Cache audit
+## Original cache audit (before implementation)
 
 The existing full_h1 and full_h3 banks store three history frames per candidate but only one future endpoint image/state. Their actions cover5 and15 controls respectively. They therefore do not supply actual endpoints for all5,10,15,20,25 controls of a shared25-control sequence. Combining their endpoint metrics would not be a valid rollout curve.
 
 The fresh cache writer also saves only final targets/predictions for H1/H3. At this audit, zero fresh fit completion markers and zero fresh candidate-cache files existed. This is an availability observation, not failed training.
 
-A new independently versioned bank is required unless a further audit locates a complete compatible trajectory cache. Full prefix/VAL identities must be verified before using the15 source histories. The fresh study's existing private runner and inputs must not be changed to generate this bank.
+A new independently versioned bank is now frozen by a manifest. All15 source histories reproduce the archived H3 history images, states and full simulator starts exactly. The first32-candidate start has been generated and replay-checked; the remaining14 will be generated inside the bounded job. The fresh study's private runner and inputs were not changed.
 
 ## Why both trajectory and branch structure matter
 

@@ -1,6 +1,6 @@
 # Separate five-step open-loop evaluation: pre-analysis design
 
-Status: designed, not implemented as an inference runner, not queued. This does not modify the registered36-fit/24-deployment fresh study, its private source hashes, checkpoints, data schedules or16-hour budget. Additional simulation/encoding/predictor inference requires a separate bounded execution estimate. No checkpoint is selected using Red results.
+Status: implemented and registered after explicit user authorization. See [execution record](EXECUTION.md) and [machine-readable audit](execution_audit.json). The original fresh study remains unchanged. This separate evaluator has a four-hour exclusive GPU /10GiB ceiling, waits for the entire fresh job to complete, and is not a completed scientific result.
 
 ## Hypothesis and primary comparison
 

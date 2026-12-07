@@ -1,4 +1,4 @@
-**New design only:** [Matched fresh five-step open-loop evaluation](fresh_open_loop_5step_design_2026-12-06/README.md). Existing H1/H3 endpoint caches are insufficient for a complete25-control trajectory; no new inference or queue change.
+**New implementation and reservation:** [Matched fresh five-step open-loop evaluation](fresh_open_loop_5step_design_2026-12-06/EXECUTION.md):24 cells,15 starts×32 action sequences, H1–H5; CPU replay/interface gates and six tests passed. Separate4-hour/10GiB job waits for the entire fresh study; no completed scientific evaluation yet.
 
 # Current results and execution status — December 6, 2026
 

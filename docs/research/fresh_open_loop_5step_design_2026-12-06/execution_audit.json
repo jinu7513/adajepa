@@ -1,0 +1,185 @@
+{
+  "audited_utc": "2026-12-07T02:34:28.017013+00:00",
+  "state": "queued_dependency_pending",
+  "job": {
+    "id": "fresh_s7_c7_open_loop_5step_20261206",
+    "family": "fresh",
+    "priority": 12000,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/fresh_open_loop_5step_20261206/runner.py",
+      "run"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/fresh_open_loop_5step_20261206/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [
+      "matched_fresh_s7_c7_data_efficiency_20261206"
+    ],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "SDL_VIDEODRIVER": "dummy",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "authorization": "User requested implementation and queue registration, December6"
+  },
+  "existing_queue_manifests_unchanged": 10,
+  "private_runner_sha256": "f0a63ce9a734b513e260526dee8f95f9b377f8e05a9d589883cbb25d7c22735c",
+  "protocol_sha256": "685010ade7f946a392fe2868caaf04a986623926d3d6eb7bfee8ed04aa01f027",
+  "bank_manifest_sha256": "b17e802e91bf6c3d942a5c1a96d70847fbde90d3d558e742eb4007a0619a85b9",
+  "unit_tests": 6,
+  "cpu_replay": {
+    "state": "passed",
+    "records": [
+      {
+        "start": 0,
+        "episode": 0,
+        "exact": true
+      },
+      {
+        "start": 1,
+        "episode": 1,
+        "exact": true
+      },
+      {
+        "start": 2,
+        "episode": 2,
+        "exact": true
+      },
+      {
+        "start": 3,
+        "episode": 3,
+        "exact": true
+      },
+      {
+        "start": 4,
+        "episode": 4,
+        "exact": true
+      },
+      {
+        "start": 5,
+        "episode": 7,
+        "exact": true
+      },
+      {
+        "start": 6,
+        "episode": 9,
+        "exact": true
+      },
+      {
+        "start": 7,
+        "episode": 11,
+        "exact": true
+      },
+      {
+        "start": 8,
+        "episode": 12,
+        "exact": true
+      },
+      {
+        "start": 9,
+        "episode": 13,
+        "exact": true
+      },
+      {
+        "start": 10,
+        "episode": 14,
+        "exact": true
+      },
+      {
+        "start": 11,
+        "episode": 15,
+        "exact": true
+      },
+      {
+        "start": 12,
+        "episode": 18,
+        "exact": true
+      },
+      {
+        "start": 13,
+        "episode": 19,
+        "exact": true
+      },
+      {
+        "start": 14,
+        "episode": 20,
+        "exact": true
+      }
+    ],
+    "first_start_32_candidates_seconds": 12.947026486508548,
+    "projected_15_starts_seconds": 194.20539729762822,
+    "seconds": 22.833772401325405,
+    "bank_first_sha256": "b8c0df46875395f83f144d14693b536cb098c9627dad170a0b96505a23d06e30",
+    "contact_steps": 35,
+    "noncontact_steps": 765,
+    "color_physics": "Single physical trajectory; render_pair checks exact full state before/after each recoloring"
+  },
+  "interface": {
+    "state": "passed",
+    "records": [
+      {
+        "mode": "direct",
+        "color": "default",
+        "max_abs_error": 0.0,
+        "horizons": 5
+      },
+      {
+        "mode": "direct",
+        "color": "redBlock",
+        "max_abs_error": 0.0,
+        "horizons": 5
+      },
+      {
+        "mode": "residual",
+        "color": "default",
+        "max_abs_error": 0.0,
+        "horizons": 5
+      },
+      {
+        "mode": "residual",
+        "color": "redBlock",
+        "max_abs_error": 0.0,
+        "horizons": 5
+      }
+    ],
+    "scope": "Actual frozen S7/common interface, untrained fresh initialization; trained-checkpoint parity repeated at runtime for all12 fits/colors",
+    "weights_unchanged": true
+  },
+  "scientific_results_complete": false,
+  "cpu_encoding_benchmark": {
+    "state": "passed",
+    "seconds": 14.269058070145547,
+    "encoder": "S7",
+    "color": "default",
+    "candidates": 32,
+    "horizons": 5,
+    "shape_y": [
+      32,
+      5,
+      394
+    ],
+    "records": [
+      {
+        "mode": "direct",
+        "shape": [
+          32,
+          5,
+          394
+        ],
+        "finite": true
+      },
+      {
+        "mode": "residual",
+        "shape": [
+          32,
+          5,
+          394
+        ],
+        "finite": true
+      }
+    ],
+    "scope": "Actual frozen encoder and common modules; fresh random initialization, not trained predictor performance. CPU only, two threads. Includes encoding, predictor inference, metrics and storage; replay timed separately."
+  }
+}
