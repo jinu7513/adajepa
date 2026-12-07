@@ -26,3 +26,13 @@ The prior statement that no implementation problem was found referred to softwar
 4. Only then specify any retraining changes. Do not choose epochs or hyperparameters using Red.
 
 This audit changed no runtime source, checkpoint, dataset or queue. No additional GPU evaluation or retraining was launched. Preserve all current results and active jobs.
+
+## Follow-up: source pretraining recipe
+
+The source paper, Temporal Straightening for Latent Planning, explicitly reports4,000 Medium trajectories of100 steps and20epochs (Appendix A.2). Its Table3 reports batch32, history3, frameskip5, global ResNet/projector learning rate1e-6, predictor and action/proprio learning rates5e-4. Thus our20epochs/batch32 do not establish a smaller epoch budget or different batch size. The earlier reference to AdaJEPA Table3 batch64 must not be treated as the actual source checkpoint's pretraining batch size.
+
+Our executed D0 encoder learning rate is1e-5, ten times the source paper's stated global-ResNet rate. The official repository recommends `scratch_resnet` with `cos1e-2` for straightened Medium global features; `scratch_resnet_gem` is documented for PushT. Our Medium uses the latter architecture and disables straightening. These are concrete recipe discrepancies; the exact AdaJEPA released artifact still needs configuration/weight verification before attributing its recipe or the success gap to any one difference.
+
+Here “pretrained” means trained before AdaJEPA online adaptation, not an established extra large-scale pretraining phase. Exact checkpoint optimizer-update count and wall-clock training time have not been verified. No new compute was launched.
+
+Sources: [source paper A.2/B.2](https://arxiv.org/html/2603.12231v3), [official training recipes](https://github.com/agentic-learning-ai-lab/temporal-straightening#training).
