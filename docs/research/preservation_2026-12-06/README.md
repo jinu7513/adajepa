@@ -4,6 +4,8 @@ The user expects SSH access to end in approximately four days and explicitly req
 
 **Status: initial snapshot and Release upload are in progress. Not all checkpoints are yet certified off-server.** [Release assets](https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06) · [Restore instructions](RESTORE.md) · [Latest published backup ledger](status.json).
 
+Initial local snapshot:13,362 file paths,368 checkpoint paths (265 unique checkpoint contents),49 packs totaling66.41GiB of unique payload; zero skipped files. [Checkpoint-to-pack index](checkpoint_inventory.csv). This is local capture coverage, not a claim that all49 packs are uploaded. A follow-up snapshot also preserves the small pinned DINOv2 torch.hub dependency.
+
 ## What is captured
 
 All available checkpoint files and research outputs in the PushT and Medium runtime trees, including fixed epochs, stable copies of latest checkpoints, existing frozen predictors, evaluation logs/outcomes, derived feature caches, manifests, gates and invalidated records. The analysis workspace and Paper B source/docs are included, as are the original initialization checkpoint, experiment run outputs and small evaluation target banks. Runtime source snapshots preserve uncommitted research code outside the public worktree.

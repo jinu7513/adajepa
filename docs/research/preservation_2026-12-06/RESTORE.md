@@ -24,6 +24,8 @@ The restore script validates each object's SHA256, rejects traversal paths, and 
 
 Use [PushT package versions](pusht_packages.txt), [Medium package versions](medium_packages.txt), and each runtime's `environment.yaml`. Install a PyTorch/CUDA build suitable for the destination GPU. Do not blindly reuse the old virtualenv, host-specific `.pth` files or binary graphics sysroot. Medium requires MuJoCo210/mujoco-py and suitable OSMesa/OpenGL libraries; its runtime wrapper and preparation source are included in the source snapshot.
 
+The small pinned DINOv2 torch.hub source/checkpoint dependency is included in a follow-up snapshot. On a new username/path, set `TORCH_HOME` to the restored `.cache/torch` directory before model loading, or install/download the matching dependency explicitly.
+
 The user explicitly excluded the approximately187GiB raw training/render bank. Upstream runtime README records these sources:
 
 - [Released PushT checkpoints and data](https://drive.google.com/drive/folders/11IVDIrVDU6W47txR_ku1RkhRUj9F4ybs?usp=sharing): obtain `pusht_noise.zip` and the evaluation bank as appropriate.

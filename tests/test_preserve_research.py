@@ -22,3 +22,18 @@ def test_restore_rejects_parent_traversal(tmp_path):
  manifest=tmp_path/'m.json';manifest.write_text(json.dumps({'files':[{'path':'../escape','sha256':h}],'catalog':{h:{'pack':'pack.tar'}}}))
  with pytest.raises(AssertionError):m.restore(manifest,tmp_path,tmp_path/'out')
  assert not (tmp_path/'escape').exists()
+
+def test_uploaded_manifest_cannot_certify_missing_pack(tmp_path,monkeypatch):
+ monkeypatch.setattr(m,'DEST',tmp_path);(tmp_path/'packs').mkdir();(tmp_path/'manifests').mkdir()
+ manifest=tmp_path/'manifests/manifest-test.json'
+ manifest.write_text(json.dumps({'files':[{'sha256':'missing'}],'catalog':{'missing':{'pack':'not-yet-uploaded.tar'}}}))
+ assets=[]
+ def fake_gh(*args):
+  if args[:2]==('release','upload'):
+   p=Path(args[3]);assets.append(dict(name=p.name,id=1,size=p.stat().st_size,state='uploaded',digest='sha256:'+m.sha(p),browser_download_url='https://example.invalid/'+p.name));return ''
+  if args[0]=='api':return json.dumps({'assets':assets})
+  if args[:2]==('release','edit'):raise AssertionError('Must not publish completeness')
+  return ''
+ monkeypatch.setattr(m,'gh',fake_gh)
+ assert not m._sync()
+ assert m.read(tmp_path/'upload_status.json',{})['state']=='partial_assets_verified'

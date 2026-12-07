@@ -8,7 +8,7 @@ HOME=Path('/home/jinwoo')
 DEST=HOME/'adajepa-preservation-20261206'
 REPO='jinu7513/adajepa';TAG='paper-b-preservation-2026-12-06'
 MAX_PACK=1500*1024**2
-ROOTS=['adajepa-two-track','adajepa-point-maze','adajepa-visual-robustness','adajepa-paper-b','adajepa-experiments/checkpoints','adajepa-experiments/runs','adajepa-experiments/reports','adajepa-experiments/data','adajepa-experiments/implementation-checks']
+ROOTS=['adajepa-two-track','adajepa-point-maze','adajepa-visual-robustness','adajepa-paper-b','adajepa-experiments/checkpoints','adajepa-experiments/runs','adajepa-experiments/reports','adajepa-experiments/data','adajepa-experiments/implementation-checks','.cache/torch/hub/checkpoints','.cache/torch/hub/facebookresearch_dinov2_b48308a']
 SKIP={'.git','.cache','.pytest_cache','__pycache__','wandb','node_modules','.venv','venv','data_full','data_downloads','downloads','.ssh','.codex'}
 SECRET={'.env','.netrc','.git-credentials','credentials.json','hosts.yml'}
 
@@ -144,7 +144,7 @@ def _sync():
    import base64
    branch='research/paper-b-predictor-compatible';path='docs/research/preservation_2026-12-06/status.json'
    current=json.loads(gh('api',f'repos/{REPO}/contents/{path}?ref={branch}'))
-   status.update(all_checkpoints_remote_verified=True,coverage='All files in the named manifest; excludes later writes and any skipped paths.',files=len(manifest['files']),skipped=manifest['skipped'],captured_at=manifest['created_utc'])
+   status.update(all_checkpoints_remote_verified=not any(Path(x['path']).suffix in ('.pt','.pth','.ckpt') for x in manifest['skipped']),all_manifest_objects_remote_verified=True,coverage='All files in the named manifest; excludes later writes and any skipped paths.',files=len(manifest['files']),skipped=manifest['skipped'],captured_at=manifest['created_utc'])
    payload=dict(message='Record verified research backup '+latest.name,branch=branch,sha=current['sha'],content=base64.b64encode((json.dumps(status,indent=2)+'\n').encode()).decode())
    request=DEST/'status_update_request.json';save(request,payload)
    gh('api',f'repos/{REPO}/contents/{path}','--method','PUT','--input',str(request))
