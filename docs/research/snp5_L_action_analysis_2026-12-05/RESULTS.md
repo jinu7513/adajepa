@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # SNP5 and real L: joint D7/S7/C7 results
 
 ## Main finding

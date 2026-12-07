@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 04. Physical/action readouts and appearance-dependent transfer
 
 A probe tests whether a specified fitted decoder can recover a target. Failure of a default-trained decoder on red need not mean that the representation contains no physical information. Equally, fitting a successful diagnostic decoder does not prove that the native predictor or planner uses that information.

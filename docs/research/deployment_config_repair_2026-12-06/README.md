@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Deployment entrypoint repair — December 6, 2026
 
 The first Medium D0/default deployment failed before rollout with `Primary config module 'conf' not found`. This was an execution/configuration failure, not a zero-success evaluation. The user explicitly requested repair.

@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 01. Research question, notation and experimental map
 
 The hypothesis is about organizing required information so that an action-conditioned predictor can use it. It is **not** that low dimension is inherently good, that every coordinate should have larger variance, or that the leading variance PCs contain all useful physical content. A model can change its appearance-dependent coordinates without losing every useful relation, and a marginally invariant distribution can still map individual states or actions incorrectly.

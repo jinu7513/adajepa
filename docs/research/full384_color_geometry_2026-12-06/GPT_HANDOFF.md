@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # GPT handoff: S7 Red is not simply a wider full384D cloud
 
 Original joint D7/S7/C7 seed0/epoch5; same128 validation windows/21 trajectories across four appearances. PCA fits256 TRAIN states per default/blue/green; all geometry normalized by full384D TRAIN/default RMS radius. CPU/cache-only; no inference, training, simulation, queue mutation or deployment.

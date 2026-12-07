@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 10. Frozen encoders: why lower loss can worsen decoded physics
 
 All12 fits are complete: C6/C7 visual encoder × Direct/Residual fresh predictor × initialization0/1/2, with10000 updates per fit. The visual encoders are frozen seed0/epoch5 models. Action/proprio encoders use the same frozen reference; within each seed, initialization, physical batches and cross-color schedules are matched. These are three **predictor initialization repeats**, not three encoder-training seeds.

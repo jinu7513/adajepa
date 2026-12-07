@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # S7 visual-oracle planning pilot — December 6
 
 **Implemented, CPU-validated and queued; not a completed deployment experiment.** The user explicitly requested implementation and registration after reviewing feasibility and interpretation limits.

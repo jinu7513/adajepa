@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # SNP5 and real-L extension: original joint D7/S7/C7
 
 Requested December5,2026. Complete H1 analysis for all three existing joint seed0 epoch5 models,15 source episodes x32 actions, using the exact original H1 action sequences and origin controls. No new model training/deployment. Existing jobs/GPU queues untouched; CPU2threads with pilot timing. No H3 expansion.

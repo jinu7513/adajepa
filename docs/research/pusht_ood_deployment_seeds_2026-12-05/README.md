@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # SNP1, SNP5 and real-L deployment across five evaluation seeds
 
 Registered December 5, 2026 on explicit user request. Existing joint D0/D7/S7/C7, training seed0, epoch5. Evaluation seeds100–104,50 tasks/cell, CEM predictor-only online adaptation ON. **60 total cells;12 audited seed100 cells reused;48 new cells registered** in the existing non-preempting shared queue. No new model training, no change to existing Medium jobs, S6 or fresh-predictor deployment.

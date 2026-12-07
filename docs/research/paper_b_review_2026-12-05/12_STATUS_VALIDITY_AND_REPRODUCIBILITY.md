@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 12. Status, validity and reproducibility
 
 The capture timestamp and per-job states are in operational_snapshot.json. This report is a dated research synthesis, not a live dashboard. No training, simulator evaluation or queue was added by report generation. The separately authorized SNP/L deployment extension continues in the existing queue.

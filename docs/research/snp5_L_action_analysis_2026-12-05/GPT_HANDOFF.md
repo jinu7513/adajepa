@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Continuation note — December 5, 2026
 
 SNP5 and real L original-joint D7/S7/C7 H1 analysis is complete. See RESULTS.md, PROTOCOL.md and PHYSICAL_AND_CONTACT.md before interpreting the tables.

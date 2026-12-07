@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Physical readout, contact and native decisions
 
 All physical response errors are relative to recorded action0. Root-mean start MSE is used for RMSE;15 starts contribute equally. Actual-latent readout errors diagnose limitations before prediction; predicted-latent errors contain both readout and predictor effects. A smaller predicted error can arise through signed cancellation and is not proof of better-than-truth prediction.

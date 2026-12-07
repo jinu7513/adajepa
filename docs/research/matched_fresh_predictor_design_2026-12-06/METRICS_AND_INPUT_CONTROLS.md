@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Predictor compatibility: primary metrics and input-information controls
 
 December6 research-priority update. The approved36-fit/24-deployment full-input study remains unchanged. This document specifies analysis priorities and a **proposed, unregistered** input-control study; it does not authorize extra GPU work or alter the pinned runner.

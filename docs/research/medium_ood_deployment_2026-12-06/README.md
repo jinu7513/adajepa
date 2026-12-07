@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 **December6 configuration repair:** [Entry-point fix, validation and queue recovery](../deployment_config_repair_2026-12-06/README.md). Original failed pilot retained; retry awaits an exclusive GPU. Scientific settings unchanged.
 
 # Medium deployment: one held-out maze and salt-and-pepper observations

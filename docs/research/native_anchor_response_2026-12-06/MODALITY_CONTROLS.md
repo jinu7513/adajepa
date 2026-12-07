@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Full native-cost controls: repair one modality, hold the other prediction fixed
 
 This supplement addresses the remaining ambiguity in the attached mechanistic-validation request. The existing native report already covers score parity, A/B/C/D repair, pairwise inversion, all32 references, centroid sensitivity and D physical-regret checks. The new analysis holds one modality’s **original predicted endpoint** fixed while repairing the other. All results use existing original-joint caches; no inference, fresh training or deployment.

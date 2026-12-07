@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # B/C three-epoch recovery after Tensor JSON logging failure
 
 The October 27 A/B/C Slurm matrix at commit `612b0b3` finished its color-data

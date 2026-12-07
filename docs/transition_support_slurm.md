@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # A/B/C plus causal transition-support AdaJEPA on CIRCE
 
 This extends (without replacing) the [A/B/C workflow](transition_film_slurm.md).

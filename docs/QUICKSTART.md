@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # Quick start
 
 For readers, no GPU or data download is needed: start with the main README,

@@ -1,0 +1,542 @@
+[
+  {
+    "model": "C7",
+    "condition": "snp5",
+    "seed": 100,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/eval_ood/snp5",
+    "marker_sha256": "91b0150157cca18b1ea3c6461fcab59272f783edbd43dd46a7dbf27077ec0f55"
+  },
+  {
+    "model": "C7",
+    "condition": "L",
+    "seed": 100,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/shape_L_study/L/on",
+    "marker_sha256": "1b374252ac2524755e4411085c9ba41c0968fa8d2a2c3c04c7c548c065371cf2"
+  },
+  {
+    "model": "C7",
+    "condition": "snp1",
+    "seed": 100,
+    "successes": 41,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/eval_ood/snp1",
+    "marker_sha256": "c0d96fa3bd3e5592d80faf420b416bb1883dc3ea606517f79b0dd2d3de3899fe"
+  },
+  {
+    "model": "D7",
+    "condition": "snp5",
+    "seed": 100,
+    "successes": 38,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/shape_noise_study/snp5",
+    "marker_sha256": "d2f3b200e10cdef7b35b5409c8ef58801814e930fd469de376c2956e08c52793"
+  },
+  {
+    "model": "D7",
+    "condition": "L",
+    "seed": 100,
+    "successes": 39,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/shape_L_study/L/on",
+    "marker_sha256": "23aa30a6187c6ed19424f49f69e5aea1a4c09b126f78f8f3782a2a9a278829e9"
+  },
+  {
+    "model": "D7",
+    "condition": "snp1",
+    "seed": 100,
+    "successes": 40,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/shape_noise_study/snp1",
+    "marker_sha256": "5b7e97e57fdbc9146459bbdc1968e48cc4ef150b8834a2430ae0230d2cee602b"
+  },
+  {
+    "model": "D0",
+    "condition": "snp5",
+    "seed": 100,
+    "successes": 32,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/baseline_shape_noise/D0/snp5",
+    "marker_sha256": "ab0a5fc5da94eb6b12e28330f941a56af40c1c64ec7f7eaa8f04d512da1f0276"
+  },
+  {
+    "model": "D0",
+    "condition": "L",
+    "seed": 100,
+    "successes": 30,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/baseline_shape_noise/D0/L",
+    "marker_sha256": "9f548720934fd322c868c3c33c9d0b9551096d1079c7182fae5dd08ecc1816c2"
+  },
+  {
+    "model": "D0",
+    "condition": "snp1",
+    "seed": 100,
+    "successes": 34,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/baseline_shape_noise/D0/snp1",
+    "marker_sha256": "e505bc6957382a69b9e8818fec9cf3ae167161769cea5b6d5aff6dd126c3a8c7"
+  },
+  {
+    "model": "S7",
+    "condition": "snp1",
+    "seed": 100,
+    "successes": 41,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_ood_20261202/S7/snp1",
+    "marker_sha256": "4da4c44e357bb6232ff4a5dbde7657552acbc549fa599eb6cfb8dd04ee341cde"
+  },
+  {
+    "model": "S7",
+    "condition": "snp5",
+    "seed": 100,
+    "successes": 34,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_ood_20261202/S7/snp5",
+    "marker_sha256": "4f2ddfe8535dcc5d9293bd554c3544a92b0f62fef314d8783cb7c7cec01eeb7b"
+  },
+  {
+    "model": "S7",
+    "condition": "L",
+    "seed": 100,
+    "successes": 39,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_ood_20261202/S7/L",
+    "marker_sha256": "a64b590986bf9c516016957b26a8fadfe7dd900b37a837436794ad871735ba54"
+  },
+  {
+    "model": "D0",
+    "condition": "snp1",
+    "seed": 101,
+    "successes": 33,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D0/snp1",
+    "marker_sha256": "9b9ac1c0367e3dda87756a450adf0696b7c90209bccc8a5d80472f7b2bfd5e62"
+  },
+  {
+    "model": "D0",
+    "condition": "snp5",
+    "seed": 101,
+    "successes": 30,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D0/snp5",
+    "marker_sha256": "8f3a579319df8831cd8af8e08fbff5ffd651b581e78d9a0fad52d90ad17e2c5e"
+  },
+  {
+    "model": "D0",
+    "condition": "L",
+    "seed": 101,
+    "successes": 31,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D0/L",
+    "marker_sha256": "8137dc55c60f8e7da91ca5afde4cc392801f613ca1c9f0b64da6f803a32d3073"
+  },
+  {
+    "model": "D7",
+    "condition": "snp1",
+    "seed": 101,
+    "successes": 38,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D7/snp1",
+    "marker_sha256": "675745b1ae6421f471968e1b29d7fae1bd7d09ca9209554fc67f174f4db2c2de"
+  },
+  {
+    "model": "D7",
+    "condition": "snp5",
+    "seed": 101,
+    "successes": 39,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D7/snp5",
+    "marker_sha256": "67ce2a5c53983634115df5d72861ed585ebe607173ddd4c870881055fb31c6b1"
+  },
+  {
+    "model": "D7",
+    "condition": "L",
+    "seed": 101,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/D7/L",
+    "marker_sha256": "061233ade052f5c4936f46bcf3929bd7ace4bd13e823ee8e2f5654eee737700f"
+  },
+  {
+    "model": "S7",
+    "condition": "snp1",
+    "seed": 101,
+    "successes": 42,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/S7/snp1",
+    "marker_sha256": "9c9663ce220c71d9176f7aceb6fd5a5b744bb87b395c14a8fe5f8674a239dcee"
+  },
+  {
+    "model": "S7",
+    "condition": "snp5",
+    "seed": 101,
+    "successes": 40,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/S7/snp5",
+    "marker_sha256": "059cb496bfb645bf8aaa19d69467e4be637b052306c9ae8fef408bd9537bcffb"
+  },
+  {
+    "model": "S7",
+    "condition": "L",
+    "seed": 101,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/S7/L",
+    "marker_sha256": "203052455aca7d2cd18c213e5ef218ec2347d69d62a9dbcba50cba00f8057c78"
+  },
+  {
+    "model": "C7",
+    "condition": "snp1",
+    "seed": 101,
+    "successes": 41,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/C7/snp1",
+    "marker_sha256": "800c3399fcdf7abae5834538efee862a11f9f54ec022713f7c03ebceef9ebf36"
+  },
+  {
+    "model": "C7",
+    "condition": "snp5",
+    "seed": 101,
+    "successes": 38,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/C7/snp5",
+    "marker_sha256": "d0bfcfc1e53cd05974e435895a2a222c447ccdec9bfd088c16948b9bacad4f29"
+  },
+  {
+    "model": "C7",
+    "condition": "L",
+    "seed": 101,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed101/C7/L",
+    "marker_sha256": "9bcadad5ad1a61fadef04d2c3328815904250b1117d90875e9c2dff9ce393ca5"
+  },
+  {
+    "model": "D0",
+    "condition": "snp1",
+    "seed": 102,
+    "successes": 28,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D0/snp1",
+    "marker_sha256": "88b7ae40eb169c98b217a682eb2d5234c27292ee101e25d32a7a0a32ef651372"
+  },
+  {
+    "model": "D0",
+    "condition": "snp5",
+    "seed": 102,
+    "successes": 28,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D0/snp5",
+    "marker_sha256": "faf9c1151dced07a4d42967244b4e8ee5f7fc9f9ec1e191c91f7665fb57448b1"
+  },
+  {
+    "model": "D0",
+    "condition": "L",
+    "seed": 102,
+    "successes": 24,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D0/L",
+    "marker_sha256": "8b13089c9e90ecb031e4686b0de1799f6c14948e8352b42d8b1e1461127d487d"
+  },
+  {
+    "model": "D7",
+    "condition": "snp1",
+    "seed": 102,
+    "successes": 42,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D7/snp1",
+    "marker_sha256": "a9bce7b9f378a3908a115709ce6a0a9e1f8948063ef3fd21699edd5fee404899"
+  },
+  {
+    "model": "D7",
+    "condition": "snp5",
+    "seed": 102,
+    "successes": 40,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D7/snp5",
+    "marker_sha256": "3848f4ab795907e78c9eb49d53546bd64359826ab9a9e15f1a8375d489bcdafa"
+  },
+  {
+    "model": "D7",
+    "condition": "L",
+    "seed": 102,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/D7/L",
+    "marker_sha256": "ec8b80e39a4d7d0e7f6e63a11ad189d6c2dd4210b30efe7694dd5cbe953414ef"
+  },
+  {
+    "model": "S7",
+    "condition": "snp1",
+    "seed": 102,
+    "successes": 40,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/S7/snp1",
+    "marker_sha256": "031b52b9e800f82eb31276d03833f28ba77bab75720eb6a565872d12662f7ed1"
+  },
+  {
+    "model": "S7",
+    "condition": "snp5",
+    "seed": 102,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/S7/snp5",
+    "marker_sha256": "84a1313f57a1644e4f3b1daf89f0756de0a55635798afca9b88e39931314423e"
+  },
+  {
+    "model": "S7",
+    "condition": "L",
+    "seed": 102,
+    "successes": 38,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/S7/L",
+    "marker_sha256": "90e8a34ae010fe8f50d0482fc4703fe29f2e3798bbdfde96dc9365e068922ea4"
+  },
+  {
+    "model": "C7",
+    "condition": "snp1",
+    "seed": 102,
+    "successes": 45,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/C7/snp1",
+    "marker_sha256": "a7821a7f59224abc27e8cf7130ae2485fbf046c87f596fd6b9d9f3860851b9ab"
+  },
+  {
+    "model": "C7",
+    "condition": "snp5",
+    "seed": 102,
+    "successes": 45,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/C7/snp5",
+    "marker_sha256": "a104ed6d82caeafe16a1ac2b0e94037210fc0a1d0897d933e9246d1793a83481"
+  },
+  {
+    "model": "C7",
+    "condition": "L",
+    "seed": 102,
+    "successes": 34,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed102/C7/L",
+    "marker_sha256": "3357d559a81b36c6ba0632218bdbfcbabc6f9c55bc7a89e3541d7f128237f119"
+  },
+  {
+    "model": "D0",
+    "condition": "snp1",
+    "seed": 103,
+    "successes": 29,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D0/snp1",
+    "marker_sha256": "42d3a3ebc63dad98f3f23f65b0bceef1912bd29325c66179e89866ac740ddf4c"
+  },
+  {
+    "model": "D0",
+    "condition": "snp5",
+    "seed": 103,
+    "successes": 28,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D0/snp5",
+    "marker_sha256": "dca1776e6385debd9525f31520fb66e48067d0c2fade888d3914212ad32b11ed"
+  },
+  {
+    "model": "D0",
+    "condition": "L",
+    "seed": 103,
+    "successes": 25,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D0/L",
+    "marker_sha256": "f3b6415598b77d84a9d5d0ae0b27bdeaba52dad56c1fb19f93b5ba5781ac46d9"
+  },
+  {
+    "model": "D7",
+    "condition": "snp1",
+    "seed": 103,
+    "successes": 39,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D7/snp1",
+    "marker_sha256": "ec83b6fc83799dcf14dce74a6c58cbeaebdd7ceab7322adcddb48fd6551a6b9d"
+  },
+  {
+    "model": "D7",
+    "condition": "snp5",
+    "seed": 103,
+    "successes": 36,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D7/snp5",
+    "marker_sha256": "dc27bca84aba6ead3db35c623f44d2c14a42e1ac76ef9da9d7f73fcd8db716c4"
+  },
+  {
+    "model": "D7",
+    "condition": "L",
+    "seed": 103,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/D7/L",
+    "marker_sha256": "ff44248dc3bcb76d60d3355aa8a106aa2be6e05c68ead443223aa621b93dde8c"
+  },
+  {
+    "model": "S7",
+    "condition": "snp1",
+    "seed": 103,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/S7/snp1",
+    "marker_sha256": "96b5f7d904cc35f9f5d1077d0299c1101e96c347a7f5a0f48008541e35923fce"
+  },
+  {
+    "model": "S7",
+    "condition": "snp5",
+    "seed": 103,
+    "successes": 31,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/S7/snp5",
+    "marker_sha256": "8a248db8103baaf568d5df01ae3ac13d68eb884a1c8b3e173e821e87a39c14b5"
+  },
+  {
+    "model": "S7",
+    "condition": "L",
+    "seed": 103,
+    "successes": 32,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/S7/L",
+    "marker_sha256": "df157a8245e71e84b99c9f5754de93941286bb37cc97cbcdade9d7dc4fbaad67"
+  },
+  {
+    "model": "C7",
+    "condition": "snp1",
+    "seed": 103,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/C7/snp1",
+    "marker_sha256": "ae740f669d0dcc0cc7b4546df852b3645b5e8b7d4475d5e1efdf3bcf8ed8e31b"
+  },
+  {
+    "model": "C7",
+    "condition": "snp5",
+    "seed": 103,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/C7/snp5",
+    "marker_sha256": "578a79264ef033e2d6a3eebb9c44233a6ff76dd256ab97f05524977ab869f1fd"
+  },
+  {
+    "model": "C7",
+    "condition": "L",
+    "seed": 103,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed103/C7/L",
+    "marker_sha256": "995fd2a5fc60eb587d1ff3faf6b426e3fdfc8d69bcb71e4989174d653afb7677"
+  },
+  {
+    "model": "D0",
+    "condition": "snp1",
+    "seed": 104,
+    "successes": 26,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D0/snp1",
+    "marker_sha256": "e1061a698c661b38e11b2ece9d1312f7f670a7eb3b50c9145c687a142e9cd398"
+  },
+  {
+    "model": "D0",
+    "condition": "snp5",
+    "seed": 104,
+    "successes": 23,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D0/snp5",
+    "marker_sha256": "7c95d8434568378cf026be22461d1e68d9bb98ad34a4adf4ccd2e12c5e0db84c"
+  },
+  {
+    "model": "D0",
+    "condition": "L",
+    "seed": 104,
+    "successes": 18,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D0/L",
+    "marker_sha256": "3a18600fef950ffffac009e23def22079b1611b7567b72afb49410f9b45c3359"
+  },
+  {
+    "model": "D7",
+    "condition": "snp1",
+    "seed": 104,
+    "successes": 40,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D7/snp1",
+    "marker_sha256": "c931f304b2d419038d231dd54a103832bf110f43fce9faffcc03780500d36132"
+  },
+  {
+    "model": "D7",
+    "condition": "snp5",
+    "seed": 104,
+    "successes": 37,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D7/snp5",
+    "marker_sha256": "e6a63d2e496696d88764340ac0ef530baa57b1067aa603d841370dc82c2b3e6f"
+  },
+  {
+    "model": "D7",
+    "condition": "L",
+    "seed": 104,
+    "successes": 35,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/D7/L",
+    "marker_sha256": "cc0758c63966cb282847269fb04b3cd670e96e9a7f23fb2ff927692e7a9148b6"
+  },
+  {
+    "model": "S7",
+    "condition": "snp1",
+    "seed": 104,
+    "successes": 36,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/S7/snp1",
+    "marker_sha256": "1399034347b73273372328dfcc5c49e91ffc9d1c5e73c505f12c9f21cd59446e"
+  },
+  {
+    "model": "S7",
+    "condition": "snp5",
+    "seed": 104,
+    "successes": 34,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/S7/snp5",
+    "marker_sha256": "b52ec38937156b4524b689a3f9158cc876818cd23add7a85d73dee80ca64bbbc"
+  },
+  {
+    "model": "S7",
+    "condition": "L",
+    "seed": 104,
+    "successes": 43,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/S7/L",
+    "marker_sha256": "814fa5c6fd2767c05a704ad8549f071348eec5c6cb41a1e1d82df353fdd1c043"
+  },
+  {
+    "model": "C7",
+    "condition": "snp1",
+    "seed": 104,
+    "successes": 41,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/C7/snp1",
+    "marker_sha256": "77ac27325574d5f93b5b25abe36ff3d5e90f75bd300be9384b3a87de0be0beed"
+  },
+  {
+    "model": "C7",
+    "condition": "snp5",
+    "seed": 104,
+    "successes": 39,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/C7/snp5",
+    "marker_sha256": "6816617d97e1444007822080b11cf852c8bde3d63d84f4ea67fbecdcb273e7da"
+  },
+  {
+    "model": "C7",
+    "condition": "L",
+    "seed": 104,
+    "successes": 34,
+    "tasks": 50,
+    "source": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_ood_deployment_seeds_20261205/evaluations/seed104/C7/L",
+    "marker_sha256": "f4c9277c83301b88656bfef23751350d6e1ad08395d6fa4cdad2d3e7e5c965a0"
+  }
+]

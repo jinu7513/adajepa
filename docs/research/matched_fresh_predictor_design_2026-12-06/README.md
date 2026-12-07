@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 **December6 configuration repair:** [Entry-point fix, validation and queue recovery](../deployment_config_repair_2026-12-06/README.md). Original failed pilot retained; retry awaits an exclusive GPU. Scientific settings unchanged.
 
 **December6 metric-priority clarification:** [Q/R learning curves and proposed proprioception input controls](METRICS_AND_INPUT_CONTROLS.md). The approved full-input study is unchanged. Visual-only/proprio-only inputs require matched retraining; residual skips and the394D versus384D training target must be controlled. Additional input-ablation training is not registered.

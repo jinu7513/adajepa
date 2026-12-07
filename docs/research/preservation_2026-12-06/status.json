@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-06T20:21:06.585577-05:00",
+  "state": "partial_upload_in_progress",
+  "verified_assets": 13,
+  "verified_bytes": 19314032640,
+  "all_checkpoints_remote_verified": false,
+  "release": "https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06",
+  "watcher": {
+    "state": "running",
+    "pid": 1865813,
+    "deadline_utc": "2026-12-11T01:10:58Z",
+    "interval_seconds": 7200
+  },
+  "raw_data_excluded": true,
+  "roundtrip_test": "passed"
+}

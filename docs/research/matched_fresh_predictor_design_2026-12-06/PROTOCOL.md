@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 **December6 metric-priority clarification:** [Q/R learning curves and proposed proprioception input controls](METRICS_AND_INPUT_CONTROLS.md). The approved full-input study is unchanged. Visual-only/proprio-only inputs require matched retraining; residual skips and the394D versus384D training target must be controlled. Additional input-ablation training is not registered.
 
 **December 6 authorization update:** The user approved the data-efficiency-inclusive scope:36 fits at nested1024/4096/8192 windows and24 full-data adaptation-OFF deployments, capped at16 exclusive GPU-hours and40GiB. The bounded serial study is now registered behind existing queue work. See [execution details](EXECUTION.md) and [registration snapshot](registration.json). No new GPU result exists yet. Earlier budget-pending statements describe the preparation snapshot.

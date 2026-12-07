@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # Transition-conditioned FiLM for deterministic AdaJEPA: implementation specification
 
 Status: first-pass implementation and CIRCE Slurm DAG added. The code still

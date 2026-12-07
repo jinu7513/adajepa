@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # PushT independent joint-training seed repetitions
 
 Explicitly authorized December5,2026. The user confirmed **three total training seeds per model: reuse seed0, add seed1 and seed2**. Models D0,D7,S7,C7;8 new fits,5epochs each,40 new training epochs. Existing seed0 checkpoints/results are preserved.

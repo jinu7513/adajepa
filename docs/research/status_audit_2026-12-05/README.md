@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Documentation reconciliation audit
 
 Captured 2026-12-05T14:20:56.136058-05:00. Read all 116 first-party README/AGENTS/docs Markdown files into the status inventory. The inventory records pre-edit hashes and every matched status claim; it is an audit trail, not a claim that all historical measurements were recomputed.

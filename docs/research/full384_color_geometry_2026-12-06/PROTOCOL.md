@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Preregistered cache-only definitions: wider versus reordered color geometry
 
 Written December6 before new metric calculation. Original joint D7/S7/C7 seed0 epoch5. Required source is the exact four_color_pca_2026-12-04 manifest:256 TRAIN physical windows per default/blue/green and128 matched validation windows from21 trajectories per default/blue/green/red. No inference, simulation, training, GPU/queue change or deployment. D7 was trained on default only; blue/green are diagnostic appearances for D7, although allowed to fit this explicitly defined diagnostic PCA/map.

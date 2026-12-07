@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Reproduction and validation
 
 Run extract.py with the existing AdaJEPA environment, then analyze.py and report.py with the analysis environment. Absolute input/output paths and checkpoint hashes are recorded in manifest.json and the scripts. Use CUDA_VISIBLE_DEVICES empty and OMP_NUM_THREADS, MKL_NUM_THREADS, OPENBLAS_NUM_THREADS set to 2. Simulation requires SDL_VIDEODRIVER=dummy. Scripts depend on private original datasets/checkpoints and earlier analysis helpers; the public report alone is not a self-contained dataset.

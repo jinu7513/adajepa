@@ -1,0 +1,10 @@
+{
+  "state": "passed",
+  "downloaded_asset": "20261207T011058Z-part0001-523d98247801.tar",
+  "asset_sha256": "523d982478015497a22c02975c80c4ba9ed4b582fd18f46fb1e6813423a6c609",
+  "checkpoint_sha256": "1116f007d6255e3e63dd12d972753e3868a376ec38948b24e52013ca38b46f0b",
+  "checkpoint_epoch": 1,
+  "optimizer_steps": null,
+  "cpu_deserialization": true,
+  "gpu_work": false
+}

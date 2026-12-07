@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 02. Closed-loop performance: current repetitions and original controls
 
 ## Five evaluation seeds: the latest completed comparison

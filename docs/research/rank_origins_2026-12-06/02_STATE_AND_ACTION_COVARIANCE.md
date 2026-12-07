@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 02. State covariance is not action covariance
 
 For history s and candidate i, let y_si be the actual H3 visual endpoint. Center **within each history**: b_si=y_si−mean_i y_si. Then define Sigma_a=mean_s mean_i b_si b_si^T. Predicted endpoints are centered independently with the identical candidate identities. This is equivalent to centering any reference-action-relative response within the candidate set; the reference cancels.

@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 > **Status reconciled December 5, 2026:** [Current results and execution status](../CURRENT_STATUS.md). S7 joint/OOD/OFF evaluations, all 12 frozen fits and all 40 five-seed deployment cells are complete. Medium D0/D7/S7/S0 training is complete; C0/C7 remain running. Any earlier pending/running statements below describe their original snapshot, not current execution. S6 and fresh-predictor deployment remain unexecuted.
 
 **Later update:** [Consolidated results and scheduling audit](../research_status_2026-12-02/README.md). First four-cell predictor-seed0 comparison is complete; Medium D0/D7 are training. S7 OFF is promoted via `priority_s7_cem_off` under an exclusive queue reservation after the measured sharing trial. Snapshots below retain their original time.

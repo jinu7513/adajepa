@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Approved execution: matched frozen encoders, fresh predictors and data efficiency
 
 December6: the user approved the data-efficiency-inclusive option. This supersedes the preparation-stage approval boundary **only for this bounded study**. [Protocol](PROTOCOL.md), [registration snapshot](registration.json), [runner](../../../scripts/matched_fresh_predictor.py), [tests](../../../tests/test_matched_fresh_predictor.py).

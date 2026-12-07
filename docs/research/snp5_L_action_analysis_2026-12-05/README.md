@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # SNP5 and real L: action prediction and physical decisions
 
 Completed December 5, 2026. Original joint D7/S7/C7, seed 0, epoch 5; 15 starts × 32 candidates per condition, H1. CPU-only extraction and diagnostics; no training or deployment.

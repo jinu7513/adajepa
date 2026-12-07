@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Source catalog and measurement provenance
 
 Chapters reproduce or synthesize existing evidence with explicit cohort boundaries; this report does not claim independent replication. Same numeric values can recur as a narrative summary without being new experiments.

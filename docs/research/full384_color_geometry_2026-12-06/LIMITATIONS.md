@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Limits, uncertainty and unexecuted work
 
 - **Cohort:**128 validation windows from21 physical trajectories, jointly trained seed0/epoch5 only. The256 TRAIN windows are a separate dataset split. All paired colors share the same cached window/action/block-state/next-block-state labels. Sampling windows is not equivalent to independently sampling all possible physical states.

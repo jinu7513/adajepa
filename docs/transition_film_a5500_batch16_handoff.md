@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # Handoff: transition-FiLM PushT training on an RTX A5500 (batch 16)
 
 This document is for the Codex agent working in a **different SSH session**.

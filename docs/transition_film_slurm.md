@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](research/CURRENT_STATUS.md) and its rebuilt report.
+
 # CIRCE Slurm workflow for the transition-FiLM PushT comparison
 
 This branch implements the first-pass A/B/C matrix in

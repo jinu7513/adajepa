@@ -1,0 +1,22 @@
+{
+  "/home/jinwoo/adajepa-experiments/downloads/pushobj_eval.zip": {
+    "bytes": 4147919,
+    "sha256": "92c81379bae925726cc8300bcd1da8db62777e39e6b006fc736622d59877f756",
+    "included_in_release": false
+  },
+  "/home/jinwoo/adajepa-experiments/downloads/pusht_noise.zip": {
+    "bytes": 2785304515,
+    "sha256": "442f5dee246edf670964ed7bdecd248683cd6d00580fa0e4d458abb53f92da08",
+    "included_in_release": false
+  },
+  "/home/jinwoo/adajepa-experiments/downloads/pusht_visual_shift.zip": {
+    "bytes": 310210277,
+    "sha256": "d43cedce1729f0c36a5681dab2a06354db68d754e27d3cdc97bb7d45fca9f899",
+    "included_in_release": false
+  },
+  "/home/jinwoo/adajepa-experiments/data_downloads/point_maze_medium/point_maze_medium_states.zip": {
+    "bytes": 13337163,
+    "sha256": "ba9e7495f319a2d95f20a6081a9407aa0aedade3815bb2a70a07741a39896b9b",
+    "included_in_release": false
+  }
+}

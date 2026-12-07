@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Native goal-cost anchor/response diagnostic protocol
 
 Existing joint seed0/epoch5 D7/S7/C7; H1/H3; default/red;15 matched starts and32 candidate branches. Reuse only hashed live-shape-color-v2 banks and audited endpoint caches. No inference, training, GPU admission, queue changes or deployment. D0 remains the deployment baseline but lacks this audited candidate cache.

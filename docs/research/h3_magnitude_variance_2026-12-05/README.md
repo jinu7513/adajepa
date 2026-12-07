@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # H3: direction is not the whole prediction
 
 [Detailed results, formulas, counterexamples and figures](RESULTS.md). Nine original joint models, default/red, fifteen starts and32 candidates per start. CPU-only reuse of audited H3 caches; no model inference or deployment.

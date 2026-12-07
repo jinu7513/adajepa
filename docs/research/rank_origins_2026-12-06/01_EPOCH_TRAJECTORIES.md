@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # 01. Epoch trajectories: first test the premise
 
 The new evidence contradicts a universal story that residual prediction progressively reduces state rank as loss falls. Medium C7 starts below C0 at epoch1, crosses above it at epoch3, and continues increasing its effective rank while same-color prediction error decreases. Medium D7 also increases over its available epochs; S7 increases from epoch3 onward.

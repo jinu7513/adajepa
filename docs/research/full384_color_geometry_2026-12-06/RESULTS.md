@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Full384D audit: wider distribution or reordered geometry?
 
 **Finding:** Reject the simple full-space uniform-widening interpretation for S7. Its Red radius grows only2.17% in384D, while pair-distance Spearman remains0.896. Translation+scale explains38.34% on held-out trajectories; oracle orthogonal+scale explains88.72%. Relative layout is substantially preserved despite a meaningful coordinate reorientation and residual deformation. TRAIN-only ridge canonicalization transfers partially to Red (residual variance ratio0.1321 versus identity0.9744), but is not an invertible transform or a deployed improvement.

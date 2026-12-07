@@ -1,3 +1,5 @@
+> **Execution status superseded by the December6 audit.** This document retains its dated protocol/results. For current completion, queue and backup state, use [CURRENT_STATUS](../CURRENT_STATUS.md) and its rebuilt report.
+
 # Effective-rank origins: trajectories, action covariance and physical readouts
 
 Completed December6 using existing cached features only. No training, model inference, simulator branch or queue modification.
