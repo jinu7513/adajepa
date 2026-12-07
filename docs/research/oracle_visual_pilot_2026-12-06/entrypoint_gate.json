@@ -1,0 +1,11 @@
+{
+  "state": "passed",
+  "configurations": 4,
+  "exact_saved_config_equality": true,
+  "cuda_disabled": true,
+  "tests_passed": 5,
+  "cpu_smoke_default": "actual checkpoint/native horizon32 candidates passed",
+  "cpu_smoke_red": "actual checkpoint, first oracle CEM replan plus second-replan candidate diagnostic passed; current feedback matched",
+  "runtime_prefix_smoke_seconds": 37.53,
+  "scientific_deployment_results": false
+}

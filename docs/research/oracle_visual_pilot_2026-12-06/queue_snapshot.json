@@ -1,0 +1,26 @@
+{
+  "state": "queued_not_started",
+  "job": "s7_visual_oracle_pilot_20261206",
+  "workers": [
+    {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed2_D0",
+      "updated": 1796602458.033823
+    },
+    {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed1_S7",
+      "updated": 1796602453.3243175
+    },
+    {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed1_C7",
+      "updated": 1796602453.6762855
+    }
+  ],
+  "unique_registration": true,
+  "public_private_runner_identical": true
+}

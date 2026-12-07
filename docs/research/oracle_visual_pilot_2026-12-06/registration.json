@@ -1,0 +1,27 @@
+{
+  "state": "queued",
+  "jobs": [
+    {
+      "id": "s7_visual_oracle_pilot_20261206",
+      "family": "fresh",
+      "priority": 11000,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/oracle_visual_pilot_20261206/runner.py",
+        "run"
+      ],
+      "cwd": "/home/jinwoo/adajepa-two-track",
+      "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/oracle_visual_pilot_20261206/complete.json",
+      "completion_kind": "json_complete",
+      "env": {
+        "ADAJEPA_QUEUE_OWNS_GPU": "1",
+        "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full",
+        "SDL_VIDEODRIVER": "dummy"
+      },
+      "depends": [],
+      "authorization": "User requested implementation and queue registration after review, December6. Bounded staged pilot only."
+    }
+  ],
+  "existing_jobs_changed": false
+}
