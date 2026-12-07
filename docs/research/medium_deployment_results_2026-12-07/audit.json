@@ -1,0 +1,311 @@
+{
+  "rows": [
+    {
+      "model": "D0",
+      "condition": "default",
+      "successes": 8,
+      "tasks": 50,
+      "success_rate": 0.16,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/D0/default",
+      "elapsed_seconds": 1418.553556919098,
+      "checkpoint_sha256": "17bfc97627fb27d4fb6e65839c6bffcd73bfeb0597cd7d3d4dae7380ed0deb90"
+    },
+    {
+      "model": "D0",
+      "condition": "redBlock",
+      "successes": 1,
+      "tasks": 50,
+      "success_rate": 0.02,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/D0/redBlock",
+      "elapsed_seconds": 1591.0174090862274,
+      "checkpoint_sha256": "17bfc97627fb27d4fb6e65839c6bffcd73bfeb0597cd7d3d4dae7380ed0deb90"
+    },
+    {
+      "model": "D7",
+      "condition": "default",
+      "successes": 24,
+      "tasks": 50,
+      "success_rate": 0.48,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/D7/default",
+      "elapsed_seconds": 1035.3398625850677,
+      "checkpoint_sha256": "14394ec8c07d3e24b9ca6a3145aa059720a5a895d85c5f936d4f8e144d6dc09b"
+    },
+    {
+      "model": "D7",
+      "condition": "redBlock",
+      "successes": 3,
+      "tasks": 50,
+      "success_rate": 0.06,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/D7/redBlock",
+      "elapsed_seconds": 1536.0008585453033,
+      "checkpoint_sha256": "14394ec8c07d3e24b9ca6a3145aa059720a5a895d85c5f936d4f8e144d6dc09b"
+    },
+    {
+      "model": "S7",
+      "condition": "default",
+      "successes": 30,
+      "tasks": 50,
+      "success_rate": 0.6,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/S7/default",
+      "elapsed_seconds": 955.8836843967438,
+      "checkpoint_sha256": "5105848585e343247920b1b9f946738bdc46e3c1944dfd7df369442fb6391554"
+    },
+    {
+      "model": "S7",
+      "condition": "redBlock",
+      "successes": 0,
+      "tasks": 50,
+      "success_rate": 0.0,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/S7/redBlock",
+      "elapsed_seconds": 1565.419097185135,
+      "checkpoint_sha256": "5105848585e343247920b1b9f946738bdc46e3c1944dfd7df369442fb6391554"
+    },
+    {
+      "model": "C7",
+      "condition": "default",
+      "successes": 17,
+      "tasks": 50,
+      "success_rate": 0.34,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/C7/default",
+      "elapsed_seconds": 1309.5944306850433,
+      "checkpoint_sha256": "8d7bd5eb52b5723c60e046c66bf67eb2e451ae14f832cc29f79c3812f0fc3a1a"
+    },
+    {
+      "model": "C7",
+      "condition": "redBlock",
+      "successes": 2,
+      "tasks": 50,
+      "success_rate": 0.04,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/C7/redBlock",
+      "elapsed_seconds": 1601.1308023929596,
+      "checkpoint_sha256": "8d7bd5eb52b5723c60e046c66bf67eb2e451ae14f832cc29f79c3812f0fc3a1a"
+    },
+    {
+      "model": "S0",
+      "condition": "default",
+      "successes": 6,
+      "tasks": 50,
+      "success_rate": 0.12,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/S0/default",
+      "elapsed_seconds": 1460.3793227672577,
+      "checkpoint_sha256": "226f9aa7128d075ffeb1c8bfa4bd7b7bcca7c17b9ca3d1530431fd7ef62d90c0"
+    },
+    {
+      "model": "S0",
+      "condition": "redBlock",
+      "successes": 4,
+      "tasks": 50,
+      "success_rate": 0.08,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/S0/redBlock",
+      "elapsed_seconds": 1493.8470633029938,
+      "checkpoint_sha256": "226f9aa7128d075ffeb1c8bfa4bd7b7bcca7c17b9ca3d1530431fd7ef62d90c0"
+    },
+    {
+      "model": "C0",
+      "condition": "default",
+      "successes": 8,
+      "tasks": 50,
+      "success_rate": 0.16,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/C0/default",
+      "elapsed_seconds": 1445.6469707489014,
+      "checkpoint_sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
+    },
+    {
+      "model": "C0",
+      "condition": "redBlock",
+      "successes": 1,
+      "tasks": 50,
+      "success_rate": 0.02,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_deployment_20261206/C0/redBlock",
+      "elapsed_seconds": 1632.5153284072876,
+      "checkpoint_sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
+    },
+    {
+      "model": "D0",
+      "condition": "snp1",
+      "successes": 7,
+      "tasks": 50,
+      "success_rate": 0.14,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D0/snp1",
+      "elapsed_seconds": 1405.958971977234,
+      "checkpoint_sha256": "17bfc97627fb27d4fb6e65839c6bffcd73bfeb0597cd7d3d4dae7380ed0deb90"
+    },
+    {
+      "model": "D0",
+      "condition": "snp5",
+      "successes": 7,
+      "tasks": 50,
+      "success_rate": 0.14,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D0/snp5",
+      "elapsed_seconds": 1417.9694561958313,
+      "checkpoint_sha256": "17bfc97627fb27d4fb6e65839c6bffcd73bfeb0597cd7d3d4dae7380ed0deb90"
+    },
+    {
+      "model": "D0",
+      "condition": "medium_eval",
+      "successes": 7,
+      "tasks": 50,
+      "success_rate": 0.14,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D0/medium_eval",
+      "elapsed_seconds": 1457.432463169098,
+      "checkpoint_sha256": "17bfc97627fb27d4fb6e65839c6bffcd73bfeb0597cd7d3d4dae7380ed0deb90"
+    },
+    {
+      "model": "D7",
+      "condition": "snp1",
+      "successes": 20,
+      "tasks": 50,
+      "success_rate": 0.4,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D7/snp1",
+      "elapsed_seconds": 1123.9041476249695,
+      "checkpoint_sha256": "14394ec8c07d3e24b9ca6a3145aa059720a5a895d85c5f936d4f8e144d6dc09b"
+    },
+    {
+      "model": "D7",
+      "condition": "snp5",
+      "successes": 15,
+      "tasks": 50,
+      "success_rate": 0.3,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D7/snp5",
+      "elapsed_seconds": 1279.4924972057343,
+      "checkpoint_sha256": "14394ec8c07d3e24b9ca6a3145aa059720a5a895d85c5f936d4f8e144d6dc09b"
+    },
+    {
+      "model": "D7",
+      "condition": "medium_eval",
+      "successes": 8,
+      "tasks": 50,
+      "success_rate": 0.16,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/D7/medium_eval",
+      "elapsed_seconds": 1449.7613439559937,
+      "checkpoint_sha256": "14394ec8c07d3e24b9ca6a3145aa059720a5a895d85c5f936d4f8e144d6dc09b"
+    },
+    {
+      "model": "S7",
+      "condition": "snp1",
+      "successes": 30,
+      "tasks": 50,
+      "success_rate": 0.6,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S7/snp1",
+      "elapsed_seconds": 936.909093618393,
+      "checkpoint_sha256": "5105848585e343247920b1b9f946738bdc46e3c1944dfd7df369442fb6391554"
+    },
+    {
+      "model": "S7",
+      "condition": "snp5",
+      "successes": 28,
+      "tasks": 50,
+      "success_rate": 0.56,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S7/snp5",
+      "elapsed_seconds": 964.255913734436,
+      "checkpoint_sha256": "5105848585e343247920b1b9f946738bdc46e3c1944dfd7df369442fb6391554"
+    },
+    {
+      "model": "S7",
+      "condition": "medium_eval",
+      "successes": 12,
+      "tasks": 50,
+      "success_rate": 0.24,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S7/medium_eval",
+      "elapsed_seconds": 1382.3385338783264,
+      "checkpoint_sha256": "5105848585e343247920b1b9f946738bdc46e3c1944dfd7df369442fb6391554"
+    },
+    {
+      "model": "C7",
+      "condition": "snp1",
+      "successes": 16,
+      "tasks": 50,
+      "success_rate": 0.32,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C7/snp1",
+      "elapsed_seconds": 1305.9579527378082,
+      "checkpoint_sha256": "8d7bd5eb52b5723c60e046c66bf67eb2e451ae14f832cc29f79c3812f0fc3a1a"
+    },
+    {
+      "model": "C7",
+      "condition": "snp5",
+      "successes": 16,
+      "tasks": 50,
+      "success_rate": 0.32,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C7/snp5",
+      "elapsed_seconds": 1285.8399496078491,
+      "checkpoint_sha256": "8d7bd5eb52b5723c60e046c66bf67eb2e451ae14f832cc29f79c3812f0fc3a1a"
+    },
+    {
+      "model": "C7",
+      "condition": "medium_eval",
+      "successes": 6,
+      "tasks": 50,
+      "success_rate": 0.12,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C7/medium_eval",
+      "elapsed_seconds": 1545.1450409889221,
+      "checkpoint_sha256": "8d7bd5eb52b5723c60e046c66bf67eb2e451ae14f832cc29f79c3812f0fc3a1a"
+    },
+    {
+      "model": "S0",
+      "condition": "snp1",
+      "successes": 5,
+      "tasks": 50,
+      "success_rate": 0.1,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S0/snp1",
+      "elapsed_seconds": 1513.437560558319,
+      "checkpoint_sha256": "226f9aa7128d075ffeb1c8bfa4bd7b7bcca7c17b9ca3d1530431fd7ef62d90c0"
+    },
+    {
+      "model": "S0",
+      "condition": "snp5",
+      "successes": 6,
+      "tasks": 50,
+      "success_rate": 0.12,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S0/snp5",
+      "elapsed_seconds": 1554.6007993221283,
+      "checkpoint_sha256": "226f9aa7128d075ffeb1c8bfa4bd7b7bcca7c17b9ca3d1530431fd7ef62d90c0"
+    },
+    {
+      "model": "S0",
+      "condition": "medium_eval",
+      "successes": 5,
+      "tasks": 50,
+      "success_rate": 0.1,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/S0/medium_eval",
+      "elapsed_seconds": 1548.0411047935486,
+      "checkpoint_sha256": "226f9aa7128d075ffeb1c8bfa4bd7b7bcca7c17b9ca3d1530431fd7ef62d90c0"
+    },
+    {
+      "model": "C0",
+      "condition": "snp1",
+      "successes": 9,
+      "tasks": 50,
+      "success_rate": 0.18,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C0/snp1",
+      "elapsed_seconds": 1510.0036888122559,
+      "checkpoint_sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
+    },
+    {
+      "model": "C0",
+      "condition": "snp5",
+      "successes": 9,
+      "tasks": 50,
+      "success_rate": 0.18,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C0/snp5",
+      "elapsed_seconds": 1495.6901273727417,
+      "checkpoint_sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
+    },
+    {
+      "model": "C0",
+      "condition": "medium_eval",
+      "successes": 6,
+      "tasks": 50,
+      "success_rate": 0.12,
+      "source": "/home/jinwoo/adajepa-point-maze/eval_outputs/paper_b_ood_deployment_20261206/C0/medium_eval",
+      "elapsed_seconds": 1605.9644658565521,
+      "checkpoint_sha256": "063e18db40fc235b6378b7ed33034f6cfc8ffdb6dd0636c00660b853fc5fb8c8"
+    }
+  ],
+  "validation": "Completion marker, current checkpoint digest, contiguous terminal replans, final summary, replay success array and finite states, target verification marker",
+  "audited_at": "2026-12-07T12:31:07.324744-05:00",
+  "training_seed": 0,
+  "evaluation_seed": 100,
+  "epoch": 20,
+  "adaptation": "ON: predictor and encoder last layer",
+  "objective": "native visual-only, alpha0; proprio retained as predictor input"
+}

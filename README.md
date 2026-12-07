@@ -8,6 +8,8 @@ Research extension of [AdaJEPA](https://github.com/agentic-learning-ai-lab/adaje
 
 **New queued analysis:** [Five-step fresh-predictor evaluation](docs/research/fresh_open_loop_5step_design_2026-12-06/EXECUTION.md), S7/C7 × Direct/Residual ×3 predictor initializations × Default/Red. CPU gates passed; separate bounded job waits for the existing fresh study. No rollout-performance results yet.
 
+**December7 results:** [PointMaze deployment completed:30 conditions,1,500 outcomes](docs/research/medium_deployment_results_2026-12-07/README.md). S7 achieves60% Default and56% SNP5, but0/50 Red in this adaptation-ON evaluation. Five of eight added PushT joint fits are complete; the final three are running. Fresh-predictor studies remain pending.
+
 ## Research question
 
 When does accurate action-conditioned prediction in latent space translate into reliable goal-conditioned decisions under appearance shifts?
