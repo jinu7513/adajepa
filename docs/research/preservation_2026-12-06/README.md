@@ -14,7 +14,7 @@ Objects are SHA256-deduplicated; aliases and original workspace-relative paths r
 
 ## Current versus future outputs
 
-A separate low-priority CPU/I/O watcher runs for96 hours. It snapshots new/changed artifacts every2 hours; mutable latest checkpoint versions are refreshed every12 hours and at the final pass. A separate uploader publishes closed packs while packaging continues and verifies remote asset size/SHA256. Existing training and experiment queues are never stopped or restarted by preservation.
+A separate low-priority CPU/I/O watcher runs for96 hours. It snapshots new/changed artifacts every5 hours; mutable latest checkpoint versions are refreshed every12 hours and at the final pass. A separate uploader publishes closed packs while packaging continues and verifies remote asset size/SHA256. Existing training and experiment queues are never stopped or restarted by preservation.
 
 The watcher preserves changes using explicit timestamped manifests. It cannot promise to capture a file written after the final pass or after SSH is revoked. The latest fully uploaded manifest is the recoverable boundary. Inspect local `status.json`, `upload_status.json`, `upload_verification.json` and `watcher.json` under `/home/jinwoo/adajepa-preservation-20261206` while access remains available.
 

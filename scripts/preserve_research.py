@@ -193,10 +193,10 @@ if __name__=='__main__':
    elif v.mode=='sync':sync()
    else:
     end=time.time()+v.hours*3600;last_snapshot=time.time() if v.defer_initial_snapshot else 0;last_latest=last_snapshot
-    save(DEST/'watcher.json',dict(state='running',pid=os.getpid(),deadline_utc=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(end)),interval_seconds=7200))
+    save(DEST/'watcher.json',dict(state='running',pid=os.getpid(),deadline_utc=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime(end)),interval_seconds=18000))
     while time.time()<end:
      try:
-      if time.time()-last_snapshot>=7200:
+      if time.time()-last_snapshot>=18000:
        latest=time.time()-last_latest>=12*3600;snapshot(latest);last_snapshot=time.time()
        if latest:last_latest=time.time()
       sync()
