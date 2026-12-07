@@ -1,0 +1,41 @@
+{
+  "audited_at": "2026-12-07T12:35:19.717132-05:00",
+  "run": "/home/jinwoo/adajepa-point-maze/outputs/epochs20/D0",
+  "config_sha256": "2694a51f6c543ea7da4e38671304dd9fea586f6fcf222a691cbe7c5defca9d1b",
+  "training": {
+    "initial_checkpoint": null,
+    "straighten": false,
+    "batch_size": 32,
+    "epochs": 20,
+    "encoder": "SmallResNetGeM(dim=384)",
+    "forward_mode": "direct",
+    "stop_grad": true,
+    "training_episodes": 3600,
+    "validation_episodes": 400,
+    "encoder_eval_mode": true,
+    "normalization": "TRAIN-only custom medium_color loader"
+  },
+  "metrics": [
+    {
+      "epoch": 1,
+      "val_z_visual_loss": 0.01847680508796225,
+      "train_grad_encoder_norm": 0.33408192427454664
+    },
+    {
+      "epoch": 20,
+      "val_z_visual_loss": 0.008105579898108867,
+      "train_grad_encoder_norm": 0.24169040929976165
+    }
+  ],
+  "baseline_status": "Internal factorial control; not a verified reproduction of the paper Medium pretrained model",
+  "paper_url": "https://arxiv.org/html/2606.32026v1",
+  "unresolved": [
+    "Exact released Medium checkpoint training recipe and architecture equivalence",
+    "Original checkpoint with its native normalization in the current evaluator",
+    "D0 OFF versus ON on matched targets",
+    "Whether training recipe, learned representation, adaptation or evaluation causes the success gap"
+  ],
+  "new_training": false,
+  "new_gpu_evaluation": false,
+  "queue_changed": false
+}

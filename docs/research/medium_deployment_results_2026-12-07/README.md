@@ -1,5 +1,7 @@
 # PointMaze Medium: completed deployment results, December7
 
+**Baseline qualification:** [D0 reproduction audit](BASELINE_AUDIT.md). Our D0 is a from-scratch factorial control with straightening disabled, not a verified reproduction of the paper's pretrained Medium model. The16% versus83.3% discrepancy remains unresolved; technical success does not establish protocol equivalence.
+
 All30 cells /1,500 task outcomes are complete and independently rechecked. These are original joint models, training seed0, fixed epoch20, evaluation seed100,50 tasks/cell. They are **not fresh-predictor deployment**. [Machine-readable audit](audit.json).
 
 Native CEM adaptation is ON: one update, predictor and encoder last-layer adaptation, recent5 replay. The native goal objective is visual-only (alpha0); proprioception remains an input to the world model. These results do not isolate frozen representation robustness or adaptation-OFF performance.

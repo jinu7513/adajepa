@@ -1,3 +1,5 @@
+**December7 baseline clarification:** [Medium D0 audit](medium_deployment_results_2026-12-07/BASELINE_AUDIT.md): D0 is an internal from-scratch factorial control, not a verified original AdaJEPA reproduction. Straightening is disabled. The large paper-to-D0 success gap is unresolved; no new training/evaluation was launched.
+
 **December7 live result update:** [PointMaze deployment:30/30 cells,1,500 outcomes](medium_deployment_results_2026-12-07/README.md). S7 Default/SNP1/SNP5/Red:60%/60%/56%/0%. Original joint epoch20, adaptation ON; not fresh predictors. PushT S7/C7 seed1 and D0 seed2 also completed; D7/S7/C7 seed2 now run. Fresh/oracle/five-step studies remain pending. Earlier operational snapshots below are historical.
 
 **New implementation and reservation:** [Matched fresh five-step open-loop evaluation](fresh_open_loop_5step_design_2026-12-06/EXECUTION.md):24 cells,15 starts×32 action sequences, H1–H5; CPU replay/interface gates and six tests passed. Separate4-hour/10GiB job waits for the entire fresh study; no completed scientific evaluation yet.
