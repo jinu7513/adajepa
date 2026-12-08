@@ -1,0 +1,37 @@
+{
+  "authorization": "User requested deployment priority after current epoch finishes, December7",
+  "created": 1796700041.8135338,
+  "candidates": [
+    {
+      "job": "pusht_joint_seed2_D7",
+      "gpu": 0,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7",
+      "target_epoch": 3,
+      "trainer_pid": 3954876,
+      "start_ticks": "477719134",
+      "queue_worker_pid": 90818
+    },
+    {
+      "job": "pusht_joint_seed2_C7",
+      "gpu": 1,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7",
+      "target_epoch": 3,
+      "trainer_pid": 247642,
+      "start_ticks": "477842610",
+      "queue_worker_pid": 4059021
+    },
+    {
+      "job": "pusht_joint_seed2_S7",
+      "gpu": 2,
+      "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7",
+      "target_epoch": 3,
+      "trainer_pid": 4027464,
+      "start_ticks": "477751573",
+      "queue_worker_pid": 4059796
+    }
+  ],
+  "maximum_yields": 1,
+  "priority_job": "legacy_c6_c7_fresh_deployment_20261207",
+  "runner_sha256": "41af987e1b160cd4283368c6b1f8eb5b4324aedc46fa9e279a149e67c203d8ea",
+  "joint_protocol_sha256": "83b33afd34cf658e0f615b0863826751ff2a302d1e4cc5a1174f1fb119ecf80c"
+}

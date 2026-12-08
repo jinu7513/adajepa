@@ -1,0 +1,94 @@
+{
+  "checked_unix": 1796700552.636167,
+  "user_choice": "Existing C6/C7 fresh predictor deployment first",
+  "legacy_job_state": "pending",
+  "boundary_watcher": {
+    "state": "waiting_for_completed_epoch_checkpoint",
+    "updated": 1796700552.5168085,
+    "candidates": [
+      {
+        "job": "pusht_joint_seed2_D7",
+        "gpu": 0,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7",
+        "target_epoch": 3,
+        "trainer_pid": 3954876,
+        "start_ticks": "477719134",
+        "queue_worker_pid": 90818
+      },
+      {
+        "job": "pusht_joint_seed2_C7",
+        "gpu": 1,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7",
+        "target_epoch": 3,
+        "trainer_pid": 247642,
+        "start_ticks": "477842610",
+        "queue_worker_pid": 4059021
+      },
+      {
+        "job": "pusht_joint_seed2_S7",
+        "gpu": 2,
+        "output": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7",
+        "target_epoch": 3,
+        "trainer_pid": 4027464,
+        "start_ticks": "477751573",
+        "queue_worker_pid": 4059796
+      }
+    ]
+  },
+  "workers": [
+    {
+      "state": "running",
+      "gpu": 0,
+      "job": "pusht_joint_seed2_D7",
+      "started": 1796658833.712843,
+      "pid": 90818,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_D7"
+      ],
+      "child_pid": 3954875,
+      "updated": 1796700487.6353152
+    },
+    {
+      "state": "running",
+      "gpu": 1,
+      "job": "pusht_joint_seed2_C7",
+      "started": 1796660068.3771448,
+      "pid": 4059021,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_C7"
+      ],
+      "child_pid": 246960,
+      "updated": 1796700491.1936862
+    },
+    {
+      "state": "running",
+      "gpu": 2,
+      "job": "pusht_joint_seed2_S7",
+      "started": 1796659158.0729861,
+      "pid": 4059796,
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "-u",
+        "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/runner.py",
+        "run",
+        "--cell",
+        "pusht_joint_seed2_S7"
+      ],
+      "child_pid": 4027123,
+      "updated": 1796700481.885574
+    }
+  ],
+  "gpu": "0, 94 %, 10877 MiB\n1, 97 %, 10993 MiB\n2, 90 %, 10877 MiB\n",
+  "deployment_results": null,
+  "standalone_monitor_checkpoint_import": "passed"
+}

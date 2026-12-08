@@ -1,0 +1,47 @@
+{
+  "state": "passed",
+  "records": [
+    {
+      "job": "pusht_joint_seed2_D7",
+      "completed_epoch2_checked": true,
+      "optimizer_steps": 123858,
+      "rng_keys": [
+        "cuda",
+        "numpy",
+        "python",
+        "torch"
+      ],
+      "resume_total_epoch_budget": 5,
+      "config_passed": true
+    },
+    {
+      "job": "pusht_joint_seed2_C7",
+      "completed_epoch2_checked": true,
+      "optimizer_steps": 123858,
+      "rng_keys": [
+        "cuda",
+        "numpy",
+        "python",
+        "torch"
+      ],
+      "resume_total_epoch_budget": 5,
+      "config_passed": true
+    },
+    {
+      "job": "pusht_joint_seed2_S7",
+      "completed_epoch2_checked": true,
+      "optimizer_steps": 123858,
+      "rng_keys": [
+        "cuda",
+        "numpy",
+        "python",
+        "torch"
+      ],
+      "resume_total_epoch_budget": 5,
+      "config_passed": true
+    }
+  ],
+  "tests": "4 synthetic boundary/identity/payload tests passed",
+  "scope": "read-only CPU checkpoint inspection and Hydra resolution, no training or signals",
+  "standalone_monitor_checkpoint_import": "passed"
+}

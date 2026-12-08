@@ -1,0 +1,23 @@
+[
+  {
+    "id": "matched_fresh_s7_c7_data_efficiency_20261206",
+    "family": "fresh",
+    "kind": "bounded_training_and_deployment",
+    "priority": -1000,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/deployment_priority_20261207/matched_deployment_first.py",
+      "run"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "User approved data-efficiency-inclusive scope on December6:36 fits,24 OFF cells,16 exclusive GPU-hours,40GiB. No new encoder training. December7: execution order prioritizes paired full-data deployment; original budgets unchanged."
+  }
+]

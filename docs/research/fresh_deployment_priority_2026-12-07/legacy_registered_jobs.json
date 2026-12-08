@@ -1,0 +1,22 @@
+[
+  {
+    "id": "legacy_c6_c7_fresh_deployment_20261207",
+    "family": "deployment_priority",
+    "priority": -2000,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/legacy_fresh_deployment_20261207/runner.py",
+      "run"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/legacy_fresh_deployment_20261207/complete.json",
+    "completion_kind": "json_complete",
+    "depends": [],
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "authorization": "December7: fresh deployment first, at completed epoch boundary;24 legacy C6/C7 OFF cells,16h/40GiB cap"
+  }
+]

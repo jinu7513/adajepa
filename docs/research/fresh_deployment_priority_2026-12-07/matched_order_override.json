@@ -1,0 +1,13 @@
+{
+  "authorization": "December7 user prioritizes deployment",
+  "created": 1796700394.6664712,
+  "runner_sha256": "f8779800aeb745629e67194e630a1c05627231c60191a83f4fdf2cdfcc987c2f",
+  "order": "For each predictor seed:4 full8192 fits ->8 OFF deployments; then24 smaller-data fits; final full validation",
+  "unchanged": {
+    "fits": 36,
+    "deployment_cells": 24,
+    "gpu_seconds": 57600,
+    "storage_bytes": 42949672960
+  },
+  "legacy_priority": "Legacy C6/C7 deployment priority-2000; matched study priority-1000"
+}

@@ -1,0 +1,127 @@
+{
+  "state": "passed",
+  "packages": 12,
+  "resolved_cells": [
+    {
+      "fit": "C6_direct_seed0",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_direct_seed0",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed0",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed0",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed0",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_direct_seed1",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed1",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed1",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed1",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_direct_seed2",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C6_residual_seed2",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_direct_seed2",
+      "color": "redBlock",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "color": "default",
+      "config_passed": true
+    },
+    {
+      "fit": "C7_residual_seed2",
+      "color": "redBlock",
+      "config_passed": true
+    }
+  ],
+  "prior_native_cpu_parity": "12 legacy checkpoints audited December6; preserved source hashes"
+}
