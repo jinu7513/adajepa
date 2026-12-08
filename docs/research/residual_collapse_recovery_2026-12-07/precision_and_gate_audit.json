@@ -1,0 +1,56 @@
+[
+  {
+    "model": "D1",
+    "old_selection": {
+      "visual_mse": 1.8777368993028176e-08,
+      "feature_variance": 2.944172344614658e-14,
+      "effective_rank": 3.847167730331421,
+      "normalized_error": 18777.368993028176,
+      "windows": 256,
+      "sha256": "f9693c4daf0bc038b1d0f225dcc2b79c0d2115c56edcb88c9222348f2c3522f5",
+      "optimizer_steps": 309645,
+      "checkpoint_epoch": 5
+    },
+    "old_selected_epoch": null,
+    "same270window_rank_by_centering_precision": {
+      "float32": 1.1089446335959259,
+      "float64": 154.04716754696986
+    }
+  },
+  {
+    "model": "C1",
+    "old_selection": {
+      "visual_mse": 7.290492476386135e-08,
+      "feature_variance": 3.2313835987432885e-14,
+      "effective_rank": 4.028736114501953,
+      "normalized_error": 72904.92476386135,
+      "windows": 256,
+      "sha256": "8f7ffcd4f80f5196910e1d67f8311f1a8efa25f0115f77e46c1b92cda8aa7dd8",
+      "optimizer_steps": 309645,
+      "checkpoint_epoch": 5
+    },
+    "old_selected_epoch": null,
+    "same270window_rank_by_centering_precision": {
+      "float32": 1.1012818832344131,
+      "float64": 155.47785310881304
+    }
+  },
+  {
+    "model": "C5",
+    "old_selection": {
+      "visual_mse": 0.010711826384067535,
+      "feature_variance": 0.8701682686805725,
+      "effective_rank": 20.60003662109375,
+      "normalized_error": 0.012388244312969553,
+      "windows": 256,
+      "sha256": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1",
+      "optimizer_steps": 309645,
+      "checkpoint_epoch": 5
+    },
+    "old_selected_epoch": 5,
+    "same270window_rank_by_centering_precision": {
+      "float32": 17.297494353169043,
+      "float64": 17.297494314693445
+    }
+  }
+]
