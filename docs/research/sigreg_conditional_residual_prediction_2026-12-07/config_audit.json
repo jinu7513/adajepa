@@ -1,0 +1,619 @@
+{
+  "D4": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "default_only",
+      "factorial_inverse_weight": 0.0,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "direct"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "D5": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "default_only",
+      "factorial_inverse_weight": 0.0,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "residual"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "D6": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "default_only",
+      "factorial_inverse_weight": 0.1,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "direct"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "D7": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "default_only",
+      "factorial_inverse_weight": 0.1,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "residual"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "C4": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "cross_window_random",
+      "factorial_inverse_weight": 0.0,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "direct"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "C5": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "cross_window_random",
+      "factorial_inverse_weight": 0.0,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "residual"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "C6": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 5,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "cross_window_random",
+      "factorial_inverse_weight": 0.1,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "direct"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  },
+  "C7": {
+    "training": {
+      "seed": 0,
+      "gradient_mode": "joint",
+      "epochs": 10,
+      "batch_size": 32,
+      "save_every_x_epoch": 1,
+      "save_every_x_iterations": 2000,
+      "straighten": false,
+      "decoder_start_epoch": 1,
+      "reconstruct_every_x_batch": 1000,
+      "num_reconstruct_samples": 5,
+      "encoder_lr": 1e-05,
+      "decoder_lr": 0.0003,
+      "predictor_lr": 0.0005,
+      "action_encoder_lr": 0.0005,
+      "stop_grad": true,
+      "vcreg": false,
+      "vcreg_apply_to": "enc",
+      "vcreg_std_coeff": 0,
+      "vcreg_cov_coeff": 0,
+      "mixed_precision": "bf16",
+      "research_track": "factorial16",
+      "encoder_eval_mode": true,
+      "inverse_weight": 0.0,
+      "color_pair_mode": "cross_window_random",
+      "factorial_inverse_weight": 0.1,
+      "factorial_inverse_hidden": 128,
+      "factorial_inverse_lr": 0.0005,
+      "factorial_sigreg_weight": 0.01,
+      "factorial_sigreg_projections": 128,
+      "checkpoint_epochs": [
+        3,
+        5,
+        10
+      ],
+      "initial_checkpoint": "/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+      "save_frozen_encoder": true
+    },
+    "model": {
+      "_target_": "models.visual_world_model.VWorldModel",
+      "image_size": 224,
+      "num_hist": 3,
+      "num_pred": 1,
+      "train_encoder": true,
+      "train_predictor": true,
+      "train_decoder": false,
+      "forward_mode": "residual"
+    },
+    "encoder": {
+      "_target_": "models.encoder.resnet.SmallResNetGeM",
+      "dim": 384,
+      "gem_p": 3.0
+    },
+    "predictor": {
+      "_target_": "models.vit.ViTPredictor",
+      "depth": 6,
+      "heads": 16,
+      "mlp_dim": 2048,
+      "dropout": 0.1,
+      "emb_dropout": 0,
+      "pool": "mean"
+    },
+    "action_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    },
+    "proprio_encoder": {
+      "_target_": "models.proprio.ProprioceptiveEmbedding",
+      "num_frames": 1,
+      "tubelet_size": 1,
+      "use_3d_pos": false,
+      "use_layernorm": true
+    }
+  }
+}
