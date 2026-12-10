@@ -1,14 +1,14 @@
 {
   "state": "verified",
-  "assets": 109,
+  "assets": 111,
   "errors": [],
   "release": "https://github.com/jinu7513/adajepa/releases/tag/paper-b-preservation-2026-12-06",
-  "manifest": "manifest-20261210T150539Z-147046261.json",
-  "verified_bytes": 115142035897,
+  "manifest": "manifest-20261210T200542Z-542633118.json",
+  "verified_bytes": 115162244441,
   "all_checkpoints_remote_verified": true,
   "all_manifest_objects_remote_verified": true,
   "coverage": "All files in the named manifest; excludes later writes and any skipped paths.",
   "files": 29046,
   "skipped": [],
-  "captured_at": "20261210T150539Z-147046261"
+  "captured_at": "20261210T200542Z-542633118"
 }
