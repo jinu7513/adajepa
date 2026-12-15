@@ -1,0 +1,10 @@
+{
+  "decoded": 8,
+  "workers": [
+    0,
+    2
+  ],
+  "draws": 20000,
+  "script": "e987eb0940ca7a92ec099d1b06dcc8b4b4f0e00bcad51afd159427666aeb98b4",
+  "passed": true
+}

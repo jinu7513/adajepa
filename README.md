@@ -1,5 +1,7 @@
 # Paper B: predictor-compatible visual world models
 
+[December 15 reviewer follow-up](docs/research/mechanisms_2026-12-15/README.md) · [Matched deployment, interactions and pairing sweep](docs/research/overnight_2026-12-15/README.md)
+
 **December 15, 2026** · [PushT deployment across three training seeds, action-conditioned appearance dynamics and frozen D7 results](docs/research/pusht_2026-12-15/README.md)
 
 Research extension of [AdaJEPA](https://github.com/agentic-learning-ai-lab/adajepa) by jinu7513. Upstream method and infrastructure remain credited to their authors.

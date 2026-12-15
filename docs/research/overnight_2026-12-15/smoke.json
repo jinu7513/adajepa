@@ -1,0 +1,116 @@
+{
+  "results": [
+    {
+      "p": 0,
+      "loss": 0.0020210861694067717,
+      "pairs": [
+        [
+          "default",
+          "default"
+        ],
+        [
+          "default",
+          "default"
+        ],
+        [
+          "blue",
+          "blue"
+        ],
+        [
+          "default",
+          "default"
+        ]
+      ]
+    },
+    {
+      "p": 0.25,
+      "loss": 0.0020210861694067717,
+      "pairs": [
+        [
+          "default",
+          "default"
+        ],
+        [
+          "default",
+          "default"
+        ],
+        [
+          "blue",
+          "blue"
+        ],
+        [
+          "default",
+          "default"
+        ]
+      ]
+    },
+    {
+      "p": 0.5,
+      "loss": 0.0020210861694067717,
+      "pairs": [
+        [
+          "default",
+          "default"
+        ],
+        [
+          "default",
+          "default"
+        ],
+        [
+          "blue",
+          "blue"
+        ],
+        [
+          "default",
+          "default"
+        ]
+      ]
+    },
+    {
+      "p": 0.75,
+      "loss": 0.28600722551345825,
+      "pairs": [
+        [
+          "default",
+          "default"
+        ],
+        [
+          "default",
+          "default"
+        ],
+        [
+          "blue",
+          "blue"
+        ],
+        [
+          "default",
+          "green"
+        ]
+      ]
+    },
+    {
+      "p": 1,
+      "loss": 1.1386706829071045,
+      "pairs": [
+        [
+          "default",
+          "green"
+        ],
+        [
+          "default",
+          "green"
+        ],
+        [
+          "blue",
+          "green"
+        ],
+        [
+          "default",
+          "green"
+        ]
+      ]
+    }
+  ],
+  "source": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+  "passed": true
+}
