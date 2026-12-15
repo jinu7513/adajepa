@@ -1,0 +1,33 @@
+{
+  "candidate_rows": 6480,
+  "temporal_rows": 4536,
+  "verified_original_max_error": 0,
+  "max_Q_difference": 3.5560938442813494e-06,
+  "tiny_by_cohort": {
+    "candidate": {
+      "R": 0,
+      "P": 0,
+      "offset_R": 0,
+      "offset_P": 0
+    },
+    "temporal": {
+      "R": 0,
+      "P": 0,
+      "offset_R": 0,
+      "offset_P": 0
+    }
+  },
+  "degenerate": 0,
+  "native_ties": 0,
+  "all_ties": 0,
+  "checks": [
+    "NSE identity all draws",
+    "nonnegative oracle optimum and direction invariance where defined",
+    "common + response",
+    "cross-color vector and energy identities",
+    "constant actual drift across checkpoints",
+    "matched frozen inputs and schedules",
+    "original H1 metrics",
+    "previous H1/H3 cost, transfer, block and decomposition parity"
+  ]
+}

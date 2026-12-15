@@ -1,0 +1,35 @@
+# Matched action effects and goal selection in PushT
+
+## Population and controls
+
+The primary H1 sample contains 15 fixed validation replay starts with 32 distinct action sequences of five simulator controls each. H3 uses 15 controls. The live-shape-color-v2 bank records one physical outcome for each branch. Its two images differ only in the live block color. Each pair shares full simulator state, history, action index and endpoint. All candidates share past actions and observations at a start. The two colors are never joined from separate rollouts. The preparation verifies bank hashes, identical prefix state, fixed histories, distinct actions and matched auxiliary inputs. Each model uses its own visual representation for inputs, targets and goals.
+
+Joint results use epoch 5 and three independent training seeds per model. Each frozen comparison uses the corresponding seed 0 visual encoder with six fresh predictors, three matched initializations each for Direct and Residual. The fresh fits use common pretrained action and proprioception encoders, 8,192 identical TRAIN windows, one appearance per window sampled from Default, Blue and Green, 10,000 AdamW steps, batch size 32. The joint fits use their own auxiliary encoders and training protocols. Thus the joint to fresh contrast changes more than the predictor parameterization. Red is held out throughout. No CEM or live deployment is run.
+
+## Appearance drift
+
+For visual endpoints y and predictions p subtract the respective visual origins x. Within each start take Red minus Default for the actual and predicted displacements, d and b. Center across all 32 actions to obtain u and v. This centering cancels differences of fixed origins. In starts.csv, actual, pred and response are per-action means of squared norms of u, v and v−u. The common error is the squared norm of mean(b−d). Check that common plus response gives total squared error at each start. Common includes the action distribution's mean effect. An accurate common term alone would be insufficient evidence for action-specific prediction.
+
+In offsets.csv, A, P and E divide these energies by the checkpoint's 864-origin TRAIN Default mean squared distance from its centroid. rawA, rawP, rawE retain the original scale. NSE pools sums across starts within seed. Gain is predicted/actual RMS. Cosine uses stacked centered vectors. Skill is one minus NSE. Share is centered actual energy divided by total drift energy. Relative is centered actual drift energy divided by centered Red endpoint energy. Average all ratios equally across seeds. common_NSE and total_NSE use their respective energy denominators. The H3 offset test includes 32 actions because it uses no goal.
+
+An action-invariant prediction gives centered NSE 1. Uniformly permuting the 32 predicted response IDs independently at each start gives expected NSE 1 + P/A within a seed, since the centered cross term has expectation zero. checks.py additionally uses 10,000 random label permutations shared across seeds, with quantiles of the null in permutation.csv. These quantiles differ from the start bootstrap intervals. The bank deliberately includes correlated candidate families and random permutations are descriptive controls. RedNSE scores the predicted Red visual response against the true Red response. TransferNSE substitutes the predicted Default visual response, a paired diagnostic requiring Default inputs.
+
+## Goal-conditioned errors
+
+Use the original goal from replaying 15 recorded controls. Verify exact reproduction of its state and images by replaying the full prefix. Secondary goals use 10 and 20 recorded controls after the identical start. Neither matches a candidate endpoint. These are reachable replay goals, not independent deployment tasks. For H3 ranking always exclude candidate 0 before computing centroids or costs because it reaches the original goal exactly. All H1 candidates are eligible. The original goal results on the frozen S7 and C7 models must reproduce earlier native and physical regrets.
+
+Weight 384 visual coordinates by 1/√384 and 10 proprioceptive coordinates by 1/√10. The native terminal cost is squared Euclidean distance in these weighted coordinates. Write d = y−goal and e = p−y. The cost error is linear + quadratic = 2d·e + ||e||². For e = a + r with a the candidate-mean error, the pairwise gap error equals differences of three terms.
+
+* bias = 2(y−mean(y))·a
+* response = 2d·r + ||r||²
+* interaction = 2r·a
+
+The response and interaction vanish for a constant bias, yet the bias term can flip a ranking. Verify both signed identities and the exact inversion threshold for every pair. Report RMS gap distortions divided by the true cost range per start. The RMS values do not add. Parallel2 and perp2 are error energies projected along and orthogonal to each actual goal direction. The selected and second fields give signed term differences between true best and chosen or runner-up. top5_inv uses the ten pairs within the actual best five. Regret divides true cost excess of the predicted choice by the true cost range. Hit and top5 indicate whether the chosen action is optimal or among the best five. All costs in these rankings were tie-free.
+
+Fix_mean preserves predicted centered actions and substitutes the true centroid. Fix_response does the converse. Both operate on visual and proprioceptive endpoints. Transfer replaces only the centered visual responses with those predicted in the paired color. Fix_offset adds the actual centered color difference to that transfer. Both preserve the native predicted centroid and proprioception. Oracle uses actual endpoints. None supplies a deployable planner. Block regret uses simulated block xy squared distance divided by 20² px² plus wrapped angular distance squared divided by (π/9)², less the candidate minimum. Pose also includes scaled agent distance. Native latent optima can have nonzero block regret.
+
+## Inference and files
+
+Use 10,000 paired bootstrap draws of 15 starts with replacement across the three seeds and both architectures. Each interval conditions on fitted models, the goals and the action bank. Treat results as exploratory. Goal extra averages 10 and 20 within each start. R-D is paired Residual minus Direct. Color 0 is Default and 1 is Red. The 1,024-window temporal validation sample is separate from the counterfactual bank. temporal.py evaluates joint seed 0 and the fresh fits in FP32 on the same histories with native auxiliary encodings.
+
+Private inputs remain on the workstation. prepare.py builds paired joint predictions with the original GPU admission locks. fresh.py is the separately authorized D7-only training entry. It reuses the pinned runner and only changes its cache encoder loop. Do not rerun training for analysis. In the local AdaJEPA environment run offsets.py, decision.py, checks.py, temporal.py and figure.py. The sibling gate.py, gpu.py and analyze.py supply path, validation and metric utilities. Large inputs and model weights are excluded from the archive.

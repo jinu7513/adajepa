@@ -1,5 +1,7 @@
 # Paper B: predictor-compatible visual world models
 
+**December 15, 2026** · [PushT deployment across three training seeds, action-conditioned appearance dynamics and frozen D7 results](docs/research/pusht_2026-12-15/README.md)
+
 Research extension of [AdaJEPA](https://github.com/agentic-learning-ai-lab/adajepa) by jinu7513. Upstream method and infrastructure remain credited to their authors.
 
 **December7 meeting brief:** [Why residual-only fails and auxiliary losses help](docs/research/residual_collapse_recovery_2026-12-07/README.md), with matched metrics and figures.

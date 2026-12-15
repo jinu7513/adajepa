@@ -1,0 +1,1636 @@
+{
+  "hashes": {
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D7_0.npz": "934036437820f3f2a66441bf932ada595bb09ea7701d3507492672141dae2a94",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_000_redBlock.npz": "4800748c54a2785f343620c3932ae501392c8a96d22eb06c84ed4559280de96a",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_001_redBlock.npz": "e5bb0588bf8400daa4f4ccf4e1ec678282820d5c729eb2e8c71094ea1644ccd7",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_002_redBlock.npz": "755b284942a782abaab41b97e9da90527e6a5ffc19a4b2324f8567e955812d55",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_003_redBlock.npz": "f3208de1c2635f8ed73af5758b1395580a940c42acf1dea2d270c985aad1ee9c",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_004_redBlock.npz": "c59c7e9b26be8dcee09de7e48301cade5dd44154b494d1073602833aeaa6a8dd",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_005_redBlock.npz": "d43d1fd5c8a50d638ae51e5d01cef98449d45379694af79c75764e063c0e7ef1",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_006_redBlock.npz": "1f36125ea8aea63a1204dac97e30d3a1ca7154303457e0056e58c6c62844c90a",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_007_redBlock.npz": "e9def6588506fb0aa79c5e00112d23bd507fe7b7516dec5475c70b1dc94066de",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_008_redBlock.npz": "4a00de6463f0b847cda6b932dab818d023c543bef3f30bc8f4ef8a5be97e8635",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_009_redBlock.npz": "8830e91a0d01009c964a9f50880b601a348631fb69fbddfd04f4585bbacfc5e0",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_010_redBlock.npz": "84413741344d5f2eec20f288fd1a6361589a3749a113b1a87832a6e0cbe74f26",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_011_redBlock.npz": "52d320a44d9bee098e8ee47301c3ffb1503dc2e18fde466610f77260184117d5",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_012_redBlock.npz": "6bc717f8608e25a69c69bea9c9c2f15aad3e1b0772d87f6278e798609f168e4f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_013_redBlock.npz": "ff32bb82a289fd2b831bd7f9e4305b0aa38bb1e7747a35d97c047bd91ec4e42f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/D7_h1_start_014_redBlock.npz": "8a9d0294c0dfb375f949c0c969446a31f5304814b077cbfe00ae9a3b36053633",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/S7_0.npz": "bab813d9bd9b5fbd64287556e32cfd3d74450709398602674bdc6450265bc12e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_000_redBlock.npz": "13d062ba141817495524bb4b4cf886953d6210c5fdccabaa9319ef219d6436d5",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_001_redBlock.npz": "3e2dca658cf054a2fdf585a44d1220ea9759f383388a576e510a033230fa634f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_002_redBlock.npz": "71b13ac1bd6d0650c1832de610bd93932519376000a40545599522ac8c59507b",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_003_redBlock.npz": "3d7d0fb7bbf528abd33849de2e0bcc3198f2c909c0796b93db5841791a9f8447",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_004_redBlock.npz": "14f36c79df1599b6f6d900b3df13df1f34bb84c8d7a1a2eba9f85aae6b8fcabe",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_005_redBlock.npz": "9e2e992c687e53ee4d0aecfadfd83290122027f3e3c426aec0c54615655c6b28",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_006_redBlock.npz": "0a7e31dce303030375566dabafe44100684589f029f61c25a174356e94157ea4",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_007_redBlock.npz": "8170606d4b74c0cd48caf17e6b53499a052022ca94e54690e3339dd854fcc7b1",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_008_redBlock.npz": "a3134bd95ab7b48296f9a2878cba9246661a39a194fe4222491e3976edfd5648",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_009_redBlock.npz": "5ea21e14cd80c70e8d303d5d2abbb21a46fa60a17699e91f9e226b7a553fb6bf",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_010_redBlock.npz": "d60ef5ad67f999f4a6337a8cffeb348a4099704ae47e6337b765aed57fd91e0f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_011_redBlock.npz": "2c9ebc6718113a7af0d47e0e57dc1fd240a8643242c528ec6f3004bddd0e16a7",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_012_redBlock.npz": "f9f98486a61af25afa4fc07a708e88c6944f0d386b73b665f1534d8a544d9e09",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_013_redBlock.npz": "63c32a5daa99dd19daa53a934fe47d0c9454482afc207aeb7396c0b7b16c8501",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/S7_h1_start_014_redBlock.npz": "af965aa52a83a790c26216ab4fd15b6cad7e26a87c79a6f375f87e370fcd6ae9",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C7_0.npz": "b3dd661d13a0271799b885dac17f6d8182ab1bee2406896c5bd891fbfc7cd5d3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_000_redBlock.npz": "897c10ff8fda97c1406ca5e5819afbeb5a9459961ce4b9bebc7af428a33df5fc",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_001_redBlock.npz": "2e5ba5775a1fa4b776c5564d3e7000f0ac7bab48e201e299624f1465a90c65f1",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_002_redBlock.npz": "76dcfb07f12ab3c970dec080a412180735702d1fae391717b0a4823b17193bec",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_003_redBlock.npz": "168bb0f55cd011e3ae21d6258c791823c723ba5dcd9ff08d02310f238c2aa957",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_004_redBlock.npz": "266d8a2ff90b5a032328ec731142e70514d0c2b9a4e18c4579ae5d6fbae7672b",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_005_redBlock.npz": "16049596208b6388c30a52a89cd7adcf1308272d256de1ed5eca175c5f0fd130",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_006_redBlock.npz": "e2c1f6bf2684924762160ede4f0a93dcc8103652081bc94f9d1d341ccb3354b8",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_007_redBlock.npz": "f5c97b83e842bf6a9202176d3f81cafe048dcbd534b3feb3c18be42cb3e17292",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_008_redBlock.npz": "8a24cbffb90268b0434e91f15fc8c6d3e77d158e2832791a38689ad0bd36b609",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_009_redBlock.npz": "ea90f3b202875915cbd6cd16871153ff197a2ca9bbb9834c12d1019018a5aff5",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_010_redBlock.npz": "14442edd02a2d84521d85aa84f53f3dad5f9d5bc3d507d2b9422a9ca25a5d87e",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_011_redBlock.npz": "f18b3817518576f7e2a6206cb92fd916df2dacfbd468ddf3e01749c8ea77e0a3",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_012_redBlock.npz": "8f5c6dbe54c09f5de140b13016e318c1e067ed31a39edbb80d2bfcbbe72016f8",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_013_redBlock.npz": "3be6ce1c1c5deb9ae8f170495dc97c08636af98eee7e3026a26e167a141fe15f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C7_h1_start_014_redBlock.npz": "85ed362742ccf0b42329053229eba94fd1308045f3ca25e9b66497a6b8e5075c",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C5_0.npz": "2feb0d77c5801ecebd528a71094c61ff6c8d1b103e6de7d646434f21f16f701a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/checkpoints/model_5.pth": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_000_redBlock.npz": "730b78afe0fa3986907b509a3846b144027f8822238475edb99fa75b286fa444",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_001_redBlock.npz": "a749477c23917f1863028b29edafd55c05009cff8cf31659f8f8c261ea0134ba",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_002_redBlock.npz": "5712279da5c6b14dbcd55424441f5897779f6f3f1f2d627f75b824c35671e66a",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_003_redBlock.npz": "ae68af88df774be06a8424a3a5f09eddf09f66f9cd4d78d76ed96ea800c293ad",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_004_redBlock.npz": "9382c8506d00b9621f602f29bc1743c3efd1eb6c4ad2ffbb4add516a50893d9a",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_005_redBlock.npz": "e420e336c6f7f16bf873e815e7640da6c0f66e31602a1e91c8949ab4456daad8",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_006_redBlock.npz": "9da40ab7cbac8eea02dc95c1c2e9418ba09becd8e56d6b03eea49fea98b5fdfb",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_007_redBlock.npz": "3ef18d361da5021de265721c93151b1443a0f45283e32b20f0888492a4efbfd7",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_008_redBlock.npz": "e6e08d4513255fee14332f736d7340c8d09767fcd3796b93d0b4a82fe222dfbe",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_009_redBlock.npz": "3802dd0de8a816121b3e187930ed728a759563933bc66551aa7fa2ef4dc6157e",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_010_redBlock.npz": "3a5ce818dbe7f11dece0ef36a16cc85a21abec336931c212d85235e8a85c662b",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_011_redBlock.npz": "ca0505da0ce325108f69c58e5b931416b9d37a635b3b9426576dc2b7563c28ae",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_012_redBlock.npz": "229623b958c7e39342c0be0b6e86eb884f76c9f155353ea26e9e7d5dc4e432be",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_013_redBlock.npz": "30f300e3bbc1a4764864ef540e603e0db5686eef11f61022f158089563cdbd24",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C5_h1_start_014_redBlock.npz": "f44438a447028f69738ab5ddcbbcf6279e5263c17ca8cb271fc1fcafd55700a8",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D4_0.npz": "bb58adca9eda079676c337eec46972ce9e97f6410d4b53e2292366739ab93d2d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/checkpoints/model_5.pth": "750105adc9e937831e4ac6eff3110952e37306047e0e977923a424ea4c630a3e",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D5_0.npz": "070bb9db769f76e9bea81cfcc456c20b24f821b04c54fcf9e68dadf0cbd8b3a0",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/checkpoints/model_5.pth": "c94c0970e5d9a783218e062ca88cf56563f51ef3d0d948b3ac60a8498c21c398",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D6_0.npz": "df709a19fa324b867bb8dcbbcd41c0838eb4c1a4d04ab0c0b52ce258e201b4c4",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C4_0.npz": "925bcbbbe08d6b9e4f8479b84bf8724092d23934c139c02e8d189defa600fbb3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/checkpoints/model_5.pth": "d46d68a27ce534e1462a2b0122c449a330570fd89278d30b4e9c1e3141490432",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C6_0.npz": "8ec6e1af1c359983a571d1c006f2deb6bca70369f4490d52b95a57b964a5ba8b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_000_redBlock.npz": "1b9cf10a9f180fa57d94f19f1702c08deeab204a77ec1471279bb5b5ac464f9e",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_001_redBlock.npz": "c311d6bb2df2b04f3b52d80960456afa93a38fdc9b16a0ba92f5eb2952554b82",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_002_redBlock.npz": "e033036b205bbf1f9592e356165ce80608ef316afa88a55ba95b2ce0139dc8d2",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_003_redBlock.npz": "117bb0ad506fc084ddaba4a135b2355df14004db86250e974a0f53468ce28981",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_004_redBlock.npz": "439b38e93f770e786fe1ceb90e3235b5097f9be9c1b9f0318e6129c933b12b8f",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_005_redBlock.npz": "7e9666b9a1ea2a6e6f536b62f72dd39dda8786f16bc92f6aca1a186c5d215ec3",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_006_redBlock.npz": "4a5164e53d37a25a85c59b28dc87717a5c1e8a41bbd535ecc4520efeeab0086a",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_007_redBlock.npz": "da77279f7d57303f8e010edbe3a5fb3fc1d158e3676e314d88c9d99b60437e90",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_008_redBlock.npz": "abf5b55b4ca5dc4324217a0c40f2d5b9328f9f38bceacd847f5af6e453a9f6d9",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_009_redBlock.npz": "c1f4e07f0fe78d744ab941afbed0fdd227ac22b04d05ff2a982994c48d4aa5cf",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_010_redBlock.npz": "3793de35d35558cae2b41571d3f0eb3447470948208759442f0e334738637293",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_011_redBlock.npz": "348e3880442782ba38eb5d3c26b5ee9ef48a5fc7ed0d198aa4161fd35ad16bcf",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_012_redBlock.npz": "b86a7489c38493922871d20e93619875c85d73c3961e86fa4643db54ff8813d7",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_013_redBlock.npz": "0d17b94f796f9b0d9eb14dff3bd1802467a610df31cb583986c75eead8610183",
+    "/home/jinwoo/adajepa-visual-robustness/reports/mechanism_analysis_20261202_v1/cache/C6_h1_start_014_redBlock.npz": "fb3fe04a1504dc58176633bc40c914311ece739424e11a1280866f47e168e0d6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/C7_train_default.npz": "a4969b007214899e0ea3d74ef2a9865b006d313f92ed383dbd0bc39e249afc95",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/C7_train_blue.npz": "3e07fab4279bea963163f507c60b25ea225ac41d5073c6a280a106b54d6f01cb",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/C7_train_green.npz": "6d0e268594d4dac5e6ebe7eb09ae5deae36d5bd9f320f012c773f17e1c946cde",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/C7_val_default.npz": "97018994f509ea613e8bbeec71bf639a2d5de6f7167e7efc53b6062c9c9cfa67",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/C7_val_redBlock.npz": "a85c5ba879e4bc5cc7abf116f9ee7c482543e74e17f440cc25a720bd32d1be72",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_000_redBlock.npz": "e0aaafb5fa638444cf37c9559ce91cc616cacf5d06425af1cff6562fe6fd4289",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_000.npz": "804f47d2c2997b0cad984b4ddf9b78de39249a6438d20b269ab362914bfee6a6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_001_redBlock.npz": "b352c60efbe0ca5e9874538498bdaee91a01af8cdaf98ee0ead1b34bfe73d136",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_001.npz": "7934f4ca0a76a92bccb99e9734eff7306995a7921d30b957205bc64ef404fb7e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_002_redBlock.npz": "057f75dac918ab25d43b4fa64269b1b68a96362295ff2b58b9b270c32977b7c4",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_002.npz": "7e6659de44900e660bad4d445d126ac9cdc2caf9ea9fa8d92ad54ee850a7ced8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_003_redBlock.npz": "e66c0a7436d5212968326b8c549990666156cac10c56d86b29737743fa2fa511",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_003.npz": "1fe1ff553ee2da192512b164c190b3f72da739cc133f4c125c23012cdb1fd610",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_004_redBlock.npz": "67346c6aab3a059616af78b763385e1fad04a3c7b61d3fbbdbaec130b0f92119",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_004.npz": "4bf6a7bbade38a25be40b3b7809f08fdaf60013d9b6a8efc6ca3c5781f56485d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_005_redBlock.npz": "7f5adfbc4e3a002b450c207660b6c28d2cbce30e1633927ff4a6cd7dea5848f8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_005.npz": "181ec83d1520158b6dddce84c4e9898ecbce7b7d043dd3bee75b850579665c4e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_006_redBlock.npz": "aeee2281875d95ee556f40c9410f15d49ba6441cb8c4477a53662c6cc2635f99",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_006.npz": "389f827657759eae327c68439d099826b63d230d6ae9c7cc1aa78667817a0b8d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_007_redBlock.npz": "86da2499c644aea51b0d188c379c1b0a0eb7f2bdaf0605ffbd832ecb7a4cd58c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_007.npz": "78e09d1e923a43be0493261bde01a3ceaef13de7404b14721ea9725b45e2f123",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_008_redBlock.npz": "f9042da750f501c8ec3d9ad1507ffa0aa10cd444248f2e1aed9ca9aeb39e3317",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_008.npz": "520d34fb1ec3b89f9ae7fe6181f05f6b259d66f0c2a686b8e22e49eb61d599b5",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_009_redBlock.npz": "41fa6104e1e28625b43024481997b64af0f203a9801a4e24743afe6e0a93c1cf",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_009.npz": "0e9a9a62bdf07a80608ac8a9bd7878562108168954b92a6efc49997feb1a53c9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_010_redBlock.npz": "bc4ae6e642d20560d0fb54563cecda0e887c28a01afd91d287cc40e290829d04",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_010.npz": "373f33aa84432ce92a5911b9e04ff4c18290b5221d8be46bb4cde770f0341350",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_011_redBlock.npz": "fbd78792520fdd413b6f45402008b4e00a4529751062e0bd3d6f92ccba69e47b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_011.npz": "192c1a648f676f0f58a3f8a224af551ff285c827633229a1375543f12826a1ce",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_012_redBlock.npz": "eb44e30b31528e72d9dd4b21d2171f50ebaf763141d647e9bc6fbd7d69f16706",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_012.npz": "f07d0637b8eae65c963ee61531f7f5a45c5b75461353b0531b2e9621dd7de075",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_013_redBlock.npz": "bab058b562caf2f6f4cdfb6687a9bc94441583de04cdcbc4bf3e6436afc667cd",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_013.npz": "4622192bce5a042af5a9821df5e9b313558cba322034a51d1f8390eb22cd45ce",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/C7_h1_start_014_redBlock.npz": "4d3131c51bcf043700e893924dc82079d98d51f30ba0dce9bbc636a2ed7a84f8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/transition_geometry_followup/20261201_v2/full_h1/bank/start_014.npz": "7b14d4c71d32b106a634ddfadb30da0dc13f62fd84c0a80290b0cf24aac7c96e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed0_n8192/complete.json": "3accfce5a80e10f07f9e901d43aafdd6d5e274a632739026153feb72ce198e2e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed0_n8192/predictor_step10000.pt": "c8ee581911e654ba609fc3013cb1699b9217f85ad5195f4f623b5cc1df0dcdd6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed0_n8192/metrics.json": "c0ecb5a314b9572987cc83ed3059ef116179b9377a19aeaa509fdbb32cd289a3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed0_n8192/candidate_predictions/metrics_step10000.json": "1ab21904af084b1e5a1a07a6e1f9b59292e45ee77935faa1cd6138eb526d0a49",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed0_n8192/complete.json": "cb5c8c2a7e9a0738f186b82ccf7f0b987bf4df20bebc876178de6eb46d4fd20a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed0_n8192/predictor_step10000.pt": "c0cdcf0f1f639b80e612cae4dde0ad3710418c6beef954656e4829a84fe6bf16",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed0_n8192/metrics.json": "ea73fc02526551e0cfa9f974e726f41cbbf3da50b24387460329d27ab097fbcf",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed0_n8192/candidate_predictions/metrics_step10000.json": "a8784ab10283ac4942bca3bfff907ec9bb4dfc0aefaa65ab42db953dc953ddab",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed1_n8192/complete.json": "3d1ec3d58b9214882c295f4752c749798ff65bb911ca0074c76d8fb78feab17f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed1_n8192/predictor_step10000.pt": "20a3f7e17d30a07ebbadc533d2673d91e404d15ff1f0bb1ca773b5dfe31d4441",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed1_n8192/metrics.json": "fd7914361cdc7f67ef3b4812f6d15e1014ce203b5b807b501a8147bd90bb7b72",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed1_n8192/candidate_predictions/metrics_step10000.json": "d12c13222e910b7f9de6914d8bb8e2e740c9ae1a7950c28d34d1101425398613",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed1_n8192/complete.json": "716b72c35cbde1a60728f8f508f67651ec67710228bfcbb32d5bd9a7675fc20a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed1_n8192/predictor_step10000.pt": "c8152ab2854895bb333159c74cc04852ff1b5771971d6cbfe7c45519191b55af",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed1_n8192/metrics.json": "4e46ae9d7212bbf123272eb6da73eaaa74f443581dabe09fbac44dd251147d11",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed1_n8192/candidate_predictions/metrics_step10000.json": "abff621b55fa798f3fe12a8ce00ccdcca387a09a3060be5c5edf616aa622fc53",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed2_n8192/complete.json": "b25917b89837c3b4572d88a7eadce4112bab8ff90466565732882a561ebf1291",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed2_n8192/predictor_step10000.pt": "02acacd3467139bbd9767b8921737b448f99bf17ca3c2028e01ec9fce61551e7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed2_n8192/metrics.json": "52c8eff1b3230ac5a529e34e4d884b597fbc3448746bd84cb950fb8af29f51d0",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_direct_seed2_n8192/candidate_predictions/metrics_step10000.json": "1e87f30f386cd9126bd4b156d1a5a01087fa8a5a9989286909e015bb992da68a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed2_n8192/complete.json": "331ff94e1fba29c0522bf1d9cfcb9428ac15e3a73a5b146d4d540e1b2cbddc71",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed2_n8192/predictor_step10000.pt": "0509d73a4ddeb8595d30a801910323eedd186b724afe1c30bc5ddc776da6818f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed2_n8192/metrics.json": "71e3d2ad2e4932ef2cfdd6b8d33682a870e0ca8f4f0d9ab5b442a63e3a0a11f7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/C7_residual_seed2_n8192/candidate_predictions/metrics_step10000.json": "f908356e0f2a06175be841cc817fdaca469c72f89c3ef2ecdf0fd410728de0f8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/S7_train_default.npz": "7e2c1cf5fe5c943f7eaba2fd8fb01fa1a6921eb44445aafc1146977ae38f0464",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/S7_train_blue.npz": "9ce92da043bf277a3a389e6263beb9f3c4eacd0805c4dddf79cfd0302881bb93",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/S7_train_green.npz": "a7c55023bac65cd14f52eef07f7f9c5fb280307762cea517e793ae6d6ead37db",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/S7_val_default.npz": "ac14f536fd0ea5a238523468e3c243d24b157c00646f3708e2d33a72be914b3a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/cache/S7_val_redBlock.npz": "cc6aea09d8630b512af94f8bfa2d498f2e09f0bd337e4d544a87f498dd4c2755",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_000_redBlock.npz": "d7da097d8b12bd7285d5da861cb3eabd0f1f66c6378ee87c4fc541db60d9db23",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_001_redBlock.npz": "7945f2bfa964136d3415dba055d882c22162d8190551f2c7459bb40d49a32061",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_002_redBlock.npz": "ac196530f6470dfb7ad3a5a9d0b46341bd4882523f3f9d5cab7b79d6a9aaa435",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_003_redBlock.npz": "c4290b9a3536f00a132c9a3980d2ef95a9ae5efa3aa8e27b4e7a555c9ed01184",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_004_redBlock.npz": "92ca723e8f4749636a1ae7ca4d6be45072fd05bd8dfc7a383fa1b82c37578b33",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_005_redBlock.npz": "48b5d50df0672a6c608926fb6ff293b7cfbeab80a09c524c6590ba97cf9327ef",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_006_redBlock.npz": "7e64407c05329e0d368c2ef6d432df8100c7e1047d48781a408d12a318c75a73",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_007_redBlock.npz": "f9502d483e590492dbc5d3db0c2848b265f8223dacf63384716b5a2e7242bd33",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_008_redBlock.npz": "e137fa9ca93744bd60830b5f858e495082f87d1cb8d375bfe6ec3e8b88c877a2",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_009_redBlock.npz": "dd58a5be5e53c38e7ce74735725b2f1647e232fa9f9ae45747836aa9fc7b7dae",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_010_redBlock.npz": "94c4f74d323ed796c055a3e07845f6199dd54d9f5660e24992c4892235dc8fde",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_011_redBlock.npz": "33db037b5ae63f21b9ee451c66666b8abdbed739801152291ddb9fdd265074b2",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_012_redBlock.npz": "8cd0728278d414c3755e6f264f546626fdb7a39efa67101d5870df246e8cd9eb",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_013_redBlock.npz": "9c765342510a70ddd3156e9cefc6016bb756d0a06c7b1cc9bb40525865762326",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/candidate_cache/S7_h1_start_014_redBlock.npz": "05c7b1612bc5414b1234bf869fc922baff2067b04a014e6fd444630818afb075",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed0_n8192/complete.json": "d471d2c761d3135982227c07ccfdc9f5d37cedfe1a07d60edf257ed5ec326f0b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed0_n8192/predictor_step10000.pt": "b94a3046b2744eab99cd55cb37bcb7e5fcef7302f963bdaa69bba3a3fec965c7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed0_n8192/metrics.json": "d73cdcf01d4955350547b42675d70f228efdc574363663be3b384337374e08e0",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed0_n8192/candidate_predictions/metrics_step10000.json": "328072b1863df4692af448c27f7abf0c6a806f200a5ca7ea83175d3d39c78b8a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed0_n8192/complete.json": "227535e179a0d2af2fe2bd38cddb8e57bccf42ed752e4252d9b38b2f940d304d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed0_n8192/predictor_step10000.pt": "d586775722aa9792009acd2d58f168173a4ca03c68f9132ef09043aa6aa02e6d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed0_n8192/metrics.json": "5379dab17cb9341979ea9f37067dd384d09c58b86709b0d16074e0cfb9f85c26",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed0_n8192/candidate_predictions/metrics_step10000.json": "6b2c86bac53240acb0b5de421387f4a852690b7ac032a8a6d11500ae95130eb0",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed1_n8192/complete.json": "27ac8a93eeff6317d8a20c66e776dbd3c659dc7ecf290c51248bc2e162c22301",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed1_n8192/predictor_step10000.pt": "07f3a574284624ebf7cb53c1da601bc75864828edda94090d297fee03d71cb4f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed1_n8192/metrics.json": "b70f6d5dcc404322457deedb870b84d7c67cb5a44e180d6198f4970c18ac3619",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed1_n8192/candidate_predictions/metrics_step10000.json": "176d78775424d22c10d571d3ee8793f38aac128f9fcaa52067d2a7976048225d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed1_n8192/complete.json": "eefa3902459e8efa3b5a6611dc6742fb0b31b2798d2778daad1d96d275ca7de9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed1_n8192/predictor_step10000.pt": "cf9e85740bc0e59e60de88052332327af5b2bfe261773710c4437038fc7f1a90",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed1_n8192/metrics.json": "cf3278f6b8d361a4b5fd9c8113403b1a888be6bf073a3e345be557a53f0c9c5b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed1_n8192/candidate_predictions/metrics_step10000.json": "a46a25b91ef774344fadb8fc89f4cd9582dfbd54627b6f3d3b30f67b555b686f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed2_n8192/complete.json": "5944e9684767f1cb90972b1ab829550cdf21be7bed9174667152c74a7e4b6a41",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed2_n8192/predictor_step10000.pt": "38771eb4087d9895128436d9c96c0915639608e0eb1a50ebe111f2f79e70c45b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed2_n8192/metrics.json": "48a6d9a1e521d33846fb0da425814fd80cc786a30c74e0723dee52e025f9259b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_direct_seed2_n8192/candidate_predictions/metrics_step10000.json": "6700c56b2c41662bd5995db29bd6f035dd906561247be8c2021fad4d413f1765",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed2_n8192/complete.json": "bc1cb653558e00df3786a35bb0fbfcf8f1b2bcd4efe0133926907088df210145",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed2_n8192/predictor_step10000.pt": "83c0f376e95c80bcfb851cf03234337ac1c3f8416b148f9ae7ce4d94ff6a55b2",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed2_n8192/metrics.json": "902fdb2c6ca6cb8fd78ce07eaacb0eb52bda263e7ceece2922339f346e1765ec",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/matched_fresh_predictor_20261206/fits/S7_residual_seed2_n8192/candidate_predictions/metrics_step10000.json": "3865a270b96c35d4511d441f716bad1fcf1bb9d1f8579a4db8e1c17b75446182",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D7_1.npz": "eb0bca06c022f11104676be5276e2bc8b1206c7ad1cf1f4ab7d6717f1a5de286",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D7/checkpoints/model_5.pth": "e09a97747d62e5f953af53e4957f13e325db1981fd95f26bbfb410b08501ac4e",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/S7_1.npz": "a5161215e2238b8e6646836b25e77a33a912b1e3bcdda34dfbff1c191485b559",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7/checkpoints/model_5.pth": "cf84a6e77eff88cbb4fa50dcb34839311dfd4a21eba9519d94ed0e107254552e",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C7_1.npz": "3d5da2f0ee7a04accb19d1103be4996675772faddcfd86b0798a12cebe39de95",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7/checkpoints/model_5.pth": "26b52b3484e3bca3f352ca3464bf28f2d6520cca847ea8b996743ffc2767bf4f",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/D7_2.npz": "bf7844c047a246ebd7192e11db8072e15322e0dbd0ac9fc8fe6b67e1cb380e19",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7/checkpoints/model_5.pth": "9648936120cd61b2bd8abe996702f9b27af7696ac35a37068e82ad5e38af556b",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/S7_2.npz": "6ee2eac69f8e901c435b8bbf498161ee173920902858c832dd888674c07e4e65",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7/checkpoints/model_5.pth": "73147a8729d0ffac2ed4c24d3358de975dd1e43d47ac3d49f07642c19dfa2bc0",
+    "/home/jinwoo/adajepa-visual-robustness/similarity_cache_20261214/C7_2.npz": "395c687a506248e3e9ec41a73f3f15961a8549b2c90cbd0a2eb515ccea900cc9",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7/checkpoints/model_5.pth": "f5fda024b6fb36165cbd41e1dbe9fd055039d1b765f37e58c7ea80b4d7c6b1ab"
+  },
+  "results_hash": "4c63c5d572a585bf6a47a2552aac76c9db2783ff744aa15533ef74b9532bf82c",
+  "checks": [
+    {
+      "study": "joint",
+      "model": "D7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 4.207973227974937,
+      "q": 4.207973368213546,
+      "nse": 2.05166149962178,
+      "refact": 2.052043174789632
+    },
+    {
+      "study": "joint",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.18606668340863217,
+      "q": 0.18606668724332945,
+      "nse": 0.3678683711050999,
+      "refact": 0.3678448806215194
+    },
+    {
+      "study": "joint",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.06578046991175668,
+      "q": 0.06578044494441695,
+      "nse": 0.29110536349788424,
+      "refact": 0.291114346395188
+    },
+    {
+      "study": "joint",
+      "model": "C5",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.25619341685395547,
+      "q": 0.2561933298221169,
+      "nse": 0.4777836737522208,
+      "refact": 0.47758656100022423
+    },
+    {
+      "study": "joint",
+      "model": "D4",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": -1,
+      "ref": 2.490991913980883,
+      "q": 2.490993223605974,
+      "nse": 2.0280953858687636,
+      "refact": 2.0280953828482278
+    },
+    {
+      "study": "joint",
+      "model": "D5",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 2.925806836573454,
+      "q": 2.9258081598673726,
+      "nse": 1.8753545389947783,
+      "refact": 1.8753545353081762
+    },
+    {
+      "study": "joint",
+      "model": "D6",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": -1,
+      "ref": 2.9456396067922492,
+      "q": 2.9456398600653944,
+      "nse": 1.8712141451850013,
+      "refact": 1.8712141620623934
+    },
+    {
+      "study": "joint",
+      "model": "C4",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": -1,
+      "ref": 0.4859907781127861,
+      "q": 0.48599101900665725,
+      "nse": 0.5080901501371218,
+      "refact": 0.5080899103702868
+    },
+    {
+      "study": "joint",
+      "model": "C6",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": -1,
+      "ref": 0.5012186980291743,
+      "q": 0.5012187218124594,
+      "nse": 0.593104625231859,
+      "refact": 0.5929857379244907
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 0,
+      "ref": 0.1536778678760921,
+      "q": 0.15373331729131354,
+      "nse": 0.41889900094439514,
+      "refact": 0.4188990151691227
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 0,
+      "ref": 0.09604922419750539,
+      "q": 0.09607842476660067,
+      "nse": 0.47505427951301793,
+      "refact": 0.47505428231951297
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 1,
+      "ref": 0.14362654755872378,
+      "q": 0.14357953246845964,
+      "nse": 0.4171713042417013,
+      "refact": 0.41717130761397275
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 1,
+      "ref": 0.09725106426704382,
+      "q": 0.09722639336976785,
+      "nse": 0.4708595841056878,
+      "refact": 0.470859591704102
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 2,
+      "ref": 0.14857159111506255,
+      "q": 0.14851218588317217,
+      "nse": 0.40667002607777475,
+      "refact": 0.40667002371901706
+    },
+    {
+      "study": "frozen",
+      "model": "C7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 2,
+      "ref": 0.10039440614273813,
+      "q": 0.10032465902490437,
+      "nse": 0.4766800084054512,
+      "refact": 0.4766800071746275
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 0,
+      "ref": 0.7217031665964576,
+      "q": 0.721774737651949,
+      "nse": 0.44491939152231924,
+      "refact": 0.4449193756807439
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 0,
+      "ref": 0.21679868330543,
+      "q": 0.21679440946965833,
+      "nse": 0.48402954447712776,
+      "refact": 0.4840295253918879
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 1,
+      "ref": 0.7166905624560936,
+      "q": 0.7164537381543689,
+      "nse": 0.4316443531537531,
+      "refact": 0.4316443437301846
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 1,
+      "ref": 0.20565184355062482,
+      "q": 0.20573590700444472,
+      "nse": 0.4732136179904676,
+      "refact": 0.47321360615916563
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "direct",
+      "init": 2,
+      "ref": 0.6993957079886112,
+      "q": 0.6992947988310829,
+      "nse": 0.45050372744751893,
+      "refact": 0.4505037229434775
+    },
+    {
+      "study": "frozen",
+      "model": "S7",
+      "training_seed": 0,
+      "predictor": "residual",
+      "init": 2,
+      "ref": 0.21507493099376093,
+      "q": 0.21508285460229232,
+      "nse": 0.48077914482241324,
+      "refact": 0.48077912947398105
+    },
+    {
+      "study": "joint",
+      "model": "D7",
+      "training_seed": 1,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 2.9619269923899987,
+      "q": 2.9619270535066735,
+      "nse": 1.871889344522737,
+      "refact": null
+    },
+    {
+      "study": "joint",
+      "model": "S7",
+      "training_seed": 1,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.20366764745322194,
+      "q": 0.20366765133260883,
+      "nse": 0.3854542345144115,
+      "refact": null
+    },
+    {
+      "study": "joint",
+      "model": "C7",
+      "training_seed": 1,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.06921545555966777,
+      "q": 0.06921545749022597,
+      "nse": 0.31518608409916227,
+      "refact": null
+    },
+    {
+      "study": "joint",
+      "model": "D7",
+      "training_seed": 2,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 2.8254299118940756,
+      "q": 2.825429880721714,
+      "nse": 1.9566994119196177,
+      "refact": null
+    },
+    {
+      "study": "joint",
+      "model": "S7",
+      "training_seed": 2,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.18584839659614222,
+      "q": 0.18584839668804765,
+      "nse": 0.3425817483666197,
+      "refact": null
+    },
+    {
+      "study": "joint",
+      "model": "C7",
+      "training_seed": 2,
+      "predictor": "residual",
+      "init": -1,
+      "ref": 0.06649598690708727,
+      "q": 0.06649598959213464,
+      "nse": 0.33577769194820056,
+      "refact": null
+    }
+  ],
+  "folds": [
+    {
+      "model": "D7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.4693013253854077
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.4331634669273134
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.43627616967453
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.487403149738923
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.4483712316401565
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.9852273966929369
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9861188178397723
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9792724431335829
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 0.9867032176969914
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 0.9890245962360968
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.9985542027479107
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9989743357865313
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9972814175006902
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.0002885532511563
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.0008216152445166
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.0040911336919196
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.0073739857716775
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.0014915025671187
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.001544033542807
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.0107823376462968
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.2426325664304232
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.2492783043223443
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.2672376797849216
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.2594701691567636
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.269834016651784
+    },
+    {
+      "model": "D5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.3899743080022382
+    },
+    {
+      "model": "D5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.3745580430377897
+    },
+    {
+      "model": "D5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.3690017773472056
+    },
+    {
+      "model": "D5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.3888829482638927
+    },
+    {
+      "model": "D5",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.3835511395942495
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.28666087285732
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.2899127772910977
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.2986256964702392
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.3096220120608173
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.305962925254721
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.0107701415293995
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.0127447345238834
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.009408653738119
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.012926257538956
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.0161969430266604
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.0203908436600582
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.02042751134344
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.0168839666259142
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.0195251544490074
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.0204997060242498
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 0,
+      "held_out": [
+        0,
+        5,
+        7,
+        12,
+        16
+      ],
+      "calibration": 758,
+      "scale": 0.9991354248986202
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 1,
+      "held_out": [
+        4,
+        14,
+        18,
+        19
+      ],
+      "calibration": 836,
+      "scale": 1.0001962319308693
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 2,
+      "held_out": [
+        1,
+        2,
+        6,
+        8
+      ],
+      "calibration": 824,
+      "scale": 0.9986635440595406
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 3,
+      "held_out": [
+        3,
+        13,
+        17,
+        20
+      ],
+      "calibration": 848,
+      "scale": 0.9999536232288291
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 4,
+      "held_out": [
+        9,
+        10,
+        11,
+        15
+      ],
+      "calibration": 830,
+      "scale": 0.9998501947575246
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 0,
+      "held_out": [
+        0,
+        5,
+        7,
+        12,
+        16
+      ],
+      "calibration": 758,
+      "scale": 0.9851757298325701
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 1,
+      "held_out": [
+        4,
+        14,
+        18,
+        19
+      ],
+      "calibration": 836,
+      "scale": 0.9882851074619828
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 2,
+      "held_out": [
+        1,
+        2,
+        6,
+        8
+      ],
+      "calibration": 824,
+      "scale": 0.982725912346053
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 3,
+      "held_out": [
+        3,
+        13,
+        17,
+        20
+      ],
+      "calibration": 848,
+      "scale": 0.9907677131828821
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "study": "frozen",
+      "fold": 4,
+      "held_out": [
+        9,
+        10,
+        11,
+        15
+      ],
+      "calibration": 830,
+      "scale": 0.9851691937661146
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.404309220344338
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.3688293134416647
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.3883530530700723
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.4276454442604964
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.3834352258385194
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.984759002237439
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9847114719734547
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9818425239335207
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 0.9878030685495226
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 0.9902826840086999
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.9992190381339601
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9989606306776637
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9964006908371182
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.0006877473487883
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.000919900491667
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 1.4294109379585247
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 1.40236420820917
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 1.434888812057427
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 1.4527337147780663
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 1.4134127778688912
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.9838011264927642
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9856739550909795
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9874617437134834
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 0.9863591784078755
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 0.9888607170143374
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 0,
+      "held_out": [
+        2,
+        11,
+        19
+      ],
+      "calibration": 216,
+      "scale": 0.9987954626883169
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 1,
+      "held_out": [
+        1,
+        12,
+        15
+      ],
+      "calibration": 216,
+      "scale": 0.9978361334642922
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 2,
+      "held_out": [
+        3,
+        7,
+        14
+      ],
+      "calibration": 216,
+      "scale": 0.9962677976830051
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 3,
+      "held_out": [
+        0,
+        4,
+        13
+      ],
+      "calibration": 216,
+      "scale": 0.9992114954746867
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "study": "joint",
+      "fold": 4,
+      "held_out": [
+        9,
+        18,
+        20
+      ],
+      "calibration": 216,
+      "scale": 0.9998864587362482
+    }
+  ],
+  "seconds": 87.93776106648147,
+  "peak": 669298688,
+  "gpu": "NVIDIA RTX A5500",
+  "torch": "2.3.0+cu121",
+  "head": "75e65ed001ad2578b24252528eafe12f1a5e98a5"
+}

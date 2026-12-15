@@ -1,0 +1,84 @@
+{
+  "sha256": {
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0000.npz": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0001.npz": "d81fbeb4b197ab8566efe87af8d4157c732116729f1b35238a896cb3f59c9868",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0002.npz": "295949751bae87e7eece170dc5125a5f6f5cf00cb4ae06676f4d80d25a0f0940",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0003.npz": "7506e6e2a0881bc73559b45dc4f3166a3c733e41722c38e5ae092fe3d9f375f3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0004.npz": "4a99d5010a06ee7afe18372aae4eec2993182f719ead6895e3fab720adc0c8c7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0007.npz": "b12a4d084e532e140c0cca2414611b5719ca7a55e0c50312dcf64afca76b0bcc",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0009.npz": "989452b73b8990e257be26bae9d4c14d8927f2236baabdff4ea0feeab9dc9586",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0011.npz": "a4be6e892f6383d5fa8c00c1cd45179fb058977fc9d80c0be40954813a1008e8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0012.npz": "4950a6ebc57feb33fd8f20aeeae17968fc118ac31b4ebe26893513b3202c8307",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0013.npz": "55ee1ce41bbc74b119f9fbf6f448747dee2327b32c2f026512203e74c7127cb3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0014.npz": "55b11c3170bb30497c57f60d1345874606b45e0b1d79f4330bc50bb42c78d030",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0015.npz": "dd1564de01a738fbaf55484ca12350170f779fe2918d041448edae5b1d3001c5",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0018.npz": "93056a3a92ae94650ce8b87752cbb8fbbc84257c58f2f24639d18f86ca4b8a31",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0019.npz": "962d246e71e6b92b02aad3025b4a1e1fb436da3f894d3c15ab7033d377f44f52",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0020.npz": "b4182e525177901d2c41cafeab7a6acd7f93b14d681f837d34314bcb9a569f64",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/checkpoints/model_5.pth": "750105adc9e937831e4ac6eff3110952e37306047e0e977923a424ea4c630a3e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/hydra.yaml": "4325e234923ab22d310935f702bd942c32baf436939abd73661eafee80ddb3f8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D4/features.npz": "9f1574d176d56310d47648986d2ced4ebefb9f00d1d7ee28b9e3104261861fb6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/checkpoints/model_5.pth": "c94c0970e5d9a783218e062ca88cf56563f51ef3d0d948b3ac60a8498c21c398",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/hydra.yaml": "7ded456ccf8c3fcf46fd1950f8451457777d706d4eeae5bbb6cf06631132a3ac",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D5/features.npz": "dc7748dc2127551cf2464aad4c82472992fc986f4d1cf6cd1a93c22c864a80df",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/hydra.yaml": "1ad9a5b749e5ab83c068cdc486128fa69d35022beff6930084d86181e69605ca",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D6/features.npz": "4808d731c73a48227d4c23ee8d4ef746a4c369406bbbeca8939725b51d2b0365",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/hydra.yaml": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D7/features.npz": "b4e11a0eac0f453813a875bbe48326a111e703248e1c38edbff59dd8081303d3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/checkpoints/model_5.pth": "d46d68a27ce534e1462a2b0122c449a330570fd89278d30b4e9c1e3141490432",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/hydra.yaml": "3f1a478e6c1cd8b6a6b81d2159f17aee7800e80798c771353cc0bb6910d9bd03",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C4/features.npz": "cd7484d197a2a46a75baf1e29a751811c155b33b7d77f3dd1e721a59d7586fad",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/checkpoints/model_5.pth": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/hydra.yaml": "1787b8c033077babc1d351c48370e9c48e428ac441eb5130365bad555835ba06",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C5/features.npz": "2a57ed4b2f8c12a8b06155a60f938d1afe9b4c0c41516d989fbec26d983e416e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/hydra.yaml": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C6/features.npz": "e35da67d17ca3347ba444c63619ed7e2972e8b707c1585d106b305116218085c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/hydra.yaml": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C7/features.npz": "dc79addda45d4e647958407817c2f9823f37c618f8837c9442a03f78ad9dc57d"
+  },
+  "parity": [
+    {
+      "model": "D4",
+      "max_abs_error": 2.136826515197754e-05
+    },
+    {
+      "model": "D5",
+      "max_abs_error": 9.655952453613281e-06
+    },
+    {
+      "model": "D6",
+      "max_abs_error": 1.1242926120758057e-05
+    },
+    {
+      "model": "D7",
+      "max_abs_error": 8.821487426757812e-06
+    },
+    {
+      "model": "C4",
+      "max_abs_error": 1.099705696105957e-05
+    },
+    {
+      "model": "C5",
+      "max_abs_error": 3.933906555175781e-06
+    },
+    {
+      "model": "C6",
+      "max_abs_error": 1.2278556823730469e-05
+    },
+    {
+      "model": "C7",
+      "max_abs_error": 5.811452865600586e-06
+    }
+  ],
+  "checks": "PASS keys, actions, feature and forecast parity, zero shift, unchanged auxiliary features and history/target deltas",
+  "seconds": 22.235131796449423,
+  "peak_bytes": 724736000,
+  "gpu": "NVIDIA RTX A5500",
+  "torch": "2.3.0+cu121",
+  "seed": 0,
+  "epoch": 5
+}

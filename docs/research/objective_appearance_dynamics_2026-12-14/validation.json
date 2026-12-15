@@ -1,0 +1,16 @@
+{
+  "reference": "PASS controls.json, all noncollapsed D/C 270-window reference Q",
+  "physical": "PASS replay hashes, endpoints, IDs, actions, 100 validation cells and 25 TRAIN caches",
+  "finite": "PASS 384D",
+  "delta_identity": "PASS",
+  "max_absolute_delta_error": 2.384185791015625e-07,
+  "collapsed": "SKIP ratios for D1 and C1, raw checks PASS",
+  "fresh": "PASS matching states/actions/IDs",
+  "parity": "PASS first episode, all 34 original validation caches",
+  "red_fit": "PASS train/default disjoint",
+  "deployment": "SKIP new deployment outside scope",
+  "deployment_reference": "PASS all 16 seed100 Red counts via native outcome resolver",
+  "unit_tests": "PASS 8 tests via run.sh",
+  "replication": "PASS all 8 additional epoch-5 checkpoints",
+  "legacy_fresh": "PASS 12 complete fits with matched validation states/actions/IDs"
+}

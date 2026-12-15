@@ -1,0 +1,646 @@
+[
+  {
+    "id": "pusht_joint_seed1_C6",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 200,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C6"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C6/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D6",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 201,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D6"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D6/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C4",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 202,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C4"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C4/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D4",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 203,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D4"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D4/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C5",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 204,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C5"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C5/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D5",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 205,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D5"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D5/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C6",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 206,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C6"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C6/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D6",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 207,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D6"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D6/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C4",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 208,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C4"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C4/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D4",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 209,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D4"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D4/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C5",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 210,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C5"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C5/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D5",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 211,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D5"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D5/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C0",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 212,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C0"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C0/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_S0",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 213,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_S0"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/S0/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C2",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 214,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C2"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C2/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D2",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 215,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D2"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D2/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C3",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 216,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C3"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C3/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D3",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 217,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D3"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D3/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_C1",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 218,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_C1"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/C1/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed1_D1",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 219,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed1_D1"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed1/D1/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C0",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 220,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C0"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C0/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_S0",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 221,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_S0"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/S0/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C2",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 222,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C2"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C2/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D2",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 223,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D2"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D2/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C3",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 224,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C3"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C3/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D3",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 225,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D3"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D3/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_C1",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 226,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_C1"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/C1/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  },
+  {
+    "id": "pusht_joint_seed2_D1",
+    "family": "pusht_joint",
+    "kind": "training",
+    "priority": 227,
+    "command": [
+      "/home/jinwoo/.venvs/adajepa/bin/python",
+      "-u",
+      "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/runner.py",
+      "run",
+      "--cell",
+      "pusht_joint_seed2_D1"
+    ],
+    "cwd": "/home/jinwoo/adajepa-two-track",
+    "completion": "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261214/seed2/D1/complete.json",
+    "completion_kind": "json_complete",
+    "env": {
+      "ADAJEPA_QUEUE_OWNS_GPU": "1",
+      "DATASET_DIR": "/home/jinwoo/adajepa-experiments/data_full"
+    },
+    "depends": [],
+    "authorization": "Explicit December14 user request: remaining 14 PushT models total3 joint-training seeds, reuse0 and add1/2,5epochs each. No deployment expansion."
+  }
+]

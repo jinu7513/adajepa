@@ -1,0 +1,187 @@
+{
+  "files": {
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0000.npz": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0001.npz": "d81fbeb4b197ab8566efe87af8d4157c732116729f1b35238a896cb3f59c9868",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0002.npz": "295949751bae87e7eece170dc5125a5f6f5cf00cb4ae06676f4d80d25a0f0940",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0003.npz": "7506e6e2a0881bc73559b45dc4f3166a3c733e41722c38e5ae092fe3d9f375f3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0004.npz": "4a99d5010a06ee7afe18372aae4eec2993182f719ead6895e3fab720adc0c8c7",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0007.npz": "b12a4d084e532e140c0cca2414611b5719ca7a55e0c50312dcf64afca76b0bcc",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0009.npz": "989452b73b8990e257be26bae9d4c14d8927f2236baabdff4ea0feeab9dc9586",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0011.npz": "a4be6e892f6383d5fa8c00c1cd45179fb058977fc9d80c0be40954813a1008e8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0012.npz": "4950a6ebc57feb33fd8f20aeeae17968fc118ac31b4ebe26893513b3202c8307",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0013.npz": "55ee1ce41bbc74b119f9fbf6f448747dee2327b32c2f026512203e74c7127cb3",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0014.npz": "55b11c3170bb30497c57f60d1345874606b45e0b1d79f4330bc50bb42c78d030",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0015.npz": "dd1564de01a738fbaf55484ca12350170f779fe2918d041448edae5b1d3001c5",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0018.npz": "93056a3a92ae94650ce8b87752cbb8fbbc84257c58f2f24639d18f86ca4b8a31",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0019.npz": "962d246e71e6b92b02aad3025b4a1e1fb436da3f894d3c15ab7033d377f44f52",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0020.npz": "b4182e525177901d2c41cafeab7a6acd7f93b14d681f837d34314bcb9a569f64",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/checkpoints/model_5.pth": "c94c0970e5d9a783218e062ca88cf56563f51ef3d0d948b3ac60a8498c21c398",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/hydra.yaml": "7ded456ccf8c3fcf46fd1950f8451457777d706d4eeae5bbb6cf06631132a3ac",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D5/features.npz": "dc7748dc2127551cf2464aad4c82472992fc986f4d1cf6cd1a93c22c864a80df",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D5_seed0.npz": "3569ed7d8f3386c91b0410802ed5e3d1732b6d7bdb34f43da935e08052cd561b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/hydra.yaml": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D7/features.npz": "b4e11a0eac0f453813a875bbe48326a111e703248e1c38edbff59dd8081303d3",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D7_seed0.npz": "8001359e31f2d8f576a73bb23c09e48932bb946139ef122427d1f552b6f35611",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/hydra.yaml": "1ea8ebf8c4136fb05e20787f4157f5b5ab6a12696733bf2cd06dfac4602728bf",
+    "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/default_features_private.npz": "f6fa2b4f6f6db18d3fb56595cfc056242c9ea6da3a5b973c5214f4b20cd50b1e",
+    "/home/jinwoo/adajepa-visual-robustness/reports/s7_top_axes_ood_20261202/redBlock_features_private.npz": "7a242fc27934a51680a99e86dcff884fb799ef59266eb425f8396395fa340ed1",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/S7_seed0.npz": "bac73b78c372a8e79ce181370a52f586297869465e32f765c592dd5488e23a7d",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/checkpoints/model_5.pth": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/hydra.yaml": "1787b8c033077babc1d351c48370e9c48e428ac441eb5130365bad555835ba06",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C5/features.npz": "2a57ed4b2f8c12a8b06155a60f938d1afe9b4c0c41516d989fbec26d983e416e",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C5_seed0.npz": "dcba2f84d524f10a3e035f6df1dd62edb81d379fcb7fdaceb1e5e9f355f4c324",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/hydra.yaml": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C7/features.npz": "dc79addda45d4e647958407817c2f9823f37c618f8837c9442a03f78ad9dc57d",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C7_seed0.npz": "6e53e6266290896afc2307c7010247955354ea964968eeda5adf0259b697402f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/checkpoints/model_5.pth": "750105adc9e937831e4ac6eff3110952e37306047e0e977923a424ea4c630a3e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/hydra.yaml": "4325e234923ab22d310935f702bd942c32baf436939abd73661eafee80ddb3f8",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D4/features.npz": "9f1574d176d56310d47648986d2ced4ebefb9f00d1d7ee28b9e3104261861fb6",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D4_seed0.npz": "5177345e496d5a1cce43d333c149ebbd11a8d0226f9181507047035ced337085",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/hydra.yaml": "1ad9a5b749e5ab83c068cdc486128fa69d35022beff6930084d86181e69605ca",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/D6/features.npz": "4808d731c73a48227d4c23ee8d4ef746a4c369406bbbeca8939725b51d2b0365",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D6_seed0.npz": "c20170d178a9f7210fccae56ad1344ddb628d57addaae2d42118930a205b0286",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/checkpoints/model_5.pth": "d46d68a27ce534e1462a2b0122c449a330570fd89278d30b4e9c1e3141490432",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/hydra.yaml": "3f1a478e6c1cd8b6a6b81d2159f17aee7800e80798c771353cc0bb6910d9bd03",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C4/features.npz": "cd7484d197a2a46a75baf1e29a751811c155b33b7d77f3dd1e721a59d7586fad",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C4_seed0.npz": "fa5d86ab9da636bcd75c9ec6317dce477f566299fc30d11aae4782b58429696e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/hydra.yaml": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/C6/features.npz": "e35da67d17ca3347ba444c63619ed7e2972e8b707c1585d106b305116218085c",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C6_seed0.npz": "279830ff4d6533e51bf7f2e16662df1e637509fd79e017b6cbc03d7e7f274222",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D7/checkpoints/model_5.pth": "e09a97747d62e5f953af53e4957f13e325db1981fd95f26bbfb410b08501ac4e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/D7/hydra.yaml": "8af58ba82cf4c21ba0c11b9142c5b80f7d24b00525996ad6be5961faa54990b0",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/D7_1_default.npz": "b0ca6d78db866b86fc7700c7803186d088fc5a3b3351633bea67d36995b72052",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/D7_1_redBlock.npz": "e5f714aa3e1d74d3c02a2e02e9312e47f50a2a1aef87457d601146250181f959",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D7_seed1.npz": "a9913824af961cd0b6f8ca8761ada6f2642e156f2c34673a4adfb85f048d7024",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7/checkpoints/model_5.pth": "cf84a6e77eff88cbb4fa50dcb34839311dfd4a21eba9519d94ed0e107254552e",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/S7/hydra.yaml": "88a99a8b46496d812a8551425ec6aeeece915c3ed7df6380488c8f1e956779ee",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/S7_1_default.npz": "32db9ce0fef1672229114927a387868417c892e2db0212a5f146f982e9cb656e",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/S7_1_redBlock.npz": "88df90af37fd38e760e9b247e503fb4fa35a0a64da483cd99b304a976f31ad74",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/S7_seed1.npz": "3fb0fb5027df6a76aad6d4122ddf52f5024188683dc5fe3cc9d75fecfe3990c2",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7/checkpoints/model_5.pth": "26b52b3484e3bca3f352ca3464bf28f2d6520cca847ea8b996743ffc2767bf4f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed1/C7/hydra.yaml": "1bf43c091c07f398b8d7f5a7548aa2f39c906627ac7d13e1b8bc4387ea1380ac",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/C7_1_default.npz": "2e2a4b7a1cee192f69fdbddafcc4f074ba3a9455bfe9cd2e0216401490409f8d",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/C7_1_redBlock.npz": "8f3e11d8666d7746c98e12ddcf0982d85fdacaa80bc9f69d4c4ddbd943bcf228",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C7_seed1.npz": "409776456210f1ef384a79950a131b7d084b06085ebaa7fbd458eaf303c73d42",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7/checkpoints/model_5.pth": "9648936120cd61b2bd8abe996702f9b27af7696ac35a37068e82ad5e38af556b",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/D7/hydra.yaml": "6374d2a285aace6a054ce64a116aacd2fc3c35a7e9b52fa7ecec88bdfad4282c",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/D7_2_default.npz": "89fa2c580a415f1956f2f48eb57a86e6d590e4a72c0dec78e59cd9dcdfe49e39",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/D7_2_redBlock.npz": "696512746c99141170e525a69be8c44728a84767c173abcb6f10eec5bbfbf9bf",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/D7_seed2.npz": "29dc66a9d524d367c8b6848156fd02033adc39a62747696a905af2dce122ee0c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7/checkpoints/model_5.pth": "73147a8729d0ffac2ed4c24d3358de975dd1e43d47ac3d49f07642c19dfa2bc0",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/S7/hydra.yaml": "c7e444758d32a8354b04b73e07f0d6e3ec50df0ce9f8a86cd6678a7aaf5fe3a5",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/S7_2_default.npz": "211a697f3aae254f2ae90500f506b22fd18a2f66fc0b9b131ef2f4801d6aa32e",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/S7_2_redBlock.npz": "e23c2fe800c392f08689aee4fea82dd11de1ecefa21709fdf3aec53fdd3ec3e3",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/S7_seed2.npz": "aa20d5e954fbee0e6cab638e1a688fd2aed372bcf858992dcba1a9e2cfcaf951",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7/checkpoints/model_5.pth": "f5fda024b6fb36165cbd41e1dbe9fd055039d1b765f37e58c7ea80b4d7c6b1ab",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/joint_training_seeds_20261205/seed2/C7/hydra.yaml": "107a8a6d49ea893dbf81926a1e9955cec0099bc887bb6d39f6d722f3dc06c611",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/C7_2_default.npz": "1f8ef0134575a2c7762a3fa66a5157f685a1b1e280fb5f6f661a6b1b49cba5cd",
+    "/home/jinwoo/adajepa-visual-robustness/objective_cache_20261214/C7_2_redBlock.npz": "efd65f8ca1a86d84f537c1dfd3ca3c1d411c73cd9e35a50d8731942d3d90bc04",
+    "/home/jinwoo/adajepa-visual-robustness/oracle_cache_20261214/C7_seed2.npz": "4ebae685e99db1a9e48bd98ff05f80bf5739112d6ce702d50a50c702b92afc9e"
+  },
+  "parity": [
+    {
+      "model": "D5",
+      "seed": 0,
+      "max_baseline_error": 9.179115295410156e-06,
+      "max_framewise_error": 7.152557373046875e-07
+    },
+    {
+      "model": "D7",
+      "seed": 0,
+      "max_baseline_error": 9.298324584960938e-06,
+      "max_framewise_error": 9.5367431640625e-07
+    },
+    {
+      "model": "S7",
+      "seed": 0,
+      "max_baseline_error": 5.245208740234375e-06,
+      "max_framewise_error": 4.76837158203125e-07
+    },
+    {
+      "model": "C5",
+      "seed": 0,
+      "max_baseline_error": 3.814697265625e-06,
+      "max_framewise_error": 7.152557373046875e-07
+    },
+    {
+      "model": "C7",
+      "seed": 0,
+      "max_baseline_error": 6.273388862609863e-06,
+      "max_framewise_error": 7.152557373046875e-07
+    },
+    {
+      "model": "D4",
+      "seed": 0,
+      "max_baseline_error": 2.136826515197754e-05,
+      "max_framewise_error": 9.5367431640625e-07
+    },
+    {
+      "model": "D6",
+      "seed": 0,
+      "max_baseline_error": 1.1563301086425781e-05,
+      "max_framewise_error": 9.5367431640625e-07
+    },
+    {
+      "model": "C4",
+      "seed": 0,
+      "max_baseline_error": 1.099705696105957e-05,
+      "max_framewise_error": 9.5367431640625e-07
+    },
+    {
+      "model": "C6",
+      "seed": 0,
+      "max_baseline_error": 1.2278556823730469e-05,
+      "max_framewise_error": 9.5367431640625e-07
+    },
+    {
+      "model": "D7",
+      "seed": 1,
+      "max_baseline_error": 1.9073486328125e-06,
+      "max_framewise_error": 5.960464477539062e-07
+    },
+    {
+      "model": "S7",
+      "seed": 1,
+      "max_baseline_error": 1.2516975402832031e-06,
+      "max_framewise_error": 4.76837158203125e-07
+    },
+    {
+      "model": "C7",
+      "seed": 1,
+      "max_baseline_error": 7.152557373046875e-07,
+      "max_framewise_error": 7.152557373046875e-07
+    },
+    {
+      "model": "D7",
+      "seed": 2,
+      "max_baseline_error": 2.205371856689453e-06,
+      "max_framewise_error": 5.960464477539062e-07
+    },
+    {
+      "model": "S7",
+      "seed": 2,
+      "max_baseline_error": 9.5367431640625e-07,
+      "max_framewise_error": 4.76837158203125e-07
+    },
+    {
+      "model": "C7",
+      "seed": 2,
+      "max_baseline_error": 9.5367431640625e-07,
+      "max_framewise_error": 7.152557373046875e-07
+    }
+  ],
+  "seconds": 37.68897722195834,
+  "peak_bytes": 1066884608,
+  "gpu": "NVIDIA RTX A5500",
+  "torch": "2.3.0+cu121",
+  "zero_offset": "PASS",
+  "paired_auxiliaries": "PASS",
+  "framewise": "PASS",
+  "constant_history_delta": "PASS",
+  "residual_identity": "PASS"
+}
