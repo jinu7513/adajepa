@@ -1,6 +1,6 @@
 # Paper B 추가 실험
 
-2026-12-16T03:00:09-05:00 · PID 418556 · waiting_overnight
+2026-12-16T03:04:10-05:00 · PID 418556 · waiting_overnight
 
 기존 GPU 0 큐 reused 7 · complete 1 · running 1 · queued 25
 

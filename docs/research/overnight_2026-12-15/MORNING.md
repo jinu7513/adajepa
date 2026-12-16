@@ -1,6 +1,6 @@
 # Push-T 야간 실험
 
-2026-12-16T03:00:49-05:00
+2026-12-16T03:04:34-05:00
 
 상태 running · PID 3339956 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
@@ -12,7 +12,7 @@
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
-실행 중 [('S6_0_train', 'epoch 5/5, batch 35000/61929')]
+실행 중 [('S6_0_train', 'epoch 5/5, batch 35500/61929')]
 
 다음 ['S6_0_diagnose', 'S6_0_default', 'S6_0_redBlock', 'P50_0_train', 'P50_0_diagnose']
 
@@ -20,7 +20,7 @@
 
 - S0_0_snp1 complete {'model': 'S0', 'seed': 0, 'color': 'snp1', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/28cb4d99f5d8ac5e2bf3f633e3f3fa1769231b0acabc676d2b87c124947d594b/attempt1', 'checkpoint': 'f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f9
 
-CPU 추가 캐시 17개 · 분석 경고 []
+CPU 추가 캐시 18개 · 분석 경고 []
 
 아직 미집계한 진단 []
 
