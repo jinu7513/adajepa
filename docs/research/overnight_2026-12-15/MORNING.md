@@ -1,20 +1,20 @@
 # Push-T 야간 실험
 
-2026-12-16T07:59:28-05:00
+2026-12-16T13:59:47-05:00
 
-상태 waiting_gpu · PID 3339956 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
+상태 running · PID 3339956 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 2 · 실행 0 · 대기 25 · 차단 0 · 실패 0 · 재사용 7
+완료 5 · 실행 1 · 대기 21 · 차단 0 · 실패 0 · 재사용 7
 
-기존 배포 잔여 약 0.0시간. 신규 큐 약 120.2시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
+기존 배포 잔여 약 0.0시간. 신규 큐 약 118.7시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
-실행 중 []
+실행 중 [('P50_0_train', 'epoch 1/5, batch 11400/61929')]
 
-다음 ['S6_0_diagnose', 'S6_0_default', 'S6_0_redBlock', 'P50_0_train', 'P50_0_diagnose']
+다음 ['P50_0_diagnose', 'P50_0_default', 'P50_0_redBlock', 'S5_0_train', 'S5_0_diagnose']
 
 검증된 신규 결과와 실패 기록
 
@@ -22,7 +22,13 @@
 
 - S6_0_train complete {'epoch': 5, 'optimizer_steps': 309645, 'sha256': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c8925b3cb0cfd6c671c1a'}
 
-CPU 추가 캐시 19개 · 분석 경고 []
+- S6_0_diagnose complete {'checkpoint': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c8925b3cb0cfd6c671c1a', 'cache': '9e9e2f1ccb3bedfe14f882723addab60c71ec49f1bbbf2ce59c32e3525fd29ee', 'seconds': 12.880243301391602}
+
+- S6_0_default complete {'model': 'S6', 'seed': 0, 'color': 'default', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/4e3903225a0ecffc73f9e71161b38de8961b4d6c5655a379817366978faca545/attempt1', 'checkpoint': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c8
+
+- S6_0_redBlock complete {'model': 'S6', 'seed': 0, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/b7d6ab8acb4145fa9341cefa462373ecaa256d1da3a1dfb1cc9d1bd541adefc9/attempt1', 'checkpoint': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c
+
+CPU 추가 캐시 20개 · 분석 경고 []
 
 아직 미집계한 진단 []
 
