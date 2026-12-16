@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "observer": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+  "prefix": [
+    [
+      "d1c470beab4dfb1333497e02b085322fdf0455343387b0f2eee4cd3d73f27909",
+      "66c993b4e5cac8fb0700f72a870ef79d52d655c8c6cca09fe0b9781f2f0f7772",
+      "75ba8c81343312514fbda3751ad0659cf3ddc58fc5c364548eab996fbd4d08d4",
+      "a31ec80c353060046fbebec147bf34cf6204007ce5ee5d0db0e363790c9c6fa4"
+    ],
+    [
+      "75e38300cdc87ec8ab86f083b12ddc0890d7f73e50fda7e985c7f46ea7994dd7",
+      "bb58f83f1bdc94f4d56c30df4aee645cb4359c906dfdff47f9aaf9a63618f208",
+      "5c93e9eb0f4470cead22422a62332a8489537245435fc47b1dcc625ba0dee338",
+      "3a43dbb44bdd9cfc00c0ba89221692f733c2e0877fac6cd5f26a5635b44762ec"
+    ]
+  ],
+  "peak_kib": 2316728,
+  "seconds": 29.820858240127563,
+  "device": "cpu",
+  "trainable": "encoder",
+  "old": {
+    "native": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+    "patch": "0d652d1d017345ff43842daa91b4a75b2c97dbe224b37549004517f21db1a244",
+    "batch": 4,
+    "forward_max_error": 0,
+    "predictor_grad_max_error": 0,
+    "aux_grad_max_error": 0,
+    "encoder_relative_error": 5.1309671107446775e-06,
+    "indirect_norm": 0.022134559229016304,
+    "encoder_update_gap": 0.02100471593439579,
+    "passed": true
+  }
+}

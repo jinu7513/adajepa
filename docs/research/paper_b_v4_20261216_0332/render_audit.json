@@ -1,0 +1,7859 @@
+{
+  "claim": "H4/B2",
+  "size": [
+    3,
+    7,
+    224,
+    224,
+    3
+  ],
+  "hull_refined": {
+    "agent": 72.04572524325326,
+    "default": 1.5713130916503807e-06,
+    "blue": 9.55183200605187e-07,
+    "green": 7.105427357601002e-15,
+    "violet": 73.97276067406602,
+    "red": 245.42560834030365,
+    "white": 207.51144546747295,
+    "lightgreen": 105.40398474441089,
+    "alt": 21.321939167163322,
+    "novel": 50.368641037852115
+  },
+  "pixels": [
+    {
+      "condition": 0,
+      "unique": 186,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            143,
+            163,
+            184
+          ],
+          966
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 1,
+      "unique": 134,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            255,
+            0,
+            0
+          ],
+          1281
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 2,
+      "unique": 185,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            156,
+            74,
+            217
+          ],
+          966
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 3,
+      "unique": 185,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            143,
+            163,
+            184
+          ],
+          966
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 4,
+      "unique": 133,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            255,
+            0,
+            0
+          ],
+          1281
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 5,
+      "unique": 184,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            156,
+            74,
+            217
+          ],
+          966
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    },
+    {
+      "condition": 6,
+      "unique": 164,
+      "common": [
+        [
+          [
+            255,
+            255,
+            255
+          ],
+          45187
+        ],
+        [
+          [
+            29,
+            134,
+            19
+          ],
+          966
+        ],
+        [
+          [
+            214,
+            214,
+            214
+          ],
+          880
+        ],
+        [
+          [
+            211,
+            211,
+            211
+          ],
+          876
+        ],
+        [
+          [
+            233,
+            233,
+            233
+          ],
+          864
+        ],
+        [
+          [
+            144,
+            238,
+            144
+          ],
+          699
+        ]
+      ]
+    }
+  ],
+  "starts": [
+    {
+      "start": 0,
+      "episode": 0,
+      "input": "8a95d5e2681cb2e455699ff563ea6a35b7583e44c6bf4bd6306a86041d280723",
+      "hash": "2fa52d0fb4ee48f810e23b80d8db287a3f866597e8dfb139cbe9941e5181b8b0",
+      "pixel_hashes": [
+        "b35da66beaacf5f7f1e44a73d19372db3c7693fcfdb3c8aa3d38410ee42aa961",
+        "7f380eb78225bee8aab4574c6dd02763cb7a726b19afbd71f2d36ad8de0b8a39",
+        "5dd7aee13cf6580796e13ee49aeb3dbb301099745055c6b66dc23b3bd166af24",
+        "89f4e208e15576b744e158de24257182e99f291c5319e95b9144393da7ed2acf",
+        "343df2f3eb7b120b9ba934f5690d14c8911c9848e3c3f977a8f6f5c62842c732",
+        "aa230c85d2781c0b2096485b1019e3d140145a1e11e2239a3af2155c14ac145b",
+        "837726c09fad7984542313b1ed17ab54cca694b7e5a8ddeb1f9bc9e9ed99bc4b"
+      ],
+      "labels": [
+        {
+          "distance": 112.84327709556474,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 98.5801237657735,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 109.97632437465202,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 112.91478955646885,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 114.81924446236305,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 108.74061431074693,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 138.46292113801482,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 90.21824266009239,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 108.57337405081861,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 118.00653886484166,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 120.08266181223405,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 122.96784351249438,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 96.2328893666811,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 115.31467835166288,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 112.67369901109024,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 98.67413889526343,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 262.0870178235667,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 189.32335895496652,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 230.32658383140011,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 20,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 69.07194305770054,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 207.11282542733252,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 7,
+          "mask": 117,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 143.90808605035912,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 275.7152207949365,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 273.5967684791134,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 155.74206668439308,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 291.96272105744634,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 134,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 245.6675880819525,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 64.69407648364414,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 276.3019874899073,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 302.62534044727175,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 9,
+          "mask": 82,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 330.0403097195106,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 102.78805384889505,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    },
+    {
+      "start": 1,
+      "episode": 1,
+      "input": "de3e6f620a45032cd0d5a63ce1dbea6f45daae2508cd3acbb60bd10a12693a8a",
+      "hash": "be570fdba07f7ccd98b2526101f0fcd830d24176542885a1df3a10db9c96b90e",
+      "pixel_hashes": [
+        "c95cd469f53562e7d6d0fe809c016ef0fb1e53b5c74f797280d06dee349b4d11",
+        "78572c92f8e4ba3c05e5ceb37293115bf21a4acbaf2abcc37ccda7fef4168a38",
+        "ccaa112e4412c6f743f622b1a59172bbb36f008c3252b6e072395ff5c8f732cb",
+        "9748bdef4758d10018fa333604af99ed92b99406daf0037592214688a112e607",
+        "e3ca46aac75e86889aab5412fe51f1d40f7026c78539299ca467fad65dbca675",
+        "4fc8beb079fca4deba81ce3359bad02fdc8360003bc2df195062c2d6d102abcb",
+        "c54f606cd72c1017547e026915dfe41ba3c7462a755bd0facb7d898d041aa96c"
+      ],
+      "labels": [
+        {
+          "distance": 174.1079979357176,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 189.2037563782361,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 159.43543590856206,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 165.68061107492505,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 186.7911973793531,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 169.33041838700711,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 177.25109994697854,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 172.8127240064287,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 181.92206534129818,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 173.69993172795137,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 181.30090528344405,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 160.109435143385,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 151.06720572831665,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 178.46496297756465,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 165.84562439108277,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 168.4750089293801,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 187.74724023962239,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 55.87196333693594,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 239.79471918672226,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 79.84425934355417,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 73.69972757613253,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 232.88928357878982,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 20,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 131.78145475961443,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 213.76467465403852,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 134,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 171.72548413373363,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 185.4894783381693,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 230.65365328120086,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 7,
+          "mask": 121,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 56.05915691909722,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 152.84528976318666,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 139.8360568168899,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 302.62890686142316,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 250.3579575573445,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    },
+    {
+      "start": 2,
+      "episode": 2,
+      "input": "88dd41f15a0f502ca99da480f175e9acc7b6461353f7efcf8d0aff44da009796",
+      "hash": "98fd187839611fca3b2152917d20ed6940bc9a86ae6fcbabcbe6cdb7974ffec8",
+      "pixel_hashes": [
+        "09dba2abc00b65e35d10fde1f54dd155e23237f92fed088baa5d289230b82523",
+        "f86f98de99a136256433cd4e8c125f43f15a3232e322510a48a63d5f56a244ba",
+        "6859755662e1ed4f99aa76e1c6dcd4595055c70a6c4ba34085ed01fa6e004d76",
+        "e05bf2bc76e80a88fb4bcb1a3ebe9cc764ac06186f335ade3c95b19b45e67efa",
+        "48cca956888deaaf60342a6570d009aca8c8341c3c0cdc754ccea5761df80c05",
+        "6155ffc656ad41f6e31d0c5542f7eee0ebdac339c1aa463201d630f47e252d97",
+        "3631ee3fcf107360113780e9928fe6f9ce68bdac4274e3a06d18352ad3a20ec6"
+      ],
+      "labels": [
+        {
+          "distance": 54.47077834615398,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 23.460172013383787,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 71.12673817463933,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 33.813746861767406,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 73.69578491936855,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 58.322779737743545,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 60.69066437486867,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 28.901326185212508,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 35.13897536165485,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 42.15718904134381,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 43.16381149839119,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 63.874627412170845,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 48.48122602472201,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 89.44090399294332,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 79.95819215393728,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 44.362603852197786,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 231.2398141056158,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 151.2487959100915,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 121.23013359753914,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 105.64527450652724,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 44.863581020043775,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 20.571424444833173,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 181.14983304281932,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 146.12083297031063,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 22.34531979637071,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 207.36246384026188,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 219.32592660118522,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 121.794755192448,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 16.37709036976081,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 59.33784206440611,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 165.38676176564266,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 44.62027626548694,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    },
+    {
+      "start": 3,
+      "episode": 3,
+      "input": "40ee4600566554b2b820ac59689376d51361495de940ea6ab099ef44c694c5c2",
+      "hash": "9aa78eef42e6f4997cff247383bc295299a0ad3ae62ac8cd4b24cfab6ecac58a",
+      "pixel_hashes": [
+        "7160cbb2ecf54a68cad014a417c76038b60ca0cb7febde5a700d9e9a4d0fdfcb",
+        "38a08f593da508818cf1ef0907f19654113c7356a38f29aed3a66b30cd623dfc",
+        "0f5e0befeb4fef05fcd5d20992d11a7d22e672e7600c99e39ac8713b8adad23f",
+        "bc4c8ed5757ae347814046adc2f9c8c653ade6380bedb6e4ac98c98382837ac8",
+        "c30f9e3fa0085bb8c450c6c98ab751482cbf4943a5c5a3a2def58721e7404105",
+        "44da83347426c7b5a7dbb6178c00d5084aa81093778c666190699e42dda5f7e9",
+        "64c730f63c80c52d61404a8d0b3e898b9fd888b7da23d8e15252f3d55dbe84ff"
+      ],
+      "labels": [
+        {
+          "distance": 83.4614217170059,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.6250270686217,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 82.74404477562747,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.87339879771945,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 75.13485376580864,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 83.25131514401899,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 90.5429299960641,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.3005898168181,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.40099816392511,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 92.41202243652593,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 73.04549949664865,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 95.25900640599264,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.92845339285978,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 80.37056072809023,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 67.74136596242425,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 92.12679547606102,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 215.30507448986404,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 164.95091098828706,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 183.65666678730986,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 137.35389867671216,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 226.29395676900793,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 248.49777254962882,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 259.9531573140563,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 181.14714896749408,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 78.68970688199809,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 81.39829505699952,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 208.16977428315093,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 118.41181378350474,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 138.77832546607166,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 194.6070880996129,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 127.40794185506907,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 94.4406264451815,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 4,
+          "mask": 130,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 4,
+      "episode": 4,
+      "input": "ce628905f9538e6faeda5489ac60dc97c58fb217473aa90a1b29b92fc3bb05e5",
+      "hash": "2b38ae66bcac0fe0a0e91b0a61047c23eb5470ac889592a6f3a4dedf58efe8db",
+      "pixel_hashes": [
+        "7b883f8026b7f8681b57af464a6da4dcff805732a4789f68c6e585234ec49ff0",
+        "25f8bedcd18ecc1b326670e10ddce6940d5a777f8934e743e5029c05a776abe4",
+        "8c92f7f8ce4bbbc93ead6b98bd29e7029a1277121901d2b8a86ef661d4af98d7",
+        "c2e4efaa46b651f93ca4f7217afe42e49b1edb544514f87da8801ab3d53147b4",
+        "26910e2b7039447f5c3650ad799b4ddb1d30529ffc3d3350d2d2bfadad16e13a",
+        "7ec256a2fea706d359a092602defc4ecdbec8daabafbc5e63f5253d8b7daf38b",
+        "7f0c93a5cf3ea31ee4f026f702ed12c1efcc72779eeceeaa676ba058034795db"
+      ],
+      "labels": [
+        {
+          "distance": 77.74628925221388,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 96.12331585333706,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 102.2919816299817,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 82.03528405235413,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 80.51404956460996,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 67.64747556899424,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 87.01232647395592,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 93.42303380072498,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 91.7552560303904,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 80.29564134762626,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 80.74193613375957,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 77.10237161348415,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 77.26750030766144,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 83.16806619888645,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 87.1003985101435,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 83.33190050272347,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 163.83062752068872,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 70.31786719424983,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 144.46430191691886,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.77345964290835,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 68.24941570064301,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 192.47372254325956,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 223.21158213286614,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 128.11796396891188,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 65.51055032161705,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 177.5730181954041,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 25,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 78.48328076112632,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 143.76006349085466,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 235.69770013855788,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 83.88378893832738,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 259.00634452453966,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 284.8199856216418,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 5,
+      "episode": 7,
+      "input": "4eca1c46cf4d1d349fb2b6d08c23e8c48ad6c9bce906a037e56759e63cdedf23",
+      "hash": "8d245c07f051c9511c4c7e30c034a017fe5d5a4604b41f316f4b15dae4ea40f1",
+      "pixel_hashes": [
+        "c399f06b67726a91526bb9c282c579142c6372c479607c2e9c0ef83513c6950a",
+        "8056c225d612c781fb68a423c2af335f9b3c3bd920452fc44743bb4799b4bc92",
+        "3c596a9ef40b697d970fab61f7716bc4839d444ae81dad78ccacc48a52f2575d",
+        "e9d5482e7bbb674752364717c50adf252df122a561b6ca4c140b748969b0b279",
+        "a4e4557e61df673b893f9c75b655d71fe7b30847717d3562fcf8b1be13256a8b",
+        "3cfbff3287b17dc8852cf5a9e24e5f202330fa85c42c0ba841910b01d5dc95c2",
+        "6df95fbde36c08a0657d892d1c9d40bce2a7cf241fb454ffb66df09b041f0fac"
+      ],
+      "labels": [
+        {
+          "distance": 78.64394556095557,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 80.3807912595572,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 88.94280211753903,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 96.67874975434898,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 82.43910030473474,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 82.10183112501912,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 67.19432321354648,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 81.66964800662011,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 93.07978914302237,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 78.47830878369689,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 81.01342972108291,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 87.89094487658735,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 81.93299157006498,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 87.69105617457015,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 88.68894703508177,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 76.47628274438968,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 201.53516619388003,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 8,
+          "mask": 119,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 88.28339255210236,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 54.031868594099734,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 213.6598513748377,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 57.16293851198191,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 156.54759280493448,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 158.82515682626774,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 173.02910693700835,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 179.73543819457709,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 176.1820780755643,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 224.2532791630524,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 284.0825156943857,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 83.29760223328054,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 202.83921163489595,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 1,
+          "mask": 136,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 115.50023998736025,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 143.58028582966932,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    },
+    {
+      "start": 6,
+      "episode": 9,
+      "input": "91f023e4725614bb22020338e2f183d26acea320735ccfccc1559174e0ca0e7d",
+      "hash": "d438fcb61b258c7f3dcea0c883b9d5cd1c4edbe1fb07a5acb457707eeced097c",
+      "pixel_hashes": [
+        "482bbf5802ed0caf824eb0d5360cfaaf29889b4c905fbe43d1caa7ac074daef3",
+        "827d4ba54e5c65287d811a8bbc9d8c80085327937e9c002bd826724d082aaf51",
+        "cadfa9ab45966758baa428a30bb6fd45a245e0e1e97591c562c75d10335912ff",
+        "436dafc3c57c46fd16f874e6f5b2b2e722feecee26c526f9e5ff413995d9669c",
+        "c49638b32df96298bc56d3f34a1ffa77ca46f6437abe45166b8c99841e503159",
+        "dacf47a705d946521d7c6efa8ffb2deafc544289f446043d5b3e16bc8370deb9",
+        "0495e38210069d523fc5e941b89ab0d0c7c0dc57192fa2e283fae99bcb03d665"
+      ],
+      "labels": [
+        {
+          "distance": 120.41689288614793,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 112.72315094284792,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 123.43745823937573,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 112.61814895852292,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 120.00395256708869,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 134.54294843234527,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 121.46839002976847,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 146.91361690574854,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 109.80572399518105,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 118.55015376123454,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 135.6970771695936,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 108.47227949542363,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 125.37062729236989,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 137.00526721226476,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 136.4122320888776,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 143.99140246173138,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 90.59462632112637,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 337.074028133227,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 7,
+          "mask": 124,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 53.60809990298302,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 364.03132512585034,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 9,
+          "mask": 82,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 168.35458434996355,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 307.7451822352495,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 69.97131376426034,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 259.8073954579552,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 331.8806568492609,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 128,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 357.9920753873428,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 126,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 283.14444824321225,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 271.0063959089985,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 18,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 314.4181491390352,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 296.0251328080077,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 283.9778786951596,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 204.73182952602303,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 8,
+          "mask": 109,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 7,
+      "episode": 11,
+      "input": "6d0f0236bbc5d2b9e6588b2dee98fbf8a5028d11e93b0000789a783b630ff5ce",
+      "hash": "126d1f942b98405d610f5186d674738891f5f5d14402ce8c226b415cc5facf10",
+      "pixel_hashes": [
+        "893b00616b47d6a0ba5f74524ecb1048ca789d748459c4ae5da92ca4d3cb8904",
+        "c225779672b118415ea77382a7fe73d8b0bed3da51f855bd1b4be6c0b923b1cb",
+        "47487f8d8299cad26320f52d936203254d50d2d776bd1fd6b7619e5aa6472880",
+        "2c87fcf5d26ec6574976e07cdbef59ba5cd464ded8abc9a7696360d2a05d1841",
+        "9404cfdc0478ad8e83f1edb43d56335ba9d18497e07fa01a65a20663e9b4c16a",
+        "79fb159d99b6286b6968e02d9d4dbde9e7558a52720046e4cc595dc52157f490",
+        "f73d92312bb7ee8f5a46f80cb2c7aefd555b4ae94d0ef06801566465865cf7c3"
+      ],
+      "labels": [
+        {
+          "distance": 83.97453542343894,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.86694755579704,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 106.77709396007498,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 81.19906153051258,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 106.03696294419476,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.081625705213,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 86.33130067209704,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 80.67191134912841,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 80.98073083322436,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 98.84138232137875,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 106.01835290743402,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 91.97421266998344,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 109.85977433334416,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 94.00253941207745,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 86.30388786942518,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 91.19170819970303,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 236.99608535628022,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 8,
+          "mask": 117,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 54.00529535228245,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 53.75889800298249,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 143.89007919164754,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 167.8971363287906,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 299.7178100055987,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 145.5355480920499,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 120.25811468139754,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 279.9719542783843,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 242.18423637487638,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 106.20584991691982,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 95.16119798781028,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 319.98993482591374,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 127.53247486151518,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 53.538964880749525,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 151.50306251117965,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 8,
+      "episode": 12,
+      "input": "d30f3d82d1bedab86d5710772b21a4e07396bda0eff0eec32fffed28f2271c3b",
+      "hash": "3fbbf1b1fc0654cb53a967abb89bc745dd339afcb1d2b48a1756a6bd1e568b00",
+      "pixel_hashes": [
+        "894bae729b80697e760d43ee76c81397ad0794eced523d9516433484685934f3",
+        "549bcd1fe3597a890b4cc8bfa4536449ae3730137a201ee5674f6c80de0aa7dc",
+        "4ac3f50d164cfb411e2a8fd54db6705a566400cac286017cd13cc4d61891b4ef",
+        "a2031cd2b29aa734767f3bc57ab6dd4e50d5c394a538c72402944b4630eb3274",
+        "dd39eb80696fdd52b906ce03fef9c0f351b0339cd1bf66fa6c4a4cc935520791",
+        "c0fe99f4e420c254337584bf63c9513670387825e3e68bfde6c4771e1ed36183",
+        "aebebdd9342e6bcbfd967c53a04b2916054248b99c5cdc2c970ffdb59ddd1f46"
+      ],
+      "labels": [
+        {
+          "distance": 95.58597542041197,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 100.43573426109664,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 102.5852888092821,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 92.53372832284214,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 92.1245640213744,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 90.38449562883734,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 102.55526817434588,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 89.566020700354,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 108.94263153482017,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 82.4316059073184,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 95.23869923364295,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 98.59873525675198,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 101.9874899602756,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 102.67264351551842,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 104.23945024718624,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 93.84125151283683,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 76.06354216184289,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 74.76160551772846,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 122.06409384160146,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 245.19244658348606,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 75.12876696997124,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 199.33178743519744,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 151.21124532649364,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 107.09119830170269,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 263.5734305542557,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 122.25181758433455,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 170.00430106351624,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 109.66711537974594,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 289.54679032858473,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 5,
+          "mask": 41,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 230.7636586468283,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 74.30796258607126,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 88.72160361504383,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    },
+    {
+      "start": 9,
+      "episode": 13,
+      "input": "5754fdef45b7528a75738f371168b100116ceae31500aa456b543624873f0f97",
+      "hash": "6102fef308dfee00c07dfe916b475153a5e54314905465980501fdee10ddc902",
+      "pixel_hashes": [
+        "68c53852f8529529724f7fb24e3d4e192961719b6eaf42f3b01062267bb01adb",
+        "d4b3787bc026be00f838c15e403c356ddb1596bbb5f5c391161756f07d25e548",
+        "81facfc8aeb9528cfd163301a029612fd0f504b5b7a7309e8138be764020d8bd",
+        "9b5fbc4da5163c77601699d4869c83e23aaabf9f3d88b05ef098057e0082f2e2",
+        "1f91d5691911da7ec2b3b44a0f21d9e2de3bf591a032eda7db18514d47f9db03",
+        "dad532ee80561f63f9d2644ff5b93fb4099bf15aea651c5c38ec5cd3f8f6bcee",
+        "efa543b98c0dc8c04f4bad1c3a8713933db64f2fde15d999b943478ca772b198"
+      ],
+      "labels": [
+        {
+          "distance": 95.07615984125395,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 96.59651849221592,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 81.11340236168749,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 97.55086657057154,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 106.1404385653554,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 86.35536957792966,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 85.3050262912018,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 95.8737385798123,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 95.9720759207144,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 116.22197023256903,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 126,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 91.6862135372931,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 91.47793760597355,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 110.44590759396227,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 4,
+          "mask": 130,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 102.74283697614332,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 108.65563880576914,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 98.08163468688933,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 206.12338814927784,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 180.04444798743495,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 231.13891336785085,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 133,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 144.9764547473628,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 265.9733271591963,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 175.16389388281706,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 132.39060014545382,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 9,
+          "mask": 104,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 178.8487445592375,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 268.29994579490653,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 15.767103679665038,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 259.0708100551484,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 87.0023130268147,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 29.621604339591748,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 160.39217463307443,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 187.00690757439503,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 191.52540201575525,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 3,
+          "mask": 39,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 10,
+      "episode": 14,
+      "input": "90609ae44acce620380226dba747a7d89130b8b4134d7472ad86b19bd9133d4b",
+      "hash": "681d40bca09f477c32b6b79b383b71843e2a727719b4f8a057f8b5ee9a3620f2",
+      "pixel_hashes": [
+        "31a2eba30d4c1c5bc9e9f06f15681ebed9831348e7291952f6b3667933acfb82",
+        "2ab96bad65528d24adbbf3bad19dbb46f747b454406df35840834b3a5581e959",
+        "520a94767ca41e63266bfc2c3db79cede8b539e78c14a8d3b283420928ab022e",
+        "4a228aa4226d320ee9538be17ee62188fcf684f99f342fce0261abfb7f64d7d6",
+        "398347bca479d5f70d299c48f188139c1be60dfed163aeb83543c3b180b13458",
+        "c962ee0612dee08c76a63c86043063b3946a6865394afe9e14697d440a2220aa",
+        "cd316314e3e46f1a0106998ede14d24fbef86e18fed7acd3d0f8721883fba3bb"
+      ],
+      "labels": [
+        {
+          "distance": 51.23035346303498,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 51.86330934005713,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 63.45002897488334,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 44.882542050465354,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 39.64035151430037,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 66.36090616339092,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 67.10602684413023,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 57.355361426538764,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 28.25798235285042,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 48.51549486003773,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 40.788429864619786,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 55.55997611008658,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 63.731738565034576,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 43.50621595102872,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 49.416288391413005,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 53.607240794313235,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 44.642091331654214,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 276.3300192930975,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 186.07418478009137,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 206.77591497333373,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 153.2974910599121,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 17.650119579311312,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 161.9980617290472,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 235.85504253344973,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 288.8141033869671,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 18,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 88.36305988574418,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 239.7084552499022,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 101.5801850523005,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 25.14294094940701,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 70.89544068676044,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 295.65315287956196,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 6,
+          "mask": 48,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 218.65854813339288,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 11,
+      "episode": 15,
+      "input": "b4269dcd4def940876f12e6478e48ffa7e536a73165d2a0ce7d23e8469f2dc0e",
+      "hash": "a49c174087d27a34d363150ede70d99990bd207ba6ae7578eb1097c7cba04bcc",
+      "pixel_hashes": [
+        "978794d79075391af58e399f1b6c61216804a99e447b462a98fff7c65a8309f0",
+        "5df34c2785670b561df5479c75bc1c05821d217fd5f7d283bc76879098e3cc69",
+        "993da335e60d85033419ff545dab22cd6a8bfb3c6a45e0b1e3ffb19feddb12a9",
+        "cb3d97f583fcacd83114e4ff87fe70d11b2fd418a6468f887f36b3836b4a08d8",
+        "742b48862eb16ee77640505fe32eb208fb8ae164b79e534363ea0953591344e6",
+        "0715fa4b9c3d9665e529726bf5f3ab7918d1af8190a17d99347103589a209c8c",
+        "b240032f5b1bc69356e35f46f65901ffbc450beb35165b62db05b7915a7ea76c"
+      ],
+      "labels": [
+        {
+          "distance": 64.10007366867602,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 69.88167745193617,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 67.56212058385677,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 71.3330324410989,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 72.86088928485651,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 64.47712001351634,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 71.86859613439381,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 57.02279312889067,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 60.706656090854985,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 72.22428612426366,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 88.48673051145474,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 63.48236923250632,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 55.09607604775378,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 54.78407541758794,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 70.39634552471979,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 69.65314291043757,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 112.22829841154753,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 167.4996944377728,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 252.49735363593337,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 173.44590811492714,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 191.40972624799667,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 230.03923844346292,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 20,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 217.78694281213936,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 140.076965523999,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 149,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 52.261967394268915,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 104.80716448888954,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 154.66703043267853,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 279.97365029483973,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 9,
+          "mask": 99,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 84.6046186683099,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 53.98684197898807,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 277.2447921233263,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 190.4572608437706,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 12,
+      "episode": 18,
+      "input": "d8d416f44e39876e05e5711ed0d9b300f4816c5f821af71f9d96010d7352629c",
+      "hash": "24e8974a8f1190b71a19690a87b4003133ba46c69eb95c38a605f54a8bc3c833",
+      "pixel_hashes": [
+        "da88e21d5bb72fc08d597fe2c907eea1413af26101e45c4596496a055a48e9d1",
+        "956d9914f31530ac5930f0906f6368212641633a2b54b1625ff43ec0b3a31119",
+        "8a3ec673fe6656404fe7c1637a6fdbe9745811085498f9a5644d5a81b7ff9e5a",
+        "b3ca6720ad5dcd0697370d0252c4913a99ae56d1fbe070c87381e46c17cbb634",
+        "a585c0e61ea43070f5ef29c5b842825170522a6ec68da5c31377e3cdc1bf0c7b",
+        "40c93623f236547b3ffb4373fae2d44524a9b0796d4af1a481cfe05808372d2a",
+        "41f65f5369ac93b3fcbbff5b1d6b871bf98241bb44a7c4482004bd819af2ecd7"
+      ],
+      "labels": [
+        {
+          "distance": 75.49498690926993,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 74.8957183619542,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 138,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.00001960142976,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.53740290513971,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 77.67256380938721,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 78.48564128039094,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 76.13013273750843,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.7676027310024,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 76.73790080681657,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 75.4796870900745,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.6364221966857,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 74.91458942135844,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 86.27471519185521,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 75.89743569299515,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.6975081548283,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.1555015966966,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 163.1598975684962,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 272.009010873169,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 8,
+          "mask": 65,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 75.93163773781718,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 74.81811256265267,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 274.0898400002431,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 183.94740744540766,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 150.3403667371808,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 272.9417069427157,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 135.04470249848836,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 275.5740645414624,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 258.8324266037564,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 125.48182902510833,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 113.10951971976198,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 186.7135138062165,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 152.3062475364903,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 228.33883271952087,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 13,
+      "episode": 19,
+      "input": "35cd96a361cccce7a572475e3c61d29c4a5bad0ab437e997b41ce06fa2ac87c6",
+      "hash": "c17143ac8c8fab750bfcda63397ca3b4d6166c34414b6b39e4bee870060309b4",
+      "pixel_hashes": [
+        "51612e8e1553c25ed79ba4fe55a68d79166135c46ae6971cb0345de7f2f35f3d",
+        "97d91097653f5345703e31bd1a447f2c6eed9d2efca0bd56f417f6d743a989fb",
+        "701ca39b9ea524dee263071a76cad9fe10050fa73f023a6f7e4f2f23e99b363e",
+        "57f6a4ab221e06d8c22c26f0c52f0d914bddd9186144a507543cf7f95db985c9",
+        "5d882e7f9201c1bff69948177a3d84d5e84a5a320869e79de086940329e17eb4",
+        "e4a735bf54b5e2cf8d25828daa97c18dc894624f281b572748b005fa81871b85",
+        "e4be410441e147e1c67a0d4bd8e1cb2b160a83b199876529c370406166598458"
+      ],
+      "labels": [
+        {
+          "distance": 75.06236367146873,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 54.19432948320665,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 56.03621284993504,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 79.14608671925807,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.30921245657758,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 77.7136984182888,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 97.98764057810708,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 6,
+          "mask": 128,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 89.47151522359641,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 67.48712641851037,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 99.77271242242155,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 65.81041033111627,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 81.86994432347998,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 97.69141791682941,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 129,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 87.88490478856069,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 68.31341613067423,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 148,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 90.7455668806958,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 40.16353239913138,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 68.24690664727821,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 96.05780107584076,
+          "overlap": 0,
+          "occluded": 1,
+          "missing_core": 4,
+          "mask": 126,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 143.660147124977,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 171.81534684675574,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 168.7823558542041,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 75.41059579662394,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 265.8973377858686,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 294.0512174880546,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 61.294845315508915,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 318.9660721132688,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 183.23145115000256,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 143.24190002723242,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 270.402355492815,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 187.31557455964736,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 252.76627277811275,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        }
+      ]
+    },
+    {
+      "start": 14,
+      "episode": 20,
+      "input": "7541aa3a3f2fc8d3b4649503d7c133f9c6e509104d559adb0d83c684af00cd46",
+      "hash": "e5e36401bfad01b1f241e61cd30500ab6c8def7a27ccc555b86642dce0a4c266",
+      "pixel_hashes": [
+        "470c08455658cc49de9ab41988935255ff5910f92f030d0f85710ad48c46707a",
+        "8b47b2c28f896d73309528c6951b9412f4a281e6797317647d93ee953498e590",
+        "e98a042030a2575dacb17806a9a1cac1d22ee3e191f1c31d9f431d6727a070f0",
+        "51c4e20db38a932acfcb01bb76bed8ad3c980171adb150b87830dd1b8cbaf523",
+        "7a5158a1ce515e4a01bd0b73afee2f6e6a74871783b9c4ea3c764dcd5fbccb9c",
+        "91082ee6fa7aa4b022285e46bbcc3ca41cba23a663772ec26dc18a3818443a97",
+        "a31cad4932544f24cd8a7b06ade2ad23da17682e0bce1183b5e269236f536f58"
+      ],
+      "labels": [
+        {
+          "distance": 121.03351437412582,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 114.21427709524002,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 142.34402992599,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 140.159666459148,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 123.07928454594902,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 116.9204374092683,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 134.78369740006306,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 128.96014274632037,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 142.5508702776699,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 131.8172709871813,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 110.90912814661539,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 137,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 122.63203751444446,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 85.12683917290161,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 139,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 139.13583894437696,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 147,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 139.46635799918766,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 119.88917035510492,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 145,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 53.79532528422261,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 120.45146435587681,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 138.10384312310958,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 196.22521138146104,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 272.72736765546733,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 193.70183916457594,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 143,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 118.74035086854269,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 182.0875441728757,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 142,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 295.74215685145685,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 0,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 186.57097686666822,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 68.98862434239068,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 175.24617164321282,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 146,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 263.439446133852,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 0
+        },
+        {
+          "distance": 135.9803901124377,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 141,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 62.33659604485728,
+          "overlap": 1,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 140,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        },
+        {
+          "distance": 228.25999471349522,
+          "overlap": 0,
+          "occluded": 0,
+          "missing_core": 0,
+          "mask": 144,
+          "goal": [
+            144,
+            238,
+            144
+          ],
+          "size": 224,
+          "world": 512,
+          "contact": 1
+        }
+      ]
+    }
+  ]
+}

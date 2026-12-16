@@ -1,0 +1,8 @@
+{
+  "model": "C7",
+  "candidates": 32,
+  "seconds": 2.2319018840789795,
+  "peak_KiB": 1046088,
+  "threads": 1,
+  "reference": "804f47d2c2997b0cad984b4ddf9b78de39249a6438d20b269ab362914bfee6a6"
+}

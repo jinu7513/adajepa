@@ -1,0 +1,15 @@
+claim,scope,stage,state,detail
+H1,previously observed,initialization,unchanged,No new source configuration found and C1-small deferred
+H2,retrospective,balanced paths,completed,7 weight snapshots and 28 virtual Adam branches
+H3,retrospective,readouts,completed,8 models and two colors with grouped calibration
+H4/B1,retrospective,H1 control,completed,15 starts and 32 actions at seed 0
+H4/B2,prospective new colors,paint intervention,completed,7 matched paint cells and three models
+C1,retrospective,cost spread,completed,H1 four models and H5 two models
+C2,retrospective,cost scaling,completed,TRAIN-only calibration and fixed candidate intervention
+H5,independent training replication,C0,pending,Existing 2 h monitor covers both colors and both training seeds
+H6,retrospective,curves,partial,S6 through epoch 3 of requested marks and others through epoch 5
+H6,new intervention,observer,prepared,Isolated test passed and four configs resolved. Versioned replacement inactive
+H6,new intervention,checkpoint retention,running,Read-only tmux pb4retain awaits native checkpoints
+H6,new intervention,SG and references,queued,Existing hash-pinned worker waiting for overnight queue
+H4/B1,unfunded,Violet CEM,deferred,3 initial jobs and 6 separate extensions
+C2,unfunded,adaptive cost pilot,deferred,4 conditional Red jobs

@@ -1,0 +1,25 @@
+claim,scope,model,seed,color,gate,percent,logit,checkpoint,reason
+H5,previously observed,C0,0,default,pass,70,0.8286926725561693,223c9d2f65e9c2946e3b1cea0f0bb19eecaa5af75cf1d23b82fa291efaba1732,
+H5,independent training replication,C0,1,default,,,,,Absent from v3 snapshot. See existing replication monitor.
+H5,independent training replication,C0,2,default,,,,,Absent from v3 snapshot. See existing replication monitor.
+H5,previously observed,C7,0,default,pass,90,2.1129642337184795,7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77,
+H5,independent training replication,C7,1,default,pass,86,1.7578579175523736,26b52b3484e3bca3f352ca3464bf28f2d6520cca847ea8b996743ffc2767bf4f,
+H5,independent training replication,C7,2,default,pass,78,1.2339536365378718,f5fda024b6fb36165cbd41e1dbe9fd055039d1b765f37e58c7ea80b4d7c6b1ab,
+H5,previously observed,D0,0,default,failed,70,0.8286926725561693,37a2956303536e5fcba207b44dc600ac6f8b522678e29e49c62e338a07792d51,
+H5,independent training replication,D0,1,default,failed,64,0.5634693572514127,18a93dc1bb562861abf46a3bccdeffd7dab21faa1891304b5590b8d015219dbf,
+H5,independent training replication,D0,2,default,failed,64,0.5634693572514127,e6d579377aeb7d99ee15a6e79ebc244501bafbec1d70ebc3fe0ba6b480b8d6ca,
+H5,previously observed,D7,0,default,pass,90,2.1129642337184795,a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73,
+H5,independent training replication,D7,1,default,pass,92,2.3353749158170367,e09a97747d62e5f953af53e4957f13e325db1981fd95f26bbfb410b08501ac4e,
+H5,independent training replication,D7,2,default,pass,88,1.9236870122706031,9648936120cd61b2bd8abe996702f9b27af7696ac35a37068e82ad5e38af556b,
+H5,previously observed,C0,0,redBlock,pass,46,-0.15718558352241238,223c9d2f65e9c2946e3b1cea0f0bb19eecaa5af75cf1d23b82fa291efaba1732,
+H5,independent training replication,C0,1,redBlock,,,,,Absent from v3 snapshot. See existing replication monitor.
+H5,independent training replication,C0,2,redBlock,,,,,Absent from v3 snapshot. See existing replication monitor.
+H5,previously observed,C7,0,redBlock,pass,84,1.6094379124341003,7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77,
+H5,independent training replication,C7,1,redBlock,pass,72,0.923163611161917,26b52b3484e3bca3f352ca3464bf28f2d6520cca847ea8b996743ffc2767bf4f,
+H5,independent training replication,C7,2,redBlock,pass,80,1.349926716949016,f5fda024b6fb36165cbd41e1dbe9fd055039d1b765f37e58c7ea80b4d7c6b1ab,
+H5,previously observed,D0,0,redBlock,failed,10,-2.1129642337184795,37a2956303536e5fcba207b44dc600ac6f8b522678e29e49c62e338a07792d51,
+H5,independent training replication,D0,1,redBlock,failed,4,-2.9652730660692823,18a93dc1bb562861abf46a3bccdeffd7dab21faa1891304b5590b8d015219dbf,
+H5,independent training replication,D0,2,redBlock,failed,6,-2.6079667425452278,e6d579377aeb7d99ee15a6e79ebc244501bafbec1d70ebc3fe0ba6b480b8d6ca,
+H5,previously observed,D7,0,redBlock,pass,4,-2.9652730660692823,a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73,
+H5,independent training replication,D7,1,redBlock,pass,12,-1.9236870122706031,e09a97747d62e5f953af53e4957f13e325db1981fd95f26bbfb410b08501ac4e,
+H5,independent training replication,D7,2,redBlock,pass,8,-2.3353749158170367,9648936120cd61b2bd8abe996702f9b27af7696ac35a37068e82ad5e38af556b,

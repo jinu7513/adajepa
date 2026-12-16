@@ -1,0 +1,972 @@
+{
+  "snapshot": "2026-12-16T03:45:12.510090-05:00",
+  "baseline": "8e9b88f1d54cc3d9829d6679944a59447d922ad3",
+  "trainer": "c95ed45179c39c96e8224442c8eb3f6acb01e5f3",
+  "branch": "research/paper-b-predictor-compatible",
+  "dirty": [
+    "research reports and logs",
+    "training and planning runtime"
+  ],
+  "initial_snapshot": "f3c86675711cc279fb7975d26cf99be7a802de677dfeb13ac541c60f41b87b03",
+  "source": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+  "environment": {
+    "torch": "2.3.0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.9",
+    "pygame": "2.5.2",
+    "pymunk": "6.8.0",
+    "hydra-core": "1.3.2"
+  },
+  "python": "3.10.22",
+  "cache": "~/adajepa-visual-robustness/paper_b_v4_0332",
+  "commands": "reproduce.sh",
+  "hashes": {
+    "~/adajepa-two-track/train.py": "1eeba31e43ba0e15f98ec7a734dd291e9a9d81523ba3c922600b9c5ead66aeb5",
+    "~/adajepa-two-track/plan.py": "e6ef7a3f84d4acabbfd20ec92d0f8c7536c128b87d5ee9ba2b4c64a729d403dc",
+    "~/adajepa-two-track/planning/objectives.py": "3d45b48728cdded0ff4bc75cc28f57e9a8db71b7d49681069216967f6f64d0c1",
+    "~/adajepa-two-track/planning/cem.py": "c4791878354d33017934e071c85a3d51266963ab1a3bdc9607190332ed798d88",
+    "~/adajepa-two-track/planning/mpc.py": "cbd70871110d722538c5595734e3de935bd5b52e218dde2e63f7d2c1eafd855a",
+    "~/adajepa-two-track/planning/adajepa_mpc.py": "3e4b6892b8f13d0cb9f7360efe81bcbbfe7a4e4b0ff53b3d1f76f7696655d194",
+    "~/adajepa-two-track/planning/evaluator.py": "9d02007568fb9c6df927fe8eaed745aafdea481889d13344beece0b7917fc511",
+    "~/adajepa-two-track/models/visual_world_model.py": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+    "~/adajepa-two-track/models/sigreg.py": "86fea6bb74687b2e18cb5dd7e1bb44abb363cdb7e7f02296124de859d5b33da9",
+    "~/adajepa-two-track/models/observed_delta_inverse.py": "a197a27af148192a83e89938c42144f77ddf9350ef0b3f9ceef414c40d0d8acd",
+    "~/adajepa-two-track/datasets/pusht_dset.py": "3a556f7bd416d5f873ccd6d7e2691ca4fd65c8544616a3892854cdede8a78e16",
+    "~/adajepa-two-track/datasets/img_transforms.py": "973ab63f5ff29ef371bb4ec0a6bff81f903c8a8bea7eaac14d62c9dace477c57",
+    "~/adajepa-two-track/env/pusht/pusht_env.py": "e76a4cf6d1dd143156dcfa25076371c76a238f6d523415ae74a387b7b0919378",
+    "~/adajepa-two-track/env/pusht/pusht_wrapper.py": "939dc7db9ac4f6f5da4ad550fafe96a91a28090e164d1053c4c02c02b57e4cb1",
+    "~/adajepa-two-track/scripts/transition_geometry/counterfactual.py": "cc2b6c8f6e5ae7bf69669807b1c48e945b9ea308b8af1f650f379486928f54ea",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/PLAN.md": "9523bbf300fd0b49f7c8caf693e9c165ec050b515ea6c84e56ad3681a484fb8b",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/README.md": "9686a86b76f6aa46a791151e33f7f68603f2655e5b8088be38ab41c00d26f98b",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/DECISION_MEMO.md": "9d61cb6b81be2a7d2aadb017608c0f590b1b236074426ebc0e6c1fe189b4c3ab",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/validation.json": "5088077860c2ab67fed9770092fc5e194842ff11e1e574b17433e79e220b105b",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/planner.json": "5ec163b33b6b2e429cf89ebad2fe2ccbac0e396c5cdd9184447e8ab9a9468ce6",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/source.json": "8d51f5d6bb2fd8f3bfd501820e4cfd03d0d68e9d0a5e4a02ddb609205f5f4266",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/manifest.json": "a5070e9333ce56690d73cc68e649990f80f457ab1d4fc42a35f93624b371b085",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/identity.py": "3e7720e8f3ad7248a888dc525ff3bb8f9074dd16e46025af47369aebe5669dd1",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/adam3.py": "0af7e97f2e2941b14f869f8eb7d32d0564fc9ed933afdb89b3b0e1b223aa47bd",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/actions.py": "4444c1de3b091434da60be263a51ffc48289653447c2c45939aa593313def2d7",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/perturb.py": "75f5aa408a41243384d3d0b46db4f79fb155a71017d70cc8a49d1d2acd13efd8",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/tracking.py": "fb397a3153d77f9152fe44265d698f4ae13a7ae3a26378c7d3a27019bee04c92",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/violet.csv": "cd382568aecfbe94c643abdab647958905bbaa58f91c4cc4c6812d221fe146b7",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/tracking_starts.csv": "88bfef647407d09ef5efb46156a6805ba564a347efacf8eff1c8ea5f8200cd3e",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/learning_curves.csv": "6c7ef4081c97180788d431385eca800b8509c48a9bc48b7dfe4b49ffc3977046",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/interactions.csv": "e38f9e92982a071d22a9d0ca9232a9d1afcf3843eb2f5b4eb4aa36cfe1910749",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/deployment_summary.csv": "79ec2c61cd912a653568eb4f7603b19973c00c6d4af38af2ecb242766cad7e64",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/factorial.csv": "b968f083eb81aebf3d794c155bc4507ed16192869d76c334fa1f26d922b4b7c6",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/actions.csv": "d95ae8d4bf3843d0d48ef9f69f7a3352617eb923c3d615c281b74892e65b6222",
+    "~/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/follow_c0.py": "cc456586c4e4f3722552cca2a01c90ea4e6b1fd745538bf7a6ffd4b6dd3e7a78",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/laws.py": "cb1d727c01c57e41cd971d11619d320c0304ba1403b06ec6eb0ec566d8ef88fd",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/rollout.py": "0aa7fb33e389b2e7ce03ba695ff35ae9265838ebe7f0f26e6d33a3e620490428",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/audit.py": "8f9db77c82a7fe6ea5b8b0e697bd9f2ad4f123bcc12a291692fcd2c6ae7e8820",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/summarize_rollout.py": "7902dff4a06a1e0e32d259066d86bb53d29d90cb374267ba57b7265fae8e46c3",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/endpoint.py": "109146d6b3e9b8dcee58d23fbf039f09a62c66f38f69325c9da733b1ee5e26a0",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/gradient.py": "c07f0e4147c579ba1fb335208dad3d5e5dece9ef59d580fd1f12ae18596a4f1a",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/publish_results.py": "b0b5a08019aefccec458bfc6fab5027a94758c51b30996fcf455261a1648d75a",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/off_plan.py": "9df2f65c58f6c0abd0f64906e8713530c1a16fb5b4369558ca76da53e66be45d",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/bank15.py": "9930188a92fada0bc7a2caa6892cc59654861d43e6c66f5205dc9a1ec238abda",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/diagnostics.py": "7d44ebc51b570112a70415e9b49999a4f1b8f2b7ca5727cdf7faa510760635f4",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/config_follow.py": "1fff29a68ffe7b2e9eac590bb03b636784f41cb7a1987061dde7e320a2687f5c",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/test_diag.py": "06a2021a427aacdfe8624cb9a2ea4724983ae2f079445ea6a16d7cb85a1b3d6c",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/repeat6.py": "ba5376a547489d92b6956055ae3a198aa9788cc475e286a108d4a716a6feac5e",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/train_follow.py": "d2a48e2092db224c30d844f88dd0d6ff4f24f0787fe6ab3e9e1b318aa393c239",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/probe_assets.py": "7a81471525852c8a5289090817bca6007cdc9a983714a14b15630fa4f5868042",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/queue_follow.py": "1a46320c02e6ebd093a57202b88f9827feb602684320f5284e26f86295a87620",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/skip.py": "0d652d1d017345ff43842daa91b4a75b2c97dbe224b37549004517f21db1a244",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/cross.py": "41b5a9f7fd4584ae4c18df447fb653b253e7174e48d2dbe46bd4f1d4495bdf96",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/off.py": "c4f6cfff9f794decbade284f3aadd9d6044c1f16579d022b5f13f9dd5239a9ec",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/local15.py": "7ac3de5e45a12b2ba8f6aae38ca460372f6f1f87edead9430d05bfd2aa8aaa59",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/test_skip.py": "7a65eceb0894d6c87bf9d59091402a15caa6580f95a69012ea97aee98acb862f",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/interact.py": "5973a849b3869a6b78f9b2abacdbb6cf423152e0fd4b8418efa6741daf67dc30",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/worker15.py": "13d73ebc14783ee16fcc74ca8dc2542362e33cd0a4bd971f883c17d7221db072",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/mapping.py": "ea1f33c8c922c6017a1b45ec9a535f47338184563cb223c2a70f644c1b7c6ba0",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/setup15.py": "43cdc2d9b4f830eef9ffbdfcb9f6e8cfc2b9e03829d5849d61f4576c1b40df5f",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/provenance.py": "b0b8777861ac7df0347ec4332d218ef6930b9fe7520861fdf324a8e7accc8f3f",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/pair15.py": "e987eb0940ca7a92ec099d1b06dcc8b4b4f0e00bcad51afd159427666aeb98b4",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/status15.py": "26f3e6dad33eb6c25da70f84d90662385fc914caa2a071dba0862a15cd15561b",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/physical.py": "ea5e28df4d55b34e3718c1ead39d1fb21eca314cc844df66641dff7e76e84102",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/train15.py": "9ac51085cf092c67e51163dae1ffd934ae3b27cf810e2228f25880f6b048b0e4",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/common15.py": "b807bbd3c98ed278c87df7b6834604e639c1c4f29c609d83e088146317469c07",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/features.py": "fc492f8251b36c21cfe0fb72db32a425fe9454563263a0bc13fa4a034e580bc5",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/interactions.py": "cef3f2e58e9d4bc7ca38435835af45186fd15053663662d57bb31a076354dcad",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/offline.py": "e15705018e1d6fcc6a1b49511e4e3739e8a75d4f3f32523e008535e3954dfc56",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/test15.py": "68e822d48cc452274e4dd6ab2e94feb88a78160f52b54edc77b395c80baa9c82",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/paired15.py": "333056860399e79bf7cc299df04785efd53f4a8d9fa9c7c1566520bdd3e26f2c",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/smoke.py": "0c1fe9e9b940b12de577c2756efcec6a46d6cec62f002bae108906181ae19c6a",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/mechanism.py": "721e7a81f0bc8ee90eda4601a71f66ac6851303b33adea11ad0c78adf30daaaa",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/verify_export.py": "593d7b75cafe52c5fe66bef8a96b559b516e80af00adcada6cd2b4b5a5840d8d",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/report15.py": "13f32b29a9f4606e87d64cc0df3c060c8d635153984067340f6b6b7933e0d771",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/eval15.py": "0ca6ac95a963898426f5eb4c4872b07f753ec806dd8203d28c934323bb4ea0ac",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/fit_specs.json": "a87fbc80153ab5ce1fff3ef7892ccdf10667e5b45f94b0c257bef188b1efd129",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/gradient.csv": "5d566d45b66e662c3c7f730d9be1b8e2750be3e6a7705bf78b2cac7f202f69bc",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/resolved.json": "c2ae4952a099db3250e3cb0be4efeb7198cc15f1b0958737140bf37c2ba65169",
+    "~/adajepa-paper-b/docs/research/overnight_2026-12-15/mechanism.csv": "7a611a219073c8b997b3e3da5287b43629d5a805fbe8989123526a7111e7f4aa",
+    "~/adajepa-visual-robustness/residual_dr_v3_0301/palette_v3.pt": "042325c08ee753b2958d7a799ae1ac16f5396a37cc1f2df13a572351ffc83639",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/fresh_open_loop_5step_20261206/runner.py": "f0a63ce9a734b513e260526dee8f95f9b377f8e05a9d589883cbb25d7c22735c",
+    "~/adajepa-visual-robustness/residual_dr_v3_0301/follow_c0_2h.py": "cbab53747ab5a744535e152f1caab96b47807dce9eef03cb44ca10e9e14e9d18",
+    "~/adajepa-visual-robustness/joint_deployment_20261214/protocol.json": "721a3c399079d44eee777020398be2eddffe649cf8274a16c6852f01277048a9",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/PLAN_V4.md": "cd90775ff14be1e94bbde7b96bf42b05fd0874a508e1c0a5ae52c3442b4f2610",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/audit4.py": "673daae88425ae9a64b48cdb06fbf7016a940ce9d6e9c92b6ac5c2f58e660ebf",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/replay4.py": "701acafdeae758f7974182d1ac510eedbe1839ee91752e5a493ba56d0c4ddc56",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/check_launch.py": "f2a2000f0b19c02fd2813e0ecec5b68c453582ede880085df01e4e366892bdc3",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/manifest4.py": "af78401407d6d6e3d4add1d04ca8df1189bf1d8704d7e3d6c6addb0443d3c2b7",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/costs4.py": "d3cc4e1eab2978a50b34e807085fe5d291e5a5b6fdc32d975c62ab13429f5f38",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/collect4.py": "867aa7476162c9bc7788607c312d8b76b82327ed61656b091d0b66dbab8e221a",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/profile4.py": "182544adfeff385f42ec27cd938e8c16e54fdf937e0bd22b64d2ee5e700d731c",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/summarize4.py": "f1c80e9e882db6dcf7d7da42a4efc34f9461a580fe4f5cbefb7c7c52680045d0",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/paints.py": "97615c134c87496bf567b9bfd74eeb7729c2c026f5939f3634bbef3e3c7be2fd",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/scenes.py": "10dced39d51ecdb97128339d931d500dbf3a5dd451d56862727497a93365ddb8",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/curves4.py": "4075427e746f0c6a7302e49821011caf1ef521b1fc28b59ab443b3d41b6d8d74",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/base4.py": "f03780f1e3c444a2de0b4aca6d7e236e8e132ce62d60e6eae83b9dab68cfddfe",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/verify4.py": "c6a219a61b4b62fca6c9811e076f5cb2a83c53d584213928b82aa085bc56e75d",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/versioned_queue.py": "2a89ec842966764ccf939eb7348ded125182bdde04cc0f692573c24d2cda81f9",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/infer4.py": "3339f33c05d28317f19d6ed818b7aa3f8f3f8fd57aeb44397499904aa1ffaa81",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/cache4.py": "ca515b95ee0304746d5b88209ae5549140ae1eb9bb28112e9fcd817dba28a468",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/retained_paths.py": "41d55fdb5eba285949ad27a10367b3ae217ab16d361a02c2813b1fa26df7ec25",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/instrument.py": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/calibration.py": "37f0b71897d6475dc279ba4d355a93bed5aca32df2e4071ebc86e36498fa627d",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/probes4.py": "060ae94bcc1f0d3cd794698cf1ff2363564d3853e91623cf56f3a4f9c2b173bf",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/colors4.py": "58493e854a7087d55adcdcc3947ac26045568af21df286b5155dbb13c1bf0ffa",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/five4.py": "87cae4153f648690f1933571527c11a8dd3c3ef9a2f194f53b73005ed6494dcd",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/test_instrument.py": "e370ecf406333f305635a39f3b5c7f1d77a707f3893a8d99a57740fa7f46d6c3",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/paths4.py": "47d5ab2c1aeb8ca37d84714a3ef7794c3ecf4cbdf5588f63ededc8a0b7da7d11",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/plots4.py": "eae0705b752f42032d0633c7e301c04d3acff92281f46fbdb7a637418a3c2446",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/launcher_v4.py": "898587d5cdd253f5f52f19786d74400a125d2c647ecb696c0994276a4224e452",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/future4.py": "30c5e2eb238004dec04dde54725cffb8e09b5147fc9735f11c3588dd8dc184db",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/archive_check.py": "1a764ffe39e049e038e34fb475dca42030cc18048c1a0e641cc06436b6af2766",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/extend4.py": "2ba7dc3ee82091e7b88b75b4ca65799c9043935660ea5a5cd9eefe341a032028",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/train_pixels.py": "038cbd65105924e909e68b6d28bb8d9dd29bf57933fc5690f32831ba89ae781c",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/sidecar.py": "10cf4fe96c64d9e207813e624d41b8cb3fd51a13c75072ee3c65556bdb9b9b6c",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/cpu": "a164375ac4bbfd51c02bd4c3bb5dfdee0523376077628fcb0dc4c9e0d4257fe6",
+    "~/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/reproduce.sh": "5fd6af5c9d1fc21edd7e79d1cbfe68a68b2a3bffb6e9a28ee34395ef29dbd322",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/Cycle.yaml": "69e1d40dedeaa83cf538972715f2e86f5598fe3ad274fed0734a647092ea2061",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/C7-ref.yaml": "d2d39e2ff2e5175d930fe633d62485d1dd4b7a8b6ec20ef4ca8dc17cb4deca99",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/S7-ref.yaml": "33bff4cb732c2dfbf2bb508b1ab06f2a62b3cb83a8f5e5bd16f2d11306bfcd82",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/S7-SG.yaml": "8eb7d278485d60d133c510969e4389541440d4a9ee2119bfd39ca8d4bfb18c0d",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/C7-SG.yaml": "72f08620b0ed89f329e126ef12e6cb18743f790122bb2276a40e4cf46097f8b5",
+    "~/adajepa-paper-b/docs/research/mechanisms_2026-12-15/configs/P23.yaml": "590cc4d0a156b12342bdef0182ac7ba76934f672b24d8b10397e16873d90e094",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C1/hydra.yaml": "17a0f503661d9d91b11af3495284b70f656cb8f01384055da793a9b7214838f7",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C1/checkpoints/model_5.pth": "8f7ffcd4f80f5196910e1d67f8311f1a8efa25f0115f77e46c1b92cda8aa7dd8",
+    "~/adajepa-visual-robustness/overnight15/C1_0.npz": "6299c3dc04e164cf2f39e1bb56307775b370dd1f0212406c79ef4c70751850d3",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C3/hydra.yaml": "b69040ce539e4d18788cc92e9dbcb2a0ed24ddc242a9abe3ba7f2462dfbc55f1",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C3/checkpoints/model_5.pth": "e12457644db6837f26fb8c8159655fb697ef14c0967c04ae090a7deae8a94b2f",
+    "~/adajepa-visual-robustness/overnight15/C3_0.npz": "2cafe3b9481b7f7a0315114a475ad24d074b3af3d3703662c786c3d307455490",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/hydra.yaml": "1787b8c033077babc1d351c48370e9c48e428ac441eb5130365bad555835ba06",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C5/checkpoints/model_5.pth": "10001397202e28ffb1cc626901d1dcc87596a570c0a5474e21edadc70511b7a1",
+    "~/adajepa-visual-robustness/overnight15/C5_0.npz": "089c38fc67b89ae46341f5e78dc478b040bfc054af232a4c3e64d64a2c8bcd6c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/hydra.yaml": "a40443da07a5a69239032ac40a774caa223bbbcd1c6aecbdc0f427594bca31ff",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/checkpoints/model_5.pth": "7e9fde8b7ace58bab03acbf9e5fbec690ee0d9bf2e9229173e1eb94743bf2c77",
+    "~/adajepa-visual-robustness/action_offset_cache14/C7_0.npz": "bd503471f0358da492cf6e80fe542e76ab3f24ec9a5ac47f896432c3df5b5fe5",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/hydra.yaml": "1ea8ebf8c4136fb05e20787f4157f5b5ab6a12696733bf2cd06dfac4602728bf",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/same_window_controls/S7/checkpoints/model_5.pth": "9f0608af861b76b874d0be12ef898ec67eaa0631f358e7791195b5daa2ae0449",
+    "~/adajepa-visual-robustness/action_offset_cache14/S7_0.npz": "af34e3e93fa51d9b8c8f3af28d9cab439cc1fe232e372505256b033b73119605",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/hydra.yaml": "54e6a689603f64f84f5412691eed2d7810cdb5f81b34ca8c6323ef87b8c1f569",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D7/checkpoints/model_5.pth": "a8a03a25472b996037e38430618d8417712e8d57e11b6f8e4afa0464bc184e73",
+    "~/adajepa-visual-robustness/action_offset_cache14/D7_0.npz": "a08f05dded3659a77ab11cceb5267243c562fffb7e0bc8f826085bd3bfadac48",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/hydra.yaml": "3f1a478e6c1cd8b6a6b81d2159f17aee7800e80798c771353cc0bb6910d9bd03",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C4/checkpoints/model_5.pth": "d46d68a27ce534e1462a2b0122c449a330570fd89278d30b4e9c1e3141490432",
+    "~/adajepa-visual-robustness/overnight15/C4_0.npz": "81d476c2d019421a840d863e363a85df8238a5cfdf2265c30873a190a3da4064",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/hydra.yaml": "d34409e84e7c3830068a23fb93ddc0b8105e2fe39606f74f063af6505f78c128",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C6/checkpoints/model_5.pth": "22175fbe44f54802894e4c8ee9038be8163aca5eae23a75188dde22643a8d728",
+    "~/adajepa-visual-robustness/overnight15/C6_0.npz": "3b252a9f8a2ddea63a1b68fd277cbc004be55e24ee22c6c5786b38c6e441cfd3",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/hydra.yaml": "4325e234923ab22d310935f702bd942c32baf436939abd73661eafee80ddb3f8",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D4/checkpoints/model_5.pth": "750105adc9e937831e4ac6eff3110952e37306047e0e977923a424ea4c630a3e",
+    "~/adajepa-visual-robustness/overnight15/D4_0.npz": "90aafa9feb0a1bdb53d694badfd510b6b8a2ef53c6cd1338a3d2039b1d80dd80",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/hydra.yaml": "7ded456ccf8c3fcf46fd1950f8451457777d706d4eeae5bbb6cf06631132a3ac",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D5/checkpoints/model_5.pth": "c94c0970e5d9a783218e062ca88cf56563f51ef3d0d948b3ac60a8498c21c398",
+    "~/adajepa-visual-robustness/overnight15/D5_0.npz": "c032d8080ca445761db79e82ab3d4ca08da7342e892736da01adab7cf1c92831",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/hydra.yaml": "1ad9a5b749e5ab83c068cdc486128fa69d35022beff6930084d86181e69605ca",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/D6/checkpoints/model_5.pth": "9095c838dac3444d769815a5d43be57682ad807e7e010aee3a8b31354e754d94",
+    "~/adajepa-visual-robustness/overnight15/D6_0.npz": "20c1106fa994d17860715899b26b96aa617a5615b5f64e0b97f8a78c82aa2855",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_0024.npz": "bf8f21b068b6f69c53eceb55e31e53bd8724dc96b903db8072c961897a942c16",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_0660.npz": "1ef283a66d2b2bc07fe9acb50b277f872ef385275e24dab7ca29e48844f6302f",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10607.npz": "14171603c95cdbcfcbf7fca184134c839e47acea49ca171123c7b403d33e9233",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10813.npz": "fc2275eea9ab80976beaec9e0d29327604c875710f0b5cde737910f0654e3de6",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10963.npz": "1821f00aaa6cd764749fedeec9b83b0a55a5095a823a2cd23136a2804ddc540a",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10983.npz": "06f947580410d1197182b941ca5b17335c0187e8bba55a582c75e28f735e374c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11139.npz": "794b9abd2bf5b8c5c329a5bbe8e4db14eefa9488d93e852a8d5076a188c8c356",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11282.npz": "4e89be24e80340eb64f6e4784faa7d85b0251a9af8f57572ecbc8f6a0c5e4a6f",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11770.npz": "c263b46059b4340e149af4826def6d7a48341dba9b8a988ed1285b1b9166d0b4",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11777.npz": "c4fbdd9d31ca3f0248a1f1cd1e0f9932bc834c14abce824048a86bd6516c4d97",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_12140.npz": "101f7e377dd950d6ab0ccf5a9c03c0fcf32198570c240c67989ea0bea916c92a",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_1220.npz": "1a7fc6e6caf7966ea3e9d7b800869cf5887ada5b03837749138c85a10ea09728",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_12367.npz": "93b39c9de7a9e7d49762d2c5485081c08bcf90d54b6311a86f4aaf619b9b2edc",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_12385.npz": "669a573b41f3ebd39aa2e42c6c37935a5bd4cc0ff2d158799fec2b7c2beb0a7d",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_12584.npz": "cdca5aa6cbacb100e44aef5a57d2dd5d5536cd77eba098035164e6b01c153899",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_14187.npz": "37f532a7872a81d59170f5f590593e50fcac537ac08767da907709516b2a90af",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_14514.npz": "5d4be4adaef8f773218ed5b46a320feb193dd31a9fa52c10eb7b9c620c3ed76d",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_15610.npz": "5e3917f709a9902a609d20db7f3f31f52a3e05b3ac00465ade59b4285155b916",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_15727.npz": "b19d4df2846b7b30ada9a18681cd75fe4ad7c503ff0e96fbb607df75f0517368",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_16020.npz": "6adcd53fe6ee8e2a1542a282c3c8adf6ecc11ba7f0cbb7916d98a4e44c222c3e",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_16112.npz": "5269be890c417104fee7e038470384d0ecb6bcf8d35b1ef9591f568831f24753",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_16708.npz": "9a9fa1e8921de99f454236e139e05f110081cf343e391cb14a836423684d1378",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_16716.npz": "3883a46c79c7e82a66b8fdc17e2290f6454149df54e15d57649b10c003eec8a2",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_17392.npz": "d9822d416b6e5e75acb99eba26a4c1617b40d5dcaa3360f33f9ffb92642e29ba",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_17470.npz": "66e6fc7ce01c960d16151d3f93a40a4308c32f12213f7e265632cca8b26335da",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_18191.npz": "8d3f36d47cb3678e6088808b63931fec182642e3cc6b0602d3fd93a5b76628a6",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_18597.npz": "b9a9c393fabda7f5eb41eea7d832e4d535635be81df53d38e4923bca94ccf5da",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_18613.npz": "e2a39d5b497e761e561e9503bc3bb9a9e57e545803511d8e9390428ec1743a08",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_2436.npz": "78e6c4aaab0fbe165045c02ae2cfdeb669ba42f109ee95ed00eca74fed28d951",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_3103.npz": "d7ed689e1aa91c7111ca010ea8c5583af1ee147acba6b270398e6b1586b792bd",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_3311.npz": "3b95581de1e320c13814e264161490aca5062d0c44b4b25c70eb0aa928fb6fbe",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_3719.npz": "52cc225245245542d86cce92c142b34e6ee2ebc6dcaa12a1c6817ca58afcaa18",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_4658.npz": "35fcbc1a8a101563268031bec80935b196a0632f09e3b589a107afabfce50a0a",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_4664.npz": "5d469219c5f16e39bf57329e69f4e8a03b1c6d14aefaa87317b74def1d1d5b3c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_5186.npz": "91b9d3837c1c69359ff4234f056b467dc491eb1cc941c716e9814b45f6922b6c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_5764.npz": "d3826f876414c786dc491646c3a83c5116592fb13e217573e3fd511bff4f2f8c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_6044.npz": "debca732cb947b28fd91a7cd0ea502ebf781c54a3850df8e18ce6dc10496f1d4",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_6545.npz": "695ba507237c99c0b29dfbb45f1f0c7fae9c0bc9ac8d1ec861bb70db5f455516",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_6832.npz": "c4d4359cce9d1ad4fe3c5c6bba0e41699e2b55072818b0d58861e8f9a75ebd81",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_7015.npz": "a581faf5eae2b12dcde424762c5b2d5ccd1de3fe46b0a863c14a84e2dc389fbc",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_7149.npz": "2eaccad79926054dec50de1e4ad0e1ec446e28e995fd8a091aa1916e9cac0764",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_7882.npz": "5e7699ac19cbcf054480839cbec785a923cfe160c2aef7939092eb489e3a8b87",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_8124.npz": "65f635c6b3466c59dc79c2401b6fa2116b763e3a035c676305b1417f0c2fb5b7",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_8557.npz": "312ec3416a1e6e6ad12287016d27e1cc83b406cd2dffc37bbdc8e2035ad1fd57",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_8884.npz": "f85889f705c027fb8033e76a616a8fe4b6c161d96d9f352b7e2af3251114d64e",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_9202.npz": "f84806ab77f8ab5907327085e57c242fa38abab8ac68f596e5ade08ed38c800e",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_9599.npz": "f34d7f5fb9fb275f176ea366d59a6a07509a5322f402e3a877197e4bfd9e046c",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_9783.npz": "3adede7037d432e01606ababd19fd2f4ee101d68d059968e0585c89079fce98f",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0000.npz": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0001.npz": "d81fbeb4b197ab8566efe87af8d4157c732116729f1b35238a896cb3f59c9868",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0002.npz": "295949751bae87e7eece170dc5125a5f6f5cf00cb4ae06676f4d80d25a0f0940",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0003.npz": "7506e6e2a0881bc73559b45dc4f3166a3c733e41722c38e5ae092fe3d9f375f3",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0004.npz": "4a99d5010a06ee7afe18372aae4eec2993182f719ead6895e3fab720adc0c8c7",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0007.npz": "b12a4d084e532e140c0cca2414611b5719ca7a55e0c50312dcf64afca76b0bcc",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0009.npz": "989452b73b8990e257be26bae9d4c14d8927f2236baabdff4ea0feeab9dc9586",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0011.npz": "a4be6e892f6383d5fa8c00c1cd45179fb058977fc9d80c0be40954813a1008e8",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0012.npz": "4950a6ebc57feb33fd8f20aeeae17968fc118ac31b4ebe26893513b3202c8307",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0013.npz": "55ee1ce41bbc74b119f9fbf6f448747dee2327b32c2f026512203e74c7127cb3",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0014.npz": "55b11c3170bb30497c57f60d1345874606b45e0b1d79f4330bc50bb42c78d030",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0015.npz": "dd1564de01a738fbaf55484ca12350170f779fe2918d041448edae5b1d3001c5",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0018.npz": "93056a3a92ae94650ce8b87752cbb8fbbc84257c58f2f24639d18f86ca4b8a31",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0019.npz": "962d246e71e6b92b02aad3025b4a1e1fb436da3f894d3c15ab7033d377f44f52",
+    "~/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/val_0020.npz": "b4182e525177901d2c41cafeab7a6acd7f93b14d681f837d34314bcb9a569f64"
+  },
+  "banks": [
+    {
+      "j": 0,
+      "h1": "804f47d2c2997b0cad984b4ddf9b78de39249a6438d20b269ab362914bfee6a6",
+      "source": "3b0f3a39adce978b728e31e74515129b15c29233c49bc72efde7e17ee48442ad",
+      "h5": "b8c0df46875395f83f144d14693b536cb098c9627dad170a0b96505a23d06e30"
+    },
+    {
+      "j": 1,
+      "h1": "7934f4ca0a76a92bccb99e9734eff7306995a7921d30b957205bc64ef404fb7e",
+      "source": "d81fbeb4b197ab8566efe87af8d4157c732116729f1b35238a896cb3f59c9868",
+      "h5": "e91fb784dba9f5c1218fab229876dce85ade8788565b477292a6d62a12f352b6"
+    },
+    {
+      "j": 2,
+      "h1": "7e6659de44900e660bad4d445d126ac9cdc2caf9ea9fa8d92ad54ee850a7ced8",
+      "source": "295949751bae87e7eece170dc5125a5f6f5cf00cb4ae06676f4d80d25a0f0940",
+      "h5": "58c9752dfcbaa934d2450bb008a58c7c176b33227ff1b15b8de9696a41f8158a"
+    },
+    {
+      "j": 3,
+      "h1": "1fe1ff553ee2da192512b164c190b3f72da739cc133f4c125c23012cdb1fd610",
+      "source": "7506e6e2a0881bc73559b45dc4f3166a3c733e41722c38e5ae092fe3d9f375f3",
+      "h5": "fcfecbfe0b84e9e61bffd6ac93ca501f7126e9dd669063a802d5c6ff90cc2397"
+    },
+    {
+      "j": 4,
+      "h1": "4bf6a7bbade38a25be40b3b7809f08fdaf60013d9b6a8efc6ca3c5781f56485d",
+      "source": "4a99d5010a06ee7afe18372aae4eec2993182f719ead6895e3fab720adc0c8c7",
+      "h5": "a6a5a6c75b83613b3bbab1a557ceb7b992d2f81e08a857e7a713bd0b5ddd77f7"
+    },
+    {
+      "j": 5,
+      "h1": "181ec83d1520158b6dddce84c4e9898ecbce7b7d043dd3bee75b850579665c4e",
+      "source": "b12a4d084e532e140c0cca2414611b5719ca7a55e0c50312dcf64afca76b0bcc",
+      "h5": "8d9aee131794542235b629865bc03cb8633855271b569beb405f21d96a340f20"
+    },
+    {
+      "j": 6,
+      "h1": "389f827657759eae327c68439d099826b63d230d6ae9c7cc1aa78667817a0b8d",
+      "source": "989452b73b8990e257be26bae9d4c14d8927f2236baabdff4ea0feeab9dc9586",
+      "h5": "21ca974c6d0ca2c3036ad3f6d38b751f8ef9350d4fb10572a2ee494080c682b7"
+    },
+    {
+      "j": 7,
+      "h1": "78e09d1e923a43be0493261bde01a3ceaef13de7404b14721ea9725b45e2f123",
+      "source": "a4be6e892f6383d5fa8c00c1cd45179fb058977fc9d80c0be40954813a1008e8",
+      "h5": "c592697e99f8c265b1eaf79aa33e9c72122399ab992e36ede898b5435cccf6bb"
+    },
+    {
+      "j": 8,
+      "h1": "520d34fb1ec3b89f9ae7fe6181f05f6b259d66f0c2a686b8e22e49eb61d599b5",
+      "source": "4950a6ebc57feb33fd8f20aeeae17968fc118ac31b4ebe26893513b3202c8307",
+      "h5": "94dc7030b717f4b61f80999a3d6e17d4ee0d0c2632c3d3be992cdea4eb6131e2"
+    },
+    {
+      "j": 9,
+      "h1": "0e9a9a62bdf07a80608ac8a9bd7878562108168954b92a6efc49997feb1a53c9",
+      "source": "55ee1ce41bbc74b119f9fbf6f448747dee2327b32c2f026512203e74c7127cb3",
+      "h5": "4aafd6ac6d3dc386fe3709ae6a8e3df6cd53d091e91c65c788e4c38b0ecfb22c"
+    },
+    {
+      "j": 10,
+      "h1": "373f33aa84432ce92a5911b9e04ff4c18290b5221d8be46bb4cde770f0341350",
+      "source": "55b11c3170bb30497c57f60d1345874606b45e0b1d79f4330bc50bb42c78d030",
+      "h5": "ab388040e1c613bbe4e3f129a1d7095823c4b850b34c4342f4e09f0e660b9f82"
+    },
+    {
+      "j": 11,
+      "h1": "192c1a648f676f0f58a3f8a224af551ff285c827633229a1375543f12826a1ce",
+      "source": "dd1564de01a738fbaf55484ca12350170f779fe2918d041448edae5b1d3001c5",
+      "h5": "aa15a9b705a0c88f7e21a08d8beb0f7c2dfe75da69b1d216e01e4e3dd96943d1"
+    },
+    {
+      "j": 12,
+      "h1": "f07d0637b8eae65c963ee61531f7f5a45c5b75461353b0531b2e9621dd7de075",
+      "source": "93056a3a92ae94650ce8b87752cbb8fbbc84257c58f2f24639d18f86ca4b8a31",
+      "h5": "7bbcda5f9e5d135323cd778608e04234348b2c60e42710004910f8fc2257bc5a"
+    },
+    {
+      "j": 13,
+      "h1": "4622192bce5a042af5a9821df5e9b313558cba322034a51d1f8390eb22cd45ce",
+      "source": "962d246e71e6b92b02aad3025b4a1e1fb436da3f894d3c15ab7033d377f44f52",
+      "h5": "04e85e60179a750cb7842c12e886bee8b78bd91c30805386efb6253df08e9733"
+    },
+    {
+      "j": 14,
+      "h1": "7b14d4c71d32b106a634ddfadb30da0dc13f62fd84c0a80290b0cf24aac7c96e",
+      "source": "b4182e525177901d2c41cafeab7a6acd7f93b14d681f837d34314bcb9a569f64",
+      "h5": "17a1987d4a1b68ae2c83c721eef3c41a65b3309e2b9d607f289389dd45878cc4"
+    }
+  ],
+  "caches": {
+    "S7_1.json": {
+      "input": "23c4c157dba53b9c4dba2d2714c5fc88b8b197a96d92e837dcf8d81d83e57430",
+      "hash": "419d69feb7b10f91e8d678936667a7a27357dd9cecf611801df8858b827d4c1c",
+      "seconds": 11.678791046142578,
+      "peak_kib": 1099368
+    },
+    "C7_11.json": {
+      "input": "735a4e87950762eb2be376c832386b515aad640df8d83a3ac9b5a5df5d4607ac",
+      "hash": "09616b801681ddbc9dc76f8dee3fa35049d5e90d943498a34bd2142917cda8d0",
+      "seconds": 11.454259157180786,
+      "peak_kib": 1094792
+    },
+    "C7_5.json": {
+      "input": "4844c1eeb1310faee0b632f643d13038e6ddd4202ad256b46475638d020f37ba",
+      "hash": "f83962f4a3e7ccb4679ebedf9161947cbbfb1e1deb0c91b2f2c99d9b60368da4",
+      "seconds": 11.378453731536865,
+      "peak_kib": 1094308
+    },
+    "S7_2.json": {
+      "input": "9ada1899ad467653a105b570ba88d040da30bb7f44da778fce029c6b7664c8cb",
+      "hash": "17cd0dedf7d200b56b63ba11af1b749ac7b28d5c1c441289b736808637a3042b",
+      "seconds": 11.346216440200806,
+      "peak_kib": 1099368
+    },
+    "D7_8.json": {
+      "input": "9dbd6928c063ad56469383113a5eafb304a706a321441a4c56fc47a554cf6ef2",
+      "hash": "3e430c96b9bd3e37569b5b42221c6a02db2fb18f59f695fe21e6fa079e6d0590",
+      "seconds": 11.454906463623047,
+      "peak_kib": 1105668
+    },
+    "D7_7.json": {
+      "input": "dd23cba3d1f9c2e7996f683df6e09ce3d916941c0a9b25907e46236d179b63ee",
+      "hash": "9609092f0a728338b74bafee94e28f76dc1aa975a45f5f4e1a2840367efeb1ba",
+      "seconds": 12.25299620628357,
+      "peak_kib": 1104124
+    },
+    "D7_13.json": {
+      "input": "40b1e56af84aed72bfb75670eb5fcf17279fe9089d0a13a4f6ef3c0c95bf3b82",
+      "hash": "b42abbe824230e5bb93aeee03a497d04cd335f6c844144c11c0a1ab586d82908",
+      "seconds": 11.242751121520996,
+      "peak_kib": 1105668
+    },
+    "D7_2.json": {
+      "input": "c014f2cee567b204c97420f4d4ef72efb6c112a2aae451911af2a85bbf4f5920",
+      "hash": "24c7bcc83e88ba8d8a634d7aa6224a854f9337ae2c729e8cd2e7cc2737f42d6a",
+      "seconds": 9.86982798576355,
+      "peak_kib": 1104124
+    },
+    "S7_8.json": {
+      "input": "cfe51c444743f79e038b40aebb0a8268f6f3e93245333bcf03a75e17a3fb3906",
+      "hash": "4545f8c6a5ebfe6985781fd43e742b6d013c0dd5a32db5d7265982e1c088a2cb",
+      "seconds": 11.976421117782593,
+      "peak_kib": 1099368
+    },
+    "D7_12.json": {
+      "input": "4df4fc26b00975f169ab2c1b636a76695cba17d5b7fc4735f34eddcbd1471a99",
+      "hash": "12a27fa6645a54ed7b129c242ed99547d02faac21a62347172cb362f0c96e78d",
+      "seconds": 10.021421432495117,
+      "peak_kib": 1105668
+    },
+    "C7_0.json": {
+      "input": "d1ee90b8054b9f353b01f53b90ef71da089292089352fbe371052763a5b60bc4",
+      "hash": "48afbabb8619ae418d12d1eb62cc805aa61365764ecaba8c3a4a6f72c4facfe6",
+      "seconds": 15.379092693328857,
+      "peak_kib": 1067344
+    },
+    "C7_8.json": {
+      "input": "c9da71d734818b1d7d6214da855d69b0562b9bbd61b07beb34bae56191bc597a",
+      "hash": "93a7d13edcc7efccf1cb9566983f651d7f46df86ff75a8260d244092f8639945",
+      "seconds": 11.798189163208008,
+      "peak_kib": 1094308
+    },
+    "C7_4.json": {
+      "input": "554f366e80409298ed14cb0607b73f7f926d758e9df659215803ded6b19c6f74",
+      "hash": "ed8e49dfe050e704f0b288eff7dcff1bc1443be0ccfe07b640f4f666840d4b46",
+      "seconds": 11.525472402572632,
+      "peak_kib": 1072620
+    },
+    "S7_0.json": {
+      "input": "b7ecb6374203ae899cad92e6eb754e080834325fa13ad6c0e49e2a884915eceb",
+      "hash": "f67e7d5edf64dfe6bde279765328dbf30d9556fdda3243b530dbb021fa3b90d9",
+      "seconds": 14.479495525360107,
+      "peak_kib": 1099368
+    },
+    "D7_14.json": {
+      "input": "a805072b589737ac359aa1e8adab196864884a18b140fd52caaeedb8b8c9acb9",
+      "hash": "b819bcec71f4fe9dac9ca4fb19011ba3d4faa6d6a56f91325c7cc5c690505dd5",
+      "seconds": 9.665258646011353,
+      "peak_kib": 1105668
+    },
+    "C7_3.json": {
+      "input": "b51e1b14606fb65e314c8b96403fecac2b82fa3dbdac9dc4516ee0a45e9a15ed",
+      "hash": "128454be78f604d5d54e8f5e76586eb891b0e1563f22278df01770bcf5d04584",
+      "seconds": 11.756369352340698,
+      "peak_kib": 1072620
+    },
+    "C7_6.json": {
+      "input": "47d9a920d953395f12b7dcff9320f7ee778b9a2f1ebb22fdca13cfccaab2c913",
+      "hash": "f0838c42beeddf3c512a62c6d0c939ccf94ef1054a9f21c79a0872773aca7291",
+      "seconds": 11.935132503509521,
+      "peak_kib": 1094308
+    },
+    "S7_5.json": {
+      "input": "46f8a3d1c5322367153290e746e837271f2291d7f561d9f7e5b7e4de8b963e85",
+      "hash": "9988b0b74053e191b6ab004efe3a0614bde3882a07648455668c2478e64f8f2a",
+      "seconds": 10.83496880531311,
+      "peak_kib": 1099368
+    },
+    "D7_5.json": {
+      "input": "9aa8fa474bbfd2be304a5a30c539985d6c9465ec965952cb7b2478b0ec10ec46",
+      "hash": "405c01cf861472f6cc36e76f405aa327d669de3fbcd54687e27ed4444fec1dc9",
+      "seconds": 11.70610499382019,
+      "peak_kib": 1104124
+    },
+    "D7_11.json": {
+      "input": "6751175870f67f47c025928a722d393a78a44bb165c1d296af864fce6a2385c3",
+      "hash": "1becb8725914a53f2038b9e4116f9c1e940856188a812d5635639ef8eebd7bc6",
+      "seconds": 10.894819974899292,
+      "peak_kib": 1105668
+    },
+    "S7_7.json": {
+      "input": "d75f3f6cea04d6e790f80c0d87bcf499f0e21001142df0b332610974b54e174c",
+      "hash": "ac66113384516529e238820571a55e437b20c470738dcce5c024eae08915d8e3",
+      "seconds": 10.978517055511475,
+      "peak_kib": 1099368
+    },
+    "C7_2.json": {
+      "input": "532fcc58b0df64cca1aa7de15ec71fd5390108d8b8b9fa48ace5ab00641ed751",
+      "hash": "d90e8bd4c37ea3c62949eae4e5b8e7807fff9d230a9bc13257c663d401ea17fd",
+      "seconds": 11.236040830612183,
+      "peak_kib": 1067344
+    },
+    "D7_4.json": {
+      "input": "dcd9fb0cabe5669e51499e4046259b5e3c61c48aabcd1fb0d8ffb841b7e516b6",
+      "hash": "3055c21a53adc385774ffccf7a988e3c09ba0767596f6b855ab2a1aac9db8538",
+      "seconds": 10.809089660644531,
+      "peak_kib": 1104124
+    },
+    "D7_10.json": {
+      "input": "c77e8441b1b4431ef0413d7b1f9fa85d642bc6da3b82f7529fe313198c3548b4",
+      "hash": "017b6ab0b17d7b863154e07a8f65e57238683744c608a5ba63c7ad4f819462c6",
+      "seconds": 9.861441373825073,
+      "peak_kib": 1105668
+    },
+    "C7_1.json": {
+      "input": "9c2e554ce47b1e6be13263129a12387e459e92c03987382d051338f822b08ca7",
+      "hash": "579c60646983e169c53ff0399efaf71dbfcb3121a8228e87115ea7767518d588",
+      "seconds": 11.290809869766235,
+      "peak_kib": 1067344
+    },
+    "C7_13.json": {
+      "input": "f2f9dfef12dc0a1263196a84287264e589186e4926d58378efe4da77a781bad4",
+      "hash": "1ddfebac941eea9789b9080caab6042cbea45a1a52270ff6dac5d5feedbfc26c",
+      "seconds": 10.669000625610352,
+      "peak_kib": 1097124
+    },
+    "C7_14.json": {
+      "input": "f8cb73cdf9335a6e3e9193048508783e9bde687f28607ef05b77fce54ddd5bd6",
+      "hash": "d7108cbb7c8709f93e6b40299bfaf1ad02626973f2ae02be0f1e0d6349cbcb26",
+      "seconds": 10.807775974273682,
+      "peak_kib": 1097124
+    },
+    "S7_14.json": {
+      "input": "3ea067372a0539c1cb0124cf509adc8b96650b26e4c2a6f582c366865dfdbb02",
+      "hash": "48ca11bdafbbd77deed1848902aeb560931401a40f69381dd02e0e23ede085d8",
+      "seconds": 10.887072563171387,
+      "peak_kib": 1099368
+    },
+    "S7_13.json": {
+      "input": "3b71027875c9488929606f0788b6fba66865af06af28175eb52bc075cab9531f",
+      "hash": "334704c643d183c734483c8c34199d94d2800817f3abccd38d7f9156f46e6540",
+      "seconds": 10.166926145553589,
+      "peak_kib": 1099368
+    },
+    "D7_3.json": {
+      "input": "137de40c5be9a05cd8538958daf0d693e88be7db686602a9821dee2c871e0ceb",
+      "hash": "e067931671d6095c515f9a79def8cf28de39e7dd77a58abe249cb0cff7dad94e",
+      "seconds": 11.403348207473755,
+      "peak_kib": 1104124
+    },
+    "D7_6.json": {
+      "input": "d9c8b2c99dc39598e3c90a5d73f0536567c2a9b17f2b3deb08e85d702bc89866",
+      "hash": "56362f17f83e3de0920aff066e13cbeaf4927290ac43b8da2a098f72d26c1699",
+      "seconds": 11.265487670898438,
+      "peak_kib": 1104124
+    },
+    "S7_11.json": {
+      "input": "efa3bf7d7bcc8fde0d0163a81b7bb6ba9baaeb2eee1e16c343f40875bc48b28c",
+      "hash": "08833d155d34b06faa63d79d29bfb6540637e93c78a209a2c89728a2d3348fd4",
+      "seconds": 9.730922937393188,
+      "peak_kib": 1099368
+    },
+    "S7_4.json": {
+      "input": "c7f32c804ba583e01c050e3e76fc128c92ef1a0155ee65229fc6b39531b6712a",
+      "hash": "441a3fd4f991201d5a721e966384158ae58b4a4eaf6b041b14bb65b99754cf21",
+      "seconds": 11.803358554840088,
+      "peak_kib": 1099368
+    },
+    "C7_10.json": {
+      "input": "ee0a35b43e5f63e457a9201599b6e70ad295f382946f6931e917010fcca5bb87",
+      "hash": "8cdca3c15cda7e6cddbad28446ddb81fb1360d746274dac711c65429b8e6c8e7",
+      "seconds": 11.036580085754395,
+      "peak_kib": 1094792
+    },
+    "S7_12.json": {
+      "input": "d5bb7574d7770334766780017117b262ab167981b6168766f1ddc7d4c60c236b",
+      "hash": "2760070db554638465b8d1c5d29a4d146f5bfd45b57ab0fc86831aa25a90eee9",
+      "seconds": 11.028888702392578,
+      "peak_kib": 1099368
+    },
+    "S7_10.json": {
+      "input": "da5687f30144415afdd72a8ca8f3db17f9adf6444e4020dec66a8871ff5d5d24",
+      "hash": "73b7b01aced21f73c83beebca7ef9721f3b4e0f9c2c50398c95d9b3560af7653",
+      "seconds": 11.212791442871094,
+      "peak_kib": 1099368
+    },
+    "D7_9.json": {
+      "input": "aefe0bc981e2b338db49a2f17bb601fefd66ba052944cca7c187127f8d169e50",
+      "hash": "9d2a0ddac9b86e69791b7509cf5fe29d690c6dfd25876cee572fc698aa1f9d91",
+      "seconds": 11.530651569366455,
+      "peak_kib": 1105668
+    },
+    "S7_9.json": {
+      "input": "f3e7581dd37cff6eaf4564c5baabc0b25a980865ec7aa2fea156510d7c339651",
+      "hash": "f1234aebcf30206ca4f8fc4d64d5437b2cbb69bc96b47f0defbfa352217c1dd9",
+      "seconds": 10.512380123138428,
+      "peak_kib": 1099368
+    },
+    "D7_0.json": {
+      "input": "fd0c0e74d597a24afdbe9cc81906785719b85827d2fe03187cdcde91f5d87058",
+      "hash": "19ef1c36a48fa7a14699ebcce884bf9dae5adf8d6fa63d21729f8dcbe6d70392",
+      "seconds": 13.347022771835327,
+      "peak_kib": 1104124
+    },
+    "S7_6.json": {
+      "input": "9004125cdf094a143471b211e9feb27c4c3d489f753866a49875a9e0055b36f2",
+      "hash": "09163ead87f9aba9bc40fdb0ddc93f046011f1fa487b923936ca2ff5a80cc9e8",
+      "seconds": 12.224473237991333,
+      "peak_kib": 1099368
+    },
+    "D7_1.json": {
+      "input": "ec130a51698fcac6e16c55e746e66ebefecffbfd7a953082ff536b1c9c790305",
+      "hash": "0135e6a1bbb24dce53a094fd7006876602b4b070ea6e7a4104d4b220ce733035",
+      "seconds": 10.695976257324219,
+      "peak_kib": 1104124
+    },
+    "C7_9.json": {
+      "input": "6acbcb58738a3836d7b4b0e59d1704f1d316a1249749f87e3536ec38f18e5231",
+      "hash": "eb85937e4934917c4b40925c249cb603825deeaec1385311c0837da1d314bb4f",
+      "seconds": 11.335966348648071,
+      "peak_kib": 1094792
+    },
+    "C7_12.json": {
+      "input": "3d32be63fa6b03471d9dbbbe1922f4136bbd32cefbe665d987ec7521bbda9eb6",
+      "hash": "29c0e36ee80fdaae737b14987cabf0704cb7c6cdff27c6712c763e0322b7989d",
+      "seconds": 11.218188524246216,
+      "peak_kib": 1094792
+    },
+    "C7_7.json": {
+      "input": "33838ae87b24a16407504f381f916d88d3cc24a31e1bd2c7939724edc8492ef0",
+      "hash": "6a08ca52ba0c6934ca66ff1676a5ffb525efa143b4e741cc5fd378b513e2fb12",
+      "seconds": 12.351531744003296,
+      "peak_kib": 1094308
+    },
+    "S7_3.json": {
+      "input": "beca602c95bde7d7834b521a415928b843cbc3d13fa950205ae26a56dc44a6d2",
+      "hash": "36dfd039c148f7394ccde83a51a0d197b3ddc6ca77e1efc4a64ebcc713e21857",
+      "seconds": 10.27742624282837,
+      "peak_kib": 1099368
+    },
+    "H5_C3_5.json": {
+      "input": "7017ce0a013e888bab6242db982f704f006de094a6447fe09d2442a08bc9cb8a",
+      "hash": "c586570c5153190a56121097bc6257ce5e480202c998f92f2baa053eb2e1f661",
+      "seconds": 24.94951367378235,
+      "peak_kib": 1389364
+    },
+    "H5_C3_6.json": {
+      "input": "c84b2eef3c9e01d7bdbeb0ee96d279a5f259c23420024149bc7cd6effc5ae561",
+      "hash": "22a69adebb1cb7ba9968e56a396f2d51e138e907575d32fb698d6f19021dd1d7",
+      "seconds": 22.95122504234314,
+      "peak_kib": 1400876
+    },
+    "H5_C3_8.json": {
+      "input": "7bb6ec25c933f8edc7c54f3c1f54a455001522233a0cf257cb9982186bc0106a",
+      "hash": "845342fb616ef9c7ea32544813736c5364c176e45ef6b2de39ba816829757272",
+      "seconds": 23.30340027809143,
+      "peak_kib": 1400876
+    },
+    "H5_C3_2.json": {
+      "input": "7d8bef320464b065e02394ee975ffe11c4b7112750168e2f06507d4f5ddb7a87",
+      "hash": "374d1af0bfb58a6fce1dedfc59f549efc1f90734e1c60438dad6f8605d97865e",
+      "seconds": 24.255289554595947,
+      "peak_kib": 1400876
+    },
+    "H5_C7_8.json": {
+      "input": "90b5327a4d79783fc2c4529ba71160dba9f574ed623e7e35740fa488ffb330bf",
+      "hash": "8c2245f4e4510cdb81d3a757df2547ddd5234c7bd596561763b87e8adac24f9b",
+      "seconds": 22.054814100265503,
+      "peak_kib": 1384100
+    },
+    "H5_C7_4.json": {
+      "input": "4fa8b252e9c2cd869fd8a5bae1a75aa8a25ad0f9baf32e4a3ca1afb68fc74ae1",
+      "hash": "31aa20c3174063b6ba4e43ca9e09a844b94f52c9072f26b3c85cafd4b8c8c39f",
+      "seconds": 23.488628149032593,
+      "peak_kib": 1384100
+    },
+    "H5_C3_10.json": {
+      "input": "d14ddf59cb971cd11d7a49fdedd4865ceefbe4c580734b40c70753d7dfaba961",
+      "hash": "7af7d40c2fb8eb2416366333b9afd61a6afc00ed64cbc3f04c63e668fe827ef1",
+      "seconds": 21.90215229988098,
+      "peak_kib": 1400876
+    },
+    "H5_C7_11.json": {
+      "input": "1d8a3aa3007f89f4727bfb64f74fa3608ad8e2ec1c236426e0521cf79002abcc",
+      "hash": "4f9a1b99dbe662131cd08e2eb26da964cff203b7f98bf1210002fe9b61c9a21f",
+      "seconds": 23.293564796447754,
+      "peak_kib": 1301500
+    },
+    "H5_C3_4.json": {
+      "input": "938b7be2cf170c647862e13f32ecf0630f37636ebfe6516f0e6a629451d162be",
+      "hash": "4a6ea2c28e7d1cb915407d00dc612640824aacda5c171dcb3e512c60851d47b3",
+      "seconds": 24.40713858604431,
+      "peak_kib": 1400876
+    },
+    "H5_C7_12.json": {
+      "input": "4f7232d72fe83fd2a05359eabec76a8c0b0b002d63ab426a07cb27fcee09b2db",
+      "hash": "cee439e2ca15616e725de353fdd3e267bdcb1c2d0200576f31ec3b9ce552536b",
+      "seconds": 21.214014530181885,
+      "peak_kib": 1384100
+    },
+    "H5_C7_3.json": {
+      "input": "33688f92f5175e8700010744db893861a07184d2f1c6b6dafd5b57d2e91ef5f2",
+      "hash": "505df091bee2ada8b1479858f80c0f32e20ed700e9303d4100c3b928daa30fec",
+      "seconds": 24.95900821685791,
+      "peak_kib": 1287804
+    },
+    "H5_C3_1.json": {
+      "input": "c04df4d760d450eebf078b25399e9e62ea8c9cc4fdf90685b2d6a8534fc6c301",
+      "hash": "fbb331a5266ac100ea8a593c2b3b390cdef54f5c15f973bdb7fd328db191f488",
+      "seconds": 23.758719444274902,
+      "peak_kib": 1389364
+    },
+    "H5_C3_12.json": {
+      "input": "57f8cb135f766093742a6bf230e2191c487ff7a1fdc77b49a64bd839e8f98d94",
+      "hash": "2b1dce836ae0cdb7f3dc758b3cd8fce94a312358d1f164f3cf014f4f0d1cf0b2",
+      "seconds": 22.641149044036865,
+      "peak_kib": 1400876
+    },
+    "H5_C3_0.json": {
+      "input": "83d1bde2adcdd78a61f972ea3b469d204db2c9389296531abde9ae53b18a22a5",
+      "hash": "1af9453e6fb9762c145d3d33185ab25355597a11896734bfee1f15c15090580e",
+      "seconds": 27.027907848358154,
+      "peak_kib": 1400876
+    },
+    "H5_C3_14.json": {
+      "input": "4c70eed63fd04063b3a4b01b3da90640a80dd6b1192bccf348172faaa3e8f68a",
+      "hash": "8f05b3dc64a6985a871323c980144971b556031f2e2058aa4d60f1a021e77141",
+      "seconds": 21.95738410949707,
+      "peak_kib": 1400876
+    },
+    "H5_C7_10.json": {
+      "input": "162aba42e7e9aaf010ee7fd0f1a61bdffff516887ff3a4c9c55527c5b9cf8ac1",
+      "hash": "894a065319514c01eceb39d199a139ddb07433e69824a25e9a60aada204db264",
+      "seconds": 22.253105640411377,
+      "peak_kib": 1384100
+    },
+    "H5_C3_9.json": {
+      "input": "6f3630734c324f4917b2ceedd3cdf434c292766ec790498646aac9e89e5e6a41",
+      "hash": "72b7fe748a7d95fd931aa5916f01b9eaa97e980718a38b4fe4ff97cb143d844d",
+      "seconds": 23.933733224868774,
+      "peak_kib": 1389364
+    },
+    "H5_C7_2.json": {
+      "input": "e43c4ffa1f387b8e18d07a26b28d12f8458e626d9b7faca3cc27325bbefea969",
+      "hash": "2fc0ed3b1ce32c03be0987184e468dc9d042559727abfe3713cdba221fdeb191",
+      "seconds": 25.791785955429077,
+      "peak_kib": 1384100
+    },
+    "H5_C7_7.json": {
+      "input": "7122cdee4ea3dd844118a781d260be106f58758bf0a5de2d68f366f4e5f6e6d6",
+      "hash": "23265fec965ae60f787c22a729929d67be4f61b087d4d8693533d316b3e406b0",
+      "seconds": 22.82871127128601,
+      "peak_kib": 1301500
+    },
+    "H5_C3_7.json": {
+      "input": "11e355a327c7a7ff5cf38b425046a9a113a3affdc48bcfe77b47879ab884dab2",
+      "hash": "90c46261b8604efd3a5f2b0d1b5c2ce75d86fd140356758f8db3f20ad0971b79",
+      "seconds": 22.615024089813232,
+      "peak_kib": 1389364
+    },
+    "H5_C3_11.json": {
+      "input": "edf1cce98e447f3895a586a4629b1ea736f59924812cfdec1edd4a194c94d7c2",
+      "hash": "ed201e4071d37a11eb4d7a93189ad6cf5dadb5e37558b14b2c1f7bbb6891236f",
+      "seconds": 21.973399877548218,
+      "peak_kib": 1389364
+    },
+    "H5_C7_1.json": {
+      "input": "b009fb7166bf9ee58ec098cfe555fd32369e200e0e85e9e076ccf9f8fa0b3fc3",
+      "hash": "36af380b5acdd207b73eb4d49e669955569b563e12c55d15f12ebb8591a07b53",
+      "seconds": 26.307220697402954,
+      "peak_kib": 1287804
+    },
+    "H5_C3_13.json": {
+      "input": "8e5d6b1833393dfff2bc8f14a3ab59da24e5b047d0dc96e2e286d66767dc6b5f",
+      "hash": "95736ef6fd88258f8e5efbf44aaade1e71dc268152a3879f1ec0250ebc4103df",
+      "seconds": 23.12472939491272,
+      "peak_kib": 1389364
+    },
+    "H5_C7_9.json": {
+      "input": "026f7f6d511682373777074e34604abad8b12121fc44d44cb0a0ec8f60274567",
+      "hash": "74fd3bdb05467acc8e75c394a87507b34945d307fb48814ec0f5c195b97c2660",
+      "seconds": 23.081912517547607,
+      "peak_kib": 1301500
+    },
+    "H5_C7_6.json": {
+      "input": "3e4ea3d1be155c93523949d5c641ba2b1fec5030071f672733ea92ea949d6e32",
+      "hash": "988d1975737e7e75d99fd9d818aa7c004aad664691cfcaca7f3f7a99ccf4c2bd",
+      "seconds": 23.12328839302063,
+      "peak_kib": 1384100
+    },
+    "H5_C7_14.json": {
+      "input": "9dc9261408112fbd8b630e4b813080b3270155a0bd39934032ba245164ea9a46",
+      "hash": "42a14e0763a41030d4803ed9120951ea137b11b4f58e4cf65a99d0e74c60753e",
+      "seconds": 22.404849529266357,
+      "peak_kib": 1384100
+    },
+    "H5_C7_13.json": {
+      "input": "dd42e75b212c282da3dd1ee026cbf957b911d981783e448ee458d1e71c89be73",
+      "hash": "010f2846677f379f8e411a265cbd02a91aa200ca3379dc42833c51935d0763e2",
+      "seconds": 24.018200397491455,
+      "peak_kib": 1302716
+    },
+    "H5_C7_0.json": {
+      "input": "921ecde2cea1296ea900cb76b94a9e3b76f857c3bfbea29f456a68ee86aedcae",
+      "hash": "733a2ccb30edc75ae4062b1839791c0e27316f6ab38552b44a0fac75ce33fb40",
+      "seconds": 35.972793102264404,
+      "peak_kib": 1384100
+    },
+    "H5_C7_5.json": {
+      "input": "28aab1c0e31e72e617891a884b67b5468b31d1584f057b407b299b674f1e1498",
+      "hash": "169c8d4185a9ee6c153ca2594b2f2a95ee016f0ee63ff06c4cf259aad69dd4a2",
+      "seconds": 23.91733694076538,
+      "peak_kib": 1301500
+    },
+    "H5_C3_3.json": {
+      "input": "166433d4f9d624d8ede96381c74b36557ee2eee48be116eb491136c22e2bebcc",
+      "hash": "e2a028104faf165091cbb2cada1f16fc34ed95686e488e16da81245c79ddfb20",
+      "seconds": 24.76389479637146,
+      "peak_kib": 1389364
+    },
+    "C7-ref.spec.json": {
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/launcher_v4.py",
+        "C7-ref",
+        "--config-name",
+        "train",
+        "env=pusht_cross_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "training.seed=0",
+        "training.epochs=5",
+        "training.checkpoint_epochs=[3,5]",
+        "training.color_pair_mode=cross_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "env.dataset.validation_color_domain=null",
+        "+wandb_project=adajepa_factorial16",
+        "+wandb_run_name=factorial16-C7-ref-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-visual-robustness/mechanisms15/fits/C7-ref"
+      ],
+      "max_steps": 300,
+      "launcher": "898587d5cdd253f5f52f19786d74400a125d2c647ecb696c0994276a4224e452",
+      "observer": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+      "old": "d2a48e2092db224c30d844f88dd0d6ff4f24f0787fe6ab3e9e1b318aa393c239"
+    },
+    "C7-SG.spec.json": {
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/launcher_v4.py",
+        "C7-SG",
+        "--config-name",
+        "train",
+        "env=pusht_cross_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "training.seed=0",
+        "training.epochs=5",
+        "training.checkpoint_epochs=[3,5]",
+        "training.color_pair_mode=cross_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "env.dataset.validation_color_domain=null",
+        "+wandb_project=adajepa_factorial16",
+        "+wandb_run_name=factorial16-C7-SG-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-visual-robustness/mechanisms15/fits/C7-SG"
+      ],
+      "max_steps": 309645,
+      "launcher": "898587d5cdd253f5f52f19786d74400a125d2c647ecb696c0994276a4224e452",
+      "observer": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+      "old": "d2a48e2092db224c30d844f88dd0d6ff4f24f0787fe6ab3e9e1b318aa393c239"
+    },
+    "S7-ref.spec.json": {
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/launcher_v4.py",
+        "S7-ref",
+        "--config-name",
+        "train",
+        "env=pusht_cross_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "training.seed=0",
+        "training.epochs=5",
+        "training.checkpoint_epochs=[3,5]",
+        "training.color_pair_mode=same_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "env.dataset.validation_color_domain=null",
+        "+wandb_project=adajepa_factorial16",
+        "+wandb_run_name=factorial16-S7-ref-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-visual-robustness/mechanisms15/fits/S7-ref"
+      ],
+      "max_steps": 300,
+      "launcher": "898587d5cdd253f5f52f19786d74400a125d2c647ecb696c0994276a4224e452",
+      "observer": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+      "old": "d2a48e2092db224c30d844f88dd0d6ff4f24f0787fe6ab3e9e1b318aa393c239"
+    },
+    "S7-SG.spec.json": {
+      "command": [
+        "/home/jinwoo/.venvs/adajepa/bin/python",
+        "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/launcher_v4.py",
+        "S7-SG",
+        "--config-name",
+        "train",
+        "env=pusht_cross_color",
+        "encoder=scratch_resnet_gem",
+        "predictor=vit",
+        "+experiment/factorial16=base",
+        "training.initial_checkpoint=/home/jinwoo/adajepa-experiments/checkpoints/pusht_visual_shift/checkpoints/model_latest.pth",
+        "training.seed=0",
+        "training.epochs=5",
+        "training.checkpoint_epochs=[3,5]",
+        "training.color_pair_mode=same_window_random",
+        "training.factorial_inverse_weight=0.1",
+        "training.factorial_sigreg_weight=0.01",
+        "model.forward_mode=residual",
+        "env.dataset.validation_color_domain=null",
+        "+wandb_project=adajepa_factorial16",
+        "+wandb_run_name=factorial16-S7-SG-seed0",
+        "hydra.run.dir=/home/jinwoo/adajepa-visual-robustness/mechanisms15/fits/S7-SG"
+      ],
+      "max_steps": 309645,
+      "launcher": "898587d5cdd253f5f52f19786d74400a125d2c647ecb696c0994276a4224e452",
+      "observer": "e1c1dcf0f30d33c4ccc77fbc8f58e04abc517c4adb8164def1bfb5cc2d29beec",
+      "old": "d2a48e2092db224c30d844f88dd0d6ff4f24f0787fe6ab3e9e1b318aa393c239"
+    },
+    "probe_inputs.json": {
+      "features.npz": "cd7484d197a2a46a75baf1e29a751811c155b33b7d77f3dd1e721a59d7586fad"
+    }
+  },
+  "launcher": "waiting_overnight",
+  "fits": [
+    {
+      "model": "C7-SG",
+      "id": "a5886d5220550ca65c3f3b368d5f80affc5ec31d070dad5a37db183ec9929ac1",
+      "state": "queued"
+    },
+    {
+      "model": "S7-SG",
+      "id": "7252faae140d422913d418cd777399bd603282bf99ec250a917c1eff62f75133",
+      "state": "queued"
+    },
+    {
+      "model": "C7-ref",
+      "id": "864081f021a62a3cb30e95b226d18434596dd6ca80b1e0e0d0ff8d9a336f7980",
+      "state": "queued"
+    },
+    {
+      "model": "S7-ref",
+      "id": "52840302fb2365c07c393832ceaefa50106650662759c12000fd8b2428ea459a",
+      "state": "queued"
+    },
+    {
+      "model": "P23",
+      "id": "db0671633e53520e144435cea8e82a646c800ce33d7ee1003c0ed8e86a1b3b5e",
+      "state": "queued"
+    },
+    {
+      "model": "Cycle",
+      "id": "998f95c9129b69999c67dc7865c1c4c48668c0ffb5a66598c96b79431263c96c",
+      "state": "queued"
+    }
+  ],
+  "overnight": "running",
+  "stage_last_write": {
+    "render": "2026-12-16T03:36:39.338803-05:00",
+    "profile": "2026-12-16T03:33:56.720496-05:00",
+    "cost": "2026-12-16T03:39:53.633458-05:00",
+    "pathC7": "2026-12-16T03:40:38.893654-05:00",
+    "future": "2026-12-16T03:40:42.768277-05:00",
+    "curves": "2026-12-16T03:42:59.144538-05:00",
+    "manifest": "2026-12-16T03:44:08.548972-05:00",
+    "audit": "2026-12-16T03:42:13.351093-05:00",
+    "S7": "2026-12-16T03:38:00.507966-05:00",
+    "ext": "2026-12-16T03:42:00.865578-05:00",
+    "pixels": "2026-12-16T03:43:36.622969-05:00",
+    "retain": "2026-12-16T03:40:03.150646-05:00",
+    "test": "2026-12-16T03:33:28.809029-05:00",
+    "fiveC30": "2026-12-16T03:38:57.532375-05:00",
+    "D7": "2026-12-16T03:38:03.216789-05:00",
+    "check": "2026-12-16T03:34:43.775136-05:00",
+    "fiveC70": "2026-12-16T03:39:18.626361-05:00",
+    "pathsource": "2026-12-16T03:37:12.121228-05:00",
+    "pathS7": "2026-12-16T03:40:47.922709-05:00",
+    "fiveC71": "2026-12-16T03:38:35.451154-05:00",
+    "color": "2026-12-16T03:39:26.220001-05:00",
+    "fiveC31": "2026-12-16T03:38:38.971122-05:00",
+    "replay": "2026-12-16T03:42:11.433754-05:00",
+    "cal": "2026-12-16T03:35:44.897467-05:00",
+    "h3": "2026-12-16T03:37:57.266445-05:00",
+    "C7": "2026-12-16T03:38:07.837674-05:00"
+  },
+  "gpu": "index, memory.used [MiB], utilization.gpu [%]\n0, 23343 MiB, 97 %\n1, 23433 MiB, 100 %\n2, 23263 MiB, 100 %\n"
+}

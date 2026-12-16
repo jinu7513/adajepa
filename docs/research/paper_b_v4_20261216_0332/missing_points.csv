@@ -1,0 +1,97 @@
+claim,scope,model,step,reason
+H6,availability,C7-SG,0,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,0,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,0,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,0,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,0,Shared source listed separately
+H6,availability,S6,0,Shared source listed separately
+H6,availability,C7,0,Shared source listed separately
+H6,availability,S7,0,Shared source listed separately
+H6,availability,C7-SG,1,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,1,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,1,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,1,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,1,No saved historical checkpoint at snapshot
+H6,availability,S6,1,No saved historical checkpoint at snapshot
+H6,availability,C7,1,No saved historical checkpoint at snapshot
+H6,availability,S7,1,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,10,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,10,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,10,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,10,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,10,No saved historical checkpoint at snapshot
+H6,availability,S6,10,No saved historical checkpoint at snapshot
+H6,availability,C7,10,No saved historical checkpoint at snapshot
+H6,availability,S7,10,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,11,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,11,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,11,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,11,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,11,Only CPU pilot available
+H6,availability,S6,11,Only CPU pilot available
+H6,availability,C7,11,Only CPU pilot available
+H6,availability,S7,11,Only CPU pilot available
+H6,availability,C7-SG,25,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,25,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,25,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,25,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,25,No saved historical checkpoint at snapshot
+H6,availability,S6,25,No saved historical checkpoint at snapshot
+H6,availability,C7,25,No saved historical checkpoint at snapshot
+H6,availability,S7,25,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,50,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,50,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,50,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,50,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,50,No saved historical checkpoint at snapshot
+H6,availability,S6,50,No saved historical checkpoint at snapshot
+H6,availability,C7,50,No saved historical checkpoint at snapshot
+H6,availability,S7,50,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,100,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,100,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,100,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,100,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,100,No saved historical checkpoint at snapshot
+H6,availability,S6,100,No saved historical checkpoint at snapshot
+H6,availability,C7,100,No saved historical checkpoint at snapshot
+H6,availability,S7,100,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,300,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,300,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,300,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-ref,300,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C6,300,No saved historical checkpoint at snapshot
+H6,availability,S6,300,No saved historical checkpoint at snapshot
+H6,availability,C7,300,No saved historical checkpoint at snapshot
+H6,availability,S7,300,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,1000,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,1000,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,1000,Outside 300-update budget
+H6,availability,S7-ref,1000,Outside 300-update budget
+H6,availability,C6,1000,No saved historical checkpoint at snapshot
+H6,availability,S6,1000,No saved historical checkpoint at snapshot
+H6,availability,C7,1000,No saved historical checkpoint at snapshot
+H6,availability,S7,1000,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,3000,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,3000,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,3000,Outside 300-update budget
+H6,availability,S7-ref,3000,Outside 300-update budget
+H6,availability,C6,3000,No saved historical checkpoint at snapshot
+H6,availability,S6,3000,No saved historical checkpoint at snapshot
+H6,availability,C7,3000,No saved historical checkpoint at snapshot
+H6,availability,S7,3000,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,61929,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,61929,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,61929,Outside 300-update budget
+H6,availability,S7-ref,61929,Outside 300-update budget
+H6,availability,C6,61929,No saved historical checkpoint at snapshot
+H6,availability,C7,61929,No saved historical checkpoint at snapshot
+H6,availability,S7,61929,No saved historical checkpoint at snapshot
+H6,availability,C7-SG,185787,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,185787,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,185787,Outside 300-update budget
+H6,availability,S7-ref,185787,Outside 300-update budget
+H6,availability,C7-SG,309645,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,S7-SG,309645,Awaiting existing queue or unsaved by pinned trainer
+H6,availability,C7-ref,309645,Outside 300-update budget
+H6,availability,S7-ref,309645,Outside 300-update budget
+H6,availability,S6,309645,No saved historical checkpoint at snapshot

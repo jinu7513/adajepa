@@ -1,0 +1,13 @@
+claim,scope,cohort,regimes,pair,color,missing,first,second,I,lo,hi,logit,logit_lo,logit_hi,sd,decision
+H5,previously observed,discovery,CD,07,default,,20.0,20.0,0.0,-16.326530612244895,16.666666666666664,0.0,-1.270160746747494,1.213548517556265,NA,exploratory
+H5,independent training replication,seed1,CD,07,default,C0_1,,,,,,,,,,pending
+H5,independent training replication,seed2,CD,07,default,C0_2,,,,,,,,,,pending
+H5,independent training replication,replication,CD,07,default,C0_1 C0_2,,,,,,,,,,pending
+H5,previously observed,discovery,CD,07,redBlock,,38.0,-6.0,44.0,27.450980392156872,60.7843137254902,2.6189323283073156,1.1747511581398977,4.70395242271672,NA,exploratory
+H5,independent training replication,seed1,CD,07,redBlock,C0_1,,,,,,,,,,pending
+H5,independent training replication,seed2,CD,07,redBlock,C0_2,,,,,,,,,,pending
+H5,independent training replication,replication,CD,07,redBlock,C0_1 C0_2,,,,,,,,,,pending
+H5,previously observed,discovery,CD,07,specificity,,18.0,-26.0,44.0,18.0,70.58823529411768,2.618932328307316,0.6827271488071112,5.205421076060327,NA,exploratory
+H5,independent training replication,seed1,CD,07,specificity,C0_1,,,,,,,,,,pending
+H5,independent training replication,seed2,CD,07,specificity,C0_2,,,,,,,,,,pending
+H5,independent training replication,replication,CD,07,specificity,C0_1 C0_2,,,,,,,,,,pending
