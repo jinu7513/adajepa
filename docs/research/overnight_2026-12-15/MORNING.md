@@ -1,24 +1,26 @@
 # Push-T 야간 실험
 
-2026-12-16T03:09:49-05:00
+2026-12-16T07:59:28-05:00
 
-상태 running · PID 3339956 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
+상태 waiting_gpu · PID 3339956 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 1 · 실행 1 · 대기 25 · 차단 0 · 실패 0 · 재사용 7
+완료 2 · 실행 0 · 대기 25 · 차단 0 · 실패 0 · 재사용 7
 
 기존 배포 잔여 약 0.0시간. 신규 큐 약 120.2시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
-실행 중 [('S6_0_train', 'epoch 5/5, batch 36200/61929')]
+실행 중 []
 
 다음 ['S6_0_diagnose', 'S6_0_default', 'S6_0_redBlock', 'P50_0_train', 'P50_0_diagnose']
 
 검증된 신규 결과와 실패 기록
 
 - S0_0_snp1 complete {'model': 'S0', 'seed': 0, 'color': 'snp1', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/28cb4d99f5d8ac5e2bf3f633e3f3fa1769231b0acabc676d2b87c124947d594b/attempt1', 'checkpoint': 'f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f9
+
+- S6_0_train complete {'epoch': 5, 'optimizer_steps': 309645, 'sha256': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c8925b3cb0cfd6c671c1a'}
 
 CPU 추가 캐시 19개 · 분석 경고 []
 
