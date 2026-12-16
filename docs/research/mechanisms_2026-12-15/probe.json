@@ -1,0 +1,56 @@
+{
+  "sha": "f780d755bfcc8851275783179742160ebba5658e01ff4e982b167b6e8579073f",
+  "shape": [
+    8,
+    3,
+    2,
+    3,
+    224,
+    224
+  ],
+  "ids": [
+    [
+      12721,
+      3
+    ],
+    [
+      3485,
+      80
+    ],
+    [
+      18034,
+      48
+    ],
+    [
+      1466,
+      49
+    ],
+    [
+      9242,
+      58
+    ],
+    [
+      1132,
+      0
+    ],
+    [
+      13915,
+      49
+    ],
+    [
+      3011,
+      156
+    ]
+  ],
+  "branches": {
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_0024.npz": "bf8f21b068b6f69c53eceb55e31e53bd8724dc96b903db8072c961897a942c16",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_0660.npz": "1ef283a66d2b2bc07fe9acb50b277f872ef385275e24dab7ca29e48844f6302f",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10607.npz": "14171603c95cdbcfcbf7fca184134c839e47acea49ca171123c7b403d33e9233",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10813.npz": "fc2275eea9ab80976beaec9e0d29327604c875710f0b5cde737910f0654e3de6",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10963.npz": "1821f00aaa6cd764749fedeec9b83b0a55a5095a823a2cd23136a2804ddc540a",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_10983.npz": "06f947580410d1197182b941ca5b17335c0187e8bba55a582c75e28f735e374c",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11139.npz": "794b9abd2bf5b8c5c329a5bbe8e4db14eefa9488d93e852a8d5076a188c8c356",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/C7/contact_diagnostics/replays/train_11282.npz": "4e89be24e80340eb64f6e4784faa7d85b0251a9af8f57572ecbc8f6a0c5e4a6f"
+  },
+  "control": 35
+}

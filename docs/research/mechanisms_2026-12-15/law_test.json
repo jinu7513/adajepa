@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "sha": "cb1d727c01c57e41cd971d11619d320c0304ba1403b06ec6eb0ec566d8ef88fd",
+  "draws": 20000,
+  "epochs": 5,
+  "workers": [
+    0,
+    2
+  ]
+}
