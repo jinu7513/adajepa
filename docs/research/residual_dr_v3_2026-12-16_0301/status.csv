@@ -1,0 +1,63 @@
+job,status,dependency,device,incremental_GPU_hours,resume,reuse
+P0,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu init.py,True
+P1,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu curves.py,True
+P2,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu identity.py,True
+P3,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu adam3.py,True
+P4,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu actions.py,True
+P5,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu tracking.py,True
+H5_discovery,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu deploy3.py,True
+palette,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu sampler.py,True
+violet,verified analysis,TRAIN/validation caches and fixed checkpoints,CPU,0,./cpu perturb.py violet,True
+pusht_joint_seed1_C0,reserved,joint queue,existing 1/2,0,joint_queue_20261214/status.py,True
+pusht_joint_seed2_C0,reserved,joint queue,existing 1/2,0,joint_queue_20261214/status.py,True
+H5_replication,waiting,"C0 1,2 Default and Red epoch 5 ON",CPU,0,./cpu follow_c0.py,True
+S0_0_default,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C0_0_default,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S0_0_redBlock,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C0_0_redBlock,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S0_0_snp1,complete,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C0_0_snp1,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S6_0_train,running,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S6_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S6_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S6_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P50_0_train,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P50_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P50_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P50_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S5_0_train,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S5_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S5_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S5_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S4_0_train,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S4_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S4_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S4_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P25_0_train,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P25_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P25_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P25_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P75_0_train,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P75_0_diagnose,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P75_0_default,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+P75_0_redBlock,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S0_0_snp5,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C0_0_snp5,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+S0_0_L,queued,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C0_0_L,reused,overnight queue,existing 0,0,overnight_2026-12-15/MORNING.md,True
+C7-SG,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+S7-SG,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+C7-ref,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+S7-ref,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+P23,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+Cycle,queued,overnight release,existing 0,0,mechanisms_2026-12-15/MORNING.md,True
+C1-small,blocked,outside authorized budget,none,23.2,deferred.csv,False
+C5-small,blocked,outside authorized budget,none,23.2,deferred.csv,False
+C7-small,blocked,outside authorized budget,none,23.2,deferred.csv,False
+C7-small-SG,blocked,outside authorized budget,none,23.2,deferred.csv,False
+C7-SG_default,blocked,outside authorized budget,none,0.27,deferred.csv,False
+C7-SG_redBlock,blocked,outside authorized budget,none,0.27,deferred.csv,False
+S7-SG_default,blocked,outside authorized budget,none,0.27,deferred.csv,False
+S7-SG_redBlock,blocked,outside authorized budget,none,0.27,deferred.csv,False
+reverse_cycle,not reserved,second cycle exceeds budget,none,23.2,sampler only,False
+interventional CEM,not reserved,new deployment episodes outside budget,none,NA,fixed bank only,False

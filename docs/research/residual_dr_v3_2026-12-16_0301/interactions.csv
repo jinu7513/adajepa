@@ -1,0 +1,541 @@
+regimes,pair,color,scope,missing,first,second,I,lo,hi,logit,logit_lo,logit_hi,sd,decision
+CD,07,default,discovery,,20.0,20.0,0.0,-16.326530612244895,16.666666666666664,0.0,-1.270160746747494,1.213548517556265,NA,exploratory
+CD,07,default,seed1,C0_1,,,,,,,,,,pending
+CD,07,default,seed2,C0_2,,,,,,,,,,pending
+CD,07,default,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,default,all,C0_1 C0_2,,,,,,,,,,pending
+CD,07,redBlock,discovery,,38.0,-6.0,44.0,27.450980392156872,60.7843137254902,2.6189323283073156,1.1747511581398977,4.70395242271672,NA,exploratory
+CD,07,redBlock,seed1,C0_1,,,,,,,,,,pending
+CD,07,redBlock,seed2,C0_2,,,,,,,,,,pending
+CD,07,redBlock,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,redBlock,all,C0_1 C0_2,,,,,,,,,,pending
+CD,07,snp1,discovery,,12.0,12.0,0.0,-18.75,18.752948113207527,0.033381182255751596,-1.0955549116991299,1.1207789085394915,NA,exploratory
+CD,07,snp1,seed1,C0_1,,,,,,,,,,pending
+CD,07,snp1,seed2,C0_2,,,,,,,,,,pending
+CD,07,snp1,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,snp1,all,C0_1 C0_2,,,,,,,,,,pending
+CD,07,snp5,discovery,,16.000000000000007,12.0,4.000000000000007,-16.66666666666668,24.489795918367356,0.1438536795857538,-0.8727144226679378,1.162599365173628,NA,exploratory
+CD,07,snp5,seed1,C0_1,,,,,,,,,,pending
+CD,07,snp5,seed2,C0_2,,,,,,,,,,pending
+CD,07,snp5,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,snp5,all,C0_1 C0_2,,,,,,,,,,pending
+CD,07,L,discovery,,14.0,18.0,-4.0,-23.999999999999993,14.285714285714292,-0.2123023890058906,-1.1915026803337285,0.7397490708621318,NA,exploratory
+CD,07,L,seed1,C0_1,,,,,,,,,,pending
+CD,07,L,seed2,C0_2,,,,,,,,,,pending
+CD,07,L,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,L,all,C0_1 C0_2,,,,,,,,,,pending
+CD,07,specificity,discovery,,18.0,-26.0,44.0,18.0,70.58823529411768,2.618932328307316,0.6827271488071112,5.205421076060327,NA,exploratory
+CD,07,specificity,seed1,C0_1,,,,,,,,,,pending
+CD,07,specificity,seed2,C0_2,,,,,,,,,,pending
+CD,07,specificity,replication,C0_1 C0_2,,,,,,,,,,pending
+CD,07,specificity,all,C0_1 C0_2,,,,,,,,,,pending
+CD,45,default,discovery,,14.0,24.0,-10.0,-34.69387755102041,14.583333333333314,-0.48298862429257516,-1.6173640896136248,0.5920079463231279,NA,exploratory
+CD,45,default,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,default,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,default,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,default,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,redBlock,discovery,,17.999999999999993,10.0,7.999999999999993,-12.0,28.00754716981121,-0.8591814235147166,-2.6856778736587237,0.8132833620387321,NA,exploratory
+CD,45,redBlock,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,redBlock,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,redBlock,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,redBlock,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,snp1,discovery,,16.0,28.0,-12.0,-35.416666666666664,10.20408163265305,-0.554056654525426,-1.628832649401292,0.4534417914804981,NA,exploratory
+CD,45,snp1,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,snp1,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,snp1,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,snp1,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,snp5,discovery,,6.0,20.0,-14.0,-34.6938775510204,6.0,-0.5544873809914159,-1.4363166933911482,0.2784578078977825,NA,exploratory
+CD,45,snp5,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,snp5,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,snp5,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,snp5,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,L,discovery,,4.0,16.0,-12.0,-34.69387755102041,11.764705882352935,-0.4758456443795256,-1.4419347931877269,0.47326182902118924,NA,exploratory
+CD,45,L,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,L,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,L,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,L,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,specificity,discovery,,3.999999999999993,-14.0,17.999999999999993,-9.803921568627437,45.83749999999996,-0.37619279922214144,-2.4010444205257597,1.4512442301849686,NA,exploratory
+CD,45,specificity,seed1,C4_1 C5_1 D4_1 D5_1,,,,,,,,,,pending
+CD,45,specificity,seed2,C4_2 C5_2 D4_2 D5_2,,,,,,,,,,pending
+CD,45,specificity,replication,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,45,specificity,all,C4_1 C4_2 C5_1 C5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+CD,67,default,discovery,,20.0,20.0,0.0,-18.749999999999993,18.0,0.0,-1.442887076843811,1.416330971516099,NA,exploratory
+CD,67,default,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,default,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,default,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,default,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,redBlock,discovery,,48.0,-6.0,54.0,33.33333333333334,74.50980392156862,3.0252161020363157,1.2170800950450253,5.374642497205977,NA,exploratory
+CD,67,redBlock,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,redBlock,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,redBlock,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,redBlock,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,snp1,discovery,,2.0,28.0,-26.0,-48.0,-4.000000000000007,-1.1469801898263787,-2.546736771009403,0.06660058977679725,NA,exploratory
+CD,67,snp1,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,snp1,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,snp1,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,snp1,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,snp5,discovery,,-4.0,22.0,-26.0,-49.056603773584904,-1.9607843137254903,-1.1800464024689614,-2.4634672296812927,0.0232747881418319,NA,exploratory
+CD,67,snp5,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,snp5,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,snp5,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,snp5,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,L,discovery,,24.0,24.0,0.0,-20.83333333333332,20.83333333333332,-0.055116805483478304,-1.0781178799514095,0.9633486753451609,NA,exploratory
+CD,67,L,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,L,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,L,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,L,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,specificity,discovery,,28.0,-26.0,54.0,25.925925925925945,85.41666666666666,3.025216102036316,0.6460942011726981,5.91533505287659,NA,exploratory
+CD,67,specificity,seed1,C6_1 D6_1,,,,,,,,,,pending
+CD,67,specificity,seed2,C6_2 D6_2,,,,,,,,,,pending
+CD,67,specificity,replication,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,67,specificity,all,C6_1 C6_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,default,discovery,,20.0,18.0,2.0,-18.004545454545465,22.0,0.07847161544149528,-0.7815501476834644,0.9606923493292762,NA,exploratory
+CD,46,default,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,default,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,default,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,default,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,redBlock,discovery,,-4.0,8.0,-12.0,-34.0,9.620098039215625,-1.5497108875304098,-3.3831244129817994,-0.10733251924775705,NA,exploratory
+CD,46,redBlock,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,redBlock,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,redBlock,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,redBlock,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,snp1,discovery,,30.0,4.0,26.0,6.0,46.15384615384615,1.1929834860660251,0.3456442067204428,2.1593539192843876,NA,exploratory
+CD,46,snp1,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,snp1,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,snp1,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,snp1,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,snp5,discovery,,18.0,8.0,10.0,-12.500000000000014,32.69230769230768,0.5222806720240436,-0.4600842418171154,1.5471708247058873,NA,exploratory
+CD,46,snp5,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,snp5,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,snp5,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,snp5,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,L,discovery,,10.0,8.0,2.0,-20.754716981132077,24.48979591836735,0.08293063042417875,-0.8350694309665226,1.0060969435204996,NA,exploratory
+CD,46,L,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,L,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,L,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,L,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,specificity,discovery,,-24.0,-10.0,-14.0,-45.83333333333332,16.32653061224488,-1.6281825029719053,-3.7867456665046535,0.1523120104012183,NA,exploratory
+CD,46,specificity,seed1,C4_1 C6_1 D4_1 D6_1,,,,,,,,,,pending
+CD,46,specificity,seed2,C4_2 C6_2 D4_2 D6_2,,,,,,,,,,pending
+CD,46,specificity,replication,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,46,specificity,all,C4_1 C4_2 C6_1 C6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+CD,57,default,discovery,,26.0,14.0,12.0,-6.0,30.0,0.5614602397340704,-0.7341412034116582,1.9351562337053911,NA,exploratory
+CD,57,default,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,default,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,default,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,default,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,redBlock,discovery,,26.000000000000007,-8.0,34.00000000000001,17.307692307692303,51.02040816326531,2.3346866380206226,0.7359508285067391,4.5551737344512535,NA,exploratory
+CD,57,redBlock,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,redBlock,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,redBlock,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,redBlock,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,snp1,discovery,,16.0,4.0,12.0,-10.0,35.294117647058826,0.6000599507650723,-0.6390088074114026,1.9050106683388637,NA,exploratory
+CD,57,snp1,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,snp1,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,snp1,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,snp1,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,snp5,discovery,,8.0,10.0,-2.0,-18.867924528301877,15.686274509803923,-0.1032783494535019,-1.0005234011086859,0.7609989878808694,NA,exploratory
+CD,57,snp5,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,snp5,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,snp5,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,snp5,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,L,discovery,,30.0,16.0,14.0,-6.0,34.0,0.5036594693202261,-0.4342630372917527,1.4994408850966865,NA,exploratory
+CD,57,L,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,L,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,L,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,L,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,specificity,discovery,,7.105427357601002e-15,-22.0,22.000000000000007,1.9230769230769127,42.85714285714287,1.7732263982865524,-0.07360819433576693,4.15045368542382,NA,exploratory
+CD,57,specificity,seed1,C5_1 D5_1,,,,,,,,,,pending
+CD,57,specificity,seed2,C5_2 D5_2,,,,,,,,,,pending
+CD,57,specificity,replication,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,57,specificity,all,C5_1 C5_2 D5_1 D5_2,,,,,,,,,,pending
+CD,T,default,discovery,,6.0,-4.0,10.0,-20.000000000000007,39.21568627450982,0.48298862429257516,-1.237673062395259,2.2315687519512952,NA,exploratory
+CD,T,default,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,default,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,default,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,default,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,redBlock,discovery,,30.000000000000007,-16.0,46.00000000000001,14.000000000000007,77.55102040816325,3.8843975255510323,1.55167089855466,7.052441606844331,NA,exploratory
+CD,T,redBlock,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,redBlock,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,redBlock,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,redBlock,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,snp1,discovery,,-14.0,0.0,-14.0,-44.0,15.38461538461538,-0.5929235353009529,-2.2456947376506067,0.9152277969127429,NA,exploratory
+CD,T,snp1,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,snp1,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,snp1,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,snp1,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,snp5,discovery,,-10.0,2.0,-12.0,-43.13725490196079,18.75000000000003,-0.6255590214775455,-2.1556252938808567,0.8151330132784395,NA,exploratory
+CD,T,snp5,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,snp5,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,snp5,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,snp5,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,L,discovery,,20.0,8.0,12.0,-18.367346938775498,42.85714285714286,0.4207288388960473,-0.8756466954815626,1.7779775913257234,NA,exploratory
+CD,T,L,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,L,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,L,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,L,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,specificity,discovery,,24.000000000000007,-12.0,36.00000000000001,-1.9999999999999931,75.51020408163265,3.4014089012584576,0.7557253554669316,6.843564232713283,NA,exploratory
+CD,T,specificity,seed1,C4_1 C5_1 C6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+CD,T,specificity,seed2,C4_2 C5_2 C6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+CD,T,specificity,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CD,T,specificity,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,07,default,discovery,,76.0,20.0,56.0,38.0,72.54901960784312,2.798096810013074,1.5469056883545698,4.563818119130826,NA,exploratory
+SD,07,default,seed1,S0_1,,,,,,,,,,pending
+SD,07,default,seed2,S0_2,,,,,,,,,,pending
+SD,07,default,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,default,all,S0_1 S0_2,,,,,,,,,,pending
+SD,07,redBlock,discovery,,54.0,-6.0,60.0,42.10263157894737,77.08333333333334,3.2111920658741577,1.909280247670761,5.254377038020406,NA,exploratory
+SD,07,redBlock,seed1,S0_1,,,,,,,,,,pending
+SD,07,redBlock,seed2,S0_2,,,,,,,,,,pending
+SD,07,redBlock,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,redBlock,all,S0_1 S0_2,,,,,,,,,,pending
+SD,07,snp1,discovery,,64.0,12.0,52.0,34.53181818181819,70.83333333333331,2.3364754834420784,1.3948607524963572,3.604822403456299,NA,exploratory
+SD,07,snp1,seed1,S0_1,,,,,,,,,,pending
+SD,07,snp1,seed2,S0_2,,,,,,,,,,pending
+SD,07,snp1,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,snp1,all,S0_1 S0_2,,,,,,,,,,pending
+SD,07,snp5,discovery,S0_0,,,,,,,,,,pending
+SD,07,snp5,seed1,S0_1,,,,,,,,,,pending
+SD,07,snp5,seed2,S0_2,,,,,,,,,,pending
+SD,07,snp5,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,snp5,all,S0_0 S0_1 S0_2,,,,,,,,,,pending
+SD,07,L,discovery,S0_0,,,,,,,,,,pending
+SD,07,L,seed1,S0_1,,,,,,,,,,pending
+SD,07,L,seed2,S0_2,,,,,,,,,,pending
+SD,07,L,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,L,all,S0_0 S0_1 S0_2,,,,,,,,,,pending
+SD,07,specificity,discovery,,-22.0,-26.0,4.0,-16.32653061224489,24.99999999999999,0.41309525586108364,-1.5355252288196317,2.632621144455882,NA,exploratory
+SD,07,specificity,seed1,S0_1,,,,,,,,,,pending
+SD,07,specificity,seed2,S0_2,,,,,,,,,,pending
+SD,07,specificity,replication,S0_1 S0_2,,,,,,,,,,pending
+SD,07,specificity,all,S0_1 S0_2,,,,,,,,,,pending
+SD,45,default,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,default,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,default,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,default,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,default,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,redBlock,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,redBlock,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,redBlock,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,redBlock,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,redBlock,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,snp1,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,snp1,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,snp1,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,snp1,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,snp1,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,snp5,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,snp5,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,snp5,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,snp5,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,snp5,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,L,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,L,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,L,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,L,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,L,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,specificity,discovery,S4_0 S5_0,,,,,,,,,,pending
+SD,45,specificity,seed1,S4_1 S5_1 D4_1 D5_1,,,,,,,,,,pending
+SD,45,specificity,seed2,S4_2 S5_2 D4_2 D5_2,,,,,,,,,,pending
+SD,45,specificity,replication,S4_1 S4_2 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,45,specificity,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 D4_1 D4_2 D5_1 D5_2,,,,,,,,,,pending
+SD,67,default,discovery,S6_0,,,,,,,,,,pending
+SD,67,default,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,default,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,default,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,default,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,redBlock,discovery,S6_0,,,,,,,,,,pending
+SD,67,redBlock,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,redBlock,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,redBlock,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,redBlock,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,snp1,discovery,S6_0,,,,,,,,,,pending
+SD,67,snp1,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,snp1,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,snp1,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,snp1,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,snp5,discovery,S6_0,,,,,,,,,,pending
+SD,67,snp5,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,snp5,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,snp5,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,snp5,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,L,discovery,S6_0,,,,,,,,,,pending
+SD,67,L,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,L,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,L,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,L,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,specificity,discovery,S6_0,,,,,,,,,,pending
+SD,67,specificity,seed1,S6_1 D6_1,,,,,,,,,,pending
+SD,67,specificity,seed2,S6_2 D6_2,,,,,,,,,,pending
+SD,67,specificity,replication,S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,67,specificity,all,S6_0 S6_1 S6_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,default,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,default,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,default,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,default,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,default,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,redBlock,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,redBlock,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,redBlock,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,redBlock,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,redBlock,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,snp1,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,snp1,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,snp1,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,snp1,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,snp1,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,snp5,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,snp5,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,snp5,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,snp5,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,snp5,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,L,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,L,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,L,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,L,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,L,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,specificity,discovery,S4_0 S6_0,,,,,,,,,,pending
+SD,46,specificity,seed1,S4_1 S6_1 D4_1 D6_1,,,,,,,,,,pending
+SD,46,specificity,seed2,S4_2 S6_2 D4_2 D6_2,,,,,,,,,,pending
+SD,46,specificity,replication,S4_1 S4_2 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,46,specificity,all,S4_0 S4_1 S4_2 S6_0 S6_1 S6_2 D4_1 D4_2 D6_1 D6_2,,,,,,,,,,pending
+SD,57,default,discovery,S5_0,,,,,,,,,,pending
+SD,57,default,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,default,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,default,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,default,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,redBlock,discovery,S5_0,,,,,,,,,,pending
+SD,57,redBlock,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,redBlock,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,redBlock,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,redBlock,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,snp1,discovery,S5_0,,,,,,,,,,pending
+SD,57,snp1,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,snp1,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,snp1,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,snp1,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,snp5,discovery,S5_0,,,,,,,,,,pending
+SD,57,snp5,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,snp5,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,snp5,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,snp5,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,L,discovery,S5_0,,,,,,,,,,pending
+SD,57,L,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,L,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,L,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,L,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,specificity,discovery,S5_0,,,,,,,,,,pending
+SD,57,specificity,seed1,S5_1 D5_1,,,,,,,,,,pending
+SD,57,specificity,seed2,S5_2 D5_2,,,,,,,,,,pending
+SD,57,specificity,replication,S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,57,specificity,all,S5_0 S5_1 S5_2 D5_1 D5_2,,,,,,,,,,pending
+SD,T,default,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,default,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,default,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,default,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,default,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,redBlock,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,redBlock,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,redBlock,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,redBlock,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,redBlock,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,snp1,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,snp1,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,snp1,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,snp1,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,snp1,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,snp5,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,snp5,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,snp5,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,snp5,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,snp5,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,L,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,L,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,L,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,L,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,L,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,specificity,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+SD,T,specificity,seed1,S4_1 S5_1 S6_1 D4_1 D5_1 D6_1,,,,,,,,,,pending
+SD,T,specificity,seed2,S4_2 S5_2 S6_2 D4_2 D5_2 D6_2,,,,,,,,,,pending
+SD,T,specificity,replication,S4_1 S4_2 S5_1 S5_2 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+SD,T,specificity,all,S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2 D4_1 D4_2 D5_1 D5_2 D6_1 D6_2,,,,,,,,,,pending
+CS,07,default,discovery,,20.0,76.0,-56.0,-73.07692307692308,-38.46153846153847,-2.798096810013074,-4.601067566885985,-1.5589542863098949,NA,exploratory
+CS,07,default,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,default,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,default,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,default,all,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,redBlock,discovery,,38.0,54.0,-16.0,-37.50000000000001,7.843137254901954,-0.5922597375668421,-1.7808393670815805,0.5932538441519478,NA,exploratory
+CS,07,redBlock,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,redBlock,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,redBlock,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,redBlock,all,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,snp1,discovery,,12.0,64.0,-52.0,-70.58823529411765,-33.333333333333336,-2.303094301186327,-3.635054356322476,-1.2237636588036138,NA,exploratory
+CS,07,snp1,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,snp1,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,snp1,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,snp1,all,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,snp5,discovery,S0_0,,,,,,,,,,pending
+CS,07,snp5,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,snp5,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,snp5,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,snp5,all,C0_1 C0_2 S0_0 S0_1 S0_2,,,,,,,,,,pending
+CS,07,L,discovery,S0_0,,,,,,,,,,pending
+CS,07,L,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,L,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,L,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,L,all,C0_1 C0_2 S0_0 S0_1 S0_2,,,,,,,,,,pending
+CS,07,specificity,discovery,,18.0,-22.0,40.0,17.3076923076923,64.0037735849056,2.2058370724462324,0.7411230831193826,4.158881530656362,NA,exploratory
+CS,07,specificity,seed1,C0_1 S0_1,,,,,,,,,,pending
+CS,07,specificity,seed2,C0_2 S0_2,,,,,,,,,,pending
+CS,07,specificity,replication,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,07,specificity,all,C0_1 C0_2 S0_1 S0_2,,,,,,,,,,pending
+CS,45,default,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,default,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,default,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,default,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,default,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,45,redBlock,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,redBlock,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,redBlock,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,redBlock,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,redBlock,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,45,snp1,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,snp1,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,snp1,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,snp1,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,snp1,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,45,snp5,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,snp5,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,snp5,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,snp5,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,snp5,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,45,L,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,L,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,L,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,L,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,L,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,45,specificity,discovery,S4_0 S5_0,,,,,,,,,,pending
+CS,45,specificity,seed1,C4_1 C5_1 S4_1 S5_1,,,,,,,,,,pending
+CS,45,specificity,seed2,C4_2 C5_2 S4_2 S5_2,,,,,,,,,,pending
+CS,45,specificity,replication,C4_1 C4_2 C5_1 C5_2 S4_1 S4_2 S5_1 S5_2,,,,,,,,,,pending
+CS,45,specificity,all,C4_1 C4_2 C5_1 C5_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,67,default,discovery,S6_0,,,,,,,,,,pending
+CS,67,default,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,default,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,default,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,default,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,67,redBlock,discovery,S6_0,,,,,,,,,,pending
+CS,67,redBlock,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,redBlock,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,redBlock,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,redBlock,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,67,snp1,discovery,S6_0,,,,,,,,,,pending
+CS,67,snp1,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,snp1,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,snp1,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,snp1,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,67,snp5,discovery,S6_0,,,,,,,,,,pending
+CS,67,snp5,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,snp5,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,snp5,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,snp5,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,67,L,discovery,S6_0,,,,,,,,,,pending
+CS,67,L,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,L,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,L,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,L,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,67,specificity,discovery,S6_0,,,,,,,,,,pending
+CS,67,specificity,seed1,C6_1 S6_1,,,,,,,,,,pending
+CS,67,specificity,seed2,C6_2 S6_2,,,,,,,,,,pending
+CS,67,specificity,replication,C6_1 C6_2 S6_1 S6_2,,,,,,,,,,pending
+CS,67,specificity,all,C6_1 C6_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,default,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,default,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,default,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,default,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,default,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,redBlock,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,redBlock,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,redBlock,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,redBlock,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,redBlock,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,snp1,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,snp1,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,snp1,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,snp1,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,snp1,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,snp5,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,snp5,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,snp5,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,snp5,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,snp5,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,L,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,L,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,L,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,L,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,L,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,46,specificity,discovery,S4_0 S6_0,,,,,,,,,,pending
+CS,46,specificity,seed1,C4_1 C6_1 S4_1 S6_1,,,,,,,,,,pending
+CS,46,specificity,seed2,C4_2 C6_2 S4_2 S6_2,,,,,,,,,,pending
+CS,46,specificity,replication,C4_1 C4_2 C6_1 C6_2 S4_1 S4_2 S6_1 S6_2,,,,,,,,,,pending
+CS,46,specificity,all,C4_1 C4_2 C6_1 C6_2 S4_0 S4_1 S4_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,57,default,discovery,S5_0,,,,,,,,,,pending
+CS,57,default,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,default,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,default,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,default,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,57,redBlock,discovery,S5_0,,,,,,,,,,pending
+CS,57,redBlock,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,redBlock,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,redBlock,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,redBlock,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,57,snp1,discovery,S5_0,,,,,,,,,,pending
+CS,57,snp1,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,snp1,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,snp1,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,snp1,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,57,snp5,discovery,S5_0,,,,,,,,,,pending
+CS,57,snp5,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,snp5,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,snp5,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,snp5,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,57,L,discovery,S5_0,,,,,,,,,,pending
+CS,57,L,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,L,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,L,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,L,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,57,specificity,discovery,S5_0,,,,,,,,,,pending
+CS,57,specificity,seed1,C5_1 S5_1,,,,,,,,,,pending
+CS,57,specificity,seed2,C5_2 S5_2,,,,,,,,,,pending
+CS,57,specificity,replication,C5_1 C5_2 S5_1 S5_2,,,,,,,,,,pending
+CS,57,specificity,all,C5_1 C5_2 S5_0 S5_1 S5_2,,,,,,,,,,pending
+CS,T,default,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,default,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,default,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,default,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,default,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,T,redBlock,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,redBlock,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,redBlock,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,redBlock,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,redBlock,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,T,snp1,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,snp1,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,snp1,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,snp1,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,snp1,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,T,snp5,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,snp5,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,snp5,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,snp5,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,snp5,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,T,L,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,L,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,L,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,L,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,L,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending
+CS,T,specificity,discovery,S4_0 S5_0 S6_0,,,,,,,,,,pending
+CS,T,specificity,seed1,C4_1 C5_1 C6_1 S4_1 S5_1 S6_1,,,,,,,,,,pending
+CS,T,specificity,seed2,C4_2 C5_2 C6_2 S4_2 S5_2 S6_2,,,,,,,,,,pending
+CS,T,specificity,replication,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_1 S4_2 S5_1 S5_2 S6_1 S6_2,,,,,,,,,,pending
+CS,T,specificity,all,C4_1 C4_2 C5_1 C5_2 C6_1 C6_2 S4_0 S4_1 S4_2 S5_0 S5_1 S5_2 S6_0 S6_1 S6_2,,,,,,,,,,pending

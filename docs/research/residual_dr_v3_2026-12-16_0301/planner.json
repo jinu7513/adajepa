@@ -1,0 +1,33 @@
+{
+  "settings": {
+    "n_evals": 50,
+    "model_epoch": 5,
+    "goal_source": "segments",
+    "planner.max_iter": 20,
+    "planner.n_taken_actions": 5,
+    "planner.adapt.steps": 1,
+    "planner.adapt.lr": 0.0005,
+    "planner.adapt.optimizer": "adam",
+    "planner.adapt.finetune_every": 1,
+    "planner.adapt.replay_buffer": "recent5",
+    "planner.adapt.finetune_encoder": false,
+    "planner.adapt.finetune_predictor": true,
+    "planner.adapt.last_layer_only": true,
+    "planner.sub_planner.horizon": 25,
+    "planner.sub_planner.topk": 30,
+    "planner.sub_planner.num_samples": 200,
+    "planner.sub_planner.opt_steps": 10,
+    "planner.sub_planner.var_scale": 1,
+    "planner.reuse_actions": true,
+    "objective.alpha": 1,
+    "objective.base": 2,
+    "objective.mode": "staged"
+  },
+  "eval": 100,
+  "seed": 1215,
+  "replicates": 10000,
+  "source_episodes": 48,
+  "bootstrap_task_min": 48.0,
+  "bootstrap_task_max": 57.0,
+  "task_sha": "e90f3cf6d312c1f79a1f581af47ddf250b2501a4587d142c3eba24f2e1c6e648"
+}

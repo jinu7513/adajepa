@@ -1,0 +1,898 @@
+{
+  "pre": {
+    "pos_embedding": [
+      [
+        1,
+        3,
+        404
+      ],
+      "df06132235f131903a59edba0664325488199e32a2a2edff43cbbdcd88f149bf"
+    ],
+    "transformer.norm.weight": [
+      [
+        404
+      ],
+      "9a9644893b2c1c4f9d2d8ebb403298acc4c2c4857c9cce08466545f782211b12"
+    ],
+    "transformer.norm.bias": [
+      [
+        404
+      ],
+      "4f1539743eda83a9e09d8fe78e98fad6e61bc9714d2d5af5d7d3a441032d7b74"
+    ],
+    "transformer.layers.0.0.norm.weight": [
+      [
+        404
+      ],
+      "1d169d4088c7e15eb1f7fc5c986f09c3cb2a036eabb6d862dc6b4f4dd0d2efff"
+    ],
+    "transformer.layers.0.0.norm.bias": [
+      [
+        404
+      ],
+      "0e14f7e952c7ba776ad113ef830c10083c9679f6a6f3927c0e9913b699b27415"
+    ],
+    "transformer.layers.0.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "b78c9d438c77c4e196fb581c3d8d573e912f60af1d89258a127f441d72b107f3"
+    ],
+    "transformer.layers.0.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "d9db730cba4a5190ce9c15f9bb2b7d2aaa0e502f235cea6259c46aee18a13894"
+    ],
+    "transformer.layers.0.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "3d2d541011e7e661b46fc6cf8ab1f2438b0f86a86cf9b60527837cf164ee1fa1"
+    ],
+    "transformer.layers.0.1.net.0.weight": [
+      [
+        404
+      ],
+      "945f6265e5ffe583efe03e04d015977ce1038cf24448c0cc860dfcb0d240e0f1"
+    ],
+    "transformer.layers.0.1.net.0.bias": [
+      [
+        404
+      ],
+      "4303a467c5ef850f2f676ee1282c05fca0f129b90f4bf5e299ae89d3361c7b82"
+    ],
+    "transformer.layers.0.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "92dcffddf815aa02fd7f6cdc2af6f784634737a61f68caa1be722cd3abb8a2e5"
+    ],
+    "transformer.layers.0.1.net.1.bias": [
+      [
+        2048
+      ],
+      "ec4872a20ea68960bab3d2eb36e51e11a18f23b74dd49ea202c19e14af224701"
+    ],
+    "transformer.layers.0.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "e99c0a21b5a4871294925be08f87a28231a7f73ec31596c124bc7c609d271d92"
+    ],
+    "transformer.layers.0.1.net.4.bias": [
+      [
+        404
+      ],
+      "3ad90f71869fce8a8a0cd54a6aafbb5875a25074218de02e6895a97996606631"
+    ],
+    "transformer.layers.1.0.norm.weight": [
+      [
+        404
+      ],
+      "74a9a24c4f97577e07cebde97304d1ebd7ef770f09eddb59ea0bd757c9c4e58c"
+    ],
+    "transformer.layers.1.0.norm.bias": [
+      [
+        404
+      ],
+      "c963371de7ae1124fe578fc4be543398a66c0fcb1c45331135b1979c19d13f12"
+    ],
+    "transformer.layers.1.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "c18391e5a84b8b788d755b37df7c6a36dacc85d9b6a079d06f1e442709b8a05c"
+    ],
+    "transformer.layers.1.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "0673b10fabafaff525c62a05f2c0ac82593078cb3ad11ce1e2a6cbdf3e64e230"
+    ],
+    "transformer.layers.1.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "42ecdf9e1031f9589dacc7bb353949d0f566742702c18d993bb6700f93917a5a"
+    ],
+    "transformer.layers.1.1.net.0.weight": [
+      [
+        404
+      ],
+      "6328dcbbd4981f639b562c0202ea16578e3b2ff54e06af50e8ceb29ef2b1e431"
+    ],
+    "transformer.layers.1.1.net.0.bias": [
+      [
+        404
+      ],
+      "e3431a1c6135f01022e7162b13e4ac409a112cdfff733867a9a629f1b1f02d93"
+    ],
+    "transformer.layers.1.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "6338e64077d1642432c43280bb22a1fc16bd1428053e9cbee49bfa4e674456b5"
+    ],
+    "transformer.layers.1.1.net.1.bias": [
+      [
+        2048
+      ],
+      "0bf520da592eb06e7422637e5dbedae91442ae6ce0cb729cea7a623b16f8aac3"
+    ],
+    "transformer.layers.1.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "578dade01b936250350429f49f15e33be68d8fbb364c18fe363eff55df21fc25"
+    ],
+    "transformer.layers.1.1.net.4.bias": [
+      [
+        404
+      ],
+      "5ba29ea9e2b90a4efaed2d5d791fd28499d9448cdaae403c569edbe1a2482b79"
+    ],
+    "transformer.layers.2.0.norm.weight": [
+      [
+        404
+      ],
+      "e38de41462a3ec778a2c6371314ff8afc23e98b04dfb121c31573736159fffc9"
+    ],
+    "transformer.layers.2.0.norm.bias": [
+      [
+        404
+      ],
+      "48dd954fd4aa6fe6fc7652696b56bb963b9d5f9faa8269505f6d2fff94f28b08"
+    ],
+    "transformer.layers.2.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "47ded158d3ee56e37cd48badca072030db3dc875834061bd78040e7bd1bafdf1"
+    ],
+    "transformer.layers.2.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "99cf982be910242e286c7e66bce12ba3b9c023161e8c5159ac80fbf596f9849a"
+    ],
+    "transformer.layers.2.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "be7d2ed8786caf6ac0e8e8799ebc7666499560e72d014b8bd8251124bef0b982"
+    ],
+    "transformer.layers.2.1.net.0.weight": [
+      [
+        404
+      ],
+      "d47aacc80ff68cdeb68ad680122dee7910942bc151e5b4d92d1dc42161626aa0"
+    ],
+    "transformer.layers.2.1.net.0.bias": [
+      [
+        404
+      ],
+      "2cd3ad4f11e2ec97173a2673f0ff3aee3d7746413734b4483d8442debbcf0856"
+    ],
+    "transformer.layers.2.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "0f5b7ce930216b896cec6c0dd0e73f1fad916fa04d0fff19f3fd7d593be31df6"
+    ],
+    "transformer.layers.2.1.net.1.bias": [
+      [
+        2048
+      ],
+      "9498b8d47c7f9e0e5acba13b912c2c986357e574dd09f89463db9cefd39953a0"
+    ],
+    "transformer.layers.2.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "e5e45363305e2189b3749c8afe61910460fd2f9e40a33a14aa672678579a56f9"
+    ],
+    "transformer.layers.2.1.net.4.bias": [
+      [
+        404
+      ],
+      "570072c462418c8d7327a40e1602c6b282ced1c7e5a4eac25cbfceb87082cda2"
+    ],
+    "transformer.layers.3.0.norm.weight": [
+      [
+        404
+      ],
+      "69fccdcdc795e531fdc06b950ea7769ff2a40b6f44dd5830ef71e90e8de6aa1f"
+    ],
+    "transformer.layers.3.0.norm.bias": [
+      [
+        404
+      ],
+      "e1e310ddee8d069f17028ba499703c682aa5aa6546b7f2b326332a406782b14c"
+    ],
+    "transformer.layers.3.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "cec0c611cd191a69ce80057555631020a5d2d7f9cceced0b7493981182677fb6"
+    ],
+    "transformer.layers.3.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "a32aab5c03738bef466aa2f3d1c73016c25d94dc034872acdc566d664f06de4f"
+    ],
+    "transformer.layers.3.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "5e107c1818ad483172b8178f8141af388a1624986caa6c497ba0ef32473d13bd"
+    ],
+    "transformer.layers.3.1.net.0.weight": [
+      [
+        404
+      ],
+      "0f6e6bf7f7f2f2ce2c8ffa2c576e2f93cc8d91326340035be47bcb4f43a3922b"
+    ],
+    "transformer.layers.3.1.net.0.bias": [
+      [
+        404
+      ],
+      "9d4fe605d16e287463cae9af3a604b94ed2f28463e51ba716cc8c881efa18854"
+    ],
+    "transformer.layers.3.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "efb5462b686f7b327f4d0e7b6fbc77dcaec82c3037d67f4e11f31d0d5d60157f"
+    ],
+    "transformer.layers.3.1.net.1.bias": [
+      [
+        2048
+      ],
+      "4a43667a50e21dfe4bbaf7dd90c17e66bc3dddb83d1b8bb08da54cc8424bb487"
+    ],
+    "transformer.layers.3.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "cc9885470770c7016baa9dcb541aea49a4c3e60c0254b172ccdbf29de3ae015e"
+    ],
+    "transformer.layers.3.1.net.4.bias": [
+      [
+        404
+      ],
+      "5bc2845573b789c1938880c07a9b40b4fe874b36c84f3c174f499e344c491dbc"
+    ],
+    "transformer.layers.4.0.norm.weight": [
+      [
+        404
+      ],
+      "93aff5a38966082441b9d0a58a285042c57dcf8fe614c7926527ca8abeedc17e"
+    ],
+    "transformer.layers.4.0.norm.bias": [
+      [
+        404
+      ],
+      "83df1aaf46d15346d3c7e17264d7da6c1efa863de86c3e4420346d51d75e4e56"
+    ],
+    "transformer.layers.4.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "ecb700f3795a81128c8aff8853ba2ea6b19f0dae7c28a08f7bd013a7ca4686bb"
+    ],
+    "transformer.layers.4.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "ec2b9280c4637a8c53b8c33acfd7071e1494281af850741e122ea03df08dc5c6"
+    ],
+    "transformer.layers.4.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "ae7abc98f70dc99566a3c6f1f8a05397db0e447a3cfe9665d70fd7c5bed17fd9"
+    ],
+    "transformer.layers.4.1.net.0.weight": [
+      [
+        404
+      ],
+      "17d825eb9cd6c68ee9100bb5f8c9a0401bd1e099c543c435b22f64010f89097a"
+    ],
+    "transformer.layers.4.1.net.0.bias": [
+      [
+        404
+      ],
+      "71a3c5a6579a5cd425d3035629076e777709d54c07080ad198a7afa7860aafcd"
+    ],
+    "transformer.layers.4.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "18432fe21bac3c020a47f8c4396ac7de6fca3eb52ca325d9450f6ac8f8531d35"
+    ],
+    "transformer.layers.4.1.net.1.bias": [
+      [
+        2048
+      ],
+      "270637a48519714d9cd8eaccd3488e3822e5993b5d2887b8fd60a117dd6e1a6d"
+    ],
+    "transformer.layers.4.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "c6a90d3d3f29d423eec58615f723f6afcd17a5781171fe3b6f6ff28b09250f94"
+    ],
+    "transformer.layers.4.1.net.4.bias": [
+      [
+        404
+      ],
+      "a0862d986e736b7f73aefc406699957acbe18c817ba69ec082b5c24058283d81"
+    ],
+    "transformer.layers.5.0.norm.weight": [
+      [
+        404
+      ],
+      "f26f2f3f34a03aeab0263d98f7a8f7f5da8e10c4fccffa960d218d53ce4f5abb"
+    ],
+    "transformer.layers.5.0.norm.bias": [
+      [
+        404
+      ],
+      "70160c5d49a5e59ccc32841c2a45a3dbe739cfda5504faa493431042f60e2b34"
+    ],
+    "transformer.layers.5.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "e9ef6e518ce9bbbde0307e2bfa7f81d6b6e6cdbee99a8e447ce6a87a4dee0729"
+    ],
+    "transformer.layers.5.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "e54c6f62bbf94de7034ccf5dfaddec144b693821d420e898691859988c664b19"
+    ],
+    "transformer.layers.5.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "3114325e5c2ca7ac2d4c7796cd15e918a4409f7bb2d3ac01bff806614c94288c"
+    ],
+    "transformer.layers.5.1.net.0.weight": [
+      [
+        404
+      ],
+      "9999d6a60bce558d31503ececba139b15ee124ff8db35b73394ee060ae37508d"
+    ],
+    "transformer.layers.5.1.net.0.bias": [
+      [
+        404
+      ],
+      "61b569bf693451019d4da42fb7cd81a3b98cfa39cec956c010c45ef16f2f009b"
+    ],
+    "transformer.layers.5.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "50a7ba4958e5abef21489c0c711e7d88dbb53e09efb47e8adf90ca93768d2591"
+    ],
+    "transformer.layers.5.1.net.1.bias": [
+      [
+        2048
+      ],
+      "cec44450e4a3b44aa95ddb2c9645e2a9073664e066301ff834bd68aa414dd663"
+    ],
+    "transformer.layers.5.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "27bd4eee6dcebb58611b301dc89c51d5ba2d553a1c76491bcd0382cbfc2e3abe"
+    ],
+    "transformer.layers.5.1.net.4.bias": [
+      [
+        404
+      ],
+      "d09a0d04ec01c5968eb4e951e200c929069f692139406becf2893d20e4ecda41"
+    ]
+  },
+  "post": {
+    "pos_embedding": [
+      [
+        1,
+        3,
+        404
+      ],
+      "df06132235f131903a59edba0664325488199e32a2a2edff43cbbdcd88f149bf"
+    ],
+    "transformer.norm.weight": [
+      [
+        404
+      ],
+      "9a9644893b2c1c4f9d2d8ebb403298acc4c2c4857c9cce08466545f782211b12"
+    ],
+    "transformer.norm.bias": [
+      [
+        404
+      ],
+      "4f1539743eda83a9e09d8fe78e98fad6e61bc9714d2d5af5d7d3a441032d7b74"
+    ],
+    "transformer.layers.0.0.norm.weight": [
+      [
+        404
+      ],
+      "1d169d4088c7e15eb1f7fc5c986f09c3cb2a036eabb6d862dc6b4f4dd0d2efff"
+    ],
+    "transformer.layers.0.0.norm.bias": [
+      [
+        404
+      ],
+      "0e14f7e952c7ba776ad113ef830c10083c9679f6a6f3927c0e9913b699b27415"
+    ],
+    "transformer.layers.0.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "b78c9d438c77c4e196fb581c3d8d573e912f60af1d89258a127f441d72b107f3"
+    ],
+    "transformer.layers.0.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "d9db730cba4a5190ce9c15f9bb2b7d2aaa0e502f235cea6259c46aee18a13894"
+    ],
+    "transformer.layers.0.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "3d2d541011e7e661b46fc6cf8ab1f2438b0f86a86cf9b60527837cf164ee1fa1"
+    ],
+    "transformer.layers.0.1.net.0.weight": [
+      [
+        404
+      ],
+      "945f6265e5ffe583efe03e04d015977ce1038cf24448c0cc860dfcb0d240e0f1"
+    ],
+    "transformer.layers.0.1.net.0.bias": [
+      [
+        404
+      ],
+      "4303a467c5ef850f2f676ee1282c05fca0f129b90f4bf5e299ae89d3361c7b82"
+    ],
+    "transformer.layers.0.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "92dcffddf815aa02fd7f6cdc2af6f784634737a61f68caa1be722cd3abb8a2e5"
+    ],
+    "transformer.layers.0.1.net.1.bias": [
+      [
+        2048
+      ],
+      "ec4872a20ea68960bab3d2eb36e51e11a18f23b74dd49ea202c19e14af224701"
+    ],
+    "transformer.layers.0.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "e99c0a21b5a4871294925be08f87a28231a7f73ec31596c124bc7c609d271d92"
+    ],
+    "transformer.layers.0.1.net.4.bias": [
+      [
+        404
+      ],
+      "3ad90f71869fce8a8a0cd54a6aafbb5875a25074218de02e6895a97996606631"
+    ],
+    "transformer.layers.1.0.norm.weight": [
+      [
+        404
+      ],
+      "74a9a24c4f97577e07cebde97304d1ebd7ef770f09eddb59ea0bd757c9c4e58c"
+    ],
+    "transformer.layers.1.0.norm.bias": [
+      [
+        404
+      ],
+      "c963371de7ae1124fe578fc4be543398a66c0fcb1c45331135b1979c19d13f12"
+    ],
+    "transformer.layers.1.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "c18391e5a84b8b788d755b37df7c6a36dacc85d9b6a079d06f1e442709b8a05c"
+    ],
+    "transformer.layers.1.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "0673b10fabafaff525c62a05f2c0ac82593078cb3ad11ce1e2a6cbdf3e64e230"
+    ],
+    "transformer.layers.1.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "42ecdf9e1031f9589dacc7bb353949d0f566742702c18d993bb6700f93917a5a"
+    ],
+    "transformer.layers.1.1.net.0.weight": [
+      [
+        404
+      ],
+      "6328dcbbd4981f639b562c0202ea16578e3b2ff54e06af50e8ceb29ef2b1e431"
+    ],
+    "transformer.layers.1.1.net.0.bias": [
+      [
+        404
+      ],
+      "e3431a1c6135f01022e7162b13e4ac409a112cdfff733867a9a629f1b1f02d93"
+    ],
+    "transformer.layers.1.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "6338e64077d1642432c43280bb22a1fc16bd1428053e9cbee49bfa4e674456b5"
+    ],
+    "transformer.layers.1.1.net.1.bias": [
+      [
+        2048
+      ],
+      "0bf520da592eb06e7422637e5dbedae91442ae6ce0cb729cea7a623b16f8aac3"
+    ],
+    "transformer.layers.1.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "578dade01b936250350429f49f15e33be68d8fbb364c18fe363eff55df21fc25"
+    ],
+    "transformer.layers.1.1.net.4.bias": [
+      [
+        404
+      ],
+      "5ba29ea9e2b90a4efaed2d5d791fd28499d9448cdaae403c569edbe1a2482b79"
+    ],
+    "transformer.layers.2.0.norm.weight": [
+      [
+        404
+      ],
+      "e38de41462a3ec778a2c6371314ff8afc23e98b04dfb121c31573736159fffc9"
+    ],
+    "transformer.layers.2.0.norm.bias": [
+      [
+        404
+      ],
+      "48dd954fd4aa6fe6fc7652696b56bb963b9d5f9faa8269505f6d2fff94f28b08"
+    ],
+    "transformer.layers.2.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "47ded158d3ee56e37cd48badca072030db3dc875834061bd78040e7bd1bafdf1"
+    ],
+    "transformer.layers.2.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "99cf982be910242e286c7e66bce12ba3b9c023161e8c5159ac80fbf596f9849a"
+    ],
+    "transformer.layers.2.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "be7d2ed8786caf6ac0e8e8799ebc7666499560e72d014b8bd8251124bef0b982"
+    ],
+    "transformer.layers.2.1.net.0.weight": [
+      [
+        404
+      ],
+      "d47aacc80ff68cdeb68ad680122dee7910942bc151e5b4d92d1dc42161626aa0"
+    ],
+    "transformer.layers.2.1.net.0.bias": [
+      [
+        404
+      ],
+      "2cd3ad4f11e2ec97173a2673f0ff3aee3d7746413734b4483d8442debbcf0856"
+    ],
+    "transformer.layers.2.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "0f5b7ce930216b896cec6c0dd0e73f1fad916fa04d0fff19f3fd7d593be31df6"
+    ],
+    "transformer.layers.2.1.net.1.bias": [
+      [
+        2048
+      ],
+      "9498b8d47c7f9e0e5acba13b912c2c986357e574dd09f89463db9cefd39953a0"
+    ],
+    "transformer.layers.2.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "e5e45363305e2189b3749c8afe61910460fd2f9e40a33a14aa672678579a56f9"
+    ],
+    "transformer.layers.2.1.net.4.bias": [
+      [
+        404
+      ],
+      "570072c462418c8d7327a40e1602c6b282ced1c7e5a4eac25cbfceb87082cda2"
+    ],
+    "transformer.layers.3.0.norm.weight": [
+      [
+        404
+      ],
+      "69fccdcdc795e531fdc06b950ea7769ff2a40b6f44dd5830ef71e90e8de6aa1f"
+    ],
+    "transformer.layers.3.0.norm.bias": [
+      [
+        404
+      ],
+      "e1e310ddee8d069f17028ba499703c682aa5aa6546b7f2b326332a406782b14c"
+    ],
+    "transformer.layers.3.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "cec0c611cd191a69ce80057555631020a5d2d7f9cceced0b7493981182677fb6"
+    ],
+    "transformer.layers.3.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "a32aab5c03738bef466aa2f3d1c73016c25d94dc034872acdc566d664f06de4f"
+    ],
+    "transformer.layers.3.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "5e107c1818ad483172b8178f8141af388a1624986caa6c497ba0ef32473d13bd"
+    ],
+    "transformer.layers.3.1.net.0.weight": [
+      [
+        404
+      ],
+      "0f6e6bf7f7f2f2ce2c8ffa2c576e2f93cc8d91326340035be47bcb4f43a3922b"
+    ],
+    "transformer.layers.3.1.net.0.bias": [
+      [
+        404
+      ],
+      "9d4fe605d16e287463cae9af3a604b94ed2f28463e51ba716cc8c881efa18854"
+    ],
+    "transformer.layers.3.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "efb5462b686f7b327f4d0e7b6fbc77dcaec82c3037d67f4e11f31d0d5d60157f"
+    ],
+    "transformer.layers.3.1.net.1.bias": [
+      [
+        2048
+      ],
+      "4a43667a50e21dfe4bbaf7dd90c17e66bc3dddb83d1b8bb08da54cc8424bb487"
+    ],
+    "transformer.layers.3.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "cc9885470770c7016baa9dcb541aea49a4c3e60c0254b172ccdbf29de3ae015e"
+    ],
+    "transformer.layers.3.1.net.4.bias": [
+      [
+        404
+      ],
+      "5bc2845573b789c1938880c07a9b40b4fe874b36c84f3c174f499e344c491dbc"
+    ],
+    "transformer.layers.4.0.norm.weight": [
+      [
+        404
+      ],
+      "93aff5a38966082441b9d0a58a285042c57dcf8fe614c7926527ca8abeedc17e"
+    ],
+    "transformer.layers.4.0.norm.bias": [
+      [
+        404
+      ],
+      "83df1aaf46d15346d3c7e17264d7da6c1efa863de86c3e4420346d51d75e4e56"
+    ],
+    "transformer.layers.4.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "ecb700f3795a81128c8aff8853ba2ea6b19f0dae7c28a08f7bd013a7ca4686bb"
+    ],
+    "transformer.layers.4.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "ec2b9280c4637a8c53b8c33acfd7071e1494281af850741e122ea03df08dc5c6"
+    ],
+    "transformer.layers.4.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "ae7abc98f70dc99566a3c6f1f8a05397db0e447a3cfe9665d70fd7c5bed17fd9"
+    ],
+    "transformer.layers.4.1.net.0.weight": [
+      [
+        404
+      ],
+      "17d825eb9cd6c68ee9100bb5f8c9a0401bd1e099c543c435b22f64010f89097a"
+    ],
+    "transformer.layers.4.1.net.0.bias": [
+      [
+        404
+      ],
+      "71a3c5a6579a5cd425d3035629076e777709d54c07080ad198a7afa7860aafcd"
+    ],
+    "transformer.layers.4.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "18432fe21bac3c020a47f8c4396ac7de6fca3eb52ca325d9450f6ac8f8531d35"
+    ],
+    "transformer.layers.4.1.net.1.bias": [
+      [
+        2048
+      ],
+      "270637a48519714d9cd8eaccd3488e3822e5993b5d2887b8fd60a117dd6e1a6d"
+    ],
+    "transformer.layers.4.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "c6a90d3d3f29d423eec58615f723f6afcd17a5781171fe3b6f6ff28b09250f94"
+    ],
+    "transformer.layers.4.1.net.4.bias": [
+      [
+        404
+      ],
+      "a0862d986e736b7f73aefc406699957acbe18c817ba69ec082b5c24058283d81"
+    ],
+    "transformer.layers.5.0.norm.weight": [
+      [
+        404
+      ],
+      "f26f2f3f34a03aeab0263d98f7a8f7f5da8e10c4fccffa960d218d53ce4f5abb"
+    ],
+    "transformer.layers.5.0.norm.bias": [
+      [
+        404
+      ],
+      "70160c5d49a5e59ccc32841c2a45a3dbe739cfda5504faa493431042f60e2b34"
+    ],
+    "transformer.layers.5.0.to_qkv.weight": [
+      [
+        3072,
+        404
+      ],
+      "e9ef6e518ce9bbbde0307e2bfa7f81d6b6e6cdbee99a8e447ce6a87a4dee0729"
+    ],
+    "transformer.layers.5.0.to_out.0.weight": [
+      [
+        404,
+        1024
+      ],
+      "e54c6f62bbf94de7034ccf5dfaddec144b693821d420e898691859988c664b19"
+    ],
+    "transformer.layers.5.0.to_out.0.bias": [
+      [
+        404
+      ],
+      "3114325e5c2ca7ac2d4c7796cd15e918a4409f7bb2d3ac01bff806614c94288c"
+    ],
+    "transformer.layers.5.1.net.0.weight": [
+      [
+        404
+      ],
+      "9999d6a60bce558d31503ececba139b15ee124ff8db35b73394ee060ae37508d"
+    ],
+    "transformer.layers.5.1.net.0.bias": [
+      [
+        404
+      ],
+      "61b569bf693451019d4da42fb7cd81a3b98cfa39cec956c010c45ef16f2f009b"
+    ],
+    "transformer.layers.5.1.net.1.weight": [
+      [
+        2048,
+        404
+      ],
+      "50a7ba4958e5abef21489c0c711e7d88dbb53e09efb47e8adf90ca93768d2591"
+    ],
+    "transformer.layers.5.1.net.1.bias": [
+      [
+        2048
+      ],
+      "cec44450e4a3b44aa95ddb2c9645e2a9073664e066301ff834bd68aa414dd663"
+    ],
+    "transformer.layers.5.1.net.4.weight": [
+      [
+        404,
+        2048
+      ],
+      "27bd4eee6dcebb58611b301dc89c51d5ba2d553a1c76491bcd0382cbfc2e3abe"
+    ],
+    "transformer.layers.5.1.net.4.bias": [
+      [
+        404
+      ],
+      "d09a0d04ec01c5968eb4e951e200c929069f692139406becf2893d20e4ecda41"
+    ]
+  },
+  "missing": [],
+  "unexpected": [],
+  "source": "9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32",
+  "source_config": "453b201d220e362fcf5df85b116b0f369419b65fec49951f9678a6856db5053a",
+  "forward": "unknown",
+  "palette": "unknown",
+  "predictor": "<class 'models.vit.ViTPredictor'>",
+  "head": "LayerNorm((404,), eps=1e-05, elementwise_affine=True)",
+  "optimizer": "fresh",
+  "wrapper": "serialized module",
+  "stop_grad": true,
+  "concat": 1
+}
