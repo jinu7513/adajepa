@@ -17,15 +17,21 @@
 
 ## 야간 실험 및 추가 검증
 
-S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
+C6_1_default · C6_1_redBlock · C6_1_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
 
 ## 추가 배포 성공률 · 평가 seed 100
 
 |모델|학습 seed|조건|성공 수|성공률|
 |---|---|---|---|---|
+|C6|1|default|33/50|66%|
+|C6|1|redBlock|21/50|42%|
+|P50|0|default|42/50|84%|
+|P50|0|redBlock|40/50|80%|
 |S0|0|snp1|9/50|18%|
 |S6|0|default|34/50|68%|
 |S6|0|redBlock|25/50|50%|
+
+[학습 도중 기록된 진단값](training_diagnostics.csv) · 최종 학습 완료 여부는 작업표 참조
 
 ## D6와 C6의 seed 1 오프라인 결과
 
