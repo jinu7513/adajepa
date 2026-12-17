@@ -12,7 +12,8 @@ with tempfile.TemporaryDirectory() as td:
  for g in [1,2,0]:
   refs={};procs=[]
   for k in (['0','review'] if not g else [str(g)]):
-   p=subprocess.Popen([sys.executable,'-c','import time;time.sleep(60)'],cwd=td)
+   p=subprocess.Popen([sys.executable,'-c','import time;print(1,flush=True);time.sleep(60)'],cwd=td,stdout=subprocess.PIPE)
+   assert p.stdout.readline()==b'1\n'
    refs[k]=h.identity(p.pid);procs.append(p)
    path={'review':'review.json','0':'manifest.json'}.get(k,f'gpu{k}_status.json')
    state={'review':'waiting_overnight','0':'waiting_gpu'}.get(k,'waiting_for_shared_evaluation_lease')

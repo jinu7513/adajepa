@@ -59,16 +59,53 @@ def preview():
  return dict(current=[label(t,j) for t,j in jobs if j['state']=='running'],
              ready_order=[label(t,j) for t,j in jobs if j['state']=='queued'],
              awaiting=[d['key'] for d in policy['dependencies'] if d['key'] not in done])
+def restore_eval(j):
+ # A completed evaluation can precede both its marker and the queue update.
+ if j['kind'] not in n.ev.colors or not j['attempts']:return False
+ m,i,k=j['model'],j['seed'],j['kind']
+ root=Z/'eval'/j['id'];marker=root/'verified.json'
+ if not root.exists():return False
+ prior=load(marker) if marker.exists() else None
+ expected=dict(model=m,seed=i,color=k,checkpoint=j['checkpoint'])
+ if prior and any(prior.get(key)!=v for key,v in expected.items()):
+  raise ValueError('Mismatched verified deployment '+j['key'])
+ for out in sorted(root.glob('attempt*'),reverse=True):
+  if not (out/'job.json').exists():continue
+  job=load(out/'job.json')
+  if any(job.get(key)!=j[key] for key in ('id','key','cohort','checkpoint','model','seed','kind')):continue
+  try:obs=n.ev.verify(m,i,k,out)
+  except Exception:
+   if prior:raise
+   continue
+  if len(obs)!=50 or digest(n.cp(m,i))!=j['checkpoint']:raise ValueError('Invalid deployment cohort or checkpoint')
+  rec=dict(**expected,output=str(out),percent=obs.mean()*100)
+  if prior and (Path(prior['output']).resolve()!=out.resolve() or prior['percent']!=rec['percent']):
+   raise ValueError('Conflicting evaluation results')
+  if not prior:dump(marker,rec)
+  j.update(state='complete',result=rec,finished=n.stamp(),recovered=True)
+  return True
+ if prior:raise ValueError('Unverifiable deployment marker')
+ return False
 def main():
  with contextlib.ExitStack() as own:
   roots=[lock17(own,x) for x in [Z/'.worker.lock',V/'.reviewer.lock']]
   assert n.released()
+  recovered=False
   for mod in (n,r):
    mod.Q=load(mod.M);mod.Q["pid"]=os.getpid()
    for j in mod.Q['jobs']:
+    if mod is n and j['state'] in ('queued','running','blocked') and j['attempts']:
+     try:
+      if restore_eval(j):
+       recovered=True;continue
+     except Exception:
+      j.update(state="blocked",result=traceback.format_exc()[-500:]);continue
     if j['state']=='running':
      assert not Path('/proc/'+str(j.get('child',-1))).exists()
      j['state']='queued' if j['attempts']<2 else 'blocked'
+  os.chdir(N)
+  if recovered or any(j['state']=='complete' and j['kind'] in n.ev.colors and (j['model'],j['seed'],j['kind']) not in n.current() for j in n.Q['jobs']):
+   n.refresh(False,True)
   while True:
    jobs=schedule()
    pending=[(t,j) for t,j in jobs if j['state']=='queued']

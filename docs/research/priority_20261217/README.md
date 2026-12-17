@@ -28,3 +28,17 @@ Each handover waits for the original shared-evaluation lease, checks the immutab
 Bootstrap scripts are one-time installation records. Do not replay prepare17.py or apply17.py against live manifests. start17.sh is the idempotent tmux entry point for absent sessions. On a crash inspect logs, manifests and occupied devices first. Joint jobs refuse to overwrite partial outputs, so recovery of interrupted joint training requires inspection. Native GPU 0 resumes from retained training state subject to existing checks. Failed or blocked entries remain visible. No automatic reboot service was installed.
 
 The tests ran isolated CPU stand-ins through both native selection loops, verified lane order, stealing, repeated invocation, owner transition with temporary childless processes, and checked cross-queue ownership in a sandbox. The preflight also checked current locks and IDs, paired evaluation configuration, checkpoint inventory, conditional dependencies and resolved S6 training settings. No training was interrupted for a test.
+
+## Second audit • December 17, 01:27 EST
+
+The first round tested restart after clean completion. A narrower interruption could still duplicate a GPU 0 evaluation if the process exited between output verification and publication of queue state. On startup the controller now checks for recoverable adaptive evaluation results, validates job cohort, checkpoint and 50 terminal outcomes, and reconciles the inventory. Conflicting verified metadata blocks that cell. No interrupted training is overwritten.
+
+Isolated CPU coverage added during this audit
+
+- check_flow17.py drove the production scheduling loop through 67 mock dispatches including simulated mid-queue completions. A second invocation dispatched zero additional jobs.
+- check_lanes17.py ran both joint selectors concurrently with real file locks and CPU test children, including work stealing. All 26 pending jobs completed once.
+- check_recovery17.py used the existing S6 Default task outputs read-only and disposable queue state. It recovered results with and without the verification marker, and rejected mismatched checkpoint metadata.
+- check_s6_17.py exercised the native runner admission and partial-output guards for both S6 seeds with a temporary output directory. The training subprocess was intercepted before launch.
+- boundary_test.py now waits for test child readiness before recording its process identity. Six consecutive isolated handover trials passed. The live dispatcher identity checks remain unchanged.
+
+The real workers still held all three admission leases. The new processes were waiting, so actual new training starts, GPU observer behavior and future deployment success remain unverified. No training, deployment or live handover was forced during testing.
