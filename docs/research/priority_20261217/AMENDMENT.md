@@ -1,0 +1,9 @@
+# Paper B • amendment 2026-12-17T01:16:44-05:00
+
+Preserve v3 PLAN.md and PLAN_V4.md. Seed 0 is discovery. Previously viewed runs remain retrospective. Hold out S6 and C0 training seeds 1 and 2 for replication, retain failed gates and missing cells. Evaluate epoch 5, adaptive seed 100 on identical 50 tasks from 48 source episodes. Separate observed-run uncertainty from training variability. Use common paired physical episode resamples, 10,000 percentile draws RNG 1215. Report individual runs then equal means of within-run ratios or effects. No new hypothesis test family.
+
+1. Red deployment in pp, report S7−S6, C7−C6 and (C7−C6)−(S7−S6) with the reverse sign also identifiable.
+2. Subtract the corresponding Default interaction from Red.
+3. Report S7−S6 temporal tracking NSE (summed squared offset residual / summed squared actual offset change), absolute error and variation A normalized by TRAIN radius squared and relative variation A / Default temporal energy. Also report centered H1 separately. Expect improved tracking despite retained variation.
+4. Preserve C0 rule exactly. (C7−C0)−(D7−D0) Red, equal cell means seeds 1–2, ≥20 pp and paired lower 95% bound >0, missing stays pending. Preserve Default, specificity and corrected logits.
+5. SG primary epoch 5 D_C = Cross SG minus ON TRAIN F_app. D_pair subtracts Same difference. Secondary Red action-dependent offset energy is mean squared difference of candidate-centered Red and Default true visual endpoint responses, normalized once by TRAIN Default radius squared on original matched 15 × 32 bank. Report SG minus ON. Describe suppression-side classifications F_app ≤0.000305 and Red energy ≤0.0465 separately with continuous values, V_app, V_state, transition and action energy. No necessity or deployment conclusion from thresholds.
