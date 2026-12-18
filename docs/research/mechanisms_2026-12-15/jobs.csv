@@ -1,8 +1,8 @@
 id,kind,model,seed,state,attempts,checkpoint,log,child
-a5886d5220550ca65c3f3b368d5f80affc5ec31d070dad5a37db183ec9929ac1,fit,C7-SG,0,running,1,,/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-SG_fit_0.1.priority17.log,92990
-3ec1667c4bfa01f8ce7a50b406c915169cb927dd339f8f626c9fd327be5d9d82,offline,C7-SG,0,queued,0,,,
-864081f021a62a3cb30e95b226d18434596dd6ca80b1e0e0d0ff8d9a336f7980,fit,C7-ref,0,queued,0,,,
-7252faae140d422913d418cd777399bd603282bf99ec250a917c1eff62f75133,fit,S7-SG,0,queued,0,,,
+a5886d5220550ca65c3f3b368d5f80affc5ec31d070dad5a37db183ec9929ac1,fit,C7-SG,0,verified,1,31ae1213393e5557f269bcbec17678a15e8b59782750926b55c1e9e66f5b098d,/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-SG_fit_0.1.priority17.log,92990
+3ec1667c4bfa01f8ce7a50b406c915169cb927dd339f8f626c9fd327be5d9d82,offline,C7-SG,0,verified,1,31ae1213393e5557f269bcbec17678a15e8b59782750926b55c1e9e66f5b098d,/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-SG_offline_0.1.priority17.log,275631
+864081f021a62a3cb30e95b226d18434596dd6ca80b1e0e0d0ff8d9a336f7980,fit,C7-ref,0,verified,1,15ed0456594bbab1a136b1a4c40ca08bcf7e48e3831902faf91eca068976e2c3,/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-ref_fit_0.1.priority17.log,297857
+7252faae140d422913d418cd777399bd603282bf99ec250a917c1eff62f75133,fit,S7-SG,0,running,1,,/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-SG_fit_0.1.priority17.log,459275
 f5c17895ae4fb3e4e84dd38c90533966e467ec826aa46661729de889ca728004,offline,S7-SG,0,queued,0,,,
 52840302fb2365c07c393832ceaefa50106650662759c12000fd8b2428ea459a,fit,S7-ref,0,queued,0,,,
 db0671633e53520e144435cea8e82a646c800ce33d7ee1003c0ed8e86a1b3b5e,fit,P23,0,queued,0,,,
