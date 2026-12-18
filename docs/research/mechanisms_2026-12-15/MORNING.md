@@ -1,6 +1,6 @@
 # Paper B 추가 실험
 
-2026-12-17T13:59:24-05:00 · PID 801578 · running
+2026-12-18T01:59:29-05:00 · PID 801578 · running
 
 기존 GPU 0 큐 complete 12 · queued 18 · reused 7
 
