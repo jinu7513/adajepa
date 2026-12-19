@@ -1,0 +1,84 @@
+{
+  "applied_gpu_jobs": [],
+  "removed": [],
+  "changed": [],
+  "joint_inventory": 57,
+  "existing_sg": [
+    {
+      "model": "C7-SG",
+      "color": "default",
+      "training_seed": 0,
+      "epoch": 5,
+      "eval_seed": 100,
+      "stage": "primary",
+      "id": "38be1d7ae76b8956007d2c2d58574aae52e477ff06aa0a251037f674e56c60e1",
+      "state": "queued",
+      "attempts": 0,
+      "checkpoint": "31ae1213393e5557f269bcbec17678a15e8b59782750926b55c1e9e66f5b098d"
+    },
+    {
+      "model": "C7-SG",
+      "color": "redBlock",
+      "training_seed": 0,
+      "epoch": 5,
+      "eval_seed": 100,
+      "stage": "primary",
+      "id": "701664d0f6f75310b2747f7d8eb6af6059992fc8fcb64e9e5847589de0e0588a",
+      "state": "queued",
+      "attempts": 0,
+      "checkpoint": "31ae1213393e5557f269bcbec17678a15e8b59782750926b55c1e9e66f5b098d"
+    },
+    {
+      "model": "S7-SG",
+      "color": "default",
+      "training_seed": 0,
+      "epoch": 5,
+      "eval_seed": 100,
+      "stage": "primary",
+      "id": "10dd51e153260f3077a5fb03111a2712a3808e7bc6d44dfdad9a64f640ae9b2c",
+      "state": "reserved",
+      "attempts": 0
+    },
+    {
+      "model": "S7-SG",
+      "color": "redBlock",
+      "training_seed": 0,
+      "epoch": 5,
+      "eval_seed": 100,
+      "stage": "primary",
+      "id": "40fdf7d539e6ac70955ff641451dba697f1dfd1e46acf9aab21a35b527f61046",
+      "state": "reserved",
+      "attempts": 0
+    }
+  ],
+  "proposal": [
+    "C7-SG_1",
+    "S7-SG_1",
+    "C7-SG_2",
+    "S7-SG_2"
+  ],
+  "boundary": "Ready SG deployment after committed replication evaluations, then SG seed 1 before low priority repeats only if new GPU time is authorized. Protect P23, Cycle and sweeps.",
+  "estimates": {
+    "seconds_per_epoch": [
+      16680.574264002964,
+      16512.908879488707,
+      16939.624144543894,
+      16716.771909602918,
+      16937.366939627565,
+      16958.47128680069,
+      17011.97376402095
+    ],
+    "evaluation_hours": [
+      0.18492782480186887,
+      0.1983249201377233,
+      0.1743765707148446,
+      0.21962572786543105,
+      0.1772066581249237,
+      0.23326004127661387,
+      0.13487186657057867,
+      0.14571272055308024,
+      0.17783710698286692,
+      0.20164833452966477
+    ]
+  }
+}

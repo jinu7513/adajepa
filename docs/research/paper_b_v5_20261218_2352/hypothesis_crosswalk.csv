@@ -1,0 +1,11 @@
+source,claim,scope,v3_crosswalk,direction,evidence,limit,v5
+v4/hypothesis_ledger.csv,H1,previously observed,source mismatch,larger residual error,common inherited weights and large raw output,mode and color law unresolved,provenance
+v4/hypothesis_ledger.csv,H2,retrospective,balanced skip gradient,positive appearance alignment and local selectivity,positive at source and late residual weights,local mixed Adam contrast can coexist with positive absolute change,separate gradients
+v4/hypothesis_ledger.csv,H3,retrospective,inverse decoding and response,better decoding and response in both pairs,Red C5 to C7 supports both,Red C4 to C6 and D5 to D7 contradict consistent response improvement,physical probes
+v4/hypothesis_ledger.csv,H4/B1,retrospective,H4 tracking,higher S7 U_D on both and reversal of excess,all four contrasts reproduced,Violet S7 interval crosses one,color transfer
+v4/hypothesis_ledger.csv,H4/B2,prospective new colors,H4 paint extension,positive C7 Violet rescue,positive difference driven by Default degradation,Violet worsens too,color transfer
+v4/hypothesis_ledger.csv,H4/B2,prospective new colors,H4 new block extension,C7 error down and retention up plus S7 upper limit below one,all observed,one trained run and color close to Green,color transfer
+v4/hypothesis_ledger.csv,C1,retrospective,v3 SIGReg scale,more C7 switches than C3,Red difference +0.60,C3 failed gate,decision geometry
+v4/hypothesis_ledger.csv,C2,retrospective,v3 SIGReg utility,C3 Red regret down and C7 converse loss,H5 terminal C7 loss,H1 intervals span zero and both point estimates decrease,cost null
+v4/hypothesis_ledger.csv,H5,independent training replication,v3 C0 rule,Red interaction at least 20 pp and lower limit above zero,pending,C0 seeds 1 and 2 missing,C0 rule
+v4/hypothesis_ledger.csv,H6,new intervention,v3 SG extension,positive endpoint D_C with retained state and positive D_pair,pending,one run and 300-update references,SG endpoints

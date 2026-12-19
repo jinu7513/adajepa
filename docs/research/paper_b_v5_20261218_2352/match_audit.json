@@ -1,0 +1,122 @@
+{
+  "matches": {
+    "C70": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": true
+    },
+    "C71": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C710": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C711": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C725": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C750": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C7100": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "C7300": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    }
+  },
+  "limits": "Masks and sample RNG unavailable on historical ON. Weights expected to differ after update 0.",
+  "deployment": {
+    "protocol": "721a3c399079d44eee777020398be2eddffe649cf8274a16c6852f01277048a9",
+    "cohort": "d976662ca7ea0b820807536c833013e98fff15adf6511b9ea6d54827f2158b77",
+    "settings": {
+      "n_evals": 50,
+      "model_epoch": 5,
+      "goal_source": "segments",
+      "planner.max_iter": 20,
+      "planner.n_taken_actions": 5,
+      "planner.adapt.steps": 1,
+      "planner.adapt.lr": 0.0005,
+      "planner.adapt.optimizer": "adam",
+      "planner.adapt.finetune_every": 1,
+      "planner.adapt.replay_buffer": "recent5",
+      "planner.adapt.finetune_encoder": false,
+      "planner.adapt.finetune_predictor": true,
+      "planner.adapt.last_layer_only": true,
+      "planner.sub_planner.horizon": 25,
+      "planner.sub_planner.topk": 30,
+      "planner.sub_planner.num_samples": 200,
+      "planner.sub_planner.opt_steps": 10,
+      "planner.sub_planner.var_scale": 1,
+      "planner.reuse_actions": true,
+      "objective.alpha": 1,
+      "objective.base": 2,
+      "objective.mode": "staged"
+    },
+    "matched_configs": true,
+    "physical": "167ff67a3e5b993e3fb689464ed50e644ed15676c38c8b85607824279d17b0ee",
+    "episodes": 48,
+    "bootstrap": 10000,
+    "rng": 1215,
+    "verified_cells": 4,
+    "unique_jobs": 8,
+    "primary_complete": false
+  },
+  "queue": "waiting_gpu0_boundary"
+}

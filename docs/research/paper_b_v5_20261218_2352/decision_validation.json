@@ -1,0 +1,177 @@
+{
+  "validation": {
+    "D61": {
+      "cache": "7167a34c4f84a31dabe9f8ea65a7ab56eadc324bcd97c03159cb751760e3ce29",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "D60": {
+      "cache": "20c1106fa994d17860715899b26b96aa617a5615b5f64e0b97f8a78c82aa2855",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "D70": {
+      "cache": "a08f05dded3659a77ab11cceb5267243c562fffb7e0bc8f826085bd3bfadac48",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C60": {
+      "cache": "3b252a9f8a2ddea63a1b68fd277cbc004be55e24ee22c6c5786b38c6e441cfd3",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C70": {
+      "cache": "bd503471f0358da492cf6e80fe542e76ab3f24ec9a5ac47f896432c3df5b5fe5",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S70": {
+      "cache": "af34e3e93fa51d9b8c8f3af28d9cab439cc1fe232e372505256b033b73119605",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "D71": {
+      "cache": "4f85ac89f40ad8c1102240ab771352c241812eedfc80b972973247b795a58f9a",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S71": {
+      "cache": "bd4409b11845f521cc54f68621635f9c589287aa944a0a6799cbd071b23612aa",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C71": {
+      "cache": "963a3f6f34fb72ad85a8dea416f0a712dc7561c97358461f671ebbb051217b35",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "D72": {
+      "cache": "230f617b614d9372c74ee4e6dd7bee2f868f59a76d38bb8f48e1636dc209a2d6",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S72": {
+      "cache": "fc4b86cc314b6289effa635a53b61107cc6d6cea3e29957c7b59d48e070553d4",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C72": {
+      "cache": "09afe74cabb78f4c39b20d92afef1ebf2240c4f001ddf91f87b10e73ac2c85e2",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C61": {
+      "cache": "fc3f1e04d9fef5b5913e56aec08262e73bcfc8800fc7ed4a402e05d00894aba5",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "P500": {
+      "cache": "0afdf593e91f8823370bb324735b037911dcef61a6e584941179e99e8890e71d",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S60": {
+      "cache": "9e9e2f1ccb3bedfe14f882723addab60c71ec49f1bbbf2ce59c32e3525fd29ee",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S61": {
+      "cache": "5f49c057c3535a9e7a36e5f544233134e2cec871c8a364feccc8a67c00509e81",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "C7-SG0": {
+      "cache": "6279e9e3278b44f132ec97886e7b2bc61a005fcfbc15619d8c6e81e38ad45326",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    }
+  },
+  "atol": 1e-09,
+  "rtol": 1e-08,
+  "tests": "identity, shared and candidate translation, scaling, flat, tie, near tie, permutation, 2bt, signed cross terms"
+}
