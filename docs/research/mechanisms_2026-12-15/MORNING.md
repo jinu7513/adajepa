@@ -1,10 +1,10 @@
 # Paper B 추가 실험
 
-2026-12-19T04:00:00-05:00 · PID 801578 · running
+2026-12-19T13:59:27-05:00 · PID 801578 · waiting_gpu
 
-기존 GPU 0 큐 complete 18 · queued 21 · reused 7
+기존 GPU 0 큐 complete 22 · queued 26 · reused 7
 
-추가 작업 verified 9 · running 1 · queued 18
+추가 작업 verified 10 · queued 18
 
 학습 4회, 단기 재현 2회, OFF 18셀 중 기존 6셀 재사용. 추가 예상 약 96시간, 여유 공간 15 GiB 이상 유지.
 
@@ -15,7 +15,7 @@
 |C7-SG|fit|0|a5886d522055|verified|d5924782c003|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-SG_fit_0.1.priority17.log|
 |C7-SG|offline|0|3ec1667c4bfa|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-SG_offline_0.1.priority17.log|
 |C7-ref|fit|0|864081f021a6|verified|d5924782c003|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7-ref_fit_0.1.priority17.log|
-|S7-SG|fit|0|7252faae140d|running|b7980b040b09|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-SG_fit_0.1.priority17.log|
+|S7-SG|fit|0|7252faae140d|verified|b7980b040b09|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-SG_fit_0.1.priority17.log|
 |S7-SG|offline|0|f5c17895ae4f|queued|—||
 |S7-ref|fit|0|52840302fb23|queued|—||
 |P23|fit|0|db0671633e53|queued|—||

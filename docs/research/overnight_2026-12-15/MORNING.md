@@ -1,20 +1,20 @@
 # Push-T 야간 실험
 
-2026-12-18T13:14:51-05:00
+2026-12-19T13:59:27-05:00
 
-상태 admitted · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
+상태 waiting_gpu · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 18 · 실행 0 · 대기 21 · 차단 0 · 실패 0 · 재사용 7
+완료 22 · 실행 0 · 대기 26 · 차단 0 · 실패 0 · 재사용 7
 
-기존 배포 잔여 약 0.0시간. 신규 큐 약 96.6시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
+기존 배포 잔여 약 0.0시간. 신규 큐 약 97.5시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
 실행 중 []
 
-다음 ['P25_0_train', 'P25_0_diagnose', 'P25_0_default', 'P25_0_redBlock', 'P75_0_train']
+다음 ['S6_2_diagnose', 'C0_2_diagnose', 'P25_0_train', 'P25_0_diagnose', 'P25_0_default']
 
 검증된 신규 결과와 실패 기록
 
@@ -29,6 +29,14 @@
 - C6_1_default complete {'model': 'C6', 'seed': 1, 'color': 'default', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/35c587f22717cf7cf01a4f2050b52a40792ff8e9301e99e7abca899ea036843a/attempt1', 'checkpoint': 'a986af4fd189f64b5d2784c59057dfa206fd667b4dc20
 
 - C6_1_redBlock complete {'model': 'C6', 'seed': 1, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/f9124a3a0264a49c98f221fca2be0397d254486ba0d0b02bef7ded59276cdd34/attempt1', 'checkpoint': 'a986af4fd189f64b5d2784c59057dfa206fd667b4dc2
+
+- S6_2_default complete {'model': 'S6', 'seed': 2, 'color': 'default', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/05f3d1747cced60d9a280d89fa434e1146d0e7869eb087e6e2d1bd4c1a4732ce/attempt1', 'checkpoint': 'eea28a8a732a23c4b86cd9d3bcd6d00fbe05a471c11f0
+
+- S6_2_redBlock complete {'model': 'S6', 'seed': 2, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/2703ac2f97e8d4d4f03ad0e9b146df633c504c079e0d69636326fc055b41549b/attempt1', 'checkpoint': 'eea28a8a732a23c4b86cd9d3bcd6d00fbe05a471c11f
+
+- C0_2_default complete {'model': 'C0', 'seed': 2, 'color': 'default', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/68df33925640e92d0669a69b52b7922eae6a76ce7c6995658541c11968abc6a3/attempt1', 'checkpoint': 'cec450b9abc130497aa5c7116daac4ee86aaecc54de9a
+
+- C0_2_redBlock complete {'model': 'C0', 'seed': 2, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/87995acc9a562b46c99d3666979f085e0196f711685c2a9f657e7608d504665f/attempt1', 'checkpoint': 'cec450b9abc130497aa5c7116daac4ee86aaecc54de9
 
 - S6_1_diagnose complete {'checkpoint': 'c19243730aa5ff08ed624e21062470cb4084dc5c581029074ac0d454933f7d85', 'cache': '5f49c057c3535a9e7a36e5f544233134e2cec871c8a364feccc8a67c00509e81', 'seconds': 12.803749322891235}
 

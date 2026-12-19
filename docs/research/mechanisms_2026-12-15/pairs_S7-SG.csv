@@ -1,0 +1,6 @@
+model,epoch,n,p,realized,default_default,default_blue,default_green,blue_default,blue_blue,blue_green,green_default,green_blue,green_green
+S7-SG,1,1981721,0,0.0,661203,0,0,0,659650,0,0,0,660868
+S7-SG,2,1981721,0,0.0,660688,0,0,0,660804,0,0,0,660229
+S7-SG,3,1981721,0,0.0,660676,0,0,0,661601,0,0,0,659444
+S7-SG,4,1981721,0,0.0,660075,0,0,0,660578,0,0,0,661068
+S7-SG,5,1981721,0,0.0,660764,0,0,0,660807,0,0,0,660150

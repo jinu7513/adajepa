@@ -21,7 +21,7 @@
 
 ## 야간 실험 및 추가 검증
 
-S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
+S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
 
 ## 추가 배포 성공률 · 평가 seed 100
 
@@ -33,6 +33,10 @@ S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default �
 |C0|1|redBlock|23/50|46%|
 |C6|1|default|33/50|66%|
 |C6|1|redBlock|21/50|42%|
+|S6|2|default|37/50|74%|
+|S6|2|redBlock|27/50|54%|
+|C0|2|default|32/50|64%|
+|C0|2|redBlock|21/50|42%|
 |P50|0|default|42/50|84%|
 |P50|0|redBlock|40/50|80%|
 |S0|0|snp1|9/50|18%|
@@ -46,6 +50,8 @@ C7-SG · seed 0 · fit · a5886d522055
 C7-SG · seed 0 · offline · 3ec1667c4bfa
 
 C7-ref · seed 0 · fit · 864081f021a6
+
+S7-SG · seed 0 · fit · 7252faae140d
 
 ## D6와 C6의 seed 1 오프라인 결과
 
