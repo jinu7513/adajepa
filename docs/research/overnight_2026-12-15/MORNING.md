@@ -1,20 +1,20 @@
 # Push-T 야간 실험
 
-2026-12-19T13:59:27-05:00
+2026-12-19T14:10:29-05:00
 
-상태 waiting_gpu · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
+상태 admitted · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 22 · 실행 0 · 대기 26 · 차단 0 · 실패 0 · 재사용 7
+완료 24 · 실행 0 · 대기 24 · 차단 0 · 실패 0 · 재사용 7
 
-기존 배포 잔여 약 0.0시간. 신규 큐 약 97.5시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
+기존 배포 잔여 약 0.0시간. 신규 큐 약 97.4시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
 실행 중 []
 
-다음 ['S6_2_diagnose', 'C0_2_diagnose', 'P25_0_train', 'P25_0_diagnose', 'P25_0_default']
+다음 ['P25_0_train', 'P25_0_diagnose', 'P25_0_default', 'P25_0_redBlock', 'P75_0_train']
 
 검증된 신규 결과와 실패 기록
 
@@ -44,6 +44,10 @@
 
 - C6_1_diagnose complete {'checkpoint': 'a986af4fd189f64b5d2784c59057dfa206fd667b4dc208777b16aff67ffa535b', 'cache': 'fc3f1e04d9fef5b5913e56aec08262e73bcfc8800fc7ed4a402e05d00894aba5', 'seconds': 214.4139621257782}
 
+- S6_2_diagnose complete {'checkpoint': 'eea28a8a732a23c4b86cd9d3bcd6d00fbe05a471c11f086f1246b1affa2a1b77', 'cache': 'da53d52a8e9a46eadf60d255345b59170db8b5fb712ec439fb743fcfe5c80515', 'seconds': 12.78854513168335}
+
+- C0_2_diagnose complete {'checkpoint': 'cec450b9abc130497aa5c7116daac4ee86aaecc54de9ad36ae0c0a744e622c52', 'cache': '6c618e1ad168b459395104f7833a196bad8b2b0507177b277b8c65f532d0a487', 'seconds': 12.489420413970947}
+
 - P50_0_train complete {'epoch': 5, 'optimizer_steps': 309645, 'sha256': '13c9fe3bb9eaa614f0067f1dedcddab34f22ae9b5f80005f40614ab05f8c45f4'}
 
 - P50_0_diagnose complete {'checkpoint': '13c9fe3bb9eaa614f0067f1dedcddab34f22ae9b5f80005f40614ab05f8c45f4', 'cache': '0afdf593e91f8823370bb324735b037911dcef61a6e584941179e99e8890e71d', 'seconds': 12.588066339492798}
@@ -62,7 +66,7 @@
 
 - S6_0_redBlock complete {'model': 'S6', 'seed': 0, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/b7d6ab8acb4145fa9341cefa462373ecaa256d1da3a1dfb1cc9d1bd541adefc9/attempt1', 'checkpoint': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c
 
-CPU 추가 캐시 23개 · 분석 경고 []
+CPU 추가 캐시 25개 · 분석 경고 []
 
 priority17
 
