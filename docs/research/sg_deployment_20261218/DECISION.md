@@ -2,15 +2,23 @@
 
 ## 판단
 
-Epoch 5에서 Cross의 appearance fraction은 SG에서 증가했다. Same의 최종 효과와 상호작용은 아직 판정할 수 없다.
+Epoch 5에서 두 효과의 부호가 서로 다르다.
 
 C7-SG에서 Default와 Red 모두 temporal Q가 1을 넘는다. 오프라인 예측 성능 저하가 Red에만 국한된다는 설명과 맞지 않는다. 이 개입만으로 appearance suppression이 제어 성능 변화를 매개한다고 결론 내릴 수 없다.
 
 C7에서 SG로 바꾸면 Default와 Red 모두 물리 목표 기준 후보 선택 후회값이 증가한다. 반면 H1 offset 추적 NSE는 낮아진다. 실제 offset 에너지가 크게 커져 분모가 달라졌으므로 절대 추적 오차도 함께 봐야 한다.
 
-C7의 SG 배포 비교는 미완료다.
+C7 Default 성능 변화 -90.0%p [-98.0, -81.2]. 구간이 0과 분리된다.
 
-S7의 SG 배포 비교는 미완료다.
+C7 Red 성능 변화 -82.0%p [-92.0, -70.8]. 구간이 0과 분리된다.
+
+C7 Red 추가 성능 저하 -8.0%p [-19.6, 2.0]. 구간에 0이 포함된다.
+
+S7 Default 성능 변화 -46.0%p [-59.2, -32.1]. 구간이 0과 분리된다.
+
+S7 Red 성능 변화 -36.0%p [-50.0, -22.0]. 구간이 0과 분리된다.
+
+S7 Red 추가 성능 저하 -10.0%p [-25.0, 4.2]. 구간에 0이 포함된다.
 
 ## 적응형 CEM 배포
 
@@ -22,13 +30,25 @@ S7의 SG 배포 비교는 미완료다.
 |C7|redBlock|42|50|84|73.469|94|
 |S7|default|47|50|94|87.273|100|
 |S7|redBlock|38|50|76|64|87.755|
+|C7-SG|default|0|50|0|0|0|
+|C7-SG|redBlock|1|50|2|0|6.1224|
+|S7-SG|default|24|50|48|34|62.5|
+|S7-SG|redBlock|20|50|40|26.531|54|
 
 변화량 단위는 %p다. Default 변화가 음수이면 기본 조건에서 성능이 하락했다. gap은 Default 성공률에서 Red 성공률을 뺀 값이다. gap 변화가 양수이면 Red에서 추가 하락이 관찰된다.
 
 |regime|contrast|estimate|lo|hi|
 |---|---|---|---|---|
+|C7|default_SG_minus_ON|-90|-97.959|-81.25|
+|C7|redBlock_SG_minus_ON|-82|-92|-70.833|
 |C7|C7_Default_minus_Red|6|-4|16.327|
+|C7|C7-SG_Default_minus_Red|-2|-6.1224|0|
+|C7|gap_SG_minus_ON|-8|-19.608|2.0408|
+|S7|default_SG_minus_ON|-46|-59.184|-32.075|
+|S7|redBlock_SG_minus_ON|-36|-50|-22|
 |S7|S7_Default_minus_Red|18|8|29.173|
+|S7|S7-SG_Default_minus_Red|8|-2.0833|19.231|
+|S7|gap_SG_minus_ON|-10|-25|4.1667|
 
 ## TRAIN geometry
 
@@ -38,7 +58,7 @@ Epoch 1의 표준 모델 체크포인트가 없어 해당 행에서는 SG 간 �
 |---|---|---|---|---|
 |1|대기|대기|대기|대기|
 |3|0.8577|-0.50684|1.3645|True|
-|5|0.87622|대기|대기|대기|
+|5|0.87622|-0.44804|1.3243|True|
 
 |epoch|model|F|app|state|transition|action|
 |---|---|---|---|---|---|---|
@@ -51,6 +71,7 @@ Epoch 1의 표준 모델 체크포인트가 없어 해당 행에서는 SG 간 �
 |5|C7|3.481e-05|0.010075|289.42|28.544|40.249|
 |5|S7|0.45012|135.95|166.09|22.568|31.175|
 |5|C7-SG|0.87625|324.39|45.812|139.04|97.803|
+|5|S7-SG|0.0020716|0.75142|361.97|725.01|264.07|
 
 ## Epoch 5 오프라인 진단
 
@@ -62,6 +83,8 @@ Epoch 1의 표준 모델 체크포인트가 없어 해당 행에서는 SG 간 �
 |S7|H1|0.17941|0.078831|0.4394|||0.23751|0.36787|
 |C7-SG|temporal|0.87995|3.0169|3.4285|3.4251|2.9039|||
 |C7-SG|H1|0.60859|0.71761|1.1791|||1.1184|1.0157|
+|S7-SG|temporal|1.0518|0.67962|0.64613|0.30932|0.4673|||
+|S7-SG|H1|0.42857|0.45398|1.0593|||0.74274|0.79897|
 
 ## 후보 선택 후회값
 
@@ -73,6 +96,8 @@ Epoch 1의 표준 모델 체크포인트가 없어 해당 행에서는 SG 간 �
 |S7|redBlock|0.10635|5.265|
 |C7-SG|default|0.9101|16.714|
 |C7-SG|redBlock|0.88793|12.463|
+|S7-SG|default|0.085815|1.9409|
+|S7-SG|redBlock|0.26473|5.5334|
 
 ## 물리량 판독 오차
 
@@ -108,3 +133,13 @@ Epoch 1의 표준 모델 체크포인트가 없어 해당 행에서는 SG 간 �
 |C7-SG|redBlock|observed|change|18.498|0.27563|
 |C7-SG|redBlock|predicted|pose|46.538|1.0211|
 |C7-SG|redBlock|predicted|change|23.235|0.28148|
+|S7-SG|default|current|pose|25.794|0.30952|
+|S7-SG|default|observed|pose|25.549|0.30371|
+|S7-SG|default|observed|change|15.561|0.20809|
+|S7-SG|default|predicted|pose|23.921|0.28255|
+|S7-SG|default|predicted|change|12.675|0.18035|
+|S7-SG|redBlock|current|pose|40.211|0.68433|
+|S7-SG|redBlock|observed|pose|39.975|0.66966|
+|S7-SG|redBlock|observed|change|15.851|0.21692|
+|S7-SG|redBlock|predicted|pose|33.558|0.58506|
+|S7-SG|redBlock|predicted|change|13.054|0.19418|

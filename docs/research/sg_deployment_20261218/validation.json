@@ -30,7 +30,7 @@
   "episodes": 48,
   "bootstrap": 10000,
   "rng": 1215,
-  "verified_cells": 4,
+  "verified_cells": 8,
   "unique_jobs": 8,
-  "primary_complete": false
+  "primary_complete": true
 }
