@@ -1,10 +1,10 @@
 # Paper B 추가 실험
 
-2026-12-20T03:59:23-05:00 · PID 801578 · running
+2026-12-20T13:59:51-05:00 · PID 801578 · running
 
-기존 GPU 0 큐 complete 24 · queued 24 · reused 7
+기존 GPU 0 큐 complete 27 · queued 24 · reused 7
 
-추가 작업 verified 12 · running 1 · queued 15
+추가 작업 verified 14 · running 1 · queued 13
 
 학습 4회, 단기 재현 2회, OFF 18셀 중 기존 6셀 재사용. 추가 예상 약 96시간, 여유 공간 15 GiB 이상 유지.
 
@@ -18,9 +18,9 @@
 |S7-SG|fit|0|7252faae140d|verified|b7980b040b09|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-SG_fit_0.1.priority17.log|
 |S7-SG|offline|0|f5c17895ae4f|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-SG_offline_0.1.priority17.log|
 |S7-ref|fit|0|52840302fb23|verified|b7980b040b09|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7-ref_fit_0.1.priority17.log|
-|P23|fit|0|db0671633e53|running|87ccb3a3304b|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/P23_fit_0.1.priority17.log|
-|P23|offline|0|b362620f2a6c|queued|—||
-|Cycle|fit|0|998f95c9129b|queued|—||
+|P23|fit|0|db0671633e53|verified|87ccb3a3304b|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/P23_fit_0.1.priority17.log|
+|P23|offline|0|b362620f2a6c|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/P23_offline_0.1.priority17.log|
+|Cycle|fit|0|998f95c9129b|running|838e96a8cf93|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/Cycle_fit_0.1.priority17.log|
 |Cycle|offline|0|589d8fcaf63e|queued|—||
 |D7|default|0|9d5ffc600c31|verified|—|verified reuse|
 |D7|redBlock|0|2d72f8b00d61|verified|—|verified reuse|
