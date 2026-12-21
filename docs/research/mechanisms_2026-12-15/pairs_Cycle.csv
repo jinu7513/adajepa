@@ -1,0 +1,6 @@
+model,epoch,n,p,realized,default_default,default_blue,default_green,blue_default,blue_blue,blue_green,green_default,green_blue,green_green
+Cycle,1,1981721,1,1,0,660569,0,0,0,662278,658874,0,0
+Cycle,2,1981721,1,1,0,660355,0,0,0,660993,660373,0,0
+Cycle,3,1981721,1,1,0,661362,0,0,0,660404,659955,0,0
+Cycle,4,1981721,1,1,0,660895,0,0,0,660495,660331,0,0
+Cycle,5,1981721,1,1,0,660557,0,0,0,660583,660581,0,0

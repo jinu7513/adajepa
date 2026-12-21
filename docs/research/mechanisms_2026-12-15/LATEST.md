@@ -67,6 +67,10 @@ P23 · seed 0 · fit · db0671633e53
 
 P23 · seed 0 · offline · b362620f2a6c
 
+Cycle · seed 0 · fit · 998f95c9129b
+
+Cycle · seed 0 · offline · 589d8fcaf63e
+
 ## D6와 C6의 seed 1 오프라인 결과
 
 |모델|평가|Red Q|Red 응답 NSE|색상 차이 추적 NSE|
