@@ -17,6 +17,7 @@
 |D4|1|5|0.05662|5|c416023ab205|
 |D5|1|5|0.00793|5|1c0aa15d6dd0|
 |D6|1|5|0.04834|5|eebbe1dadcdd|
+|S0|1|5|0.00365|None|6b8ac07241be|
 |S6|1|5|0.02409|5|c19243730aa5|
 |C0|2|5|0.03106|5|cec450b9abc1|
 |C4|2|5|0.04935|5|02d7c44c0701|
@@ -29,7 +30,7 @@
 
 ## 야간 실험 및 추가 검증
 
-S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
+S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · P75_0_train · P75_0_diagnose · P75_0_default · P75_0_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
 
 ## 추가 배포 성공률 · 평가 seed 100
 
@@ -51,6 +52,8 @@ S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default �
 |P50|0|redBlock|40/50|80%|
 |P25|0|default|41/50|82%|
 |P25|0|redBlock|40/50|80%|
+|P75|0|default|43/50|86%|
+|P75|0|redBlock|40/50|80%|
 |S0|0|snp1|9/50|18%|
 |S6|0|default|34/50|68%|
 |S6|0|redBlock|25/50|50%|

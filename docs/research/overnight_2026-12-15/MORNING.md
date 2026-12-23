@@ -1,20 +1,20 @@
 # Push-T 야간 실험
 
-2026-12-22T21:59:53-05:00
+2026-12-23T11:59:41-05:00
 
 상태 running · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 31 · 실행 1 · 대기 19 · 차단 0 · 실패 0 · 재사용 7
+완료 35 · 실행 1 · 대기 15 · 차단 0 · 실패 0 · 재사용 7
 
-기존 배포 잔여 약 0.0시간. 신규 큐 약 63.5시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
+기존 배포 잔여 약 0.0시간. 신규 큐 약 48.9시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
-실행 중 [('P75_0_train', 'epoch 3/5, batch 13000/61929')]
+실행 중 [('S5_0_train', 'epoch 1/5, batch 11900/61929')]
 
-다음 ['P75_0_diagnose', 'P75_0_default', 'P75_0_redBlock', 'S5_0_train', 'S5_0_diagnose']
+다음 ['S5_0_diagnose', 'S5_0_default', 'S5_0_redBlock', 'S4_0_train', 'S4_0_diagnose']
 
 검증된 신규 결과와 실패 기록
 
@@ -70,6 +70,14 @@
 
 - P25_0_redBlock complete {'model': 'P25', 'seed': 0, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/5857eda498eabf5fb010f224049c4963347d87e3f20c3edfb080bc2f254f70fc/attempt1', 'checkpoint': '5a76371e618bfd7ff1e80b20ed3c9a75710056ae9d9
 
+- P75_0_train complete {'epoch': 5, 'optimizer_steps': 309645, 'sha256': '1953d7a598829bfc57c291a29af11522895d0583ced66f3e9c2e40133fcc6fb6'}
+
+- P75_0_diagnose complete {'checkpoint': '1953d7a598829bfc57c291a29af11522895d0583ced66f3e9c2e40133fcc6fb6', 'cache': '4afca092f7617d17c194cd9a1d3dabeca93ab3bde7806b303748f41c36c98b52', 'seconds': 12.772488832473755}
+
+- P75_0_default complete {'model': 'P75', 'seed': 0, 'color': 'default', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/00fdcade1444a9aba3975310ddbe6230fd92ed424ada9f4c84316bee20ff0ea3/attempt1', 'checkpoint': '1953d7a598829bfc57c291a29af11522895d0583ced6
+
+- P75_0_redBlock complete {'model': 'P75', 'seed': 0, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/4d126c6684200672d396064482bd053594e2128e5906161692f2a0812a2c8474/attempt1', 'checkpoint': '1953d7a598829bfc57c291a29af11522895d0583ced
+
 - S0_0_snp1 complete {'model': 'S0', 'seed': 0, 'color': 'snp1', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/28cb4d99f5d8ac5e2bf3f633e3f3fa1769231b0acabc676d2b87c124947d594b/attempt1', 'checkpoint': 'f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f9
 
 - S6_0_train complete {'epoch': 5, 'optimizer_steps': 309645, 'sha256': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c8925b3cb0cfd6c671c1a'}
@@ -80,7 +88,7 @@
 
 - S6_0_redBlock complete {'model': 'S6', 'seed': 0, 'color': 'redBlock', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/b7d6ab8acb4145fa9341cefa462373ecaa256d1da3a1dfb1cc9d1bd541adefc9/attempt1', 'checkpoint': 'c97588e0fc1ecddfd5b20773cb13d7b0c77c303b7c7c
 
-CPU 추가 캐시 27개 · 분석 경고 []
+CPU 추가 캐시 28개 · 분석 경고 []
 
 priority17
 
