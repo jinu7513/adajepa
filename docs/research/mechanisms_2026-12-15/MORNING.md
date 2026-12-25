@@ -1,8 +1,8 @@
 # Paper B 추가 실험
 
-2026-12-25T09:50:48-05:00 · PID 801578 · admitted
+2026-12-25T11:49:13-05:00 · PID 801578 · admitted
 
-기존 GPU 0 큐 complete 45 · reused 7 · running 1 · queued 11
+기존 GPU 0 큐 complete 54 · reused 7 · running 1 · queued 2
 
 추가 작업 verified 16 · queued 12
 

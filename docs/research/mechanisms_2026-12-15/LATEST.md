@@ -34,7 +34,7 @@
 
 ## 야간 실험 및 추가 검증
 
-S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · P75_0_train · P75_0_diagnose · P75_0_default · P75_0_redBlock · S5_0_train · S5_0_diagnose · S5_0_default · S5_0_redBlock · S4_0_train · S4_0_diagnose · S4_0_default · S4_0_redBlock · S0_1_default · S0_1_redBlock · S0_0_snp1 · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock
+S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · P75_0_train · P75_0_diagnose · P75_0_default · P75_0_redBlock · S5_0_train · S5_0_diagnose · S5_0_default · S5_0_redBlock · S4_0_train · S4_0_diagnose · S4_0_default · S4_0_redBlock · S0_1_default · S0_1_redBlock · S0_0_snp1 · S0_1_snp1 · C0_1_snp1 · C0_2_snp1 · S0_1_diagnose · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock · S0_0_snp5 · S0_1_snp5 · C0_1_snp5 · C0_2_snp5 · S0_0_L
 
 ## 추가 배포 성공률 · 평가 seed 100
 
@@ -65,8 +65,16 @@ S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default �
 |S0|1|default|9/50|18%|
 |S0|1|redBlock|10/50|20%|
 |S0|0|snp1|9/50|18%|
+|S0|1|snp1|4/50|8%|
+|C0|1|snp1|29/50|58%|
+|C0|2|snp1|25/50|50%|
 |S6|0|default|34/50|68%|
 |S6|0|redBlock|25/50|50%|
+|S0|0|snp5|7/50|14%|
+|S0|1|snp5|6/50|12%|
+|C0|1|snp5|31/50|62%|
+|C0|2|snp5|29/50|58%|
+|S0|0|L|15/50|30%|
 
 [학습 도중 기록된 진단값](training_diagnostics.csv) · 최종 학습 완료 여부는 작업표 참조
 
