@@ -117,6 +117,14 @@ D7 · seed 2 · default · 6b1900ffd07b
 
 D7 · seed 2 · redBlock · 57d9dc05a3cb
 
+S7 · seed 2 · default · 3782dc2483cc
+
+S7 · seed 2 · redBlock · c8e232335243
+
+C7 · seed 2 · default · f9b265617baa
+
+C7 · seed 2 · redBlock · f1f86baf6307
+
 ## D6와 C6의 seed 1 오프라인 결과
 
 |모델|평가|Red Q|Red 응답 NSE|색상 차이 추적 NSE|
