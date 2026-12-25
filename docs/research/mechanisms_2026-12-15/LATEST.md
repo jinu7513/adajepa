@@ -34,7 +34,7 @@
 
 ## 야간 실험 및 추가 검증
 
-S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · P75_0_train · P75_0_diagnose · P75_0_default · P75_0_redBlock · S5_0_train · S5_0_diagnose · S5_0_default · S5_0_redBlock · S4_0_train · S4_0_diagnose · S4_0_default · S4_0_redBlock · S0_1_default · S0_1_redBlock · S0_0_snp1 · S0_1_snp1 · C0_1_snp1 · C0_2_snp1 · S0_1_diagnose · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock · S0_0_snp5 · S0_1_snp5 · C0_1_snp5 · C0_2_snp5 · S0_0_L
+S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default · C6_1_redBlock · S6_2_default · S6_2_redBlock · C0_2_default · C0_2_redBlock · C6_2_default · C6_2_redBlock · S6_1_diagnose · C0_1_diagnose · C6_1_diagnose · S6_2_diagnose · C0_2_diagnose · C6_2_diagnose · P50_0_train · P50_0_diagnose · P50_0_default · P50_0_redBlock · P25_0_train · P25_0_diagnose · P25_0_default · P25_0_redBlock · P75_0_train · P75_0_diagnose · P75_0_default · P75_0_redBlock · S5_0_train · S5_0_diagnose · S5_0_default · S5_0_redBlock · S4_0_train · S4_0_diagnose · S4_0_default · S4_0_redBlock · S0_1_default · S0_1_redBlock · S0_0_snp1 · S0_1_snp1 · C0_1_snp1 · C0_2_snp1 · S0_1_diagnose · S6_0_train · S6_0_diagnose · S6_0_default · S6_0_redBlock · S0_0_snp5 · S0_1_snp5 · C0_1_snp5 · C0_2_snp5 · S0_0_L · S0_1_L · C0_1_L · C0_2_L
 
 ## 추가 배포 성공률 · 평가 seed 100
 
@@ -75,6 +75,9 @@ S6_1_default · S6_1_redBlock · C0_1_default · C0_1_redBlock · C6_1_default �
 |C0|1|snp5|31/50|62%|
 |C0|2|snp5|29/50|58%|
 |S0|0|L|15/50|30%|
+|S0|1|L|11/50|22%|
+|C0|1|L|28/50|56%|
+|C0|2|L|30/50|60%|
 
 [학습 도중 기록된 진단값](training_diagnostics.csv) · 최종 학습 완료 여부는 작업표 참조
 
@@ -97,6 +100,22 @@ P23 · seed 0 · offline · b362620f2a6c
 Cycle · seed 0 · fit · 998f95c9129b
 
 Cycle · seed 0 · offline · 589d8fcaf63e
+
+D7 · seed 1 · default · 5574a750070a
+
+D7 · seed 1 · redBlock · cf24e6f3f75a
+
+S7 · seed 1 · default · 7996bf1e2067
+
+S7 · seed 1 · redBlock · cecae9f3cf4b
+
+C7 · seed 1 · default · fcff3b5f2d40
+
+C7 · seed 1 · redBlock · 9a363208076e
+
+D7 · seed 2 · default · 6b1900ffd07b
+
+D7 · seed 2 · redBlock · 57d9dc05a3cb
 
 ## D6와 C6의 seed 1 오프라인 결과
 

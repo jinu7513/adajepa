@@ -1,20 +1,20 @@
 # Push-T 야간 실험
 
-2026-12-25T11:59:44-05:00
+2026-12-25T13:53:35-05:00
 
-상태 running · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
+상태 admitted · PID 801578 · 물리 GPU 0 전용 GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e
 
 기존 seed 100 배포 40/40 · GPU 1/2 기존 큐 유지
 
-완료 54 · 실행 1 · 대기 2 · 차단 0 · 실패 0 · 재사용 7
+완료 57 · 실행 0 · 대기 0 · 차단 0 · 실패 0 · 재사용 7
 
-기존 배포 잔여 약 0.0시간. 신규 큐 약 0.6시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
+기존 배포 잔여 약 0.0시간. 신규 큐 약 0.0시간. S7/C7 실측 22.76/23.60시간 기준. 추가 seed 도착 및 실패에 따라 변동.
 
 오늘 아침까지는 S0 SNP1과 S6 일부 학습 예상. 단일 모델도 약 23시간 소요.
 
-실행 중 [('S0_1_L', '6/10')]
+실행 중 []
 
-다음 ['C0_1_L', 'C0_2_L']
+다음 []
 
 검증된 신규 결과와 실패 기록
 
@@ -125,6 +125,12 @@
 - C0_2_snp5 complete {'model': 'C0', 'seed': 2, 'color': 'snp5', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/7a11e02b32857550b774f60107d58749cb17ea5289e1a80deaea193e2004e0b5/attempt1', 'checkpoint': 'cec450b9abc130497aa5c7116daac4ee86aaecc54de9ad36
 
 - S0_0_L complete {'model': 'S0', 'seed': 0, 'color': 'L', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/320f8ccc0bc1399eba877177baafd9f2229951558520f9f461080f091f04b938/attempt1', 'checkpoint': 'f976349ccd0feded7cd424b6fd4e4d10c5e6133ae89271f9846
+
+- S0_1_L complete {'model': 'S0', 'seed': 1, 'color': 'L', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/c49200238f21e8f9f9461ccaf90dcfa4dd4edf722599cc9941d89fdfce2328fd/attempt1', 'checkpoint': '6b8ac07241be903a441c3816115273630d431efff306bdd2909
+
+- C0_1_L complete {'model': 'C0', 'seed': 1, 'color': 'L', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/66b17a1a18484e1c17f3174f2380f2b46fc9a03c1e2bab86c61eec3623d178b3/attempt1', 'checkpoint': '859aa8ccae9676ba74aa29e7f8f37f65505a54b7b5ff1d62154
+
+- C0_2_L complete {'model': 'C0', 'seed': 2, 'color': 'L', 'output': '/home/jinwoo/adajepa-visual-robustness/overnight15/eval/8bc096a07aa43ae506a01cd30afebd672f5d2a86b4ff2674bae8195374c34320/attempt1', 'checkpoint': 'cec450b9abc130497aa5c7116daac4ee86aaecc54de9ad36ae0
 
 CPU 추가 캐시 31개 · 분석 경고 []
 

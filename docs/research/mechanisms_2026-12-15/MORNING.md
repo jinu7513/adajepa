@@ -1,10 +1,10 @@
 # Paper B 추가 실험
 
-2026-12-25T11:49:13-05:00 · PID 801578 · admitted
+2026-12-25T13:59:36-05:00 · PID 801578 · running
 
-기존 GPU 0 큐 complete 54 · reused 7 · running 1 · queued 2
+기존 GPU 0 큐 complete 57 · reused 7
 
-추가 작업 verified 16 · queued 12
+추가 작업 verified 24 · running 1 · queued 3
 
 학습 4회, 단기 재현 2회, OFF 18셀 중 기존 6셀 재사용. 추가 예상 약 96시간, 여유 공간 15 GiB 이상 유지.
 
@@ -28,15 +28,15 @@
 |S7|redBlock|0|8300b409c068|verified|—|verified reuse|
 |C7|default|0|5a38bc78baa8|verified|—|verified reuse|
 |C7|redBlock|0|cd3a3314acf5|verified|—|verified reuse|
-|D7|default|1|5574a750070a|queued|—||
-|D7|redBlock|1|cf24e6f3f75a|queued|—||
-|S7|default|1|7996bf1e2067|queued|—||
-|S7|redBlock|1|cecae9f3cf4b|queued|—||
-|C7|default|1|fcff3b5f2d40|queued|—||
-|C7|redBlock|1|9a363208076e|queued|—||
-|D7|default|2|6b1900ffd07b|queued|—||
-|D7|redBlock|2|57d9dc05a3cb|queued|—||
-|S7|default|2|3782dc2483cc|queued|—||
+|D7|default|1|5574a750070a|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/D7_default_1.1.priority17.log|
+|D7|redBlock|1|cf24e6f3f75a|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/D7_redBlock_1.1.priority17.log|
+|S7|default|1|7996bf1e2067|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7_default_1.1.priority17.log|
+|S7|redBlock|1|cecae9f3cf4b|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7_redBlock_1.1.priority17.log|
+|C7|default|1|fcff3b5f2d40|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7_default_1.1.priority17.log|
+|C7|redBlock|1|9a363208076e|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/C7_redBlock_1.1.priority17.log|
+|D7|default|2|6b1900ffd07b|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/D7_default_2.1.priority17.log|
+|D7|redBlock|2|57d9dc05a3cb|verified|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/D7_redBlock_2.1.priority17.log|
+|S7|default|2|3782dc2483cc|running|—|/home/jinwoo/adajepa-paper-b/docs/research/mechanisms_2026-12-15/logs/S7_default_2.1.priority17.log|
 |S7|redBlock|2|c8e232335243|queued|—||
 |C7|default|2|f9b265617baa|queued|—||
 |C7|redBlock|2|f1f86baf6307|queued|—||
