@@ -1,5 +1,85 @@
 {
   "matches": {
+    "S70": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": true
+    },
+    "S71": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S710": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S711": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S725": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S750": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S7100": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
+    "S7300": {
+      "history": true,
+      "target": true,
+      "rng": true,
+      "gpu_rng": true,
+      "action_hash": true,
+      "proprio_hash": true,
+      "probe": true,
+      "weights": false
+    },
     "C70": {
       "history": true,
       "target": true,
@@ -114,9 +194,9 @@
     "episodes": 48,
     "bootstrap": 10000,
     "rng": 1215,
-    "verified_cells": 4,
+    "verified_cells": 8,
     "unique_jobs": 8,
-    "primary_complete": false
+    "primary_complete": true
   },
-  "queue": "waiting_gpu0_boundary"
+  "queue": "primary_complete"
 }

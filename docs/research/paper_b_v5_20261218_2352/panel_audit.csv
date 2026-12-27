@@ -1,0 +1,21 @@
+model,seed,status,max_abs
+D6,1,verified,4.649162292480469e-06
+D6,0,verified,4.76837158203125e-06
+D7,0,verified,9.5367431640625e-06
+C6,0,verified,5.7220458984375e-06
+C7,0,verified,9.357929229736328e-06
+S7,0,verified,7.3909759521484375e-06
+D7,1,verified,1.3113021850585938e-05
+S7,1,verified,7.659196853637695e-06
+C7,1,verified,1.2636184692382812e-05
+D7,2,verified,9.715557098388672e-06
+S7,2,verified,1.430511474609375e-05
+C7,2,verified,8.821487426757812e-06
+C6,1,verified,4.76837158203125e-06
+C6,2,missing starts,
+P50,0,excluded reference mismatch,0.003023087978363037
+S6,0,verified,0.001956939697265625
+S6,1,excluded reference mismatch,0.0034122616052627563
+S6,2,excluded reference mismatch,0.003069758415222168
+S7-SG,0,missing starts,
+C7-SG,0,excluded reference mismatch,0.006062857806682587

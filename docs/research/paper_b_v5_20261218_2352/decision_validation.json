@@ -160,6 +160,26 @@
         "transfer"
       ]
     },
+    "S62": {
+      "cache": "da53d52a8e9a46eadf60d255345b59170db8b5fb712ec439fb743fcfe5c80515",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
+    "S7-SG0": {
+      "cache": "7cccea49712ecd1d51b87c99f70c2b681559908c3067dbab193a5f32cbaec3cd",
+      "starts": 15,
+      "anchors": [
+        "A",
+        "E",
+        "native",
+        "transfer"
+      ]
+    },
     "C7-SG0": {
       "cache": "6279e9e3278b44f132ec97886e7b2bc61a005fcfbc15619d8c6e81e38ad45326",
       "starts": 15,

@@ -11,20 +11,26 @@ def shared():
    out.append(dict(model=m,metric=name,mean=x[0],lo=lo,hi=hi,loo_min=loo.min(),loo_max=loo.max(),influential=np.argmax(abs(loo-x[0])),largest=np.argmax(abs(v.mean(0))),max_share=abs(v.mean(0)).max()/max(abs(v.mean(0)).sum(),1e-20),seed0=q[0,0],seed1=q[0,1],seed2=q[0,2]))
  write(X/'decision_paired.csv',out)
 def panelresults():
- out=[];raw=[];pool={}
+ out=[];raw=[];pool={};audit=[]
  banks=[base(j) for j in range(15)]
  for ref in refrows():
   m=ref['model'];i=int(ref['seed']);B2=float(ref['radius2'])
   files=[H/f'panel_{m}_{i}_{j}.npz' for j in range(15)]
-  if not all(p.with_suffix('.json').exists() for p in files):continue
+  if not all(p.with_suffix('.json').exists() for p in files):
+   audit.append(dict(model=m,seed=i,status='missing starts'));continue
+  worst=0.;passed=True
   z=np.load(cache(m,i));ys=[];gs=[]
   for j,p in enumerate(files):
    assert sha(p)==read(p.with_suffix('.json'))['hash']
    with np.load(p) as a:y=a['y'].astype(float);g=a['g'].astype(float)
    for c in (0,1):
-    np.testing.assert_allclose(y[c],z[f'1_{j}_{c}'][1:],atol=.002)
-    np.testing.assert_allclose(g[c],z[f'goal{j}_{c}'][0],atol=.002)
+    for obs,ref0 in [(y[c],z[f'1_{j}_{c}'][1:]),(g[c],z[f'goal{j}_{c}'][0])]:
+     assert np.isfinite(obs).all() and np.isfinite(ref0).all()
+     worst=max(worst,float(abs(obs-ref0).max()))
+     passed &= np.allclose(obs,ref0,rtol=1e-7,atol=.002)
    ys.append(y);gs.append(g)
+  audit.append(dict(model=m,seed=i,status='verified' if passed else 'excluded reference mismatch',max_abs=worst))
+  if not passed:continue
   ys=np.stack(ys,1);gs=np.stack(gs,1)
   for c,name in enumerate(['Default','Red','Violet','Blue','Green']+list(range(16))):
    key=dict(model=m,seed=i,color=name);a=[]
@@ -50,6 +56,7 @@ def panelresults():
     row[k+'_loo_min']=x[-15:].min();row[k+'_loo_max']=x[-15:].max()
    out.append(row)
    if type(name)==int:pool[m,i,name]=(met['U_D'],met['tracking'])
+ write(X/"panel_audit.csv",audit)
  if out:
   write(X/'color_results.csv',out);write(H/'color_starts.csv',raw)
   write(X/'pair_geometry.csv',[r for r in out if type(r['color'])==str])

@@ -96,6 +96,18 @@
     "mismatch": []
   },
   {
+    "model": "S6",
+    "seed": "2",
+    "max_abs": 9.031480230348166e-07,
+    "mismatch": []
+  },
+  {
+    "model": "S7-SG",
+    "seed": "0",
+    "max_abs": 4.815689824688718e-07,
+    "mismatch": []
+  },
+  {
     "model": "C7-SG",
     "seed": "0",
     "max_abs": 3.977256757270453e-07,

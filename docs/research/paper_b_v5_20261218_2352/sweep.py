@@ -16,6 +16,10 @@ for m,p in [('S7',0),('P25',.25),('P50',.5),('P23',2/3),('P75',.75),('C7',1),('C
  if len(counts)<5:continue
  total=sum(counts)
  r=next((z for z in rows(X/'sg_endpoint.csv') if z['model']==m and z['seed']=='0'),{})
+ if not r:
+  src=Y/f'endpoint_{m}.csv' if m in ['P23','Cycle'] else N/'mechanism.csv'
+  r=next((z for z in rows(src) if z['model']==m and z['seed']=='0' and z['mode']=='joint' and z['bank']=='H1'),{}) if src.exists() else {}
+  r['F']=next((z['F'] for z in rows(X/'sg_curves.csv') if z['model']==m and z['step']=='309645'),None)
  cells={z['color']:z['percent'] for z in rows(N/'cells.csv') if z['model']==m and z['seed']=='0'}
  out.append(dict(model=m,p=p,realized=1-total.trace()/total.sum(),F=r.get('F'),A=r.get('A'),E=r.get('E'),response=r.get('RNSE'),default=cells.get('default'),red=cells.get('redBlock')))
 write(X/'pair_counts.csv',a);write(X/'sweep.csv',out)

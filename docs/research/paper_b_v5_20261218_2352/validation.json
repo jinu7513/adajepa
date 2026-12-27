@@ -7,7 +7,7 @@
     "bank.json": "6b3d5afd07438ac3af3d4c4f1a6ca973c47a5616285dcf7f538bcfd93a2a5511"
   },
   "native_top_mismatches": 0,
-  "production_vectors": 1020,
+  "production_vectors": 1140,
   "anchor_check": true,
   "paired_draws": 10000,
   "episodes": 48,

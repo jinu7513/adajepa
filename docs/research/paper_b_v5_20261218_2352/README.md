@@ -47,3 +47,7 @@ A single v5_follow session refreshes validated public outputs every two hours. I
 The H1 timing comparison is conditional on the observed early divergence. Forks require partial-batch resume parity for optimizer counters, RNG, data position, scheduler if any and precision state. No fork is permitted from a weights-only archive. Proposed secondary controls use identical ON/SG low-output initialization, followed by 0.25 and 0.5 intermediate skip derivatives only after replication. The environment budget is a proxy for three models pending a validated matched physics bank.
 
 For the balanced source batch, the full optimizer clone and encoder-only check agree within 1e-5 on both finite variance changes. adam_full.csv reports individual branch changes and marks snapshots incomplete until all three batch conditions have run. The release does not pool these with the GPU trajectories.
+
+## December 27 release
+
+All three D7/S7/C7 seeds passed both reference checks at every start. The aggregation previously aborted on the first ancillary discrepancy. The same tolerance now gates each entire model and seed independently. See [audit](panel_audit.csv), [paired results](color_paired.csv), [panel figure](panel.png) and [updated memo](DECISION_MEMO.md). Run ./cpu complete_panel.py to fill the late S7-SG and C6 seed 2 caches before a subsequent refresh. Historical status in queue_diff.json describes the original reservation audit.
