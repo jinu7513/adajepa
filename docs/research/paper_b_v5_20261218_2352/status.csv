@@ -14,7 +14,7 @@ C7-SG violet,prepared,pb18_sg,secondary / ee1c0700cba4aff2f97b3b5588f24844774f2f
 S7-SG violet,prepared,pb18_sg,secondary / cff754b56ca2d847f82211a40e118067d121930ec6a2c89ec46f74951f6677ef
 balanced gradient,partial,v5_gradient,Inspect gradient_paths.csv per update. Only passing VJPs support interpretation
 CPU full Adam,partial,v5_adam,Reported virtual steps isolate encoder Adam. Full CPU branch outputs published separately after forward and gradient checks
-new panel,"primary complete, see panel_audit.csv",v5_panel0/1/2,270 complete start caches. Publish only complete 15-start runs.
+new panel,"primary complete, see panel_audit.csv",v5_panel0/1/2,300 complete start caches. Publish only complete 15-start runs.
 SG 1 and 2,prepared,operator allocation,Hydra checks only. No new GPU allocation or launch
 early and delayed,pending,P3,Resume parity from update 300 and authorization
 Closed-loop response substitution,pending,P3,"Privileged on-trajectory renderer, replay, sham and added evaluation budget"

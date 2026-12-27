@@ -12,10 +12,10 @@ D7,2,verified,9.715557098388672e-06
 S7,2,verified,1.430511474609375e-05
 C7,2,verified,8.821487426757812e-06
 C6,1,verified,4.76837158203125e-06
-C6,2,missing starts,
+C6,2,excluded reference mismatch,0.0037674903869628906
 P50,0,excluded reference mismatch,0.003023087978363037
 S6,0,verified,0.001956939697265625
 S6,1,excluded reference mismatch,0.0034122616052627563
 S6,2,excluded reference mismatch,0.003069758415222168
-S7-SG,0,missing starts,
+S7-SG,0,excluded reference mismatch,0.008509248495101929
 C7-SG,0,excluded reference mismatch,0.006062857806682587
