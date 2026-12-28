@@ -1,0 +1,12 @@
+{
+  "native": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+  "patch": "0d652d1d017345ff43842daa91b4a75b2c97dbe224b37549004517f21db1a244",
+  "batch": 4,
+  "forward_max_error": 0,
+  "predictor_grad_max_error": 0,
+  "aux_grad_max_error": 0,
+  "encoder_relative_error": 5.1309671107446775e-06,
+  "indirect_norm": 0.022134559229016304,
+  "encoder_update_gap": 0.02100471593439579,
+  "passed": true
+}

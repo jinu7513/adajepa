@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-27T22:05:13.618229-05:00",
+  "python": "3.10.22",
+  "host": "IESuper4",
+  "versions": {
+    "torch": "2.3.0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "hydra-core": "1.3.2",
+    "accelerate": "0.26.1",
+    "pygame": "2.5.2",
+    "pymunk": "6.8.0"
+  },
+  "dirty": "## research/paper-b-predictor-compatible\n?? ../frozen_gain_2026-12-14/agg.log\n?? ../frozen_gain_2026-12-14/temporal.log\n?? ../mechanisms_2026-12-15/inventory.txt\n?? ../mechanisms_2026-12-15/logs/\n?? ../mechanisms_2026-12-15/steps/\n?? ../overnight_2026-12-15/dirty.txt\n?? ../overnight_2026-12-15/exports/\n?? ../overnight_2026-12-15/logs/\n?? ../overnight_2026-12-15/manifest.json\n?? ../overnight_2026-12-15/runtime_dirty.txt\n",
+  "initial": "2026-12-27T21:56:48-05:00\nGPU 1 transferred pid 801512 do_select\nrunning pusht_joint_seed2_D3\npreference ['2_C1', '2_D1']\n{\"epoch\": 3, \"batch\": 51900, \"job_id\": null, \"examples_seen_approx\": 1660800}\nGPU 2 transferred pid 801540 do_select\nrunning pusht_joint_seed2_C3\npreference ['2_C1', '2_D1']\n{\"epoch\": 5, \"batch\": 52700, \"job_id\": null, \"examples_seen_approx\": 1686400}\nGPU 0 transferred pid 801578 not running, inspect log\njoint Counter({'complete': 26, 'running': 2, 'queued': 2})\nepoch 5 files 53 /57\nGPU0 dispatch forecast\ncurrent []\nready_order ['S0_2_default', 'S0_2_redBlock', 'S0_2_snp1', 'S0_2_diagnose', 'S0_2_snp5', 'S0_2_L']\nawaiting []\n",
+  "devices": "index, name, uuid, driver_version, memory.used [MiB], utilization.gpu [%]\n0, NVIDIA RTX A5500, GPU-9ab701a1-91b6-1a8d-5a27-b17d2ec5962e, 575.64.03, 3375 MiB, 98 %\n1, NVIDIA RTX A5500, GPU-c8fc6870-1474-26fe-a5a2-a3cc0d677e50, 575.64.03, 10981 MiB, 96 %\n2, NVIDIA RTX A5500, GPU-4bc32e6e-1e95-de21-6242-20892c7f99b0, 575.64.03, 10875 MiB, 94 %\n",
+  "free_bytes": 164783345664
+}

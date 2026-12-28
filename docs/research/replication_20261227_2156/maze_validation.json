@@ -1,0 +1,13 @@
+{
+  "physical": {
+    "samples": 80,
+    "max_next_state_error": 5.863606929779053e-06,
+    "median_error": 2.384185791015625e-07,
+    "wrong_action_median_error": 1.0518963932991028,
+    "distinct_colors": true,
+    "no_physics_step_render": true
+  },
+  "targets": "a5f11b9a6e20f841e85eeb60e0390d4b592dde96c88c5b5cab60ed8009c89663",
+  "training": "historical, separate 20 epoch recipe",
+  "harness": "a69fd2a8d1cb32de644e6ef146d2c37e87f60ca8a29866bd41b7fe8b983f8521"
+}

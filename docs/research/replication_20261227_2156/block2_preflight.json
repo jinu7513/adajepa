@@ -1,0 +1,8 @@
+{
+  "passed": false,
+  "expected": 153600,
+  "observed": 0,
+  "reason": "Awaiting full bank validation",
+  "pins": {},
+  "dry": false
+}

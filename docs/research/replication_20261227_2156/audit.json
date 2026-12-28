@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-27T21:57:52.057731-05:00",
+  "plan": "6d386dfb91174770f322d830947b5aa67747e29878b190ac050d7124bd4264d5",
+  "native": 0.08022114377537094,
+  "visual": 0.11921992857913201,
+  "skip": {
+    "native": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+    "patch": "0d652d1d017345ff43842daa91b4a75b2c97dbe224b37549004517f21db1a244",
+    "batch": 4,
+    "forward_max_error": 0,
+    "predictor_grad_max_error": 0,
+    "aux_grad_max_error": 0,
+    "encoder_relative_error": 5.1309671107446775e-06,
+    "indirect_norm": 0.022134559229016304,
+    "encoder_update_gap": 0.02100471593439579,
+    "passed": true
+  },
+  "cohort": "d976662ca7ea0b820807536c833013e98fff15adf6511b9ea6d54827f2158b77",
+  "validation": "fa4814c0b96c469a4179c19d3a5e65ba865a5dc55b037f4be6fc42ceb6e8ea78",
+  "palette": "992c6f2ea53a13ec65eac2d785732484a4b0596685ddb6a3da6ab7dbe8be67c8",
+  "cost": "3d45b48728cdded0ff4bc75cc28f57e9a8db71b7d49681069216967f6f64d0c1",
+  "status": "passed"
+}

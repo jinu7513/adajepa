@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-12-27T22:00:10.101494-05:00",
+  "sampler": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+  "pool": 1000,
+  "unique_pool_episodes": 769,
+  "exclusions": "none within packaged T pool",
+  "train_exact_matches": 0,
+  "parent": "ep_idx only, upstream genealogy not certified",
+  "pairs": 250,
+  "unique_segments": 230,
+  "unique_states_actions": 230,
+  "episodes": 217,
+  "episode_overlap": [
+    [
+      48,
+      3,
+      1,
+      4,
+      5
+    ],
+    [
+      3,
+      50,
+      4,
+      5,
+      2
+    ],
+    [
+      1,
+      4,
+      50,
+      4,
+      3
+    ],
+    [
+      4,
+      5,
+      4,
+      50,
+      4
+    ],
+    [
+      5,
+      2,
+      3,
+      4,
+      50
+    ]
+  ],
+  "task_overlap": [
+    [
+      50,
+      1,
+      0,
+      3,
+      4
+    ],
+    [
+      1,
+      50,
+      2,
+      2,
+      1
+    ],
+    [
+      0,
+      2,
+      50,
+      4,
+      2
+    ],
+    [
+      3,
+      2,
+      4,
+      50,
+      4
+    ],
+    [
+      4,
+      1,
+      2,
+      4,
+      50
+    ]
+  ],
+  "sizes": {
+    "1": 189,
+    "3": 5,
+    "2": 23
+  },
+  "max_share": 0.012,
+  "plan": "6d386dfb91174770f322d830947b5aa67747e29878b190ac050d7124bd4264d5",
+  "tasks": "9a832ac38ebd45f10bab1de3f3c5de7ab6618c303c3a7c8d302b2d998646f423",
+  "model": "shared draw mixture per PLAN, normal cluster sandwich planning, no pilot",
+  "primary": "Red S7 seed 0 OFF, replacement minus native, seed 100 reused, target half width .05, no optional stopping",
+  "design": "estimation only",
+  "simulation": "86821c84fa4e42915464f45484536c69d9529973000c18f81e0ee2bde04aac12"
+}

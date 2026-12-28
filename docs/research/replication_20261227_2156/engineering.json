@@ -1,0 +1,25 @@
+{
+  "benchmark": false,
+  "seed": 994,
+  "source": 102,
+  "device": "cpu",
+  "iterations": 2,
+  "replans": 2,
+  "candidates": 8,
+  "sham_exact": true,
+  "updates": 0,
+  "renderer": {
+    "frames": 26,
+    "source": 102,
+    "passed": true,
+    "renderer": "e76a4cf6d1dd143156dcfa25076371c76a238f6d523415ae74a387b7b0919378"
+  },
+  "rank_positions_changed": [
+    0,
+    3,
+    0,
+    4
+  ],
+  "trace": "5f1b60069051f72fdfd1b147cbebf18d69258b1ee4f2cdc18486738cf52b7413",
+  "execution": "995a985e44fc103076f5b9b5e10d11de68384ca915711ccc7bacbc47461b0f4b"
+}
