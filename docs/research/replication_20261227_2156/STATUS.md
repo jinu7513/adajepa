@@ -5,17 +5,17 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 ### Done
 
 - Cycle_0_default · 43/50
+- Cycle_0_redBlock · 38/50
 
 ### Active
 
-- Cycle_0_redBlock
+- P23_0_default
 
 ### Failed
 
 
 ### Reserved
 
-- P23_0_default
 - P23_0_redBlock
 
 ### Handover

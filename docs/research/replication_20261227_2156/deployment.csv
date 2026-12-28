@@ -2,3 +2,7 @@ model,color,comparator,condition,success,other,net_pp,lo,hi,wins,losses
 Cycle,default,none,default,43,0.0,86.0,75.51020408163266,94.23076923076924,43,0
 Cycle,default,S7,default,43,47,-8.0,-18.367346938775512,4.440892098500626e-16,1,5
 Cycle,default,C7,default,43,45,-4.0,-14.0,5.769230769230769,2,4
+Cycle,redBlock,none,redBlock,38,0.0,76.0,63.26530612244898,87.75510204081634,38,0
+Cycle,redBlock,S7,redBlock,38,38,0.0,-14.0,13.72549019607843,6,6
+Cycle,redBlock,C7,redBlock,38,42,-8.0,-22.44897959183674,6.122448979591836,4,8
+Cycle,redBlock,Cycle,default,38,43,-10.0,-23.076923076923077,2.0408163265306123,2,7
