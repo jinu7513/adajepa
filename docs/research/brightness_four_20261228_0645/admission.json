@@ -1,0 +1,23 @@
+{
+  "before": "9691b0efb6af9b6e2eabb58027d1d00b02cc9d1bb7909ed118a96e69bfcc034f",
+  "after": "8f6dd1167fb0228151801088616605c31e4a7496b4a3549b0d8447c35407a9c0",
+  "time": "2026-12-28T06:46:09.148806-05:00",
+  "sequence": [
+    "C7-SG_1_fit",
+    "ref28_0_toggle",
+    "C7-SG_1_selection",
+    "C7-SG_1_panel",
+    "C7-SG_1_default",
+    "C7-SG_1_redBlock",
+    "S7_0_H195V60",
+    "S7_0_H195V90",
+    "C7_0_H195V60",
+    "C7_0_H195V90",
+    "S7_0_H015V60",
+    "S7_0_H015V90",
+    "C7_0_H015V60",
+    "C7_0_H015V90",
+    "S7-SG_1_fit"
+  ],
+  "backup": "/home/jinwoo/adajepa-visual-robustness/rep27/brightness4_queue_before.json"
+}
