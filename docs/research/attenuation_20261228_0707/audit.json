@@ -1,0 +1,15 @@
+{
+  "pins": 259,
+  "frames": 192,
+  "conditions": 18,
+  "agent_visible": 192,
+  "max_agent_centroid_distance": 3.3636641307312183,
+  "train_episodes": 48,
+  "validation_episodes": 15,
+  "inputs": {
+    "frames.npy": "d048e2550e2545cdeb6a70676871ec423a874e20fe5d1a0d9ca702218aade130",
+    "states.npy": "7869b82453fe83daa93fb89c2cbd77356af2d0b61a506af41b727e60b1d1b821",
+    "times.npy": "42502979765c41435c1379d2e14649ace75b1756fca194c39cca135462d2fdf4"
+  },
+  "order": true
+}

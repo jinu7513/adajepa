@@ -1,0 +1,30 @@
+{
+  "time": "2026-12-28T07:16:28.058409-05:00",
+  "offline": "passed",
+  "fits": 9,
+  "conditions": 18,
+  "raw_starts": 2430,
+  "contact": 220,
+  "free": 260,
+  "physical_parents": 15,
+  "cluster_draws": 10000,
+  "seed": 1215,
+  "panel_anchor_check": "rtol 1e-7 atol .002",
+  "max_probe_anchor_difference": 0.0,
+  "cost_order_exact": 540,
+  "cost_anchor_totals_exact": 540,
+  "panel_strict_cost_failures": 35,
+  "panel_max_abs": 3.937540982379417e-06,
+  "max_identity_errors": {
+    "residual_U": 9.08995101411847e-16,
+    "residual_tracking": 5.684341886080802e-14,
+    "cost_variance": 1.1102230246251565e-16,
+    "gap_squared": 1.887379141862766e-15
+  },
+  "probe_rows": 12636,
+  "missing_inverse_scale": [],
+  "deployment_completed": 0,
+  "deployment_pending": 36,
+  "queue_at_check": "f44b6e05e2ce5fe10dd5474fd8e21f62b81acf6eb5022b332f65014b2840b9d7",
+  "queue_unchanged": true
+}
