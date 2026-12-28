@@ -33,3 +33,7 @@ The [pool audit](overlap.json) identified 14 of 1,000 segment starts matching an
 ## New matched Cycle deployment
 
 The seed-0 deterministic cycle achieved 43/50 Default (86%) and 38/50 Red (76%) with adaptive CEM, evaluation seed 100. Red minus Default was −10 points [−23.1,+2.0], with two gains and seven losses. On Red the paired comparison against S7 was 0 points [−14.0,+13.7] with six wins and six losses, and against C7 it was −8 [−22.4,+6.1] with four wins and eight losses. Equal marginal counts hide disagreement on 12 tasks. These task intervals do not establish equivalence. Cycle's larger historical H1 A than C7 coexists with substantial Red success. The conditional mapping and pair support remain competing explanations. See [deployment.csv](deployment.csv).
+
+## December 28 follow-up
+
+[Reference mismatch audit](REFERENCE.md) and [seed-0 dry run](dry_run_by_color.csv). The complete bank passed all 153,600 planned candidate-color checks at the original tolerance. In the seed-0 Same condition, both residual contrasts increase A when averaged over the 16 colors. The Red sign reversal is therefore color dependent in this run. Keep the planned replication independent.

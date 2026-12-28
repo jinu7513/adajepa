@@ -11,6 +11,7 @@ C7-late_0_resume,C7-late,0,resume
 S7-late_0_prefix,S7-late,0,prefix
 S7-late_0_resume,S7-late,0,resume
 C7-SG_1_fit,C7-SG,1,fit
+ref28_0_toggle,ref28,0,toggle
 C7-SG_1_selection,C7-SG,1,selection
 C7-SG_1_panel,C7-SG,1,panel
 C7-SG_1_default,C7-SG,1,default

@@ -1,0 +1,16 @@
+{
+  "time": "2026-12-28T01:20:30.517096-05:00",
+  "before": "3c66a237720a8fef21079fa5a9c84e509418ef9b67ad55e41bf9c33593d27330",
+  "after": "1f34a1e2f6d360fa6aec2590f7a6a9dd89b50cbd80ed6534ad27beef8c777c0e",
+  "behind": "C7-SG_1_fit",
+  "inserted": "ref28_0_toggle",
+  "pins": {
+    "/home/jinwoo/adajepa-paper-b/docs/research/replication_20261227_2156/device28.py": "c6199070457051a6b34bed253c10b3ef8d4df1faa63c47346078e7c4ceba5efa",
+    "/home/jinwoo/adajepa-paper-b/docs/research/replication_20261227_2156/replay28.py": "9eb1e05f5354963c2c60aec3f135554799c6f365b4fbd0cffa7c1898320dc0ab",
+    "/home/jinwoo/adajepa-paper-b/docs/research/replication_20261227_2156/backend_probes.csv": "6427e87411683fb8aac35dd6605df4265a473cbaf766033fa36a3fe686f4568c",
+    "/home/jinwoo/adajepa-paper-b/docs/research/replication_20261227_2156/gate27.py": "8225f5d031550d460d07ddc2b77a8cb0cac78d147c9d89a1e1b7892f524d6979",
+    "/home/jinwoo/adajepa-two-track/models/visual_world_model.py": "e899bcba141e1d867bbf772372bb3f767db9020e0501e27f99b059acbe3e05f7",
+    "/home/jinwoo/adajepa-two-track/models/encoder/resnet.py": "7da73904ced6cdcb17f2f27b8986110e38fe2a9ecb3cdee7cb254148ec2ba7c2",
+    "/home/jinwoo/adajepa-two-track/scripts/transition_geometry/counterfactual.py": "cc2b6c8f6e5ae7bf69669807b1c48e945b9ea308b8af1f650f379486928f54ea"
+  }
+}

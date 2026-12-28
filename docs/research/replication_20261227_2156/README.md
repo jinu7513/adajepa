@@ -1,4 +1,5 @@
 # Reproduction and operations
+See [December 28 reference mismatch findings](REFERENCE.md) for backend controls, failed attempts and gate recovery.
 
 Use the research checkout and server paths in common27.py. The native checkout, source models, V3–V5 archives, simulator assets and private task bank must be mounted. Run from this directory. Keep PLAN.md and freeze.json immutable.
 

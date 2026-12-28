@@ -25,6 +25,7 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ### Reserved
 
+- ref28_0_toggle
 - C7-SG_1_selection
 - C7-SG_1_panel
 - C7-SG_1_default
@@ -59,8 +60,10 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ## Decision gates
 
-Verified complete panels cover 24 model-seed cells. Block 2 preflight passed = False. A missing or false gate holds all four fits.
+Verified complete panels cover 26 model-seed cells. Block 2 preflight passed = True. A missing or false gate holds all four fits.
 
 Reused historical adaptive controls, D7/S7/C7 panel cells and PointMaze checkpoints. Existing jobs on the other GPUs retain priority. No SG seed 2 or fresh predictor fits.
 
 SG replication determines whether both F signs persist. Delayed SG requires exact continuation before assessing maintenance. C4/C5 deployment and missing Same cells determine the full factorial. P2 is estimation only and requires separate on-device engineering checks.
+
+The failed bank_0_panel job is the archived first attempt. The separate December 28 full revalidation supersedes it for admission. See [reference audit](REFERENCE.md).
