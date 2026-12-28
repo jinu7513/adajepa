@@ -6,28 +6,25 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 - Cycle_0_default · 43/50
 - Cycle_0_redBlock · 38/50
-
-### Active
-
-- P23_0_default
-
-### Failed
-
-
-### Reserved
-
-- P23_0_redBlock
-
-### Handover
-
-- bank_0_panel
+- P23_0_default · 42/50
+- P23_0_redBlock · 41/50
 - ancillary_0_panel
 - ON_1_diagnostics
 - C7-late_0_prefix
 - C7-late_0_resume
 - S7-late_0_prefix
 - S7-late_0_resume
+
+### Active
+
 - C7-SG_1_fit
+
+### Failed
+
+- bank_0_panel
+
+### Reserved
+
 - C7-SG_1_selection
 - C7-SG_1_panel
 - C7-SG_1_default
@@ -57,9 +54,12 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C5_2_redBlock
 - block2_0_check
 
+### Handover
+
+
 ## Decision gates
 
-Verified complete panels cover 12 model-seed cells. Block 2 preflight passed = False. A missing or false gate holds all four fits.
+Verified complete panels cover 24 model-seed cells. Block 2 preflight passed = False. A missing or false gate holds all four fits.
 
 Reused historical adaptive controls, D7/S7/C7 panel cells and PointMaze checkpoints. Existing jobs on the other GPUs retain priority. No SG seed 2 or fresh predictor fits.
 
