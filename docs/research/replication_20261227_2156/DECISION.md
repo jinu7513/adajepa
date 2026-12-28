@@ -21,3 +21,11 @@ S7 seed 0 native and visual A_dec reproduce .08022 and .11922. [Cost checks](dec
 ![H1 energies and factorial](factorial.png)
 ![Measured training geometry](trajectory.png)
 ![Paired intervention effects](effects.png)
+
+## Additional checks on previously inspected seed-0 fits
+
+The Default-trained linear center readout evaluated at actual Default endpoints deteriorates from 9.22 to 25.55 pixels on Same and 9.01 to 28.83 on Cross. The SG/ON RMSE ratios are 2.77 [1.91,4.60] and 3.20 [2.38,4.90] across 15 paired held-out episodes. This supports broad loss of linear accessibility under early SG. It does not prove erasure of information or determine what delayed SG will do. In 170 Red contact windows, the agent-only displacement baseline has 7.35 pixels per-coordinate MAE. Adding a Default-trained residual displacement readout from observed changes gives S7 9.44 and C7 3.58. Predicted changes give S7 8.54 and C7 2.70. These exploratory results use actual agent movement as privileged input. S7's offset tracking does not guarantee that this physical readout transfers.
+
+With the Red visual goal held fixed for both mean choices and Red learned proprioceptive cost held fixed, substituting the Default centered predicted response changed the S7 seed-0 top choice in just 1/15 starts. The associated physical regret increase of .0352 [0,.1055] disappears on deleting that start. S7 seeds 1 and 2 changed 3 and 4 selections. D7 changed 9, 11 and 13 selections across the three seeds. This leaves room for accurate tracking with weak decision sensitivity. Refer to [fixed Red goal](fixed_red_goal.csv) separately from the V5 matched-goal decomposition.
+
+The [pool audit](overlap.json) identified 14 of 1,000 segment starts matching an individual training frame, including 3 of 250 scheduled pairs. None matched a complete 26-frame segment. These tasks remain in the locked estimand. The duration of shared physical ancestry cannot be recovered from these hashes.

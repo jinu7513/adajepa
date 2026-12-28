@@ -55,5 +55,8 @@ write(M/'precision.csv',out)
 assert any(r['true_delta']==0 and r['tost']<.8 for r in out)
 meta.update(design='estimation only',simulation=sha(M/'precision.csv'))
 f=M/'p2_design.json'
+overlap=read(B/"eval_overlap_audit.json")["results"][0]
+assert not overlap["exact_26_frame_matches"]
+save(M/"overlap.json",dict(pool=overlap,sampled=[t for t in tasks if t["segment_index"] in overlap["shared_initial_state_segments"]],retention="Keep all prespecified pairs and cluster by ep_idx"))
 if not f.exists():save(f,meta)
 else:assert all(read(f)[k]==v for k,v in meta.items() if k not in ['timestamp','sizes'])

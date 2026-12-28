@@ -1,0 +1,51 @@
+{
+  "pool": {
+    "split": "train",
+    "evaluation_segments": 1000,
+    "shared_initial_state_segments": [
+      78,
+      92,
+      171,
+      198,
+      205,
+      309,
+      493,
+      508,
+      580,
+      617,
+      656,
+      682,
+      751,
+      983
+    ],
+    "shared_initial_state_count": 14,
+    "exact_26_frame_matches": []
+  },
+  "sampled": [
+    {
+      "seed": 100,
+      "task": 32,
+      "segment_index": 983,
+      "episode": 220,
+      "offset": 0,
+      "rollout_and_planner_seed": 3201
+    },
+    {
+      "seed": 103,
+      "task": 11,
+      "segment_index": 617,
+      "episode": 1247,
+      "offset": 0,
+      "rollout_and_planner_seed": 1134
+    },
+    {
+      "seed": 104,
+      "task": 21,
+      "segment_index": 78,
+      "episode": 180,
+      "offset": 0,
+      "rollout_and_planner_seed": 2185
+    }
+  ],
+  "retention": "Keep all prespecified pairs and cluster by ep_idx"
+}

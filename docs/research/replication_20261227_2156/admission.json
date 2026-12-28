@@ -1,0 +1,8 @@
+{
+  "block2_composed_only": true,
+  "seed_only_change": true,
+  "handover": "83b689997ce4d6d1e7652624ffbec0a06ed162efa9ba4e030ce7a1f5076c4bad",
+  "jobs": 36,
+  "training": 4,
+  "training_conditional": 2
+}

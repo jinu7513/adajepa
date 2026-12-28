@@ -1,0 +1,42 @@
+[
+  {
+    "model": "C7-ref",
+    "step": 300,
+    "batch": 300,
+    "epoch": 1,
+    "checkpoint": "15ed0456594bbab1a136b1a4c40ca08bcf7e48e3831902faf91eca068976e2c3",
+    "contains_weights": true,
+    "optimizers": true,
+    "rng_keys": [
+      "cuda",
+      "numpy",
+      "python",
+      "torch"
+    ],
+    "rng_matches_after_forward": true,
+    "decision": "Replay exact ON prefix and check uninterrupted updates 301 and 302 before use",
+    "sampler": "deterministic slicer plus partial_batch",
+    "schedule": "constant LR",
+    "precision": "bf16 with no loss scaler expected"
+  },
+  {
+    "model": "S7-ref",
+    "step": 300,
+    "batch": 300,
+    "epoch": 1,
+    "checkpoint": "18caf0175d9a3c9dc2bf673193a130b4470824010b89e154f25f236aafbe7a9a",
+    "contains_weights": true,
+    "optimizers": true,
+    "rng_keys": [
+      "cuda",
+      "numpy",
+      "python",
+      "torch"
+    ],
+    "rng_matches_after_forward": true,
+    "decision": "Replay exact ON prefix and check uninterrupted updates 301 and 302 before use",
+    "sampler": "deterministic slicer plus partial_batch",
+    "schedule": "constant LR",
+    "precision": "bf16 with no loss scaler expected"
+  }
+]
