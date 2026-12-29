@@ -1,9 +1,9 @@
 {
   "completed": 0,
   "running": 0,
-  "reserved": 36,
+  "reserved": 28,
   "missing": 0,
-  "invalid": 0,
+  "invalid": 8,
   "blocked": 0,
   "production": 0,
   "required": 1800,

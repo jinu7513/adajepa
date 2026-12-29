@@ -2,20 +2,20 @@
 
 검증 완료 0/36 · 신규 결과 0/1800 · 확장 GPU Red 검사 pending
 
-completed 0 · running 0 · reserved 36 · missing 0 · invalid 0 · blocked 0
+completed 0 · running 0 · reserved 28 · missing 0 · invalid 8 · blocked 0
 
 [분석표](TABLE.md) · [전체 목록](reconciliation.csv) · [검증 기록](validation.json)
 
 |순번|평가|상태|비고|
 |---:|---|---|---|
-|22|S7_0_H015V60|reserved||
-|18|S7_0_H195V60|reserved||
-|23|S7_0_H015V90|reserved||
-|19|S7_0_H195V90|reserved||
-|24|C7_0_H015V60|reserved||
-|20|C7_0_H195V60|reserved||
-|25|C7_0_H015V90|reserved||
-|21|C7_0_H195V90|reserved||
+|22|S7_0_H015V60|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H015V60/failed.json|
+|18|S7_0_H195V60|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H195V60/failed.json|
+|23|S7_0_H015V90|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H015V90/failed.json|
+|19|S7_0_H195V90|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H195V90/failed.json|
+|24|C7_0_H015V60|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H015V60/failed.json|
+|20|C7_0_H195V60|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H195V60/failed.json|
+|25|C7_0_H015V90|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H015V90/failed.json|
+|21|C7_0_H195V90|invalid|inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H195V90/failed.json|
 |50|S7_1_H015V60|reserved||
 |51|S7_1_H195V60|reserved||
 |52|S7_1_H015V90|reserved||

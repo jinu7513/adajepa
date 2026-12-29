@@ -1,12 +1,12 @@
 id,model,seed,color,hex,priority,key,position,status,reason
-S7_0_H015V60,S7,0,0,#994326,0,b6f963acf38210dacf7f233535176957ff64ad16f4eaabe8cda2b0ef35ecaf9c,22,reserved,
-S7_0_H195V60,S7,0,4,#267C99,0,30b2be964e1e005d58024b3972727fbbb2d0e524511c61ad1cacc92d65991266,18,reserved,
-S7_0_H015V90,S7,0,8,#E66439,0,f6ea9becf504a530a328f991ced2c52fdc2dbfb6ed753ee0053b03ef23b7928d,23,reserved,
-S7_0_H195V90,S7,0,12,#39BAE6,0,917c7e24648199ea661755b7da60125bdb193ec7e05c3fbcd52d763f0ca33069,19,reserved,
-C7_0_H015V60,C7,0,0,#994326,0,ac3ef857bd27d289072550cf369bb4892fa1fe39939eb2c1c41d05ad2ca93464,24,reserved,
-C7_0_H195V60,C7,0,4,#267C99,0,cc363a8c6ea6a22c2bfd8463f03048df172f07ee1b0358fe2f1e3fdf5aab61f0,20,reserved,
-C7_0_H015V90,C7,0,8,#E66439,0,dc15cc716a1842621dd9fd848b39a06c744da05ef8778cfc69dcdeaeb3f7d6fe,25,reserved,
-C7_0_H195V90,C7,0,12,#39BAE6,0,8e8472b1a8ee152cf18f520dd274c4776d382fe65f6d49259c24174831849c81,21,reserved,
+S7_0_H015V60,S7,0,0,#994326,0,b6f963acf38210dacf7f233535176957ff64ad16f4eaabe8cda2b0ef35ecaf9c,22,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H015V60/failed.json
+S7_0_H195V60,S7,0,4,#267C99,0,30b2be964e1e005d58024b3972727fbbb2d0e524511c61ad1cacc92d65991266,18,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H195V60/failed.json
+S7_0_H015V90,S7,0,8,#E66439,0,f6ea9becf504a530a328f991ced2c52fdc2dbfb6ed753ee0053b03ef23b7928d,23,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H015V90/failed.json
+S7_0_H195V90,S7,0,12,#39BAE6,0,917c7e24648199ea661755b7da60125bdb193ec7e05c3fbcd52d763f0ca33069,19,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/S7_0_H195V90/failed.json
+C7_0_H015V60,C7,0,0,#994326,0,ac3ef857bd27d289072550cf369bb4892fa1fe39939eb2c1c41d05ad2ca93464,24,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H015V60/failed.json
+C7_0_H195V60,C7,0,4,#267C99,0,cc363a8c6ea6a22c2bfd8463f03048df172f07ee1b0358fe2f1e3fdf5aab61f0,20,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H195V60/failed.json
+C7_0_H015V90,C7,0,8,#E66439,0,dc15cc716a1842621dd9fd848b39a06c744da05ef8778cfc69dcdeaeb3f7d6fe,25,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H015V90/failed.json
+C7_0_H195V90,C7,0,12,#39BAE6,0,8e8472b1a8ee152cf18f520dd274c4776d382fe65f6d49259c24174831849c81,21,invalid,inspect /home/jinwoo/adajepa-visual-robustness/rep27/jobs/C7_0_H195V90/failed.json
 S7_1_H015V60,S7,1,0,#994326,1,2b3f78fa33e4bb0e4f93590620cc97116b8802e11ab288279dfd6ffbfc14530d,50,reserved,
 S7_1_H195V60,S7,1,4,#267C99,1,3c5d1fe12fba552c27dc9de8223db7913c7016f4e233c8da5f4a5204d4e7a2b7,51,reserved,
 S7_1_H015V90,S7,1,8,#E66439,1,8fb3d6bb7aaa68e2858c6c40711aab22d0145d1ef100ebd9ce471bef5ecd8e9b,52,reserved,
