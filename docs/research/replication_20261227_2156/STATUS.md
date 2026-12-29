@@ -14,10 +14,15 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7-late_0_resume
 - S7-late_0_prefix
 - S7-late_0_resume
+- C7-SG_1_fit
+- ref28_0_toggle
+- C7-SG_1_selection
+- C7-SG_1_panel
+- C7-SG_1_default · 1/50
 
 ### Active
 
-- C7-SG_1_fit
+- C7-SG_1_redBlock
 
 ### Failed
 
@@ -25,11 +30,6 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ### Reserved
 
-- ref28_0_toggle
-- C7-SG_1_selection
-- C7-SG_1_panel
-- C7-SG_1_default
-- C7-SG_1_redBlock
 - S7_0_H195V60
 - S7_0_H195V90
 - C7_0_H195V60
@@ -96,10 +96,12 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ## Decision gates
 
-Verified complete panels cover 26 model-seed cells. Block 2 preflight passed = True. A missing or false gate holds all four fits.
+Verified complete panels cover 27 model-seed cells. Block 2 preflight passed = True. A missing or false gate holds all four fits.
 
 Reused historical adaptive controls, D7/S7/C7 panel cells and PointMaze checkpoints. Existing jobs on the other GPUs retain priority. No SG seed 2 or fresh predictor fits.
 
 SG replication determines whether both F signs persist. Delayed SG requires exact continuation before assessing maintenance. C4/C5 deployment and missing Same cells determine the full factorial. P2 is estimation only and requires separate on-device engineering checks.
 
 The failed bank_0_panel job is the archived first attempt. The separate December 28 full revalidation supersedes it for admission. See [reference audit](REFERENCE.md).
+
+The [direct cuDNN test](device_toggle.csv) has written results.
