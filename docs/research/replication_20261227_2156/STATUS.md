@@ -19,17 +19,15 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7-SG_1_selection
 - C7-SG_1_panel
 - C7-SG_1_default · 1/50
+- C7-SG_1_redBlock · 1/50
 
 ### Active
 
-- C7-SG_1_redBlock
+- S7-SG_1_fit
 
 ### Failed
 
 - bank_0_panel
-
-### Reserved
-
 - S7_0_H195V60
 - S7_0_H195V90
 - C7_0_H195V60
@@ -38,7 +36,9 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - S7_0_H015V90
 - C7_0_H015V60
 - C7_0_H015V90
-- S7-SG_1_fit
+
+### Reserved
+
 - S7-SG_1_selection
 - S7-SG_1_panel
 - S7-SG_1_default
