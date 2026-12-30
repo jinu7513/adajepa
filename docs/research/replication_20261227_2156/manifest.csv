@@ -116,9 +116,9 @@ C7-SG,1,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,72
 S7-SG,0,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,7c593c75e0558fb8919ff307d3c4989753d9cc735f07754a23cd926e3de5115d,same_window_random,residual,"['default', 'blue', 'green']",,7563fa8ff0a2e78cbce502cf7d29242a43e58ef241c2d11da470c4d2d7e13242,matched50,25,100,ON,default,reused,24,
 S7-SG,0,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,7c593c75e0558fb8919ff307d3c4989753d9cc735f07754a23cd926e3de5115d,same_window_random,residual,"['default', 'blue', 'green']",,7563fa8ff0a2e78cbce502cf7d29242a43e58ef241c2d11da470c4d2d7e13242,matched50,25,100,ON,redBlock,reused,20,
 S7-SG,0,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,7c593c75e0558fb8919ff307d3c4989753d9cc735f07754a23cd926e3de5115d,same_window_random,residual,"['default', 'blue', 'green']",,7563fa8ff0a2e78cbce502cf7d29242a43e58ef241c2d11da470c4d2d7e13242,V5x15x32,1,,OFF,panel,verified,,excluded reference mismatch
-S7-SG,1,SG,5,,,,,,,,matched50,25,100,ON,default,reserved,,
-S7-SG,1,SG,5,,,,,,,,matched50,25,100,ON,redBlock,reserved,,
-S7-SG,1,SG,5,,,,,,,,V5x15x32,1,,OFF,panel,missing,,missing
+S7-SG,1,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,23f86e7be15914f355ac423975271ee40eb05d9f5d173cd2b88e163244d699be,same_window_random,residual,"['default', 'blue', 'green']",5,6b0162039de0852f72da3542a40cba3143a1042e68b21ab66ec31413b2f1c815,matched50,25,100,ON,default,complete,23,
+S7-SG,1,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,23f86e7be15914f355ac423975271ee40eb05d9f5d173cd2b88e163244d699be,same_window_random,residual,"['default', 'blue', 'green']",5,6b0162039de0852f72da3542a40cba3143a1042e68b21ab66ec31413b2f1c815,matched50,25,100,ON,redBlock,complete,21,
+S7-SG,1,SG,5,9098082f1d40bfa7b4f4884571db30a0fed4a0aa26ad7dab8db11415437b8b32,23f86e7be15914f355ac423975271ee40eb05d9f5d173cd2b88e163244d699be,same_window_random,residual,"['default', 'blue', 'green']",5,6b0162039de0852f72da3542a40cba3143a1042e68b21ab66ec31413b2f1c815,V5x15x32,1,,OFF,panel,verified,,missing
 C7-late,0,delayed,5,,,,,,,,matched50,25,100,ON,default,reserved,,
 C7-late,0,delayed,5,,,,,,,,matched50,25,100,ON,redBlock,reserved,,
 C7-late,0,delayed,5,,,,,,,,V5x15x32,1,,OFF,panel,missing,,missing
