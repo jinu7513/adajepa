@@ -1,17 +1,17 @@
 {
   "health_models": 17,
-  "trajectory": 58,
-  "gradients": 7,
+  "trajectory": 59,
+  "gradients": 26,
   "available_gradient_cases": 26,
   "queue": "f44b6e05e2ce5fe10dd5474fd8e21f62b81acf6eb5022b332f65014b2840b9d7",
   "states": {
-    "done": 28,
-    "failed": 5,
+    "done": 50,
+    "failed": 1,
     "active": 3,
-    "reserved": 41
+    "reserved": 23
   },
   "original_queue_unchanged": true,
   "skip": true,
-  "four36": 2,
+  "four36": 24,
   "paired_tasks": 900
 }

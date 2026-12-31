@@ -1,11 +1,11 @@
 {
-  "completed": 2,
+  "completed": 24,
   "running": 2,
-  "reserved": 28,
+  "reserved": 10,
   "missing": 0,
-  "invalid": 4,
+  "invalid": 0,
   "blocked": 0,
-  "production": 100,
+  "production": 1200,
   "required": 1800,
   "complete": false,
   "checkpoints": 9,
@@ -15,5 +15,5 @@
   "references": 900,
   "source_episodes": 48,
   "red_gpu": "passed",
-  "pilot_check": "pending"
+  "pilot_check": "passed"
 }
