@@ -20,6 +20,14 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7-SG_1_panel
 - C7-SG_1_default · 1/50
 - C7-SG_1_redBlock · 1/50
+- S7_0_H195V60
+- S7_0_H195V90
+- C7_0_H195V60
+- C7_0_H195V90
+- S7_0_H015V60
+- S7_0_H015V90
+- C7_0_H015V60
+- C7_0_H015V90
 - S7-SG_1_fit
 - S7-SG_1_selection
 - S7-SG_1_panel
@@ -30,38 +38,6 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7-late_0_panel
 - C7-late_0_default · 2/50
 - C7-late_0_redBlock · 1/50
-
-### Active
-
-- S7_0_H195V60
-- S7_0_H015V60
-- S7-late_0_fit
-
-### Failed
-
-- bank_0_panel
-- S7_0_H195V90
-- C7_0_H195V60
-- C7_0_H195V90
-- S7_0_H015V90
-- C7_0_H015V60
-- C7_0_H015V90
-
-### Reserved
-
-- S7-late_0_selection
-- S7-late_0_panel
-- S7-late_0_default
-- S7-late_0_redBlock
-- C4_1_default
-- C4_1_redBlock
-- C5_1_default
-- C5_1_redBlock
-- C4_2_default
-- C4_2_redBlock
-- C5_2_default
-- C5_2_redBlock
-- block2_0_check
 - S7_1_H015V60
 - S7_1_H195V60
 - S7_1_H015V90
@@ -78,8 +54,32 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7_2_H195V60
 - C7_2_H015V90
 - C7_2_H195V90
+
+### Active
+
+- S7-late_0_fit
 - D7_0_H015V60
 - D7_0_H195V60
+
+### Failed
+
+- bank_0_panel
+
+### Reserved
+
+- S7-late_0_selection
+- S7-late_0_panel
+- S7-late_0_default
+- S7-late_0_redBlock
+- C4_1_default
+- C4_1_redBlock
+- C5_1_default
+- C5_1_redBlock
+- C4_2_default
+- C4_2_redBlock
+- C5_2_default
+- C5_2_redBlock
+- block2_0_check
 - D7_0_H015V90
 - D7_0_H195V90
 - D7_1_H015V60
