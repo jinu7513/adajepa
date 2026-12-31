@@ -1,11 +1,11 @@
 {
-  "completed": 0,
-  "running": 0,
-  "reserved": 28,
+  "completed": 17,
+  "running": 2,
+  "reserved": 17,
   "missing": 0,
-  "invalid": 8,
+  "invalid": 0,
   "blocked": 0,
-  "production": 0,
+  "production": 850,
   "required": 1800,
   "complete": false,
   "checkpoints": 9,
@@ -14,6 +14,6 @@
   "task_list": "d976662ca7ea0b820807536c833013e98fff15adf6511b9ea6d54827f2158b77",
   "references": 900,
   "source_episodes": 48,
-  "red_gpu": "pending",
-  "pilot_check": "pending"
+  "red_gpu": "passed",
+  "pilot_check": "passed"
 }
