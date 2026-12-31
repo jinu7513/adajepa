@@ -1,0 +1,19 @@
+{
+  "completed": 2,
+  "running": 2,
+  "reserved": 28,
+  "missing": 0,
+  "invalid": 4,
+  "blocked": 0,
+  "production": 100,
+  "required": 1800,
+  "complete": false,
+  "checkpoints": 9,
+  "unique_keys": 36,
+  "physical": "167ff67a3e5b993e3fb689464ed50e644ed15676c38c8b85607824279d17b0ee",
+  "task_list": "d976662ca7ea0b820807536c833013e98fff15adf6511b9ea6d54827f2158b77",
+  "references": 900,
+  "source_episodes": 48,
+  "red_gpu": "passed",
+  "pilot_check": "pending"
+}
