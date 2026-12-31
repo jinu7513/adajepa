@@ -1,12 +1,10 @@
 # Execution ledger
 
-Validated four-color cells 24/36. Gradient checkpoints 26/26 available. Trajectory measurements 59. Final probe fits 17/18.
+Validated four-color cells 36/36. Gradient checkpoints 26/26 available. Trajectory measurements 59. Final probe fits 17/18.
 
 ## Active at snapshot
 
 - GPU 0 · S7-late_0_fit
-- GPU 2 · D7_0_H015V60
-- GPU 1 · D7_0_H195V60
 
 See [worker ledger](queue.csv) and [validation](deployment_validation.json). The original bank failure is historical and was superseded by the [strict preflight](../replication_20261227_2156/block2_preflight.json). Pilot failures listed in repair_audit.csv are preflight refusals. Their original failed markers remain until recovery acquires each cell. Actual planner failures require review.
 
@@ -22,10 +20,10 @@ See [worker ledger](queue.csv) and [validation](deployment_validation.json). The
 |C7|1|86|72|90|80|76|16|-50.0 [-65.4, -33.3]|
 |C7|2|78|80|82|90|78|12|-74.0 [-88.2, -59.2]|
 |C7|1–2|—|—|—|—|—|—|-62.0 [-72.5, -51.0]|
-|D7|0|90|4|—|—|—|—|pending|
-|D7|1|92|12|—|—|—|—|pending|
-|D7|2|88|8|—|—|—|—|pending|
-|D7|1–2|—|—|—|—|—|—|pending|
+|D7|0|90|4|16|4|16|10|6.0 [-8.3, 20.8]|
+|D7|1|92|12|34|8|16|6|16.0 [3.9, 28.8]|
+|D7|2|88|8|24|6|16|12|14.0 [0.0, 28.0]|
+|D7|1–2|—|—|—|—|—|—|15.0 [6.9, 23.5]|
 
 Primary brightness comparison uses training seeds 1–2. A blank indicates missing validation. The pilot has a separate row.
 
