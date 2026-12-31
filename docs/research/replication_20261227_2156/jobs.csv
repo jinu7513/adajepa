@@ -16,11 +16,11 @@ C7-SG_1_selection,done,False,
 C7-SG_1_panel,done,False,
 C7-SG_1_default,done,False,1
 C7-SG_1_redBlock,done,False,1
-S7_0_H195V60,failed,True,
+S7_0_H195V60,active,False,
 S7_0_H195V90,failed,True,
 C7_0_H195V60,failed,True,
 C7_0_H195V90,failed,True,
-S7_0_H015V60,failed,True,
+S7_0_H015V60,active,False,
 S7_0_H015V90,failed,True,
 C7_0_H015V60,failed,True,
 C7_0_H015V90,failed,True,

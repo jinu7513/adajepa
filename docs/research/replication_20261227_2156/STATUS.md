@@ -33,16 +33,16 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ### Active
 
+- S7_0_H195V60
+- S7_0_H015V60
 - S7-late_0_fit
 
 ### Failed
 
 - bank_0_panel
-- S7_0_H195V60
 - S7_0_H195V90
 - C7_0_H195V60
 - C7_0_H195V90
-- S7_0_H015V60
 - S7_0_H015V90
 - C7_0_H015V60
 - C7_0_H015V90
