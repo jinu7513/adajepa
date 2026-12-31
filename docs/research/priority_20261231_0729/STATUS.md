@@ -1,6 +1,6 @@
 # Execution ledger
 
-Validated four-color cells 36/36. Gradient checkpoints 26/26 available. Trajectory measurements 60. Final probe fits 17/18.
+Validated four-color cells 36/36. Gradient checkpoints 26/26 available. Trajectory measurements 61. Final probe fits 17/18.
 
 ## Active at snapshot
 
