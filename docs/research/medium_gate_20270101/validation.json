@@ -1,0 +1,45 @@
+{
+  "upstream": "51d8665b7978824bd218decab9e05ddb6eb1f47b",
+  "upstream_source_files": 131,
+  "cpu_one_replan": [
+    {
+      "checkpoint": "release",
+      "mode": "frozen",
+      "weight_hash": "df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528",
+      "start": "27f382206f9a1b4b6ceabad0cfa37bb8557bb5170f6a3dc1db4b9178f6467a3b",
+      "goal": "a3d07dc4c98c4098fc5cca928ca02ccb2f38e64b152ce3507db5490a152767dd",
+      "status": "passed"
+    },
+    {
+      "checkpoint": "release",
+      "mode": "adaptive",
+      "weight_hash": "df2caeb62f6fc8d67b58cab43dcbbbba7d4821226744613f52137b7c27c25528",
+      "start": "27f382206f9a1b4b6ceabad0cfa37bb8557bb5170f6a3dc1db4b9178f6467a3b",
+      "goal": "a3d07dc4c98c4098fc5cca928ca02ccb2f38e64b152ce3507db5490a152767dd",
+      "status": "passed"
+    },
+    {
+      "checkpoint": "D0 one-update CPU fixture",
+      "mode": "frozen",
+      "weight_hash": "9ff31c59913a27a951dbca34230927d0783ae393041cff324852efca9f490ce8",
+      "start": "27f382206f9a1b4b6ceabad0cfa37bb8557bb5170f6a3dc1db4b9178f6467a3b",
+      "goal": "a3d07dc4c98c4098fc5cca928ca02ccb2f38e64b152ce3507db5490a152767dd",
+      "status": "passed"
+    },
+    {
+      "checkpoint": "D0 one-update CPU fixture",
+      "mode": "adaptive",
+      "weight_hash": "9ff31c59913a27a951dbca34230927d0783ae393041cff324852efca9f490ce8",
+      "start": "27f382206f9a1b4b6ceabad0cfa37bb8557bb5170f6a3dc1db4b9178f6467a3b",
+      "goal": "a3d07dc4c98c4098fc5cca928ca02ccb2f38e64b152ce3507db5490a152767dd",
+      "status": "passed"
+    }
+  ],
+  "training_inputs": 224,
+  "training_seed": [
+    0
+  ],
+  "tasks": 150,
+  "distinct_sources": 148,
+  "gate_tests": "thresholds, each below by one, each missing, pilot dependencies passed"
+}
