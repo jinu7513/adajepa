@@ -1,9 +1,37 @@
 # PushT boundary and drift ledger
 
-Validated 0/24 deployments. Offline coverage 6/6 checkpoints.
+Validated 19/24 deployments. Offline coverage 6/6 checkpoints.
 
 [Jobs](jobs.csv) · [Protocol](PLAN.md)
 
+[Tasks](tasks.csv) · [Contrasts](effects.csv)
+
+|Model|Seed|Condition|Static %|Intervention %|Change in pp [95% CI]|
+|---|---|---|---|---|---|
+|S7|0|rim12|20|20|+0.0 [-12.0, 11.3]|
+|S7|1|rim12|14|18|+4.0 [-6.2, 15.7]|
+|S7|2|rim12|16|24|+8.0 [-5.9, 21.6]|
+|S7|replication|rim12|15|21|+6.0 [-4.0, 16.0]|
+|S7|0|rim8|74|84|+10.0 [-4.1, 23.5]|
+|S7|1|rim8|68|74|+6.0 [-8.0, 19.6]|
+|S7|0|jump|82|28|-54.0 [-67.3, -40.0]|
+|S7|1|jump|76|34|-42.0 [-56.2, -28.3]|
+|S7|2|jump|80|28|-52.0 [-65.3, -38.0]|
+|S7|replication|jump|78|31|-47.0 [-57.1, -36.8]|
+|S7|0|ramp|82|66|-16.0 [-28.6, -5.6]|
+|S7|1|ramp|76|66|-10.0 [-20.4, 0.0]|
+|C7|0|rim12|20|12|-8.0 [-22.4, 6.1]|
+|C7|1|rim12|16|14|-2.0 [-15.4, 10.4]|
+|C7|2|rim12|12|22|+10.0 [-4.0, 24.5]|
+|C7|replication|rim12|14|18|+4.0 [-7.0, 15.0]|
+|C7|0|rim8|76|80|+4.0 [-6.2, 14.3]|
+|C7|1|rim8|76|78|+2.0 [-6.2, 10.0]|
+|C7|0|jump|88|26|-62.0 [-75.5, -48.0]|
+|C7|1|jump|80|30|-50.0 [-64.0, -36.0]|
+|C7|0|ramp|88|64|-24.0 [-36.0, -12.5]|
+|C7|1|ramp|80|68|-12.0 [-21.6, -4.0]|
+
+[Catch events](catch.csv) · [Feedback scores](feedback.csv)
 
 [Matched H1](offline.csv) · [Energy sums](starts.csv)
 
