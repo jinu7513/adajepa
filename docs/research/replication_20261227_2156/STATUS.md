@@ -38,6 +38,20 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 - C7-late_0_panel
 - C7-late_0_default · 2/50
 - C7-late_0_redBlock · 1/50
+- S7-late_0_fit
+- S7-late_0_selection
+- S7-late_0_panel
+- S7-late_0_default · 25/50
+- S7-late_0_redBlock · 26/50
+- C4_1_default · 26/50
+- C4_1_redBlock · 15/50
+- C5_1_default · 38/50
+- C5_1_redBlock · 35/50
+- C4_2_default · 27/50
+- C4_2_redBlock · 14/50
+- C5_2_default · 37/50
+- C5_2_redBlock · 32/50
+- block2_0_check
 - S7_1_H015V60
 - S7_1_H195V60
 - S7_1_H015V90
@@ -69,7 +83,7 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ### Active
 
-- S7-late_0_fit
+- S4_1_fit
 
 ### Failed
 
@@ -77,26 +91,51 @@ See [all jobs](jobs.csv), [manifest](manifest.csv), [planned handover](handover.
 
 ### Reserved
 
-- S7-late_0_selection
-- S7-late_0_panel
-- S7-late_0_default
-- S7-late_0_redBlock
-- C4_1_default
-- C4_1_redBlock
-- C5_1_default
-- C5_1_redBlock
-- C4_2_default
-- C4_2_redBlock
-- C5_2_default
-- C5_2_redBlock
-- block2_0_check
+- S4_1_selection
+- S4_1_panel
+- S4_1_default
+- S4_1_redBlock
+- S5_1_fit
+- S5_1_selection
+- S5_1_panel
+- S5_1_default
+- S5_1_redBlock
+- S4_2_fit
+- S4_2_selection
+- S4_2_panel
+- S4_2_default
+- S4_2_redBlock
+- S5_2_fit
+- S5_2_selection
+- S5_2_panel
+- S5_2_default
+- S5_2_redBlock
+- S7_0_pairedOFF
+- D4_1_panel
+- D4_1_default
+- D4_1_redBlock
+- D5_1_panel
+- D5_1_default
+- D5_1_redBlock
+- D6_1_panel
+- D6_1_default
+- D6_1_redBlock
+- D4_2_panel
+- D4_2_default
+- D4_2_redBlock
+- D5_2_panel
+- D5_2_default
+- D5_2_redBlock
+- D6_2_panel
+- D6_2_default
+- D6_2_redBlock
 
 ### Handover
 
 
 ## Decision gates
 
-Verified complete panels cover 29 model-seed cells. Block 2 preflight passed = True. A missing or false gate holds all four fits.
+Verified complete panels cover 30 model-seed cells. Block 2 preflight passed = True. A missing or false gate holds all four fits.
 
 Reused historical adaptive controls, D7/S7/C7 panel cells and PointMaze checkpoints. Existing jobs on the other GPUs retain priority. No SG seed 2 or fresh predictor fits.
 
