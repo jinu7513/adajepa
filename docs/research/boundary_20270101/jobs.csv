@@ -18,8 +18,8 @@ C7,1,ramp,validated
 S7,2,rim12,validated
 C7,2,rim12,validated
 S7,2,jump,validated
-C7,2,jump,running
-S7,2,rim8,running
-C7,2,rim8,reserved
-S7,2,ramp,reserved
-C7,2,ramp,reserved
+C7,2,jump,validated
+S7,2,rim8,validated
+C7,2,rim8,validated
+S7,2,ramp,validated
+C7,2,ramp,validated
