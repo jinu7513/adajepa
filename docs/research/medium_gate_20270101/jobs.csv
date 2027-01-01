@@ -1,6 +1,6 @@
 job,state,gpu,start,hash
-medium_release_v2_D0_seed0,waiting for free GPU,,,
-release_frozen_100,waiting for free GPU,,,
+medium_release_v2_D0_seed0,running,1,2027-01-01T11:06:42-05:00,
+release_frozen_100,failed,2,2027-01-01T11:08:13-05:00,
 release_frozen_101,waiting for free GPU,,,
 release_frozen_102,waiting for free GPU,,,
 release_adaptive_100,waiting for free GPU,,,

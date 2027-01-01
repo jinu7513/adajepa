@@ -2,7 +2,7 @@
 
 **Decision: pending.** Completed 0/16 jobs, validated 0/600 evaluation episodes.
 
-Active jobs: none in the recorded snapshot.
+Active jobs: medium_release_v2_D0_seed0.
 
 [Job states](jobs.csv) · [Plan](PLAN.md) · [Admission record](manifest.json)
 
