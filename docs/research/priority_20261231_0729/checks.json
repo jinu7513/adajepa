@@ -1,14 +1,14 @@
 {
-  "health_models": 17,
-  "trajectory": 61,
-  "gradients": 26,
-  "available_gradient_cases": 26,
+  "health_models": 18,
+  "trajectory": 62,
+  "gradients": 27,
+  "available_gradient_cases": 27,
   "queue": "f44b6e05e2ce5fe10dd5474fd8e21f62b81acf6eb5022b332f65014b2840b9d7",
   "states": {
-    "done": 62,
+    "done": 65,
     "failed": 1,
     "active": 1,
-    "reserved": 13
+    "reserved": 10
   },
   "original_queue_unchanged": true,
   "skip": true,
