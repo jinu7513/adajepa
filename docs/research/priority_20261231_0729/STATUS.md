@@ -4,7 +4,7 @@ Validated four-color cells 36/36. Gradient checkpoints 27/27 available. Trajecto
 
 ## Active at snapshot
 
-- GPU 0 · S7-late_0_default
+- GPU 0 · S4_1_fit
 
 See [worker ledger](queue.csv) and [validation](deployment_validation.json). The original bank failure is historical and was superseded by the [strict preflight](../replication_20261227_2156/block2_preflight.json). Pilot failures listed in repair_audit.csv are preflight refusals. Their original failed markers remain until recovery acquires each cell. Actual planner failures require review.
 
@@ -29,5 +29,5 @@ Primary brightness comparison uses training seeds 1–2. A blank indicates missi
 
 ## Delayed SG at epoch 5
 
-- S7-late · F 0.0019716641885594815 · Default pending · Red pending
+- S7-late · F 0.0019716641885594815 · Default 50% · Red 52%
 - C7-late · F 0.8497366853810309 · Default 4% · Red 2%
