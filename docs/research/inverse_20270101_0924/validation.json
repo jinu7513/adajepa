@@ -1,0 +1,22 @@
+{
+  "handoff": "68e55f0",
+  "freeze": "9b4f132a3e826bf3efd129af366d379c5983dfba7eb20c3f85eea576d52a3e2b",
+  "queue_unchanged": true,
+  "passed": true,
+  "renderer_hash_match": true,
+  "replay_hashes": 63,
+  "train": 48,
+  "val": 15,
+  "overlap": 0,
+  "bank_same_heldout_ids": true,
+  "probed": 32,
+  "existing_deployments": 52,
+  "tasks": 2600,
+  "pending": 20,
+  "checkpoints_h1": 32,
+  "panel16": 27,
+  "seed0_max_action_R2_difference": 2.220446049250313e-16,
+  "legacy_first_episode_max_abs": 1.0251998901367188e-05,
+  "bootstrap": 10000,
+  "seed": 1215
+}

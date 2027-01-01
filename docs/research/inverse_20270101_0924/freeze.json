@@ -1,0 +1,30 @@
+{
+  "time": "2027-01-01T09:26:32.061137-05:00",
+  "queue": "2af3c4bc37c6846bc25d87f93b515fab16d2b18436a90837962f87928b90418b",
+  "pins": {
+    "/home/jinwoo/adajepa-paper-b/docs/research/inverse_20270101_0924/PLAN.md": "a43f8d791fa11292177e641b350b462e7fed1226b6d766b27493536ef914418b",
+    "/home/jinwoo/adajepa-paper-b/docs/research/inverse_20270101_0924/inventory.csv": "08645425612955eb837dc5af0bd6aec15a38f73db170782329d6f6ab41448f29",
+    "/home/jinwoo/adajepa-paper-b/docs/research/inverse_20270101_0924/revisions.txt": "5f017bc77b097dbb6080eaa0265f579328c93c05a2ee8ff93f3d06460eb38b3c",
+    "/home/jinwoo/adajepa-paper-b/docs/research/inverse_20270101_0924/changes.txt": "22fabb729bd0c79a30f6584819982ca528753cb8dd8dbaee100c9b7f5100014f",
+    "/home/jinwoo/adajepa-paper-b/docs/research/residual_dr_v3_2026-12-16_0301/actions.py": "4444c1de3b091434da60be263a51ffc48289653447c2c45939aa593313def2d7",
+    "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v4_20261216_0332/extend4.py": "2ba7dc3ee82091e7b88b75b4ca65799c9043935660ea5a5cd9eefe341a032028",
+    "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v5_20261218_2352/PLAN_V5.md": "6776e62873a46fa4b42243278bcb1ddde0b7edaf0ba46eeedb89429852b71574",
+    "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v5_20261218_2352/colors.csv": "992c6f2ea53a13ec65eac2d785732484a4b0596685ddb6a3da6ab7dbe8be67c8",
+    "/home/jinwoo/adajepa-paper-b/docs/research/paper_b_v5_20261218_2352/bank.json": "6b3d5afd07438ac3af3d4c4f1a6ca973c47a5616285dcf7f538bcfd93a2a5511",
+    "/home/jinwoo/adajepa-paper-b/docs/research/replication_20261227_2156/eligibility.csv": "2a9d60b252bc12f33692f775db98e45dee56738ec7513d3ed73ccf6d0b78d8e4",
+    "/home/jinwoo/adajepa-two-track/models/observed_delta_inverse.py": "a197a27af148192a83e89938c42144f77ddf9350ef0b3f9ceef414c40d0d8acd",
+    "/home/jinwoo/adajepa-two-track/train.py": "1eeba31e43ba0e15f98ec7a734dd291e9a9d81523ba3c922600b9c5ead66aeb5",
+    "/home/jinwoo/adajepa-two-track/scripts/robustness_suite/analyse.py": "3c148a61ebb876ec59b5197aef2ed79995e7a612e44f448a7390b6e50b02ec0a",
+    "/home/jinwoo/adajepa-experiments/data/pushobj_eval/val_T/plan_targets.pkl": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+    "/home/jinwoo/adajepa-two-track/two_track_outputs/seed0_a5500/factorial16/robustness_suite_20261201/analysis/protocol.json": "345985df1fdcd86bc34948fb64717c4d2d74dda0670811b8a9ffa244478e73a8"
+  },
+  "versions": {
+    "torch": "2.3.0",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pygame": "2.5.2",
+    "pymunk": "6.8.0"
+  },
+  "tasks": "d976662ca7ea0b820807536c833013e98fff15adf6511b9ea6d54827f2158b77",
+  "physical": "167ff67a3e5b993e3fb689464ed50e644ed15676c38c8b85607824279d17b0ee"
+}

@@ -1,0 +1,17 @@
+/home/jinwoo/adajepa-paper-b/docs/research
+2027-01-01T09:24:15-05:00
+research/paper-b-predictor-compatible
+68e55f0b02791026a09be5764ed5d1ec4e6412a3
+216
+3900f2c35eb654b6861f454a34aabd185b1e37570fe4e97ab884bdf8f897b59e  -
+/home/jinwoo/adajepa-visual-robustness
+2027-01-01T09:24:15-05:00
+0
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  -
+/home/jinwoo/adajepa-two-track
+2027-01-01T09:24:15-05:00
+two-track-jepa
+c95ed45179c39c96e8224442c8eb3f6acb01e5f3
+97
+16b157ffb60284f70e4c8d6d3b3ed18d6125c4ccadd3917f2242f9a8bd231e8c  -
+68e55f0b02791026a09be5764ed5d1ec4e6412a3	refs/heads/research/paper-b-predictor-compatible
