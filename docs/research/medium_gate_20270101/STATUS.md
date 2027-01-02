@@ -1,8 +1,8 @@
 # PointMaze Medium · reproduction status
 
-**Decision: pending.** Completed 0/16 jobs, validated 0/600 evaluation episodes.
+**Decision: pending.** Completed 1/16 jobs, validated 0/600 evaluation episodes.
 
-Active jobs: medium_release_v2_D0_seed0.
+Active jobs: none in the recorded snapshot.
 
 [Job states](jobs.csv) · [Plan](PLAN.md) · [Admission record](manifest.json)
 
