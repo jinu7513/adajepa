@@ -80,8 +80,8 @@ S4_1_fit,done,
 S4_1_selection,done,
 S4_1_panel,done,
 S4_1_default,done,
-S4_1_redBlock,active,0
-S5_1_fit,reserved,
+S4_1_redBlock,done,
+S5_1_fit,active,0
 S5_1_selection,reserved,
 S5_1_panel,reserved,
 S5_1_default,reserved,

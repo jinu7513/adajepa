@@ -4,7 +4,7 @@ Validated four-color cells 36/36. Gradient checkpoints 27/27 available. Trajecto
 
 ## Active at snapshot
 
-- GPU 0 · S4_1_redBlock
+- GPU 0 · S5_1_fit
 
 See [worker ledger](queue.csv) and [validation](deployment_validation.json). The original bank failure is historical and was superseded by the [strict preflight](../replication_20261227_2156/block2_preflight.json). Pilot failures listed in repair_audit.csv are preflight refusals. Their original failed markers remain until recovery acquires each cell. Actual planner failures require review.
 

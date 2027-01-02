@@ -5,10 +5,10 @@
   "available_gradient_cases": 27,
   "queue": "2af3c4bc37c6846bc25d87f93b515fab16d2b18436a90837962f87928b90418b",
   "states": {
-    "done": 80,
+    "done": 81,
     "failed": 1,
     "active": 1,
-    "reserved": 34
+    "reserved": 33
   },
   "original_queue_unchanged": false,
   "skip": true,
